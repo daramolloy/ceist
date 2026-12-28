@@ -129,6 +129,13 @@ def encode(wav, ogg):
     return out
 
 
+def write_json(path, obj):
+    with open(path + ".tmp", "w") as f:
+        json.dump(obj, f, indent=0, sort_keys=True)
+        f.write("\n")
+    os.replace(path + ".tmp", path)
+
+
 def ogg_duration_ms(path):
     """Same measure as the test: last Ogg page granule minus Opus pre-skip, at 48 kHz."""
     buf = open(path, "rb").read()
@@ -166,15 +173,24 @@ def main():
     if todo:
         tts = (Piper if a.engine == "piper" else Kokoro)(cfg)
         tmp = tempfile.mkdtemp(prefix="ceist-host-")
-        with ThreadPoolExecutor(max_workers=os.cpu_count() or 4) as pool:
+        def save_done():  # record finished files so an interrupted build resumes where it stopped
+            for l, f in futs:
+                if f.done() and f.exception() is None:
+                    cache[l["id"]] = l["hash"]
+            write_json(CACHE_JSON, cache)
+
+        with ThreadPoolExecutor(max_workers=4) as pool:
             futs = []
             for i, l in enumerate(todo, 1):
+                cache.pop(l["id"], None)
                 wav = os.path.join(tmp, l["id"] + ".wav")
                 tts.wav(l["say"], wav)
-                futs.append(pool.submit(encode, wav, os.path.join(AUDIO_DIR, l["id"] + ".ogg")))
-                cache[l["id"]] = l["hash"]
+                futs.append((l, pool.submit(encode, wav, os.path.join(AUDIO_DIR, l["id"] + ".ogg"))))
                 print(f"[{i}/{len(todo)}] {l['id']}: {l['say']}", flush=True)
-            levels = [f.result() for f in futs]
+                if i % 10 == 0:
+                    save_done()
+            levels = [f.result() for _, f in futs]
+            save_done()
         print(f"loudness of new files: {min(levels):.1f} .. {max(levels):.1f} LUFS")
 
     wanted = {l["id"] + ".ogg" for l in lines}
@@ -201,9 +217,7 @@ def main():
     with open(OUT_JSON, "w", encoding="utf-8") as f:
         json.dump(script, f, ensure_ascii=False, indent=1)
         f.write("\n")
-    with open(CACHE_JSON, "w") as f:
-        json.dump(cache, f, indent=0, sort_keys=True)
-        f.write("\n")
+    write_json(CACHE_JSON, cache)
     print(f"{len(out_lines)} lines, {len(todo)} synthesised, {total / 1e6:.2f} MB audio")
 
 
