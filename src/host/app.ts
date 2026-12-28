@@ -283,6 +283,21 @@ export function startShow(role: Role, root: HTMLElement) {
       saveSettings();
     });
   }
+  const preview = new URLSearchParams(location.search).get('preview');
+  if (preview !== null) {
+    // design preview: a fixed state, no room (see preview.ts)
+    import('./preview').then(({ PREVIEWS }) => {
+      const make = PREVIEWS[preview] ?? PREVIEWS.lobby;
+      offline = false;
+      room = { code: 'BHKQ', hostToken: '' };
+      onState(make(Date.now()));
+      if (new URLSearchParams(location.search).has('bubble')) {
+        line = { text: 'Ceist! Ceist! Ceist! Good evening, and welcome to the only quiz in the country with a host this handsome.', pose };
+        draw();
+      }
+    });
+    return;
+  }
   armIdle();
   draw();
   connect();

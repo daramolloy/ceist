@@ -13,7 +13,9 @@
     "preview": "npm run build && wrangler dev --port 5311 --local",
     "test": "npm run content && vitest run",
     "test:watch": "vitest",
-    "typecheck": "tsc --noEmit -p . && tsc --noEmit -p worker"
+    "typecheck": "tsc --noEmit -p . && tsc --noEmit -p worker",
+    "dev:mock": "node scripts/mock-room.mjs",
+    "e2e": "playwright test -c e2e/playwright.config.ts"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261223.1",

@@ -32,7 +32,15 @@ export const fmt = (n: number) => (n < 0 ? '-' : '') + String(Math.abs(Math.roun
 const signed = (n: number) => (n > 0 ? '+' : '') + fmt(n);
 const secsLeft = (deadline: number | undefined, now: number) => (deadline ? Math.max(0, Math.ceil((deadline - now) / 1000)) : 0);
 
-const ROUND_ICON: Record<string, string> = { fastest: '⚡', steal: '💰', bomb: '💣', countdown: '⏳', final: '🏆' };
+// Round icons as SVG (emoji fonts are missing on many TV browsers).
+const ICON = (body: string) => `<svg class="ri-svg" viewBox="0 0 100 100" aria-hidden="true">${body}</svg>`;
+const ROUND_ICON: Record<string, string> = {
+  fastest: ICON('<path d="M58 4L18 58h26l-8 38 46-58H54z" fill="#FFC21A" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>'),
+  steal: ICON('<path d="M38 22h24l-6 10q30 14 26 44-2 18-32 18T18 76q-4-30 26-44z" fill="#C9A2FF" stroke="#fff" stroke-width="4"/><path d="M34 14q16 10 32 0" stroke="#fff" stroke-width="5" fill="none"/><text x="50" y="80" font-size="34" text-anchor="middle" font-weight="900" fill="#14082e">€</text>'),
+  bomb: '',
+  countdown: ICON('<path d="M24 8h52M24 92h52M30 8q0 30 20 42Q30 62 30 92M70 8q0 30-20 42 20 12 20 42" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M36 22h28q-4 14-14 22-10-8-14-22zM50 66q-12 6-14 20h28q-2-14-14-20z" fill="#14C76A"/>'),
+  final: ICON('<path d="M28 10h44v26q0 24-22 28-22-4-22-28z" fill="#FFC83D" stroke="#fff" stroke-width="4"/><path d="M28 18H12q0 22 18 22M72 18h16q0 22-18 22" stroke="#FFC83D" stroke-width="6" fill="none"/><path d="M44 64h12v14H44zM30 80h40v12H30z" fill="#FFC83D" stroke="#fff" stroke-width="3"/>'),
+};
 const ROUND_BLURB: Record<string, string> = {
   fastest: 'Right answers score. The faster you are, the more you get.',
   steal: 'Fastest right answer robs points off a rival of their choosing.',
@@ -127,7 +135,7 @@ function main(s: StateMsg, ctx: RenderCtx): string {
     case 'intro': {
       const r = s.round!;
       const [irish, english] = r.name.split('!');
-      return `<div class="round-intro round-${r.kind}"><div class="ri-num">Round ${r.index + 1} of ${r.total}</div><div class="ri-name"><span class="ri-irish">${esc(irish)}!</span><span class="ri-english">${esc((english ?? '').trim())}</span></div><div class="ri-icon">${r.kind === 'bomb' ? bombSvg() : `<span>${ROUND_ICON[r.kind]}</span>`}</div><div class="ri-blurb">${esc(ROUND_BLURB[r.kind])}</div></div>`;
+      return `<div class="round-intro round-${r.kind}"><div class="ri-num">Round ${r.index + 1} of ${r.total}</div><div class="ri-name"><span class="ri-irish">${esc(irish)}!</span><span class="ri-english">${esc((english ?? '').trim())}</span></div><div class="ri-icon">${r.kind === 'bomb' ? bombSvg() : ROUND_ICON[r.kind]}</div><div class="ri-blurb">${esc(ROUND_BLURB[r.kind])}</div></div>`;
     }
     case 'question': {
       const banner = s.round?.kind === 'bomb' && s.bomb ? `<div class="bomb-banner">${bombSvg('pulse')}<span>${name(s, s.bomb.holderId)} has the bomb!</span></div>` : '';
