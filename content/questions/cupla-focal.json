@@ -1,0 +1,2758 @@
+[
+  {
+    "id": "cupla-focal-001",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the Irish for \"dog\"?",
+    "choices": [
+      "caora",
+      "capall",
+      "madra",
+      "muc"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/madra",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-002",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the Irish word for the colour red?",
+    "choices": [
+      "dearg",
+      "gorm",
+      "buí",
+      "glas"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/dearg",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-003",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Irish word means \"house\"?",
+    "choices": [
+      "doras",
+      "teach",
+      "cistin",
+      "bord"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/teach",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-004",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What does the Irish word \"máthair\" mean?",
+    "choices": [
+      "father",
+      "mother",
+      "daughter",
+      "sister"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/m%C3%A1thair",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-005",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the Irish for \"water\"?",
+    "choices": [
+      "uisce",
+      "tae",
+      "bainne",
+      "arán"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/uisce",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-006",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How do you say \"milk\" in Irish?",
+    "choices": [
+      "bainne",
+      "uisce",
+      "im",
+      "cáis"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/bainne",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-007",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What does the Irish word \"bó\" mean?",
+    "choices": [
+      "cow",
+      "horse",
+      "sheep",
+      "pig"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/b%C3%B3",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-008",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which number is \"aon\" in Irish?",
+    "choices": [
+      "one",
+      "two",
+      "three",
+      "nine"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/aon",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-009",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the Irish for \"bread\"?",
+    "choices": [
+      "cáis",
+      "feoil",
+      "arán",
+      "im"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/ar%C3%A1n",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-010",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What colour is \"gorm\" in Irish?",
+    "choices": [
+      "green",
+      "blue",
+      "black",
+      "white"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/gorm",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-011",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What does the Irish phrase \"go raibh maith agat\" mean?",
+    "choices": [
+      "Excuse me",
+      "You are welcome",
+      "Thank you",
+      "Good morning"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/maith",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-012",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the Irish for \"sheep\"?",
+    "choices": [
+      "gabhar",
+      "bó",
+      "caora",
+      "muc"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/caora",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-013",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the Irish word for the colour black?",
+    "choices": [
+      "liath",
+      "bán",
+      "donn",
+      "dubh"
+    ],
+    "answer": 3,
+    "source": "https://www.teanglann.ie/en/fgb/dubh",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-014",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How do you say \"tea\" in Irish?",
+    "choices": [
+      "caife",
+      "tae",
+      "fíon",
+      "bainne"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/tae",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-015",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What does the Irish word \"iasc\" mean?",
+    "choices": [
+      "bird",
+      "fish",
+      "pig",
+      "mouse"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/iasc",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-016",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the Irish for \"sun\"?",
+    "choices": [
+      "grian",
+      "réalta",
+      "gealach",
+      "scamall"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/grian",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-017",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the Irish for \"rain\"?",
+    "choices": [
+      "báisteach",
+      "gaoth",
+      "sneachta",
+      "ceo"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/b%C3%A1isteach",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-018",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What colour is \"bán\" in Irish?",
+    "choices": [
+      "yellow",
+      "black",
+      "white",
+      "brown"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/b%C3%A1n",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-019",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What number is \"cúig\" in Irish?",
+    "choices": [
+      "nine",
+      "four",
+      "six",
+      "five"
+    ],
+    "answer": 3,
+    "source": "https://www.teanglann.ie/en/fgb/c%C3%BAig",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-020",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the Irish for the number ten?",
+    "choices": [
+      "fiche",
+      "ocht",
+      "deich",
+      "naoi"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/deich",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-021",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What does \"Dé Luain\" mean in Irish?",
+    "choices": [
+      "Tuesday",
+      "Friday",
+      "Monday",
+      "Sunday"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/luan",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-022",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the Irish for \"horse\"?",
+    "choices": [
+      "gabhar",
+      "asal",
+      "bó",
+      "capall"
+    ],
+    "answer": 3,
+    "source": "https://www.teanglann.ie/en/fgb/capall",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-023",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does the Irish word \"éan\" mean?",
+    "choices": [
+      "bird",
+      "fish",
+      "fox",
+      "mouse"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/%C3%A9an",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-024",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is the Irish for \"sister\"?",
+    "choices": [
+      "iníon",
+      "aintín",
+      "deirfiúr",
+      "deartháir"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/deirfi%C3%BAr",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-025",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does \"deartháir\" mean in Irish?",
+    "choices": [
+      "uncle",
+      "brother",
+      "son",
+      "father"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/dearth%C3%A1ir",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-026",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does the Irish word \"sneachta\" mean?",
+    "choices": [
+      "fog",
+      "wind",
+      "snow",
+      "rain"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/sneachta",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-027",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does the Irish word \"gaoth\" mean?",
+    "choices": [
+      "fog",
+      "wind",
+      "frost",
+      "snow"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/gaoth",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-028",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "How do you say \"window\" in Irish?",
+    "choices": [
+      "díon",
+      "doras",
+      "fuinneog",
+      "staighre"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/fuinneog",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-029",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is the Irish for \"chair\"?",
+    "choices": [
+      "cathaoir",
+      "bord",
+      "leaba",
+      "fuinneog"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/cathaoir",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-030",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does the Irish word \"ubh\" mean?",
+    "choices": [
+      "egg",
+      "bread",
+      "butter",
+      "cheese"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/ubh",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-031",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which month is \"Eanáir\" in Irish?",
+    "choices": [
+      "March",
+      "February",
+      "April",
+      "January"
+    ],
+    "answer": 3,
+    "source": "https://www.teanglann.ie/en/fgb/Ean%C3%A1ir",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-032",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does \"Nollaig\" mean in Irish?",
+    "choices": [
+      "Summer",
+      "Christmas",
+      "Halloween",
+      "Easter"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/nollaig",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-033",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is the Irish for \"head\"?",
+    "choices": [
+      "ceann",
+      "lámh",
+      "súil",
+      "cos"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/ceann",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-034",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does the Irish word \"súil\" mean?",
+    "choices": [
+      "ear",
+      "eye",
+      "mouth",
+      "nose"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/s%C3%BAil",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-035",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does \"lámh\" mean in Irish?",
+    "choices": [
+      "knee",
+      "foot",
+      "hand",
+      "finger"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/l%C3%A1mh",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-036",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is the Irish word for \"heart\"?",
+    "choices": [
+      "croí",
+      "bolg",
+      "teanga",
+      "droim"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/cro%C3%AD",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-037",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is the Irish for \"fox\"?",
+    "choices": [
+      "sionnach",
+      "fia",
+      "broc",
+      "coinín"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/sionnach",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-038",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does the Irish word \"coinín\" mean?",
+    "choices": [
+      "rabbit",
+      "hare",
+      "badger",
+      "mouse"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/coin%C3%ADn",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-039",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does the Irish farewell \"slán\" mean?",
+    "choices": [
+      "Goodbye",
+      "Please",
+      "Hello",
+      "Thanks"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/sl%C3%A1n",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-040",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What number is \"seacht\" in Irish?",
+    "choices": [
+      "seven",
+      "nine",
+      "eight",
+      "six"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/seacht",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-041",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does the Irish word \"fuar\" mean?",
+    "choices": [
+      "warm",
+      "dry",
+      "wet",
+      "cold"
+    ],
+    "answer": 3,
+    "source": "https://www.teanglann.ie/en/fgb/fuar",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-042",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does the Irish word \"staighre\" mean?",
+    "choices": [
+      "floor",
+      "wall",
+      "roof",
+      "stairs"
+    ],
+    "answer": 3,
+    "source": "https://www.teanglann.ie/en/fgb/staighre",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-043",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is the Irish word for the colour purple?",
+    "choices": [
+      "corcra",
+      "liath",
+      "donn",
+      "glas"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/corcra",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-044",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "Literally \"water of life\", what is \"uisce beatha\" in English?",
+    "choices": [
+      "Poitín",
+      "Lemonade",
+      "Whiskey",
+      "Holy water"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/uisce",
+    "checked": true,
+    "note": "Whiskey comes from this phrase."
+  },
+  {
+    "id": "cupla-focal-045",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "In Irish, what does \"tábhairne\", where many a night begins, mean?",
+    "choices": [
+      "Tavern or pub",
+      "Cinema",
+      "Bakery",
+      "Church"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/t%C3%A1bhairne",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-046",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the Irish for \"badger\"?",
+    "choices": [
+      "luch",
+      "sionnach",
+      "broc",
+      "coinín"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/broc",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-047",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What does the Irish word \"faoileán\" mean?",
+    "choices": [
+      "seagull",
+      "hen",
+      "goose",
+      "duck"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/faoile%C3%A1n",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-048",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the Irish for \"hedgehog\"?",
+    "choices": [
+      "gráinneog",
+      "luch",
+      "francach",
+      "broc"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/gr%C3%A1inneog",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-049",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What does the Irish word \"seilide\" mean?",
+    "choices": [
+      "snail",
+      "beetle",
+      "fly",
+      "worm"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/seilide",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-050",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the Irish for \"spider\"?",
+    "choices": [
+      "seilide",
+      "damhán alla",
+      "péist",
+      "cuileog"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/damh%C3%A1n",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-051",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What does the Irish word \"searrach\" mean?",
+    "choices": [
+      "puppy",
+      "foal",
+      "calf",
+      "lamb"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/searrach",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-052",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the Irish for \"lamb\"?",
+    "choices": [
+      "searrach",
+      "uan",
+      "meannán",
+      "gamhain"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/uan",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-053",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the Irish for \"thunder\"?",
+    "choices": [
+      "tintreach",
+      "sioc",
+      "ceobhrán",
+      "toirneach"
+    ],
+    "answer": 3,
+    "source": "https://www.teanglann.ie/en/fgb/toirneach",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-054",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the Irish for \"candle\"?",
+    "choices": [
+      "solas",
+      "tine",
+      "lampa",
+      "coinneal"
+    ],
+    "answer": 3,
+    "source": "https://www.teanglann.ie/en/fgb/coinneal",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-055",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the Irish for a \"fireplace\" or \"hearth\"?",
+    "choices": [
+      "teallach",
+      "simléar",
+      "staighre",
+      "díon"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/teallach",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-056",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the Irish for \"elbow\"?",
+    "choices": [
+      "glúin",
+      "uillinn",
+      "rúitín",
+      "cromán"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/uillinn",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-057",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What does the Irish word \"rúitín\" mean?",
+    "choices": [
+      "elbow",
+      "wrist",
+      "hip",
+      "ankle"
+    ],
+    "answer": 3,
+    "source": "https://www.teanglann.ie/en/fgb/r%C3%BAit%C3%ADn",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-058",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the Irish word for \"kettle\"?",
+    "choices": [
+      "tinteán",
+      "oigheann",
+      "scuab",
+      "citeal"
+    ],
+    "answer": 3,
+    "source": "https://www.teanglann.ie/en/fgb/citeal",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-059",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the Irish for \"mirror\"?",
+    "choices": [
+      "scáthán",
+      "cófra",
+      "pictiúr",
+      "fuinneog"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/sc%C3%A1th%C3%A1n",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-060",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What does the Irish word \"scuab\" mean?",
+    "choices": [
+      "cupboard",
+      "mirror",
+      "brush or broom",
+      "kettle"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/scuab",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-061",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the Irish for \"duck\"?",
+    "choices": [
+      "lacha",
+      "coileach",
+      "cearc",
+      "gé"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/lacha",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-062",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "Late in the night, what does the Irish word \"meisce\" mean?",
+    "choices": [
+      "Drunkenness",
+      "Laughter",
+      "Hunger",
+      "Sadness"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/meisce",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-063",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "What does the Irish word \"bairille\", found in every cellar, mean?",
+    "choices": [
+      "Glass",
+      "Barrel",
+      "Bottle",
+      "Tap"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/bairille",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-064",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What does the Irish word \"casúr\" mean?",
+    "choices": [
+      "shovel",
+      "saw",
+      "hammer",
+      "axe"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/cas%C3%BAr",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-065",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the Irish for \"axe\"?",
+    "choices": [
+      "tua",
+      "scian",
+      "casúr",
+      "sábh"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/tua",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-066",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What does the Irish word \"neantóg\" mean?",
+    "choices": [
+      "fern",
+      "dock",
+      "nettle",
+      "thistle"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/neant%C3%B3g",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-067",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the Irish for a \"blacksmith\" or \"smith\"?",
+    "choices": [
+      "gabha",
+      "saor",
+      "siúinéir",
+      "táilliúir"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/gabha",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-068",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What does the Irish word \"ulchabhán\" mean?",
+    "choices": [
+      "owl",
+      "bat",
+      "crow",
+      "eagle"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/ulchabh%C3%A1n",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-069",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is the Irish for \"hare\"?",
+    "choices": [
+      "coinín",
+      "sionnach",
+      "giorria",
+      "fia"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/giorria",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-070",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What does the Irish word \"ialtóg\" mean?",
+    "choices": [
+      "swallow",
+      "bat",
+      "owl",
+      "moth"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/ialt%C3%B3g",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-071",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is the Irish for \"eel\"?",
+    "choices": [
+      "ronnach",
+      "eascann",
+      "breac",
+      "bradán"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/eascann",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-072",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What does the Irish word \"ronnach\" mean?",
+    "choices": [
+      "salmon",
+      "eel",
+      "herring",
+      "mackerel"
+    ],
+    "answer": 3,
+    "source": "https://www.teanglann.ie/en/fgb/ronnach",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-073",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is the Irish for \"ant\"?",
+    "choices": [
+      "foiche",
+      "cuileog",
+      "ciaróg",
+      "seangán"
+    ],
+    "answer": 3,
+    "source": "https://www.teanglann.ie/en/fgb/seang%C3%A1n",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-074",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What does the Irish word \"foiche\" mean?",
+    "choices": [
+      "ant",
+      "wasp",
+      "beetle",
+      "bee"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/foiche",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-075",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is the Irish for \"fern\", as in bracken?",
+    "choices": [
+      "caonach",
+      "neantóg",
+      "copóg",
+      "raithneach"
+    ],
+    "answer": 3,
+    "source": "https://www.teanglann.ie/en/fgb/raithneach",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-076",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What does the Irish word \"caonach\" mean?",
+    "choices": [
+      "fern",
+      "moss",
+      "thistle",
+      "ivy"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/caonach",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-077",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What does the Irish word \"copóg\" mean?",
+    "choices": [
+      "dock leaf",
+      "thistle",
+      "nettle",
+      "fern"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/cop%C3%B3g",
+    "checked": true,
+    "note": "The cure for a nettle sting."
+  },
+  {
+    "id": "cupla-focal-078",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is a \"speal\" in Irish?",
+    "choices": [
+      "A spade",
+      "A sickle",
+      "A pitchfork",
+      "A scythe"
+    ],
+    "answer": 3,
+    "source": "https://www.teanglann.ie/en/fgb/speal",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-079",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is the Irish for \"tailor\"?",
+    "choices": [
+      "táilliúir",
+      "siúinéir",
+      "gabha",
+      "gruagaire"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/t%C3%A1illi%C3%BAir",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-080",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is the Irish for \"carpenter\" or \"joiner\"?",
+    "choices": [
+      "gabha",
+      "táilliúir",
+      "búistéir",
+      "siúinéir"
+    ],
+    "answer": 3,
+    "source": "https://www.teanglann.ie/en/fgb/si%C3%BAin%C3%A9ir",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-081",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What does the Irish word \"gruagaire\" mean?",
+    "choices": [
+      "hairdresser",
+      "dentist",
+      "hatter",
+      "barber's apprentice"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/gruagaire",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-082",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What does the Irish adjective \"leisciúil\" mean?",
+    "choices": [
+      "greedy",
+      "clumsy",
+      "lazy",
+      "tired"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/leisci%C3%BAil",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-083",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What does the Irish adjective \"sleamhain\" mean?",
+    "choices": [
+      "sharp",
+      "soft",
+      "slippery",
+      "rough"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/sleamhain",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-084",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "pub",
+    "question": "What does the Irish word \"ragairne\", a good night out in the old days, mean?",
+    "choices": [
+      "Revelry or carousing",
+      "Rowing",
+      "Rainfall",
+      "Rubbish"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/ragairne",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-085",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is the Irish for \"red squirrel\"?",
+    "choices": [
+      "iora rua",
+      "broc",
+      "giorria",
+      "madra rua"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/iora",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-086",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What does the Irish word \"préachán\" mean?",
+    "choices": [
+      "swan",
+      "crow",
+      "magpie",
+      "raven"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/pr%C3%A9ach%C3%A1n",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-087",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What does the Irish word \"ciaróg\" mean?",
+    "choices": [
+      "wasp",
+      "moth",
+      "beetle",
+      "ant"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/ciar%C3%B3g",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-088",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is the Irish for \"nail\", as in a hammer and nail?",
+    "choices": [
+      "casúr",
+      "tairne",
+      "tua",
+      "sábh"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/tairne",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-089",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What does the Irish word \"Taoiseach\" literally mean?",
+    "choices": [
+      "Guardian of the house",
+      "Servant of the people",
+      "Chief or leader",
+      "Peacekeeper"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Taoiseach",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-090",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What does \"Garda Síochána\" mean in English?",
+    "choices": [
+      "Defender of the Realm",
+      "Guardian of the Peace",
+      "Watchman of the Night",
+      "Keeper of the Law"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Garda_S%C3%ADoch%C3%A1na",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-091",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the role of the Tánaiste in the Irish Government?",
+    "choices": [
+      "Deputy head of government",
+      "Head of the Gardaí",
+      "Speaker of the Dáil",
+      "Head of state"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/T%C3%A1naiste",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-092",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "\"Uachtarán na hÉireann\" is the Irish title of which office?",
+    "choices": [
+      "President of Ireland",
+      "Tánaiste",
+      "Taoiseach",
+      "Ceann Comhairle"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/President_of_Ireland",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-093",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which chamber of the Oireachtas do TDs sit in?",
+    "choices": [
+      "Comhairle Contae",
+      "Dáil Éireann",
+      "Seanad Éireann",
+      "Ard-Chomhairle"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/D%C3%A1il_%C3%89ireann",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-094",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What does the Irish greeting \"Dia duit\" mean?",
+    "choices": [
+      "Thank you",
+      "Hello",
+      "Goodbye",
+      "Sorry"
+    ],
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/Dia_duit",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-095",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In the greeting \"Conas atá tú?\", what does \"conas\" mean?",
+    "choices": [
+      "When",
+      "How",
+      "Where",
+      "Why"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/conas",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-096",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Irish television channel broadcasts mainly in Irish?",
+    "choices": [
+      "Virgin Media One",
+      "RTÉ One",
+      "RTÉ2",
+      "TG4"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/TG4",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-097",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which month, around St Patrick's Day, is Seachtain na Gaeilge held?",
+    "choices": [
+      "December",
+      "March",
+      "September",
+      "June"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Seachtain_na_Gaeilge",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-098",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is a \"síneadh fada\" in written Irish?",
+    "choices": [
+      "A length accent",
+      "A full stop",
+      "A silent letter",
+      "A capital letter"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/s%C3%ADneadh",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-099",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What does the Irish word \"baile\", found in so many place names, mean?",
+    "choices": [
+      "Bridge",
+      "Mountain",
+      "Church",
+      "Town or home"
+    ],
+    "answer": 3,
+    "source": "https://www.teanglann.ie/en/fgb/baile",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-100",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What does \"dún\", as in Dún Laoghaire or Dundalk, mean?",
+    "choices": [
+      "Hill",
+      "Church",
+      "Fort",
+      "Lake"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/d%C3%BAn",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-101",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What does the Irish word \"loch\" mean?",
+    "choices": [
+      "Hill",
+      "Island",
+      "Lake",
+      "River"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/loch",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-102",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How many welcomes does the Irish greeting \"céad míle fáilte\" promise?",
+    "choices": [
+      "A thousand",
+      "A hundred thousand",
+      "A hundred",
+      "A million"
+    ],
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/c%C3%A9ad_m%C3%ADle_f%C3%A1ilte",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-103",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What does the Irish word \"oíche\" mean?",
+    "choices": [
+      "Day",
+      "Night",
+      "Morning",
+      "Evening"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/o%C3%ADche",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-104",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "In the pub, what is \"the craic\"?",
+    "choices": [
+      "Fun and enjoyable conversation",
+      "Last orders",
+      "A type of whiskey",
+      "A card game"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Craic",
+    "checked": true,
+    "note": "It can also mean news and gossip."
+  },
+  {
+    "id": "cupla-focal-105",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "Leaving the pub, a friend calls \"Slán abhaile\". What do they wish you?",
+    "choices": [
+      "Sweet dreams",
+      "Good luck",
+      "A quick pint",
+      "Safe home"
+    ],
+    "answer": 3,
+    "source": "https://www.teanglann.ie/en/fgb/sl%C3%A1n",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-106",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which of these is the Irish name for Ireland?",
+    "choices": [
+      "Sasana",
+      "An Bhreatain",
+      "Éire",
+      "Alba"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/%C3%89ire",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-107",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the Irish name for the Irish language?",
+    "choices": [
+      "Spáinnis",
+      "Béarla",
+      "Gaeilge",
+      "Fraincis"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/Gaeilge",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-108",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "\"Cad is ainm duit?\" asks for your what?",
+    "choices": [
+      "County",
+      "Age",
+      "Address",
+      "Name"
+    ],
+    "answer": 3,
+    "source": "https://www.teanglann.ie/en/fgb/ainm",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-109",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is a Gaeltacht?",
+    "choices": [
+      "A mountain range",
+      "An Irish-speaking region",
+      "A county council",
+      "A type of cottage"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Gaeltacht",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-110",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What does the Irish word \"fáilte\" mean?",
+    "choices": [
+      "Welcome",
+      "Cheers",
+      "Farewell",
+      "Goodbye"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/f%C3%A1ilte",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-111",
+    "category": "cupla-focal",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What does \"seachtain\", as in Seachtain na Gaeilge, mean?",
+    "choices": [
+      "Festival",
+      "Month",
+      "Season",
+      "Week"
+    ],
+    "answer": 3,
+    "source": "https://www.teanglann.ie/en/fgb/seachtain",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-112",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does the \"Cill\" in Cill Chainnigh, the Irish name for Kilkenny, mean?",
+    "choices": [
+      "Hill",
+      "Church",
+      "Castle",
+      "Mill"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Kilkenny",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-113",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does Gleann Dá Loch, the Irish name of Glendalough, mean?",
+    "choices": [
+      "Hollow of the sheep",
+      "Glen of the monks",
+      "Valley of the oaks",
+      "Valley of two lakes"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Glendalough",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-114",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does \"droichead\", in Droichead Átha, the Irish name for Drogheda, mean?",
+    "choices": [
+      "Harbour",
+      "Bridge",
+      "Tower",
+      "Castle"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Drogheda",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-115",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does \"Dubh Linn\", the origin of the name Dublin, mean?",
+    "choices": [
+      "Dark hill",
+      "Green bay",
+      "Black pool",
+      "Stony ford"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Dublin",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-116",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does the Irish word Doire, behind the name Derry, mean?",
+    "choices": [
+      "Stone fort",
+      "Oak grove",
+      "Black river",
+      "Church field"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Derry",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-117",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does \"inis\", as in Inis Mór, mean in place names?",
+    "choices": [
+      "Inn",
+      "Island",
+      "Hill",
+      "Inlet"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/inis",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-118",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is the Ceann Comhairle of the Dáil?",
+    "choices": [
+      "Its opposition leader",
+      "Its youngest member",
+      "Its chair (presiding officer)",
+      "Its legal adviser"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Ceann_Comhairle",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-119",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does \"teachta\" mean in \"Teachta Dála\", the full title of a TD?",
+    "choices": [
+      "Servant",
+      "Leader",
+      "Deputy",
+      "Judge"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/teachta",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-120",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What status does the Irish language have under the Constitution of Ireland?",
+    "choices": [
+      "First official language",
+      "Regional language only",
+      "Language of the courts only",
+      "Second official language"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Irish_language",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-121",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does the party name \"Sinn Féin\" mean in English?",
+    "choices": [
+      "Free Ireland",
+      "The Republic",
+      "Our Country",
+      "We Ourselves"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Sinn_F%C3%A9in",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-122",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which is the usual English translation of \"Fianna Fáil\"?",
+    "choices": [
+      "Sons of Liberty",
+      "Soldiers of Destiny",
+      "Family of the Irish",
+      "Children of Ireland"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Fianna_F%C3%A1il",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-123",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which of these counties contains a Gaeltacht area?",
+    "choices": [
+      "Wicklow",
+      "Louth",
+      "Waterford",
+      "Wexford"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Gaeltacht",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-124",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In which county is Gaoth Dobhair (Gweedore), a large Gaeltacht area?",
+    "choices": [
+      "Kerry",
+      "Donegal",
+      "Galway",
+      "Mayo"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Gweedore",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-125",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which of these letters is not in the traditional Irish alphabet?",
+    "choices": [
+      "S",
+      "H",
+      "K",
+      "T"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Irish_orthography",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-126",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The English word \"galore\" comes from the Irish \"go leor\". What does that mean?",
+    "choices": [
+      "Nothing",
+      "Enough",
+      "Forbidden",
+      "Too little"
+    ],
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/galore",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-127",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The English word \"brogue\", for a sturdy shoe, comes from the Irish \"bróg\". What does \"bróg\" mean?",
+    "choices": [
+      "Coat",
+      "Glove",
+      "Shoe",
+      "Hat"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/br%C3%B3g",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-128",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "In Ireland, what is a \"shebeen\", from the Irish \"síbín\"?",
+    "choices": [
+      "A village shop",
+      "A fishing boat",
+      "An illicit bar",
+      "A tiny cottage"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Shebeen",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-129",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "In the pub, who might be called the \"bean an tí\"?",
+    "choices": [
+      "The barmaid",
+      "The musician",
+      "The bouncer",
+      "The lady of the house"
+    ],
+    "answer": 3,
+    "source": "https://www.teanglann.ie/en/fgb/bean",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-130",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does RTÉ stand for in Irish?",
+    "choices": [
+      "Raidió Teilifís Éireann",
+      "Raidió Trá Éireann",
+      "Rialtas Teilifíse Éireann",
+      "Réalta Teilifíse Éireann"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/RT%C3%89",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-131",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Irish word means \"luck\", as in \"Go n-éirí an t-ádh leat\"?",
+    "choices": [
+      "gáire",
+      "bád",
+      "ádh",
+      "cás"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/%C3%A1dh",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-132",
+    "category": "cupla-focal",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does the Irish phrase \"Tá brón orm\" mean?",
+    "choices": [
+      "I am hungry",
+      "I am tired",
+      "I am late",
+      "I am sorry"
+    ],
+    "answer": 3,
+    "source": "https://www.teanglann.ie/en/fgb/br%C3%B3n",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-133",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Roscommon, from the Irish Ros Comáin, is named after the wood of which saint?",
+    "choices": [
+      "Saint Colman",
+      "Saint Colmcille",
+      "Saint Coman",
+      "Saint Kevin"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Roscommon",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-134",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What does Dún na nGall, the Irish name for Donegal, mean?",
+    "choices": [
+      "Fort of the Gaels",
+      "Fort of the hounds",
+      "Fort of the foreigners",
+      "Fort of the seals"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/County_Donegal",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-135",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What does Cill Airne, the Irish name for Killarney, mean?",
+    "choices": [
+      "Church of the oaks",
+      "Church of the sheep",
+      "Church of the sea",
+      "Church of sloes"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Killarney",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-136",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Dún Laoghaire is named after the fort of which ancient high king?",
+    "choices": [
+      "Niall Noígíallach",
+      "Lóegaire mac Néill",
+      "Brian Ború",
+      "Cormac mac Airt"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/D%C3%BAn_Laoghaire",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-137",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What does Corcaigh, the Irish name for Cork, mean?",
+    "choices": [
+      "Castle",
+      "Harbour",
+      "Hillfort",
+      "Marsh"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Cork_(city)",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-138",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What does Sligeach, the Irish name for Sligo, mean?",
+    "choices": [
+      "Stony place",
+      "Sandy place",
+      "Windy place",
+      "Shelly place"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Sligo",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-139",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What does Cluain Meala, the Irish name of Clonmel, mean?",
+    "choices": [
+      "Honey meadow",
+      "Sheep meadow",
+      "Apple meadow",
+      "Monks' meadow"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Clonmel",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-140",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What does \"aerloingeas\", the Irish word behind Aer Lingus, mean?",
+    "choices": [
+      "Air fleet",
+      "Sky road",
+      "Wind rider",
+      "Air bridge"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Aer_Lingus",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-141",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which year did Teilifís na Gaeilge, now TG4, begin broadcasting?",
+    "choices": [
+      "1988",
+      "1996",
+      "1972",
+      "2001"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/TG4",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-142",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which year was the Gaelic League, Conradh na Gaeilge, founded?",
+    "choices": [
+      "1893",
+      "1879",
+      "1845",
+      "1916"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Conradh_na_Gaeilge",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-143",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which year did Irish become an official working language of the European Union?",
+    "choices": [
+      "1973",
+      "1999",
+      "2004",
+      "2007"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Irish_language",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-144",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In Irish grammar, what does the term \"urú\" refer to?",
+    "choices": [
+      "Eclipsis",
+      "Lenition",
+      "Declension",
+      "Conjugation"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Irish_initial_mutations",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-145",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Eclipsis (urú) changes the starting letter c of a word into which letters?",
+    "choices": [
+      "gc",
+      "cc",
+      "nc",
+      "ch"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Irish_initial_mutations",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-146",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "\"Tory\" comes from the Irish \"tóraí\". What was a tóraí originally?",
+    "choices": [
+      "A farmer",
+      "A poet",
+      "An outlaw",
+      "A priest"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Tory",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-147",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "What does the word \"poitín\" mean, literally?",
+    "choices": [
+      "Little spirit",
+      "Mountain dew",
+      "Hidden drink",
+      "Small pot"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Poit%C3%ADn",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-148",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "What is \"leann dubh\", ordered at an Irish bar, in English?",
+    "choices": [
+      "Red wine",
+      "Shandy",
+      "Porter",
+      "Lager"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/leann",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-149",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which county contains the Gaeltacht area of Ráth Chairn?",
+    "choices": [
+      "Kildare",
+      "Louth",
+      "Westmeath",
+      "Meath"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Gaeltacht",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-150",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "How many letters are in the traditional Irish alphabet?",
+    "choices": [
+      "20",
+      "26",
+      "22",
+      "18"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Irish_orthography",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-151",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The English word \"shamrock\" comes from the Irish \"seamróg\". What does that mean?",
+    "choices": [
+      "Little leaf",
+      "Young clover",
+      "Green cross",
+      "Lucky weed"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Shamrock",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-152",
+    "category": "cupla-focal",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What does the Irish proverb \"Is maith an scéalaí an aimsir\" mean?",
+    "choices": [
+      "A stitch in time",
+      "Better late than never",
+      "Every dog has its day",
+      "Time will tell"
+    ],
+    "answer": 3,
+    "source": "https://www.teanglann.ie/en/fgb/aimsir",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-153",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Dún Dealgan, the Irish name for Dundalk, means the fort of which figure?",
+    "choices": [
+      "Dergán",
+      "Delga",
+      "Dubhán",
+      "Deirdre"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Dundalk",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-154",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What does Nás na Ríogh, the full Irish name of Naas, mean?",
+    "choices": [
+      "Fort of the kings",
+      "Place of assembly of the kings",
+      "Hill of the kings",
+      "Church of the kings"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Naas",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-155",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What does Neidín, the Irish name for Kenmare, mean?",
+    "choices": [
+      "Little bridge",
+      "Little nest",
+      "Little hill",
+      "Little field"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Kenmare",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-156",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What does An Cabhán, the Irish name for Cavan, mean?",
+    "choices": [
+      "The hill",
+      "The hollow",
+      "The plain",
+      "The crossroads"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Cavan",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-157",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What does An Muileann gCearr, the Irish name for Mullingar, mean?",
+    "choices": [
+      "The left-handed mill",
+      "The old mill",
+      "The windmill",
+      "The mill of the swans"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Mullingar",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-158",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Ard Mhacha, the Irish name for Armagh, means the height of whom?",
+    "choices": [
+      "Danu",
+      "Medb",
+      "Brigid",
+      "Macha"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Armagh_(city)",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-159",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In which Connemara village is the headquarters of Raidió na Gaeltachta?",
+    "choices": [
+      "Casla",
+      "Ros Muc",
+      "Carna",
+      "An Spidéal"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/RT%C3%89_Raidi%C3%B3_na_Gaeltachta",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-160",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The English phrase \"a slew of\" comes from the Irish \"slua\". What did slua mean?",
+    "choices": [
+      "Crowd",
+      "Storm",
+      "Spade",
+      "Slope"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/slew",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-161",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In which county is the Gaeltacht village of Cúil Aodha?",
+    "choices": [
+      "Kerry",
+      "Cork",
+      "Clare",
+      "Waterford"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/C%C3%BAil_Aodha",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-162",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In old Gaelic type, what did a dot over a consonant, such as ḃ, show?",
+    "choices": [
+      "A long vowel",
+      "Eclipsis",
+      "A silent letter",
+      "Lenition"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Irish_orthography",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-163",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "pub",
+    "question": "What, literally \"the drink of the door\", is a \"deoch an dorais\"?",
+    "choices": [
+      "A pint of stout",
+      "A stirrup-cup",
+      "A pub bill",
+      "A hangover cure"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/deoch",
+    "checked": true,
+    "note": "The one for the road."
+  },
+  {
+    "id": "cupla-focal-164",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "pub",
+    "question": "What does \"leann úll\", asked for at an Irish bar, mean?",
+    "choices": [
+      "Stout",
+      "Cider",
+      "Lager",
+      "Mead"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/leann",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-165",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "A \"spalpeen\", from the Irish \"spailpín\", was originally what?",
+    "choices": [
+      "A pub fiddler",
+      "An itinerant farmworker",
+      "A tax collector",
+      "A wandering priest"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Spalpeen",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-166",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What does the Irish \"bóithrín\", the source of \"boreen\", mean?",
+    "choices": [
+      "Little bog",
+      "Little road",
+      "Little cow",
+      "Little boat"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Boreen",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-167",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What does the Irish proverb \"Ní neart go cur le chéile\" mean?",
+    "choices": [
+      "Money talks",
+      "Every little helps",
+      "Unity is strength",
+      "Two heads are better than one"
+    ],
+    "answer": 2,
+    "source": "https://www.teanglann.ie/en/fgb/neart",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-168",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What does the Irish proverb \"Tús maith leath na hoibre\" mean?",
+    "choices": [
+      "Well begun is half done",
+      "Many hands make light work",
+      "Work never ends",
+      "Haste makes waste"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/t%C3%BAs",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-169",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What does the Irish proverb \"Is fearr an tsláinte ná na táinte\" mean?",
+    "choices": [
+      "Hunger is the best sauce",
+      "A fool and his money are soon parted",
+      "Wealth is better than health",
+      "Health is better than wealth"
+    ],
+    "answer": 3,
+    "source": "https://www.teanglann.ie/en/fgb/sl%C3%A1inte",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-170",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What does the Irish proverb \"Is glas iad na cnoic i bhfad uainn\" mean?",
+    "choices": [
+      "Far-off hills are green",
+      "Hills hide the sun",
+      "The grass is always wet",
+      "Green is the colour of luck"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/glas",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-171",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What does the Irish proverb \"Is treise dúchas ná oiliúint\" mean?",
+    "choices": [
+      "Instinct is stronger than upbringing",
+      "Blood is thicker than water",
+      "Education is the key to success",
+      "Habit is second nature"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/d%C3%BAchas",
+    "checked": true
+  },
+  {
+    "id": "cupla-focal-172",
+    "category": "cupla-focal",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What does the Irish proverb \"Mol an óige agus tiocfaidh sí\" mean?",
+    "choices": [
+      "Respect your elders",
+      "Youth responds to praise",
+      "Youth is wasted on the young",
+      "Spare the rod"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/mol",
+    "checked": true
+  }
+]

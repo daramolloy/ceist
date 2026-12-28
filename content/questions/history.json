@@ -1,0 +1,2455 @@
+[
+  {
+    "id": "history-001",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which county is the Newgrange passage tomb?",
+    "choices": [
+      "Meath",
+      "Wicklow",
+      "Kildare",
+      "Louth"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Newgrange",
+    "checked": true,
+    "note": "Older than Stonehenge and the pyramids of Giza."
+  },
+  {
+    "id": "history-002",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Newgrange is famous for its chamber being lit by the rising sun at which time of year?",
+    "choices": [
+      "Spring equinox",
+      "Samhain",
+      "Summer solstice",
+      "Winter solstice"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Newgrange",
+    "checked": true
+  },
+  {
+    "id": "history-003",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "At which battle near Dublin was the High King Brian Boru killed in 1014?",
+    "choices": [
+      "Aughrim",
+      "Benburb",
+      "Clontarf",
+      "Kinsale"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Clontarf",
+    "checked": true
+  },
+  {
+    "id": "history-004",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which year was the Battle of the Boyne fought?",
+    "choices": [
+      "1745",
+      "1690",
+      "1649",
+      "1798"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Boyne",
+    "checked": true
+  },
+  {
+    "id": "history-005",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which English Parliamentarian led an army to Ireland in 1649?",
+    "choices": [
+      "Charles I",
+      "Walter Raleigh",
+      "Thomas Fairfax",
+      "Oliver Cromwell"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Cromwellian_conquest_of_Ireland",
+    "checked": true
+  },
+  {
+    "id": "history-006",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Dublin-born leader of the United Irishmen sought French help for the 1798 rebellion?",
+    "choices": [
+      "Charles Stewart Parnell",
+      "Daniel O'Connell",
+      "Robert Emmet",
+      "Wolfe Tone"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Theobald_Wolfe_Tone",
+    "checked": true
+  },
+  {
+    "id": "history-007",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which of these Irish cities began as a Viking settlement?",
+    "choices": [
+      "Sligo",
+      "Dublin",
+      "Galway",
+      "Kilkenny"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/History_of_Dublin",
+    "checked": true
+  },
+  {
+    "id": "history-008",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "By what nickname was the Norman leader Richard de Clare known?",
+    "choices": [
+      "Strongbow",
+      "Redbeard",
+      "Ironside",
+      "Lionheart"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Richard_de_Clare,_2nd_Earl_of_Pembroke",
+    "checked": true
+  },
+  {
+    "id": "history-009",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Saint Brigid is linked with a monastery in which Irish town?",
+    "choices": [
+      "Kells",
+      "Kildare",
+      "Cashel",
+      "Armagh"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Brigid_of_Kildare",
+    "checked": true
+  },
+  {
+    "id": "history-010",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which year did Christopher Columbus first reach the Americas?",
+    "choices": [
+      "1592",
+      "1392",
+      "1492",
+      "1607"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+    "checked": true
+  },
+  {
+    "id": "history-011",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which English king was forced to seal Magna Carta in 1215?",
+    "choices": [
+      "Henry II",
+      "Edward I",
+      "Richard I",
+      "King John"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Magna_Carta",
+    "checked": true
+  },
+  {
+    "id": "history-012",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which hill in County Meath was the traditional seat of the High Kings of Ireland?",
+    "choices": [
+      "Croagh Patrick",
+      "Tara",
+      "Slieve Gullion",
+      "Knocknarea"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Hill_of_Tara",
+    "checked": true
+  },
+  {
+    "id": "history-013",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In the early 1600s, English and Scottish settlers were planted on confiscated land in which province?",
+    "choices": [
+      "Munster",
+      "Ulster",
+      "Connacht",
+      "Leinster"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Plantation_of_Ulster",
+    "checked": true
+  },
+  {
+    "id": "history-014",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The Penal Laws of the 1600s and 1700s mainly restricted the rights of which group in Ireland?",
+    "choices": [
+      "Catholics",
+      "Quakers",
+      "Jews",
+      "Huguenots"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Penal_Laws_(Ireland)",
+    "checked": true
+  },
+  {
+    "id": "history-015",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "At the Boyne in 1690, William of Orange defeated which king?",
+    "choices": [
+      "Charles I",
+      "James II",
+      "James I",
+      "Charles II"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Boyne",
+    "checked": true
+  },
+  {
+    "id": "history-016",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "According to legend, Saint Brigid turned her bathwater into what?",
+    "choices": [
+      "Wine",
+      "Whiskey",
+      "Beer",
+      "Milk"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Brigid_of_Kildare",
+    "checked": true,
+    "note": "Patron saint of brewers, if you believe the stories."
+  },
+  {
+    "id": "history-017",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which year did the Great Fire of London break out?",
+    "choices": [
+      "1707",
+      "1666",
+      "1649",
+      "1588"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Great_Fire_of_London",
+    "checked": true
+  },
+  {
+    "id": "history-018",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Dublin castle was the centre of English rule in Ireland for centuries?",
+    "choices": [
+      "Malahide Castle",
+      "Dublin Castle",
+      "Bunratty Castle",
+      "Trim Castle"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Dublin_Castle",
+    "checked": true
+  },
+  {
+    "id": "history-019",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The early Gaelic language and culture of Ireland are usually linked with which ancient people?",
+    "choices": [
+      "The Greeks",
+      "The Celts",
+      "The Romans",
+      "The Saxons"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Celts",
+    "checked": true
+  },
+  {
+    "id": "history-020",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Roughly when was the Newgrange passage tomb built?",
+    "choices": [
+      "About AD 100",
+      "Around 3100 BC",
+      "About 500 BC",
+      "About 1200 BC"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Newgrange",
+    "checked": true
+  },
+  {
+    "id": "history-021",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The Brú na Bóinne World Heritage Site includes Newgrange, Knowth and which other great mound?",
+    "choices": [
+      "Slane",
+      "Loughcrew",
+      "Dowth",
+      "Tara"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Br%C3%BA_na_B%C3%B3inne",
+    "checked": true
+  },
+  {
+    "id": "history-022",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Offaly monastery on the Shannon was founded by Saint Ciarán around 544?",
+    "choices": [
+      "Clonard",
+      "Monasterboice",
+      "Glendalough",
+      "Clonmacnoise"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Clonmacnoise",
+    "checked": true
+  },
+  {
+    "id": "history-023",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "On which county's coast did early monks build their beehive huts on Skellig Michael?",
+    "choices": [
+      "Donegal",
+      "Mayo",
+      "Kerry",
+      "Cork"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Skellig_Michael",
+    "checked": true
+  },
+  {
+    "id": "history-024",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In which county did the Normans first land in Ireland in 1169?",
+    "choices": [
+      "Wexford",
+      "Waterford",
+      "Wicklow",
+      "Dublin"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Norman_invasion_of_Ireland",
+    "checked": true
+  },
+  {
+    "id": "history-025",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which exiled Leinster king invited the Normans into Ireland?",
+    "choices": [
+      "Tighearnán Ua Ruairc",
+      "Ruaidrí Ua Conchobair",
+      "Diarmait Mac Murchada",
+      "Domnall Ua Briain"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Diarmait_Mac_Murchada",
+    "checked": true
+  },
+  {
+    "id": "history-026",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Connacht pirate queen met Elizabeth I in 1593?",
+    "choices": [
+      "Grace O'Malley",
+      "Queen Maeve",
+      "Gormlaith",
+      "Aoife"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Gr%C3%A1inne_Mhaol",
+    "checked": true
+  },
+  {
+    "id": "history-027",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which battle of 1601 broke the Gaelic lords' hopes in the Nine Years' War?",
+    "choices": [
+      "Yellow Ford",
+      "Aughrim",
+      "Benburb",
+      "Kinsale"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Kinsale",
+    "checked": true
+  },
+  {
+    "id": "history-028",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Cromwell's settlement sent dispossessed Irish landowners 'to Hell or to' where?",
+    "choices": [
+      "Ulster",
+      "Munster",
+      "Kerry",
+      "Connacht"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Cromwellian_conquest_of_Ireland",
+    "checked": true
+  },
+  {
+    "id": "history-029",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "At which bay did a French fleet carrying Wolfe Tone fail to land in 1796?",
+    "choices": [
+      "Dundalk Bay",
+      "Bantry Bay",
+      "Galway Bay",
+      "Dingle Bay"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/French_expedition_to_Ireland_(1796)",
+    "checked": true
+  },
+  {
+    "id": "history-030",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What were the illegal open-air or secret schools of Penal times known as?",
+    "choices": [
+      "Bog academies",
+      "Ditch colleges",
+      "Hedge schools",
+      "Turf schools"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Hedge_school",
+    "checked": true
+  },
+  {
+    "id": "history-031",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In which county is the Rock of Cashel?",
+    "choices": [
+      "Tipperary",
+      "Laois",
+      "Kilkenny",
+      "Limerick"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Rock_of_Cashel",
+    "checked": true
+  },
+  {
+    "id": "history-032",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The Normans, who later invaded Ireland, conquered England in 1066 after which battle?",
+    "choices": [
+      "Agincourt",
+      "Stamford Bridge",
+      "Hastings",
+      "Bosworth"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Hastings",
+    "checked": true
+  },
+  {
+    "id": "history-033",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "Which Athlone pub is recognised by Guinness World Records as Ireland's oldest, dating from around AD 900?",
+    "choices": [
+      "The Brazen Head",
+      "Kyteler's Inn",
+      "Morrissey's",
+      "Sean's Bar"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Sean's_Bar",
+    "checked": true,
+    "note": "Mind your head on the way out."
+  },
+  {
+    "id": "history-034",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "In 1759 Arthur Guinness signed a 9,000-year lease on which Dublin brewery site?",
+    "choices": [
+      "St James's Gate",
+      "Kilmainham",
+      "Smithfield",
+      "Thomas Street"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/St._James's_Gate_Brewery",
+    "checked": true,
+    "note": "A very long round of drinks."
+  },
+  {
+    "id": "history-035",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "The dark beer style called porter is said to be named after which workers?",
+    "choices": [
+      "Sailors",
+      "Millers",
+      "Coopers",
+      "Porters"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Porter_(beer)",
+    "checked": true
+  },
+  {
+    "id": "history-036",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Saint Colmcille is also known outside Ireland by which Latin-style name?",
+    "choices": [
+      "Colman",
+      "Columbanus",
+      "Columba",
+      "Corbinian"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Columba",
+    "checked": true
+  },
+  {
+    "id": "history-037",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which saint wrote the Confessio, an account of his life as a former slave in Ireland?",
+    "choices": [
+      "Saint Colmcille",
+      "Saint Ciarán",
+      "Saint Patrick",
+      "Saint Brendan"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Saint_Patrick",
+    "checked": true
+  },
+  {
+    "id": "history-038",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is the early Irish alphabet of notches carved along the edge of standing stones called?",
+    "choices": [
+      "Futhark",
+      "Ogham",
+      "Runic",
+      "Cuneiform"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Ogham",
+    "checked": true
+  },
+  {
+    "id": "history-039",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Celtic festival at the start of November is the ancestor of Halloween?",
+    "choices": [
+      "Imbolc",
+      "Samhain",
+      "Lughnasa",
+      "Beltane"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Samhain",
+    "checked": true
+  },
+  {
+    "id": "history-040",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Irish city on the River Suir was founded by Vikings in 914 and is often called Ireland's oldest?",
+    "choices": [
+      "Waterford",
+      "Cork",
+      "Limerick",
+      "Kilkenny"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Waterford",
+    "checked": true
+  },
+  {
+    "id": "history-041",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The 1366 Statutes of Kilkenny tried to stop English settlers from adopting what?",
+    "choices": [
+      "Catholicism",
+      "Gaelic football",
+      "Brehon marriage tax",
+      "Irish language and customs"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Statutes_of_Kilkenny",
+    "checked": true
+  },
+  {
+    "id": "history-042",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What was the surname of 'Silken Thomas', who rebelled against Henry VIII in 1534?",
+    "choices": [
+      "FitzGerald",
+      "de Burgh",
+      "Butler",
+      "Talbot"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Thomas_FitzGerald,_10th_Earl_of_Kildare",
+    "checked": true
+  },
+  {
+    "id": "history-043",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "From which Donegal village did the earls of Tyrone and Tyrconnell sail in the Flight of the Earls in 1607?",
+    "choices": [
+      "Rathmullan",
+      "Dunfanaghy",
+      "Buncrana",
+      "Killybegs"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Flight_of_the_Earls",
+    "checked": true
+  },
+  {
+    "id": "history-044",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which gate of Derry did the Apprentice Boys shut against James II's army in 1688?",
+    "choices": [
+      "Bishop's Gate",
+      "Shipquay Gate",
+      "Butcher's Gate",
+      "Ferryquay Gate"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Derry",
+    "checked": true
+  },
+  {
+    "id": "history-045",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which 1691 battle is often called the bloodiest in Irish history?",
+    "choices": [
+      "Aughrim",
+      "Athlone",
+      "Ballinamuck",
+      "Boyne"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Aughrim",
+    "checked": true
+  },
+  {
+    "id": "history-046",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Brian Boru ruled from his fortress of Kincora near which Clare town?",
+    "choices": [
+      "Kilrush",
+      "Ennis",
+      "Killaloe",
+      "Scariff"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Brian_Boru",
+    "checked": true
+  },
+  {
+    "id": "history-047",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The Act of Union passed in 1800 came into force in which year?",
+    "choices": [
+      "1801",
+      "1829",
+      "1800",
+      "1798"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Acts_of_Union_1800",
+    "checked": true
+  },
+  {
+    "id": "history-048",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "The Annals of Clonmacnoise record a chieftain dying at Christmas in 1405 from a surfeit of what?",
+    "choices": [
+      "Claret",
+      "Aqua vitae",
+      "Ale",
+      "Mead"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Irish_whiskey",
+    "checked": true,
+    "note": "The first written hint of Irish whiskey was also its first hangover."
+  },
+  {
+    "id": "history-049",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Hugh O'Neill's 1598 victory at the Yellow Ford took place near which city?",
+    "choices": [
+      "Monaghan",
+      "Armagh",
+      "Newry",
+      "Dundalk"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Yellow_Ford",
+    "checked": true
+  },
+  {
+    "id": "history-050",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which English king called the Synod of Cashel in 1172?",
+    "choices": [
+      "Henry II",
+      "King John",
+      "Richard I",
+      "Henry III"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Synod_of_Cashel",
+    "checked": true
+  },
+  {
+    "id": "history-051",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which German city did Johannes Gutenberg develop his printing press?",
+    "choices": [
+      "Berlin",
+      "Mainz",
+      "Hamburg",
+      "Cologne"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Johannes_Gutenberg",
+    "checked": true
+  },
+  {
+    "id": "history-052",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The Peace of Westphalia in 1648 ended which war?",
+    "choices": [
+      "The Wars of the Roses",
+      "The Nine Years' War",
+      "The Hundred Years' War",
+      "The Thirty Years' War"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Peace_of_Westphalia",
+    "checked": true
+  },
+  {
+    "id": "history-053",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Irish politician led the campaign that won legislative independence for the Irish Parliament in 1782?",
+    "choices": [
+      "Henry Grattan",
+      "Daniel O'Connell",
+      "Robert Emmet",
+      "Charles Stewart Parnell"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Henry_Grattan",
+    "checked": true
+  },
+  {
+    "id": "history-054",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which city was the Society of United Irishmen founded in 1791?",
+    "choices": [
+      "Dublin",
+      "Derry",
+      "Belfast",
+      "Cork"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Society_of_United_Irishmen",
+    "checked": true
+  },
+  {
+    "id": "history-055",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Vinegar Hill, where rebels were defeated in 1798, overlooks which Wexford town?",
+    "choices": [
+      "Enniscorthy",
+      "Gorey",
+      "New Ross",
+      "Bunclody"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Vinegar_Hill",
+    "checked": true
+  },
+  {
+    "id": "history-056",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which French general landed at Killala, County Mayo, in August 1798?",
+    "choices": [
+      "Lazare Hoche",
+      "Napoleon Bonaparte",
+      "Jean Humbert",
+      "Marquis de Lafayette"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Jean_Joseph_Amable_Humbert",
+    "checked": true
+  },
+  {
+    "id": "history-057",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The 8th-century Ardagh Chalice was found in 1868 in which county?",
+    "choices": [
+      "Cork",
+      "Longford",
+      "Clare",
+      "Limerick"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Ardagh_Chalice",
+    "checked": true
+  },
+  {
+    "id": "history-058",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which pretender was crowned 'Edward VI' in Christ Church Cathedral, Dublin, in 1487?",
+    "choices": [
+      "Wat Tyler",
+      "Perkin Warbeck",
+      "Lambert Simnel",
+      "Owain Glyndwr"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Lambert_Simnel",
+    "checked": true
+  },
+  {
+    "id": "history-059",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which town did Cromwell attack in 1649 soon after the siege of Drogheda?",
+    "choices": [
+      "Wexford",
+      "Waterford",
+      "Kilkenny",
+      "Galway"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Wexford",
+    "checked": true
+  },
+  {
+    "id": "history-060",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Under Poynings' Law of 1494, acts of the Irish Parliament had to be certified to which English body?",
+    "choices": [
+      "The Court of Wards",
+      "The House of Commons",
+      "The Privy Council",
+      "The Court of Chancery"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Edward_Poynings",
+    "checked": true
+  },
+  {
+    "id": "history-061",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "pub",
+    "question": "Smithwick's brewery began in 1710 on the site of an abbey of which religious order?",
+    "choices": [
+      "Benedictine",
+      "Cistercian",
+      "Franciscan",
+      "Dominican"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Smithwick's",
+    "checked": true
+  },
+  {
+    "id": "history-062",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which hill in Westmeath is traditionally regarded as the mythological centre of Ireland?",
+    "choices": [
+      "Slieve Gullion",
+      "Knocknarea",
+      "Tara",
+      "Uisneach"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Uisneach",
+    "checked": true
+  },
+  {
+    "id": "history-063",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is the name of the standing stone on the Hill of Tara said to cry out under a rightful king?",
+    "choices": [
+      "Blarney Stone",
+      "Ogham Stone",
+      "Clochán",
+      "Lia Fáil"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Lia_F%C3%A1il",
+    "checked": true
+  },
+  {
+    "id": "history-064",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which general won the Confederate victory at Benburb in 1646?",
+    "choices": [
+      "Patrick Sarsfield",
+      "Hugh O'Neill",
+      "Owen Roe O'Neill",
+      "Rory O'More"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Benburb",
+    "checked": true
+  },
+  {
+    "id": "history-065",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Ulster landowner led the opening of the 1641 rebellion?",
+    "choices": [
+      "Hugh Maguire",
+      "Sir Phelim O'Neill",
+      "Red Hugh O'Donnell",
+      "Conn O'Neill"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Irish_Rebellion_of_1641",
+    "checked": true
+  },
+  {
+    "id": "history-066",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which city hosted the General Assembly of the Confederate Catholics from 1642?",
+    "choices": [
+      "Limerick",
+      "Galway",
+      "Kilkenny",
+      "Waterford"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Irish_Confederate_Wars",
+    "checked": true
+  },
+  {
+    "id": "history-067",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who rode out in 1690 to destroy William of Orange's siege train at Ballyneety?",
+    "choices": [
+      "Owen Roe O'Neill",
+      "Patrick Sarsfield",
+      "Hugh O'Neill",
+      "Thomas Wentworth"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Patrick_Sarsfield,_1st_Earl_of_Lucan",
+    "checked": true
+  },
+  {
+    "id": "history-068",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which 1603 treaty ended the Nine Years' War with Hugh O'Neill's submission?",
+    "choices": [
+      "Treaty of Limerick",
+      "Treaty of Kilkenny",
+      "Treaty of Mellifont",
+      "Treaty of Windsor"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Treaty_of_Mellifont",
+    "checked": true
+  },
+  {
+    "id": "history-069",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Under the 1704 Popery Act, Catholic land was split among sons unless the eldest did what?",
+    "choices": [
+      "Joined the army",
+      "Became a priest",
+      "Left Ireland",
+      "Converted to Protestantism"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Penal_Laws_(Ireland)",
+    "checked": true
+  },
+  {
+    "id": "history-070",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "A dispute over copying a psalter was blamed for which battle in 561?",
+    "choices": [
+      "Clontarf",
+      "Ardee",
+      "Cúl Dreimhne",
+      "Moira"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Battle_of_C%C3%BAl_Dreimhne",
+    "checked": true
+  },
+  {
+    "id": "history-071",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The twelfth-century Cross of Cong was made to hold a relic of what?",
+    "choices": [
+      "The Crown of Thorns",
+      "The True Cross",
+      "The Holy Grail",
+      "Saint Patrick's tooth"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Cross_of_Cong",
+    "checked": true
+  },
+  {
+    "id": "history-072",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Knowth in the Boyne Valley has the largest collection in Western Europe of what?",
+    "choices": [
+      "Bog bodies",
+      "Gold torcs",
+      "Megalithic art",
+      "Ogham stones"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Knowth",
+    "checked": true
+  },
+  {
+    "id": "history-073",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The Broighter Hoard, with its gold model boat, was found in 1896 near which Londonderry town?",
+    "choices": [
+      "Limavady",
+      "Coleraine",
+      "Strabane",
+      "Magherafelt"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Broighter_Hoard",
+    "checked": true
+  },
+  {
+    "id": "history-074",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Ottoman sultan conquered Constantinople in 1453?",
+    "choices": [
+      "Suleiman I",
+      "Bayezid I",
+      "Selim I",
+      "Mehmed II"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Mehmed_the_Conqueror",
+    "checked": true
+  },
+  {
+    "id": "history-075",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The 1494 Treaty of Tordesillas divided the newly found world between Spain and which country?",
+    "choices": [
+      "The Netherlands",
+      "Portugal",
+      "England",
+      "France"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Treaty_of_Tordesillas",
+    "checked": true
+  },
+  {
+    "id": "history-076",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who wrote the Life of Saint Columba, the Vita Columbae?",
+    "choices": [
+      "Muirchú",
+      "Tírechán",
+      "Bede",
+      "Adomnán"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Adomn%C3%A1n",
+    "checked": true
+  },
+  {
+    "id": "history-077",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Wolfe Tone was captured in 1798 aboard which French warship off Lough Swilly?",
+    "choices": [
+      "Immortalité",
+      "Résolue",
+      "Hoche",
+      "Bellone"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Theobald_Wolfe_Tone",
+    "checked": true
+  },
+  {
+    "id": "history-078",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which English poet held land at Kilcolman Castle during the Munster plantation?",
+    "choices": [
+      "Edmund Spenser",
+      "John Milton",
+      "Christopher Marlowe",
+      "John Donne"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Edmund_Spenser",
+    "checked": true
+  },
+  {
+    "id": "history-079",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which year did the Easter Rising take place in Dublin?",
+    "choices": [
+      "1922",
+      "1916",
+      "1913",
+      "1921"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Easter_Rising",
+    "checked": true
+  },
+  {
+    "id": "history-080",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Kerryman, known as 'The Liberator', won Catholic Emancipation in 1829?",
+    "choices": [
+      "Charles Stewart Parnell",
+      "Wolfe Tone",
+      "Michael Collins",
+      "Daniel O'Connell"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Daniel_O%27Connell",
+    "checked": true
+  },
+  {
+    "id": "history-081",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Dublin building served as the rebels' headquarters during the 1916 Rising?",
+    "choices": [
+      "Trinity College",
+      "The General Post Office",
+      "City Hall",
+      "The Four Courts"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Easter_Rising",
+    "checked": true
+  },
+  {
+    "id": "history-082",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Who read the Proclamation of the Irish Republic outside the GPO on Easter Monday 1916?",
+    "choices": [
+      "Patrick Pearse",
+      "Éamon de Valera",
+      "James Connolly",
+      "Michael Collins"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Proclamation_of_the_Irish_Republic",
+    "checked": true
+  },
+  {
+    "id": "history-083",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which year was the Good Friday Agreement signed?",
+    "choices": [
+      "1994",
+      "1998",
+      "2001",
+      "1996"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Good_Friday_Agreement",
+    "checked": true
+  },
+  {
+    "id": "history-084",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which year did Ireland join the European Economic Community, along with the UK and Denmark?",
+    "choices": [
+      "1963",
+      "1983",
+      "1973",
+      "1993"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/1973_enlargement_of_the_European_Communities",
+    "checked": true
+  },
+  {
+    "id": "history-085",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Michael Collins was killed in an ambush in 1922 during which conflict?",
+    "choices": [
+      "The Land War",
+      "The Irish Civil War",
+      "The Great Famine",
+      "The Easter Rising"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Michael_Collins_(Irish_leader)",
+    "checked": true
+  },
+  {
+    "id": "history-086",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Dublin gaol was where many leaders of the 1916 Rising were executed?",
+    "choices": [
+      "Portlaoise",
+      "Arbour Hill Prison",
+      "Mountjoy",
+      "Kilmainham Gaol"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Kilmainham_Gaol",
+    "checked": true
+  },
+  {
+    "id": "history-087",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which city was the Anglo-Irish Treaty negotiated and signed in December 1921?",
+    "choices": [
+      "Paris",
+      "Belfast",
+      "London",
+      "Dublin"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Anglo-Irish_Treaty",
+    "checked": true
+  },
+  {
+    "id": "history-088",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which city did the 'Bloody Sunday' shootings of January 1972 take place?",
+    "choices": [
+      "Newry",
+      "Armagh",
+      "Derry",
+      "Belfast"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Bloody_Sunday_(1972)",
+    "checked": true
+  },
+  {
+    "id": "history-089",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Who became the first woman President of Ireland in 1990?",
+    "choices": [
+      "Mary Coughlan",
+      "Mary Harney",
+      "Mary McAleese",
+      "Mary Robinson"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Mary_Robinson",
+    "checked": true
+  },
+  {
+    "id": "history-090",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which US President, with Irish roots, visited Ireland in June 1963?",
+    "choices": [
+      "Lyndon B. Johnson",
+      "Richard Nixon",
+      "John F. Kennedy",
+      "Ronald Reagan"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/John_F._Kennedy",
+    "checked": true
+  },
+  {
+    "id": "history-091",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What was the name of the Irish currency used before the euro?",
+    "choices": [
+      "Franc",
+      "Mark",
+      "Punt",
+      "Pound sterling"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Irish_pound",
+    "checked": true
+  },
+  {
+    "id": "history-092",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which city was the liner Titanic built?",
+    "choices": [
+      "Cork",
+      "Belfast",
+      "Glasgow",
+      "Liverpool"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Titanic",
+    "checked": true
+  },
+  {
+    "id": "history-093",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which year did the Berlin Wall fall?",
+    "choices": [
+      "1989",
+      "1991",
+      "1987",
+      "1985"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Berlin_Wall",
+    "checked": true
+  },
+  {
+    "id": "history-094",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which year did Neil Armstrong become the first person to walk on the Moon?",
+    "choices": [
+      "1969",
+      "1965",
+      "1975",
+      "1972"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Apollo_11",
+    "checked": true
+  },
+  {
+    "id": "history-095",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Famine-era emigrant ships nicknamed 'coffin ships' mainly crossed which ocean?",
+    "choices": [
+      "Pacific",
+      "Indian",
+      "Arctic",
+      "Atlantic"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Coffin_ship",
+    "checked": true
+  },
+  {
+    "id": "history-096",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The 1800 Act of Union joined the Kingdom of Ireland with which other kingdom?",
+    "choices": [
+      "Great Britain",
+      "Spain",
+      "The Netherlands",
+      "France"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Acts_of_Union_1800",
+    "checked": true
+  },
+  {
+    "id": "history-097",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "In 2004 Ireland became the first country in the world to bring in a nationwide workplace ban on what, including in pubs?",
+    "choices": [
+      "Dogs",
+      "Spirits",
+      "Loud music",
+      "Smoking"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Smoking_ban_in_Ireland",
+    "checked": true
+  },
+  {
+    "id": "history-098",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which nickname was given to Michael Collins?",
+    "choices": [
+      "The Gentle Giant",
+      "The Chief",
+      "The Rebel Fox",
+      "The Big Fellow"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Michael_Collins_(Irish_leader)",
+    "checked": true
+  },
+  {
+    "id": "history-099",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Charles Stewart Parnell was nicknamed the 'Uncrowned King' of what?",
+    "choices": [
+      "Ulster",
+      "Dublin",
+      "Ireland",
+      "Connacht"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Charles_Stewart_Parnell",
+    "checked": true
+  },
+  {
+    "id": "history-100",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which trade unionist founded the ITGWU in 1909 and led workers in the 1913 Dublin Lockout?",
+    "choices": [
+      "Jim Larkin",
+      "Patrick Pearse",
+      "Tom Clarke",
+      "Michael Davitt"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/James_Larkin",
+    "checked": true
+  },
+  {
+    "id": "history-101",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In which US city was Éamon de Valera born?",
+    "choices": [
+      "Boston",
+      "Philadelphia",
+      "Chicago",
+      "New York"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/%C3%89amon_de_Valera",
+    "checked": true
+  },
+  {
+    "id": "history-102",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Who in 1918 became the first woman elected to the British House of Commons?",
+    "choices": [
+      "Kathleen Clarke",
+      "Countess Markievicz",
+      "Hanna Sheehy-Skeffington",
+      "Maud Gonne"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Constance_Markievicz",
+    "checked": true
+  },
+  {
+    "id": "history-103",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The liner Lusitania was sunk by a German U-boat in 1915 off the coast of which Irish county?",
+    "choices": [
+      "Cork",
+      "Wexford",
+      "Donegal",
+      "Kerry"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/RMS_Lusitania",
+    "checked": true
+  },
+  {
+    "id": "history-104",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Who was the first person to hold the office of Taoiseach, after the 1937 Constitution?",
+    "choices": [
+      "John A. Costello",
+      "Seán Lemass",
+      "W. T. Cosgrave",
+      "Éamon de Valera"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Taoiseach",
+    "checked": true
+  },
+  {
+    "id": "history-105",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In which year was the Irish Free State established?",
+    "choices": [
+      "1916",
+      "1922",
+      "1919",
+      "1937"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Irish_Free_State",
+    "checked": true
+  },
+  {
+    "id": "history-106",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In which year did euro notes and coins replace the punt in Irish shops?",
+    "choices": [
+      "1999",
+      "2004",
+      "2000",
+      "2002"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Irish_pound",
+    "checked": true
+  },
+  {
+    "id": "history-107",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is the Irish-language name of the 1937 Constitution?",
+    "choices": [
+      "Cairt na hÉireann",
+      "Bunreacht na hÉireann",
+      "Reacht na Poblachta",
+      "Acht an Aontais"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Constitution_of_Ireland",
+    "checked": true
+  },
+  {
+    "id": "history-108",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In which Tipperary town was the Gaelic Athletic Association founded in 1884?",
+    "choices": [
+      "Cashel",
+      "Thurles",
+      "Nenagh",
+      "Clonmel"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Gaelic_Athletic_Association",
+    "checked": true
+  },
+  {
+    "id": "history-109",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In which year did Robert Emmet lead his failed rebellion in Dublin?",
+    "choices": [
+      "1803",
+      "1848",
+      "1829",
+      "1798"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Robert_Emmet",
+    "checked": true
+  },
+  {
+    "id": "history-110",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Catholic Emancipation, led by Daniel O'Connell, became law in which year?",
+    "choices": [
+      "1869",
+      "1801",
+      "1829",
+      "1845"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Catholic_Emancipation",
+    "checked": true
+  },
+  {
+    "id": "history-111",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Telefís Éireann began broadcasting on New Year's Eve of which year?",
+    "choices": [
+      "1966",
+      "1951",
+      "1956",
+      "1961"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/RT%C3%89_One",
+    "checked": true
+  },
+  {
+    "id": "history-112",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Taoiseach was in office when the Good Friday Agreement was signed in 1998?",
+    "choices": [
+      "Albert Reynolds",
+      "Bertie Ahern",
+      "Brian Cowen",
+      "John Bruton"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Good_Friday_Agreement",
+    "checked": true
+  },
+  {
+    "id": "history-113",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which signatory of the 1916 Proclamation commanded the Irish Citizen Army?",
+    "choices": [
+      "Joseph Plunkett",
+      "Seán Mac Diarmada",
+      "James Connolly",
+      "Thomas MacDonagh"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/James_Connolly",
+    "checked": true
+  },
+  {
+    "id": "history-114",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Dublin-born soldier and statesman defeated Napoleon at Waterloo in 1815?",
+    "choices": [
+      "The Duke of Wellington",
+      "Lord Kitchener",
+      "Lord Cornwallis",
+      "Lord Nelson"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Arthur_Wellesley,_1st_Duke_of_Wellington",
+    "checked": true
+  },
+  {
+    "id": "history-115",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "In the 1830s Father Theobald Mathew led a huge Irish crusade for what, taking a pledge?",
+    "choices": [
+      "Home Rule",
+      "Irish-language revival",
+      "Temperance from drink",
+      "Land reform"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Theobald_Mathew_(temperance_reformer)",
+    "checked": true
+  },
+  {
+    "id": "history-116",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "Which singer won the Eurovision Song Contest for Ireland in 1970 with 'All Kinds of Everything'?",
+    "choices": [
+      "Linda Martin",
+      "Eimear Quinn",
+      "Dana",
+      "Niamh Kavanagh"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1970",
+    "checked": true
+  },
+  {
+    "id": "history-117",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "Who presented the first ever Late Late Show on Irish television in 1962?",
+    "choices": [
+      "Mike Murphy",
+      "Terry Wogan",
+      "Pat Kenny",
+      "Gay Byrne"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/The_Late_Late_Show_(Irish_talk_show)",
+    "checked": true
+  },
+  {
+    "id": "history-118",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "Which Derby-winning racehorse was kidnapped from a Kildare stud farm in 1983 and never found?",
+    "choices": [
+      "Red Rum",
+      "Shergar",
+      "Desert Orchid",
+      "Arkle"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Shergar",
+    "checked": true
+  },
+  {
+    "id": "history-119",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Who became the first President of Ireland in 1938?",
+    "choices": [
+      "Erskine Childers",
+      "Seán T. O'Kelly",
+      "Éamon de Valera",
+      "Douglas Hyde"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Douglas_Hyde",
+    "checked": true
+  },
+  {
+    "id": "history-120",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Who led the Irish Parliamentary Party during the passing of the Home Rule Act of 1914?",
+    "choices": [
+      "John Dillon",
+      "John Redmond",
+      "Tim Healy",
+      "Isaac Butt"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/John_Redmond",
+    "checked": true
+  },
+  {
+    "id": "history-121",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which year did the Fenian Rising take place?",
+    "choices": [
+      "1867",
+      "1798",
+      "1882",
+      "1848"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Fenian_Rising",
+    "checked": true
+  },
+  {
+    "id": "history-122",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which newspaper, founded in 1842, was the voice of the Young Ireland movement?",
+    "choices": [
+      "The Irish Times",
+      "The Nation",
+      "Freeman's Journal",
+      "Irish Independent"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/The_Nation_(Irish_newspaper)",
+    "checked": true
+  },
+  {
+    "id": "history-123",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The Dublin employer William Martin Murphy led the bosses' side in which 1913 dispute?",
+    "choices": [
+      "The Belfast Dock Strike",
+      "The Dublin Lockout",
+      "The Limerick Soviet",
+      "The Cork Bread Strike"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/William_Martin_Murphy",
+    "checked": true
+  },
+  {
+    "id": "history-124",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Dublin mill did Éamon de Valera command during the 1916 Rising?",
+    "choices": [
+      "Clanbrassil Mill",
+      "Boland's Mill",
+      "Jacob's Factory",
+      "Guinness Brewery"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Easter_Rising",
+    "checked": true
+  },
+  {
+    "id": "history-125",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which month of 1921 did the truce ending the War of Independence take effect?",
+    "choices": [
+      "May",
+      "March",
+      "July",
+      "December"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Irish_War_of_Independence",
+    "checked": true
+  },
+  {
+    "id": "history-126",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Who chaired the Irish delegation that signed the Anglo-Irish Treaty in London in 1921?",
+    "choices": [
+      "Éamon de Valera",
+      "Arthur Griffith",
+      "Austin Stack",
+      "Kevin O'Higgins"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Anglo-Irish_Treaty",
+    "checked": true
+  },
+  {
+    "id": "history-127",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Who led the Free State government as President of the Executive Council from 1922 to 1932?",
+    "choices": [
+      "Éamon de Valera",
+      "Seán Lemass",
+      "Richard Mulcahy",
+      "W. T. Cosgrave"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/W._T._Cosgrave",
+    "checked": true
+  },
+  {
+    "id": "history-128",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "On which holiday did the Republic of Ireland Act 1948 come into force in 1949?",
+    "choices": [
+      "Christmas Day",
+      "St Patrick's Day",
+      "Easter Monday",
+      "New Year's Day"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Republic_of_Ireland_Act_1948",
+    "checked": true
+  },
+  {
+    "id": "history-129",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Taoiseach met Northern Ireland's Prime Minister Terence O'Neill at Stormont in 1965?",
+    "choices": [
+      "Seán Lemass",
+      "Jack Lynch",
+      "Liam Cosgrave",
+      "Charles Haughey"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Se%C3%A1n_Lemass",
+    "checked": true
+  },
+  {
+    "id": "history-130",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which year was the power-sharing Sunningdale Agreement signed?",
+    "choices": [
+      "1969",
+      "1993",
+      "1985",
+      "1973"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Sunningdale_Agreement",
+    "checked": true
+  },
+  {
+    "id": "history-131",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Taoiseach signed the 1985 Anglo-Irish Agreement with Margaret Thatcher at Hillsborough?",
+    "choices": [
+      "Jack Lynch",
+      "Garret FitzGerald",
+      "Charles Haughey",
+      "Liam Cosgrave"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Anglo-Irish_Agreement",
+    "checked": true
+  },
+  {
+    "id": "history-132",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which US Senator chaired the multi-party talks that led to the Good Friday Agreement?",
+    "choices": [
+      "Joe Biden",
+      "Bob Dole",
+      "George Mitchell",
+      "Ted Kennedy"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Good_Friday_Agreement",
+    "checked": true
+  },
+  {
+    "id": "history-133",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which 1920 British act provided for the partition of Ireland into two home-rule parliaments?",
+    "choices": [
+      "Irish Land Act",
+      "Coercion Act",
+      "Defence of the Realm Act",
+      "Government of Ireland Act"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Government_of_Ireland_Act_1920",
+    "checked": true
+  },
+  {
+    "id": "history-134",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "The idea for the Guinness Book of Records came from an argument at a 1951 shooting party in which county?",
+    "choices": [
+      "Carlow",
+      "Meath",
+      "Kildare",
+      "Wexford"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Guinness_World_Records",
+    "checked": true
+  },
+  {
+    "id": "history-135",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Daniel O'Connell's 1828 by-election win in which county forced the issue of Catholic Emancipation?",
+    "choices": [
+      "Clare",
+      "Kerry",
+      "Mayo",
+      "Limerick"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/1828_Clare_by-election",
+    "checked": true
+  },
+  {
+    "id": "history-136",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who led the failed 1848 Young Irelander rising at Ballingarry, County Tipperary?",
+    "choices": [
+      "Thomas Francis Meagher",
+      "John Mitchel",
+      "William Smith O'Brien",
+      "Charles Gavan Duffy"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Young_Irelander_Rebellion_of_1848",
+    "checked": true
+  },
+  {
+    "id": "history-137",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who founded the Irish Republican Brotherhood in Dublin on 17 March 1858?",
+    "choices": [
+      "James Stephens",
+      "John Devoy",
+      "John O'Mahony",
+      "Jeremiah O'Donovan Rossa"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Irish_Republican_Brotherhood",
+    "checked": true
+  },
+  {
+    "id": "history-138",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Gladstone's 1881 Land Act granted the 'three Fs': fixity of tenure, free sale and what?",
+    "choices": [
+      "Free trade",
+      "Full ownership",
+      "Free labour",
+      "Fair rent"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Irish_Land_Acts",
+    "checked": true
+  },
+  {
+    "id": "history-139",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who was the first commander of the Irish Citizen Army, founded in 1913?",
+    "choices": [
+      "James Connolly",
+      "Michael Mallin",
+      "Seán O'Casey",
+      "Jack White"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Irish_Citizen_Army",
+    "checked": true
+  },
+  {
+    "id": "history-140",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Irish Volunteers chief of staff placed a newspaper notice cancelling the Easter 1916 manoeuvres?",
+    "choices": [
+      "Eoin MacNeill",
+      "Richard Mulcahy",
+      "Bulmer Hobson",
+      "Joseph Plunkett"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Eoin_MacNeill",
+    "checked": true
+  },
+  {
+    "id": "history-141",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Roger Casement landed from a German submarine in 1916 at which Kerry strand?",
+    "choices": [
+      "Ventry Strand",
+      "Banna Strand",
+      "Inch Strand",
+      "Rossbeigh Strand"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Roger_Casement",
+    "checked": true
+  },
+  {
+    "id": "history-142",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Patrick Pearse founded which bilingual school for boys in Dublin in 1908?",
+    "choices": [
+      "St Columba's",
+      "St Enda's",
+      "Belvedere College",
+      "Blackrock College"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/St._Enda%27s_School",
+    "checked": true
+  },
+  {
+    "id": "history-143",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The Soloheadbeg ambush of January 1919, which began the War of Independence, took place in which county?",
+    "choices": [
+      "Limerick",
+      "Tipperary",
+      "Kilkenny",
+      "Cork"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Soloheadbeg_ambush",
+    "checked": true
+  },
+  {
+    "id": "history-144",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who commanded the West Cork flying column at the Kilmichael ambush in 1920?",
+    "choices": [
+      "Seán Hales",
+      "Liam Lynch",
+      "Ernie O'Malley",
+      "Tom Barry"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Kilmichael_Ambush",
+    "checked": true
+  },
+  {
+    "id": "history-145",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which German firm designed and built the Shannon Scheme hydroelectric project at Ardnacrusha?",
+    "choices": [
+      "Siemens",
+      "Bosch",
+      "Krupp",
+      "Bayer"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Shannon_Scheme",
+    "checked": true
+  },
+  {
+    "id": "history-146",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The International Eucharistic Congress was held in Dublin in which year?",
+    "choices": [
+      "1929",
+      "1922",
+      "1938",
+      "1932"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/International_Eucharistic_Congress",
+    "checked": true
+  },
+  {
+    "id": "history-147",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In 1938 Britain handed back the Treaty Ports of Berehaven, Lough Swilly and which other?",
+    "choices": [
+      "Dún Laoghaire",
+      "Waterford Harbour",
+      "Spike Island",
+      "Galway Bay"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Treaty_Ports_(Ireland)",
+    "checked": true
+  },
+  {
+    "id": "history-148",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which External Affairs legal adviser helped Éamon de Valera draft the 1937 Constitution?",
+    "choices": [
+      "Cearbhall Ó Dálaigh",
+      "Seán MacBride",
+      "John Hearne",
+      "Hugh Kennedy"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Constitution_of_Ireland",
+    "checked": true
+  },
+  {
+    "id": "history-149",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In which country was Taoiseach John A. Costello on an official visit in September 1948 when he announced a republic?",
+    "choices": [
+      "Australia",
+      "The United States",
+      "Canada",
+      "France"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/John_A._Costello",
+    "checked": true
+  },
+  {
+    "id": "history-150",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who founded the political party Clann na Poblachta in 1946?",
+    "choices": [
+      "Noël Browne",
+      "Seán Lemass",
+      "Cearbhall Ó Dálaigh",
+      "Seán MacBride"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Clann_na_Poblachta",
+    "checked": true
+  },
+  {
+    "id": "history-151",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Roughly what share of voters said Yes in Ireland's 1972 referendum on joining the EEC?",
+    "choices": [
+      "63%",
+      "73%",
+      "83%",
+      "93%"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/1972_Irish_European_Communities_membership_referendum",
+    "checked": true
+  },
+  {
+    "id": "history-152",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "pub",
+    "question": "Which brewery registered the harp as a trademark in 1876, so the Free State had to turn its own harp the other way?",
+    "choices": [
+      "Smithwick's",
+      "Beamish",
+      "Guinness",
+      "Murphy's"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Guinness",
+    "checked": true
+  },
+  {
+    "id": "history-153",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "pub",
+    "question": "In which year was the 'Holy Hour' pub closing in Dublin and Cork, 2.30 to 3.30 pm, abolished?",
+    "choices": [
+      "1980",
+      "1988",
+      "1972",
+      "1995"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Holy_Hour",
+    "checked": true
+  }
+]

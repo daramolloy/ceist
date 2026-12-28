@@ -1,0 +1,2434 @@
+[
+  {
+    "id": "general-001",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which planet is nicknamed the Red Planet?",
+    "choices": [
+      "Jupiter",
+      "Mars",
+      "Venus",
+      "Mercury"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Mars",
+    "checked": true,
+    "note": "Iron oxide dust gives it the rusty colour."
+  },
+  {
+    "id": "general-002",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Who is credited with patenting the first practical telephone in 1876?",
+    "choices": [
+      "Thomas Edison",
+      "Guglielmo Marconi",
+      "Nikola Tesla",
+      "Alexander Graham Bell"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell",
+    "checked": true
+  },
+  {
+    "id": "general-003",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Scottish scientist noticed mould killing bacteria in 1928, leading to penicillin?",
+    "choices": [
+      "Alexander Fleming",
+      "Joseph Lister",
+      "Louis Pasteur",
+      "Edward Jenner"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Alexander_Fleming",
+    "checked": true
+  },
+  {
+    "id": "general-004",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Who was the first person to walk on the Moon, in 1969?",
+    "choices": [
+      "John Glenn",
+      "Neil Armstrong",
+      "Yuri Gagarin",
+      "Buzz Aldrin"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Neil_Armstrong",
+    "checked": true
+  },
+  {
+    "id": "general-005",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How many planets orbit our Sun?",
+    "choices": [
+      "Eight",
+      "Nine",
+      "Ten",
+      "Seven"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Solar_System",
+    "checked": true
+  },
+  {
+    "id": "general-006",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the largest animal known ever to have lived?",
+    "choices": [
+      "Blue whale",
+      "African elephant",
+      "Giant squid",
+      "Megalodon"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Blue_whale",
+    "checked": true
+  },
+  {
+    "id": "general-007",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which planet is best known for its spectacular rings?",
+    "choices": [
+      "Saturn",
+      "Mercury",
+      "Venus",
+      "Mars"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Saturn",
+    "checked": true
+  },
+  {
+    "id": "general-008",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which gas do plants take in from the air to make food by photosynthesis?",
+    "choices": [
+      "Nitrogen",
+      "Hydrogen",
+      "Oxygen",
+      "Carbon dioxide"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Photosynthesis",
+    "checked": true
+  },
+  {
+    "id": "general-009",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How many chambers does a human heart have?",
+    "choices": [
+      "Two",
+      "Three",
+      "Four",
+      "Six"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Heart",
+    "checked": true
+  },
+  {
+    "id": "general-010",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which English scientist set out the law of universal gravitation in 1687?",
+    "choices": [
+      "Charles Darwin",
+      "Michael Faraday",
+      "Galileo Galilei",
+      "Isaac Newton"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Isaac_Newton",
+    "checked": true
+  },
+  {
+    "id": "general-011",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which squirrel is the native species in Ireland?",
+    "choices": [
+      "Grey squirrel",
+      "Chipmunk",
+      "Flying squirrel",
+      "Red squirrel"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Red_squirrel",
+    "checked": true,
+    "note": "The grey squirrel was introduced in 1911."
+  },
+  {
+    "id": "general-012",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which physicist developed the theory of relativity?",
+    "choices": [
+      "Albert Einstein",
+      "Niels Bohr",
+      "Erwin Schrödinger",
+      "Max Planck"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Albert_Einstein",
+    "checked": true
+  },
+  {
+    "id": "general-013",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which metal is liquid at normal room temperature?",
+    "choices": [
+      "Mercury",
+      "Tin",
+      "Iron",
+      "Lead"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Mercury_(element)",
+    "checked": true
+  },
+  {
+    "id": "general-014",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the chemical symbol for gold?",
+    "choices": [
+      "Ag",
+      "Gd",
+      "Go",
+      "Au"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Gold",
+    "checked": true
+  },
+  {
+    "id": "general-015",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which bone, the longest in the human body, is found in the thigh?",
+    "choices": [
+      "Femur",
+      "Humerus",
+      "Tibia",
+      "Fibula"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Femur",
+    "checked": true
+  },
+  {
+    "id": "general-016",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the underground home of a badger called?",
+    "choices": [
+      "A warren",
+      "A drey",
+      "A sett",
+      "A holt"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Badger",
+    "checked": true
+  },
+  {
+    "id": "general-017",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which naturalist published On the Origin of Species in 1859?",
+    "choices": [
+      "Carl Linnaeus",
+      "Charles Darwin",
+      "Alfred Russel Wallace",
+      "Gregor Mendel"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Charles_Darwin",
+    "checked": true
+  },
+  {
+    "id": "general-018",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What kind of animal was Fungie, the famous long-term resident of Dingle Harbour?",
+    "choices": [
+      "Grey seal",
+      "Minke whale",
+      "Bottlenose dolphin",
+      "Basking shark"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Fungie",
+    "checked": true,
+    "note": "He first appeared in the harbour in 1983."
+  },
+  {
+    "id": "general-019",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "Years of heavy drinking do the most damage to which organ?",
+    "choices": [
+      "Liver",
+      "Spleen",
+      "Tonsils",
+      "Appendix"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Alcoholic_liver_disease",
+    "checked": true,
+    "note": "Go easy on it, lads."
+  },
+  {
+    "id": "general-020",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "What is the process called in which yeast turns sugar into the alcohol in your pint?",
+    "choices": [
+      "Fermentation",
+      "Evaporation",
+      "Distillation",
+      "Pasteurisation"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Ethanol_fermentation",
+    "checked": true
+  },
+  {
+    "id": "general-021",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Lord Kelvin, born in Belfast, lent his name to a unit measuring what?",
+    "choices": [
+      "Pressure",
+      "Electric current",
+      "Loudness",
+      "Temperature"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/William_Thomson,_1st_Baron_Kelvin",
+    "checked": true
+  },
+  {
+    "id": "general-022",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "Guglielmo Marconi's mother came from which famous Irish whiskey-making family?",
+    "choices": [
+      "Jameson",
+      "Power",
+      "Locke",
+      "Tullamore"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Guglielmo_Marconi",
+    "checked": true,
+    "note": "Radio and whiskey in the one family tree."
+  },
+  {
+    "id": "general-023",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Lurgan-born astrophysicist discovered the first radio pulsars in 1967?",
+    "choices": [
+      "Kathleen Lonsdale",
+      "Agnes Clerke",
+      "Margaret Huggins",
+      "Jocelyn Bell Burnell"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Jocelyn_Bell_Burnell",
+    "checked": true
+  },
+  {
+    "id": "general-024",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which gas makes up about 78 per cent of Earth's atmosphere?",
+    "choices": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen",
+      "Argon"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth",
+    "checked": true
+  },
+  {
+    "id": "general-025",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Clare-born inventor is remembered as the father of the modern submarine?",
+    "choices": [
+      "Robert Fulton",
+      "Harry Ferguson",
+      "Louis Brennan",
+      "John Philip Holland"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/John_Philip_Holland",
+    "checked": true,
+    "note": "Born in Liscannor in 1841."
+  },
+  {
+    "id": "general-026",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which vitamin does your skin make when exposed to sunlight?",
+    "choices": [
+      "Vitamin A",
+      "Vitamin K",
+      "Vitamin D",
+      "Vitamin C"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Vitamin_D",
+    "checked": true,
+    "note": "Not easy to come by in an Irish winter."
+  },
+  {
+    "id": "general-027",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The Great Red Spot is a giant storm on which planet?",
+    "choices": [
+      "Neptune",
+      "Mars",
+      "Jupiter",
+      "Saturn"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Great_Red_Spot",
+    "checked": true
+  },
+  {
+    "id": "general-028",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Roughly how fast does light travel in a vacuum?",
+    "choices": [
+      "3 million km per second",
+      "300,000 km per second",
+      "3,000 km per second",
+      "30,000 km per second"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Speed_of_light",
+    "checked": true
+  },
+  {
+    "id": "general-029",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which reptile is the only one native to Ireland?",
+    "choices": [
+      "Grass snake",
+      "Slow-worm",
+      "Common lizard",
+      "Adder"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Viviparous_lizard",
+    "checked": true,
+    "note": "No snakes, as the saying goes."
+  },
+  {
+    "id": "general-030",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Harry Ferguson, from Co. Down, is best known for pioneering which type of vehicle?",
+    "choices": [
+      "Submarine",
+      "Tractor",
+      "Hovercraft",
+      "Motorbike"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Harry_Ferguson",
+    "checked": true
+  },
+  {
+    "id": "general-031",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "Which gas, mixed with carbon dioxide, gives a pint of Guinness its creamy head?",
+    "choices": [
+      "Helium",
+      "Nitrogen",
+      "Oxygen",
+      "Hydrogen"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Guinness",
+    "checked": true,
+    "note": "The tiny bubbles are why it takes so long to pour."
+  },
+  {
+    "id": "general-032",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which secretive Irish bird, heard far more than seen, has a rasping 'crex crex' call?",
+    "choices": [
+      "Curlew",
+      "Snipe",
+      "Lapwing",
+      "Corncrake"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Corn_crake",
+    "checked": true
+  },
+  {
+    "id": "general-033",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which planet is the hottest in our solar system?",
+    "choices": [
+      "Mercury",
+      "Venus",
+      "Jupiter",
+      "Mars"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Venus",
+    "checked": true,
+    "note": "Hotter than Mercury thanks to its thick atmosphere."
+  },
+  {
+    "id": "general-034",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Cork professor's algebra of true and false became the basis of digital computing?",
+    "choices": [
+      "John von Neumann",
+      "Alan Turing",
+      "Charles Babbage",
+      "George Boole"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/George_Boole",
+    "checked": true
+  },
+  {
+    "id": "general-035",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "The fizz in your pint comes from bubbles of which gas?",
+    "choices": [
+      "Methane",
+      "Carbon dioxide",
+      "Oxygen",
+      "Helium"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Beer",
+    "checked": true
+  },
+  {
+    "id": "general-036",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "What is the chemical name of the alcohol that makes you merry in a pint?",
+    "choices": [
+      "Isopropanol",
+      "Methanol",
+      "Ethanol",
+      "Glycerol"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Ethanol",
+    "checked": true
+  },
+  {
+    "id": "general-037",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which harmless filter-feeding giant, the second-largest fish, visits Irish coasts in summer?",
+    "choices": [
+      "Basking shark",
+      "Tiger shark",
+      "Great white shark",
+      "Porbeagle"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Basking_shark",
+    "checked": true
+  },
+  {
+    "id": "general-038",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which woodland member of the weasel family has made a comeback in Ireland and is thought to curb grey squirrels?",
+    "choices": [
+      "Stoat",
+      "Otter",
+      "Mink",
+      "Pine marten"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Pine_marten",
+    "checked": true
+  },
+  {
+    "id": "general-039",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In Irish, which animal is a 'broc'?",
+    "choices": [
+      "Hare",
+      "Badger",
+      "Fox",
+      "Otter"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/broc",
+    "checked": true
+  },
+  {
+    "id": "general-040",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Irish physicist, born in Dungarvan, won the 1951 Nobel Prize in Physics for splitting the atom?",
+    "choices": [
+      "James Chadwick",
+      "Niels Bohr",
+      "Ernest Walton",
+      "Ernest Rutherford"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Ernest_Walton",
+    "checked": true
+  },
+  {
+    "id": "general-041",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "On which Dublin bridge did William Rowan Hamilton carve his quaternion formula in 1843?",
+    "choices": [
+      "Broom Bridge",
+      "Ha'penny Bridge",
+      "Butt Bridge",
+      "O'Connell Bridge"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Broom_Bridge",
+    "checked": true
+  },
+  {
+    "id": "general-042",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The 19th-century 'Leviathan' telescope, then the world's largest, was built in the grounds of which Offaly castle?",
+    "choices": [
+      "Charleville Castle",
+      "Clonony Castle",
+      "Birr Castle",
+      "Leap Castle"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Birr_Castle",
+    "checked": true
+  },
+  {
+    "id": "general-043",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Maynooth priest and professor invented the induction coil in 1836?",
+    "choices": [
+      "Nicholas Callan",
+      "Richard Kirwan",
+      "Whitley Stokes",
+      "Humphry Lloyd"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Nicholas_Callan",
+    "checked": true
+  },
+  {
+    "id": "general-044",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Kildare-born crystallographer was one of the first two women elected Fellow of the Royal Society, in 1945?",
+    "choices": [
+      "Agnes Clerke",
+      "Kathleen Lonsdale",
+      "Jocelyn Bell Burnell",
+      "Margaret Huggins"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Kathleen_Lonsdale",
+    "checked": true
+  },
+  {
+    "id": "general-045",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The Irish hare is a distinct subspecies of which wider species?",
+    "choices": [
+      "Mountain hare",
+      "Arctic hare",
+      "European hare",
+      "Snowshoe hare"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Irish_hare",
+    "checked": true
+  },
+  {
+    "id": "general-046",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which moon of Saturn, with a thick orange atmosphere, was landed on by the Huygens probe in 2005?",
+    "choices": [
+      "Europa",
+      "Enceladus",
+      "Io",
+      "Titan"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Titan_(moon)",
+    "checked": true
+  },
+  {
+    "id": "general-047",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the smallest bone in the human body?",
+    "choices": [
+      "Stapes",
+      "Patella",
+      "Coccyx",
+      "Talus"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Stapes",
+    "checked": true
+  },
+  {
+    "id": "general-048",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which metal sits at the centre of haemoglobin and carries oxygen in the blood?",
+    "choices": [
+      "Copper",
+      "Magnesium",
+      "Iron",
+      "Zinc"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Haemoglobin",
+    "checked": true
+  },
+  {
+    "id": "general-049",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "How many hearts does an octopus have?",
+    "choices": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Octopus",
+    "checked": true
+  },
+  {
+    "id": "general-050",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Harry Ferguson, better known for tractors, built and flew his own aeroplane in which year?",
+    "choices": [
+      "1903",
+      "1919",
+      "1909",
+      "1927"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Harry_Ferguson",
+    "checked": true
+  },
+  {
+    "id": "general-051",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Cambridge radio astronomer shared the 1974 Nobel Prize in Physics for pulsar research, though his student Jocelyn Bell Burnell was not named?",
+    "choices": [
+      "Patrick Moore",
+      "Antony Hewish",
+      "Roger Penrose",
+      "Stephen Hawking"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Antony_Hewish",
+    "checked": true
+  },
+  {
+    "id": "general-052",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Little Skellig, off Kerry, hosts one of the world's largest colonies of which seabird?",
+    "choices": [
+      "Northern gannet",
+      "Razorbill",
+      "Guillemot",
+      "Manx shearwater"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Little_Skellig",
+    "checked": true
+  },
+  {
+    "id": "general-053",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which is the largest moon in the solar system?",
+    "choices": [
+      "Callisto",
+      "Titan",
+      "Ganymede",
+      "The Moon"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Ganymede_(moon)",
+    "checked": true
+  },
+  {
+    "id": "general-054",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In degrees Celsius, what is absolute zero, where Lord Kelvin's scale begins?",
+    "choices": [
+      "-273.15",
+      "-459.67",
+      "-100",
+      "-373.15"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Absolute_zero",
+    "checked": true
+  },
+  {
+    "id": "general-055",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "Hops, which flavour your pint, are close relatives of which famous plant?",
+    "choices": [
+      "Cannabis",
+      "Basil",
+      "Ivy",
+      "Tobacco"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Hops",
+    "checked": true,
+    "note": "The hop family is Cannabaceae."
+  },
+  {
+    "id": "general-056",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "What do brewers call the sugary liquid made from malted barley, before yeast turns it into beer?",
+    "choices": [
+      "Mash tun",
+      "Wort",
+      "Lees",
+      "Trub"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Wort",
+    "checked": true
+  },
+  {
+    "id": "general-057",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "Which game bird did Guinness boss Hugh Beaver fail to shoot in 1951, inspiring the Guinness Book of Records?",
+    "choices": [
+      "Woodcock",
+      "Snipe",
+      "Red grouse",
+      "Golden plover"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Guinness_World_Records",
+    "checked": true,
+    "note": "An argument in the pub that nobody could settle."
+  },
+  {
+    "id": "general-058",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "At which observatory near Dublin was William Rowan Hamilton Royal Astronomer of Ireland?",
+    "choices": [
+      "Armagh",
+      "Birr",
+      "Markree",
+      "Dunsink"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Dunsink_Observatory",
+    "checked": true
+  },
+  {
+    "id": "general-059",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Irish engineer coined the word 'seismology' after studying the 1857 Neapolitan earthquake?",
+    "choices": [
+      "Thomas Preston",
+      "Robert Mallet",
+      "Samuel Haughton",
+      "William Dargan"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Robert_Mallet",
+    "checked": true
+  },
+  {
+    "id": "general-060",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "pub",
+    "question": "Which Guinness brewer, writing under the pen name 'Student', gave statistics the t-test?",
+    "choices": [
+      "William Sealy Gosset",
+      "Karl Pearson",
+      "Ronald Fisher",
+      "Francis Galton"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/William_Sealy_Gosset",
+    "checked": true,
+    "note": "Statistics owes a pint to Guinness."
+  },
+  {
+    "id": "general-061",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Dublin-born astronomer and her husband William pioneered astronomical spectroscopy in the 1800s?",
+    "choices": [
+      "Agnes Clerke",
+      "Margaret Lindsay Huggins",
+      "Mary Ward",
+      "Caroline Herschel"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Margaret_Lindsay_Huggins",
+    "checked": true
+  },
+  {
+    "id": "general-062",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What word did Offaly physicist George Johnstone Stoney coin in 1891 for the elementary unit of electric charge?",
+    "choices": [
+      "Electron",
+      "Quark",
+      "Proton",
+      "Neutron"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/George_Johnstone_Stoney",
+    "checked": true
+  },
+  {
+    "id": "general-063",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Nenagh-born scientist, nicknamed 'Sage', pioneered X-ray crystallography of proteins?",
+    "choices": [
+      "Ernest Walton",
+      "William Parsons",
+      "Joseph Larmor",
+      "J. D. Bernal"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/J._D._Bernal",
+    "checked": true
+  },
+  {
+    "id": "general-064",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Castlebar-born inventor patented a steerable torpedo in 1877?",
+    "choices": [
+      "James Martin",
+      "Louis Brennan",
+      "John Philip Holland",
+      "Harry Ferguson"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Louis_Brennan",
+    "checked": true
+  },
+  {
+    "id": "general-065",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Sligo-born mathematician gave his name to the law of drag on a small sphere moving through a fluid?",
+    "choices": [
+      "Lord Kelvin",
+      "George Boole",
+      "William Rowan Hamilton",
+      "George Gabriel Stokes"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/George_Gabriel_Stokes",
+    "checked": true
+  },
+  {
+    "id": "general-066",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Armagh Observatory director invented the cup anemometer in 1846?",
+    "choices": [
+      "William Parsons",
+      "Humphry Lloyd",
+      "Edward Joshua Cooper",
+      "Thomas Romney Robinson"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Thomas_Romney_Robinson",
+    "checked": true
+  },
+  {
+    "id": "general-067",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which 19th-century Dublin physician described the thyroid disorder that now carries his name?",
+    "choices": [
+      "Dominic Corrigan",
+      "Abraham Colles",
+      "William Stokes",
+      "Robert James Graves"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Robert_James_Graves",
+    "checked": true
+  },
+  {
+    "id": "general-068",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "pub",
+    "question": "Danish scientist Emil Christian Hansen pioneered pure yeast cultures for brewing at which brewery?",
+    "choices": [
+      "Tuborg",
+      "Carlsberg",
+      "Heineken",
+      "Guinness"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Emil_Christian_Hansen",
+    "checked": true,
+    "note": "Lager owes him a round."
+  },
+  {
+    "id": "general-069",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "pub",
+    "question": "Which hormone, that tells the kidneys to hold on to water, is suppressed by alcohol, sending you to the loo again and again?",
+    "choices": [
+      "Adrenaline",
+      "Vasopressin",
+      "Melatonin",
+      "Insulin"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Vasopressin",
+    "checked": true,
+    "note": "Also called antidiuretic hormone."
+  },
+  {
+    "id": "general-070",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Sligo observatory had the world's largest refracting telescope lens in 1834?",
+    "choices": [
+      "Markree Observatory",
+      "Armagh Observatory",
+      "Dunsink Observatory",
+      "Birr Observatory"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Markree_Castle",
+    "checked": true
+  },
+  {
+    "id": "general-071",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which bird of prey was reintroduced to Killarney National Park from 2007?",
+    "choices": [
+      "Hen harrier",
+      "White-tailed eagle",
+      "Peregrine falcon",
+      "Red kite"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/White-tailed_eagle",
+    "checked": true
+  },
+  {
+    "id": "general-072",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which engineer from Crossgar, Co. Down, co-founded the company famous for aircraft ejector seats?",
+    "choices": [
+      "James Martin",
+      "Louis Brennan",
+      "Frank Whittle",
+      "Harry Ferguson"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/James_Martin_(engineer)",
+    "checked": true
+  },
+  {
+    "id": "general-073",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Dublin doctor gave the first recorded hypodermic injection, in 1844?",
+    "choices": [
+      "Dominic Corrigan",
+      "William Wilde",
+      "Robert Graves",
+      "Francis Rynd"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Francis_Rynd",
+    "checked": true
+  },
+  {
+    "id": "general-074",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which woman from Skibbereen wrote the 1885 'A Popular History of Astronomy During the Nineteenth Century'?",
+    "choices": [
+      "Mary Ward",
+      "Margaret Huggins",
+      "Agnes Mary Clerke",
+      "Caroline Herschel"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Agnes_Mary_Clerke",
+    "checked": true
+  },
+  {
+    "id": "general-075",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Donegal-born William C. Campbell shared the 2015 Nobel Prize in Medicine for a treatment against which kind of parasites?",
+    "choices": [
+      "Roundworms",
+      "Tapeworms",
+      "Lice",
+      "Malaria parasites"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/William_C._Campbell_(scientist)",
+    "checked": true
+  },
+  {
+    "id": "general-076",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which unusual bone in the neck is not joined to any other bone in the human skeleton?",
+    "choices": [
+      "Hyoid",
+      "Coccyx",
+      "Patella",
+      "Stapes"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Hyoid_bone",
+    "checked": true
+  },
+  {
+    "id": "general-077",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which spotted, protected slug found in Kerry and Cork can curl into a ball when threatened?",
+    "choices": [
+      "Great black slug",
+      "Garden slug",
+      "Yellow slug",
+      "Kerry slug"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Geomalacus_maculosus",
+    "checked": true
+  },
+  {
+    "id": "general-078",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which city would you find the ancient Colosseum?",
+    "choices": [
+      "Rome",
+      "Florence",
+      "Athens",
+      "Naples"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Colosseum",
+    "checked": true
+  },
+  {
+    "id": "general-079",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which musical instrument appears on every Irish euro coin?",
+    "choices": [
+      "The uilleann pipes",
+      "The tin whistle",
+      "The harp",
+      "The bodhrán"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Irish_euro_coins",
+    "checked": true
+  },
+  {
+    "id": "general-080",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What are the colours of the Irish tricolour, reading from the flagpole side?",
+    "choices": [
+      "Green, orange, white",
+      "White, green, orange",
+      "Orange, white, green",
+      "Green, white, orange"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Ireland",
+    "checked": true
+  },
+  {
+    "id": "general-081",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "According to legend, which giant built the Giant's Causeway in County Antrim?",
+    "choices": [
+      "Cú Chulainn",
+      "Balor",
+      "Lugh",
+      "Fionn mac Cumhaill"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Giant%27s_Causeway",
+    "checked": true
+  },
+  {
+    "id": "general-082",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In the Irish legend of the Children of Lir, what are the children turned into?",
+    "choices": [
+      "Swans",
+      "Ravens",
+      "Salmon",
+      "Deer"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Children_of_Lir",
+    "checked": true
+  },
+  {
+    "id": "general-083",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In Irish legend, what does Tír na nÓg mean in English?",
+    "choices": [
+      "Land of the Brave",
+      "Land of the Saints",
+      "Land of the Young",
+      "Land of the Giants"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/T%C3%ADr_na_n%C3%93g",
+    "checked": true
+  },
+  {
+    "id": "general-084",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What number do the Roman numerals XIV stand for?",
+    "choices": [
+      "9",
+      "24",
+      "16",
+      "14"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Roman_numerals",
+    "checked": true
+  },
+  {
+    "id": "general-085",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How many days does February have in a leap year?",
+    "choices": [
+      "29",
+      "28",
+      "30",
+      "31"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Leap_year",
+    "checked": true
+  },
+  {
+    "id": "general-086",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Italian artist painted the Mona Lisa?",
+    "choices": [
+      "Botticelli",
+      "Michelangelo",
+      "Leonardo da Vinci",
+      "Raphael"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Mona_Lisa",
+    "checked": true
+  },
+  {
+    "id": "general-087",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which Italian city is Shakespeare's Romeo and Juliet set?",
+    "choices": [
+      "Rome",
+      "Venice",
+      "Milan",
+      "Verona"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Romeo_and_Juliet",
+    "checked": true
+  },
+  {
+    "id": "general-088",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Who was the Greek god of the sea?",
+    "choices": [
+      "Zeus",
+      "Apollo",
+      "Poseidon",
+      "Hades"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Poseidon",
+    "checked": true
+  },
+  {
+    "id": "general-089",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the Irish-language title of the Irish national anthem?",
+    "choices": [
+      "Roisín Dubh",
+      "Seán Ó Duibhir a' Ghleanna",
+      "Amhrán na bhFiann",
+      "Óró sé do bheatha 'bhaile"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Amhr%C3%A1n_na_bhFiann",
+    "checked": true
+  },
+  {
+    "id": "general-090",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the capital city of Wales?",
+    "choices": [
+      "Bangor",
+      "Newport",
+      "Cardiff",
+      "Swansea"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Cardiff",
+    "checked": true
+  },
+  {
+    "id": "general-091",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How many degrees are there in a right angle?",
+    "choices": [
+      "45",
+      "180",
+      "90",
+      "60"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Right_angle",
+    "checked": true
+  },
+  {
+    "id": "general-092",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How many sides does a hexagon have?",
+    "choices": [
+      "Eight",
+      "Five",
+      "Six",
+      "Seven"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Hexagon",
+    "checked": true
+  },
+  {
+    "id": "general-093",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "Which Greek god was the god of wine?",
+    "choices": [
+      "Hermes",
+      "Hephaestus",
+      "Dionysus",
+      "Ares"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Dionysus",
+    "checked": true
+  },
+  {
+    "id": "general-094",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What was Cú Chulainn's name as a boy, before he killed Culann's hound?",
+    "choices": [
+      "Fergus",
+      "Conall",
+      "Sétanta",
+      "Lugaid"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/C%C3%BA_Chulainn",
+    "checked": true
+  },
+  {
+    "id": "general-095",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Irish poet from County Derry won the Nobel Prize in Literature in 1995?",
+    "choices": [
+      "Patrick Kavanagh",
+      "Paul Durcan",
+      "Seamus Heaney",
+      "John Montague"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Seamus_Heaney",
+    "checked": true
+  },
+  {
+    "id": "general-096",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is the capital of Australia?",
+    "choices": [
+      "Sydney",
+      "Melbourne",
+      "Perth",
+      "Canberra"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Canberra",
+    "checked": true
+  },
+  {
+    "id": "general-097",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Irish poet won the Nobel Prize in Literature in 1923?",
+    "choices": [
+      "Seamus Heaney",
+      "Patrick Kavanagh",
+      "W. B. Yeats",
+      "Louis MacNeice"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/W._B._Yeats",
+    "checked": true
+  },
+  {
+    "id": "general-098",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In which Dublin college is the Book of Kells kept?",
+    "choices": [
+      "Trinity College",
+      "Maynooth",
+      "Dublin City University",
+      "University College Dublin"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Book_of_Kells",
+    "checked": true
+  },
+  {
+    "id": "general-099",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is the Roman name of the Greek god Zeus?",
+    "choices": [
+      "Jupiter",
+      "Mars",
+      "Saturn",
+      "Neptune"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Zeus",
+    "checked": true
+  },
+  {
+    "id": "general-100",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which ancient Egyptian god had the head of a jackal?",
+    "choices": [
+      "Horus",
+      "Ra",
+      "Thoth",
+      "Anubis"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Anubis",
+    "checked": true
+  },
+  {
+    "id": "general-101",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which of these numbers is a prime number?",
+    "choices": [
+      "51",
+      "53",
+      "91",
+      "57"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+    "checked": true,
+    "note": "The others are 3x17, 3x19 and 7x13."
+  },
+  {
+    "id": "general-102",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In legend, Fionn mac Cumhaill gained wisdom by tasting which fish?",
+    "choices": [
+      "The Eel of Ériu",
+      "The Pike of Plenty",
+      "The Salmon of Knowledge",
+      "The Trout of Truth"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Fionn_mac_Cumhaill",
+    "checked": true
+  },
+  {
+    "id": "general-103",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Fionn mac Cumhaill was the leader of which band of warriors?",
+    "choices": [
+      "The Red Branch",
+      "The Fianna",
+      "The Fir Bolg",
+      "The Fomorians"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Fianna",
+    "checked": true
+  },
+  {
+    "id": "general-104",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In the Irish tricolour, what does the white stripe stand for?",
+    "choices": [
+      "A truce between Orange and Green",
+      "The snows of winter",
+      "The sea around Ireland",
+      "The Easter lily"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Ireland",
+    "checked": true
+  },
+  {
+    "id": "general-105",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which surrealist painted The Persistence of Memory, with its melting clocks?",
+    "choices": [
+      "Joan Miró",
+      "René Magritte",
+      "Pablo Picasso",
+      "Salvador Dalí"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/The_Persistence_of_Memory",
+    "checked": true
+  },
+  {
+    "id": "general-106",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which city is the capital of Brazil?",
+    "choices": [
+      "Brasília",
+      "Rio de Janeiro",
+      "Salvador",
+      "São Paulo"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Bras%C3%ADlia",
+    "checked": true
+  },
+  {
+    "id": "general-107",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which month of the year is named after Julius Caesar?",
+    "choices": [
+      "March",
+      "June",
+      "August",
+      "July"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/July",
+    "checked": true
+  },
+  {
+    "id": "general-108",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In Irish folklore, 'bean sí' (banshee) means 'woman of the what'?",
+    "choices": [
+      "Night",
+      "Sea",
+      "Mountain",
+      "Fairy mound"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Banshee",
+    "checked": true
+  },
+  {
+    "id": "general-109",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In Greek myth, which king was cursed so that everything he touched turned to gold?",
+    "choices": [
+      "Oedipus",
+      "Priam",
+      "Midas",
+      "Minos"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Midas",
+    "checked": true
+  },
+  {
+    "id": "general-110",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What name is given to the number 1 followed by one hundred zeros?",
+    "choices": [
+      "A googolplex",
+      "A gigaton",
+      "A centillion",
+      "A googol"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Googol",
+    "checked": true
+  },
+  {
+    "id": "general-111",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "How many pints are there in an imperial gallon?",
+    "choices": [
+      "Six",
+      "Eight",
+      "Ten",
+      "Four"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Pint",
+    "checked": true
+  },
+  {
+    "id": "general-112",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "Who was the Roman god of wine?",
+    "choices": [
+      "Mars",
+      "Vulcan",
+      "Bacchus",
+      "Mercury"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Dionysus",
+    "checked": true
+  },
+  {
+    "id": "general-113",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "J. M. Synge's play The Playboy of the Western World is set in a pub in which county?",
+    "choices": [
+      "Mayo",
+      "Kerry",
+      "Donegal",
+      "Galway"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/The_Playboy_of_the_Western_World",
+    "checked": true
+  },
+  {
+    "id": "general-114",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "In Irish, what does the word 'leann' mean?",
+    "choices": [
+      "Beer or ale",
+      "Butter",
+      "Honey",
+      "Tea"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/leann",
+    "checked": true
+  },
+  {
+    "id": "general-115",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The Irish state harp is modelled on a medieval harp in Trinity College, long linked by tradition to which king?",
+    "choices": [
+      "Niall Noígíallach",
+      "Máel Sechnaill",
+      "Brian Boru",
+      "Cormac mac Airt"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Brian_Boru_harp",
+    "checked": true
+  },
+  {
+    "id": "general-116",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Who wrote the original English words of 'The Soldier's Song', the Irish national anthem?",
+    "choices": [
+      "Thomas Davis",
+      "Peadar Kearney",
+      "Liam Mellows",
+      "Patrick Pearse"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Peadar_Kearney",
+    "checked": true
+  },
+  {
+    "id": "general-117",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which year did Samuel Beckett win the Nobel Prize in Literature?",
+    "choices": [
+      "1959",
+      "1949",
+      "1969",
+      "1979"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Samuel_Beckett",
+    "checked": true
+  },
+  {
+    "id": "general-118",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What was the name of Cú Chulainn's famous grey chariot horse?",
+    "choices": [
+      "Liath Macha",
+      "Pegasus",
+      "Bucephalus",
+      "Sleipnir"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/C%C3%BA_Chulainn",
+    "checked": true
+  },
+  {
+    "id": "general-119",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What was the name of Cú Chulainn's deadly spear?",
+    "choices": [
+      "Fragarach",
+      "Caladbolg",
+      "Gáe Bulg",
+      "Claíomh Solais"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/G%C3%A1e_Bulg",
+    "checked": true
+  },
+  {
+    "id": "general-120",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which queen of Connacht launched the cattle raid in the Táin Bó Cúailnge?",
+    "choices": [
+      "Macha",
+      "Medb",
+      "Deirdre",
+      "Étaín"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Medb",
+    "checked": true
+  },
+  {
+    "id": "general-121",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In the tale of the Children of Lir, who is the jealous stepmother?",
+    "choices": [
+      "Étaín",
+      "Deirdre",
+      "Aoife",
+      "Macha"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Children_of_Lir",
+    "checked": true
+  },
+  {
+    "id": "general-122",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the next prime number after 89?",
+    "choices": [
+      "91",
+      "97",
+      "93",
+      "99"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+    "checked": true
+  },
+  {
+    "id": "general-123",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which year did Great Britain and Ireland switch to the Gregorian calendar?",
+    "choices": [
+      "1752",
+      "1701",
+      "1582",
+      "1800"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Calendar_(New_Style)_Act_1750",
+    "checked": true
+  },
+  {
+    "id": "general-124",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which city is the capital of Myanmar?",
+    "choices": [
+      "Naypyidaw",
+      "Yangon",
+      "Bago",
+      "Mandalay"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Naypyidaw",
+    "checked": true
+  },
+  {
+    "id": "general-125",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which country has the only national flag that is not a rectangle or square?",
+    "choices": [
+      "Laos",
+      "Nepal",
+      "Switzerland",
+      "Bhutan"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Nepal",
+    "checked": true
+  },
+  {
+    "id": "general-126",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The Irish tricolour is almost the reverse of the flag of which African country?",
+    "choices": [
+      "Nigeria",
+      "Ivory Coast",
+      "Ghana",
+      "Senegal"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Ireland",
+    "checked": true
+  },
+  {
+    "id": "general-127",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In Norse myth, what is the name of the giant ash tree that connects the nine worlds?",
+    "choices": [
+      "Bifröst",
+      "Mimir",
+      "Yggdrasil",
+      "Valhalla"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Yggdrasil",
+    "checked": true
+  },
+  {
+    "id": "general-128",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which month is 'Meitheamh' in Irish?",
+    "choices": [
+      "June",
+      "April",
+      "August",
+      "May"
+    ],
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/meitheamh",
+    "checked": true
+  },
+  {
+    "id": "general-129",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Irish-born architect designed the White House in Washington?",
+    "choices": [
+      "James Hoban",
+      "Francis Johnston",
+      "Richard Cassels",
+      "James Gandon"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/James_Hoban",
+    "checked": true
+  },
+  {
+    "id": "general-130",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "In Ulysses, Leopold Bloom lunches on a Gorgonzola sandwich in which Dublin pub?",
+    "choices": [
+      "Toner's",
+      "McDaid's",
+      "Davy Byrne's",
+      "Mulligan's"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Ulysses_(novel)",
+    "checked": true
+  },
+  {
+    "id": "general-131",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "Which Irish writer is famously quoted as calling himself 'a drinker with a writing problem'?",
+    "choices": [
+      "Brendan Behan",
+      "Dylan Thomas",
+      "Flann O'Brien",
+      "Patrick Kavanagh"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Brendan_Behan",
+    "checked": true
+  },
+  {
+    "id": "general-132",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "How many fluid ounces are in an imperial pint?",
+    "choices": [
+      "16",
+      "20",
+      "24",
+      "12"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Pint",
+    "checked": true
+  },
+  {
+    "id": "general-133",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which English sculptor designed the Irish Free State's animal coins of 1928?",
+    "choices": [
+      "Oliver Sheppard",
+      "Percy Metcalfe",
+      "Eric Gill",
+      "Jerome Connor"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Percy_Metcalfe",
+    "checked": true
+  },
+  {
+    "id": "general-134",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The English word 'slogan' comes from the Gaelic 'sluagh-ghairm', originally a what?",
+    "choices": [
+      "Blessing",
+      "Drinking toast",
+      "Battle cry",
+      "Lullaby"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/slogan",
+    "checked": true
+  },
+  {
+    "id": "general-135",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Irish poet produced the 1969 verse translation of the Táin?",
+    "choices": [
+      "John Montague",
+      "Seamus Heaney",
+      "Michael Hartnett",
+      "Thomas Kinsella"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Thomas_Kinsella",
+    "checked": true
+  },
+  {
+    "id": "general-136",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Irish artist painted 'The Meeting on the Turret Stairs' in 1864?",
+    "choices": [
+      "Daniel Maclise",
+      "Frederic William Burton",
+      "William Orpen",
+      "Walter Osborne"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Frederic_William_Burton",
+    "checked": true
+  },
+  {
+    "id": "general-137",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Tuatha Dé Danann king lost an arm in battle and was given a silver one?",
+    "choices": [
+      "Bres",
+      "Nuada",
+      "The Dagda",
+      "Lugh"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Nuada",
+    "checked": true
+  },
+  {
+    "id": "general-138",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Fomorian king of the evil eye was killed by his grandson Lugh?",
+    "choices": [
+      "Balor",
+      "Bres",
+      "Tethra",
+      "Elatha"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Balor",
+    "checked": true
+  },
+  {
+    "id": "general-139",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In the Táin, which friend of Cú Chulainn does he kill in single combat at a ford?",
+    "choices": [
+      "Fergus mac Róich",
+      "Cú Roí",
+      "Ferdiad",
+      "Lugaid"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Ferdiad",
+    "checked": true
+  },
+  {
+    "id": "general-140",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In Deirdre of the Sorrows, which young warrior does Deirdre run away with?",
+    "choices": [
+      "Conchobar",
+      "Naoise",
+      "Cathbad",
+      "Fergus"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Deirdre",
+    "checked": true
+  },
+  {
+    "id": "general-141",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "On which lake did the Children of Lir spend their first 300 years as swans?",
+    "choices": [
+      "Lough Ree",
+      "Lough Corrib",
+      "Lough Derravaragh",
+      "Lough Neagh"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Children_of_Lir",
+    "checked": true
+  },
+  {
+    "id": "general-142",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is the capital of Burkina Faso?",
+    "choices": [
+      "Ouagadougou",
+      "Bamako",
+      "Bobo-Dioulasso",
+      "Niamey"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Ouagadougou",
+    "checked": true
+  },
+  {
+    "id": "general-143",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is the capital of Bhutan?",
+    "choices": [
+      "Dhaka",
+      "Thimphu",
+      "Paro",
+      "Kathmandu"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Thimphu",
+    "checked": true
+  },
+  {
+    "id": "general-144",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which country's national flag features a rifle, an AK-47?",
+    "choices": [
+      "Zimbabwe",
+      "Eritrea",
+      "Angola",
+      "Mozambique"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Mozambique",
+    "checked": true
+  },
+  {
+    "id": "general-145",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Repeating a sort-and-subtract routine on four-digit numbers always ends at which number, Kaprekar's constant?",
+    "choices": [
+      "1729",
+      "6174",
+      "2520",
+      "4096"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Kaprekar%27s_routine",
+    "checked": true
+  },
+  {
+    "id": "general-146",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which month was the first of the year in the original Roman calendar?",
+    "choices": [
+      "March",
+      "February",
+      "January",
+      "September"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Roman_calendar",
+    "checked": true
+  },
+  {
+    "id": "general-147",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which architect designed Leinster House in Dublin, now home to the Oireachtas?",
+    "choices": [
+      "James Gandon",
+      "Francis Johnston",
+      "Richard Cassels",
+      "James Hoban"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Leinster_House",
+    "checked": true
+  },
+  {
+    "id": "general-148",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who was the first woman to win the Nobel Prize in Literature?",
+    "choices": [
+      "Nadine Gordimer",
+      "Selma Lagerlöf",
+      "Pearl S. Buck",
+      "Gabriela Mistral"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Selma_Lagerl%C3%B6f",
+    "checked": true
+  },
+  {
+    "id": "general-149",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which French philosopher declined the 1964 Nobel Prize in Literature?",
+    "choices": [
+      "Jean-Paul Sartre",
+      "André Gide",
+      "Albert Camus",
+      "Samuel Beckett"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Jean-Paul_Sartre",
+    "checked": true
+  },
+  {
+    "id": "general-150",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which 18th-century poet wrote the Irish comic poem Cúirt an Mheán Oíche (The Midnight Court)?",
+    "choices": [
+      "Aogán Ó Rathaille",
+      "Eoghan Rua Ó Súilleabháin",
+      "Peadar Ó Doirnín",
+      "Brian Merriman"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Brian_Merriman",
+    "checked": true
+  },
+  {
+    "id": "general-151",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Blasket Islander wrote the memoir An tOileánach (The Islandman)?",
+    "choices": [
+      "Tomás Ó Criomhthain",
+      "Muiris Ó Súilleabháin",
+      "Peig Sayers",
+      "Séamus Ó Grianna"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Tom%C3%A1s_%C3%93_Criomhthain",
+    "checked": true
+  }
+]
