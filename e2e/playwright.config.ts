@@ -4,6 +4,7 @@ import { defineConfig } from "@playwright/test";
 
 export default defineConfig({
   testDir: ".",
+  testMatch: "host.spec.ts",
   timeout: 60_000,
   reporter: "list",
   outputDir: "../test-results/e2e",

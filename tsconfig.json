@@ -13,5 +13,5 @@
     "noEmit": true,
     "types": ["vite/client"]
   },
-  "include": ["src", "test", "worker/engine.ts", "worker/rate.ts", "worker/questions.ts", "vite.config.ts", "vitest.config.ts"]
+  "include": ["src", "test", "worker/engine.ts", "worker/rate.ts", "worker/questions.ts", "vite.config.ts", "vitest.config.ts", "e2e", "playwright.config.ts"]
 }

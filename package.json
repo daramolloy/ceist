@@ -15,7 +15,9 @@
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit -p . && tsc --noEmit -p worker",
     "dev:mock": "node scripts/mock-room.mjs",
-    "e2e": "playwright test -c e2e/playwright.config.ts"
+    "e2e": "playwright test -c e2e/playwright.config.ts",
+    "test:e2e": "playwright test",
+    "host:build": "python3 scripts/build_host.py"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261223.1",
@@ -24,6 +26,7 @@
     "typescript": "^5.9.3",
     "vite": "^8.4.6",
     "vitest": "^5.1.2",
-    "wrangler": "^4.177.0"
+    "wrangler": "^4.177.0",
+    "@types/node": "^26.6.12"
   }
 }
