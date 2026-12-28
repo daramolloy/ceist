@@ -3,6 +3,7 @@ import { defineConfig, devices } from '@playwright/test';
 // Phone UI smoke test against the built app served by wrangler dev on 5311 (same origin as the API).
 export default defineConfig({
   testDir: 'e2e',
+  testIgnore: ['host*.spec.ts'], // ticket A's host tests have their own configs in e2e/
   timeout: 60_000,
   use: {
     baseURL: 'http://127.0.0.1:5311',

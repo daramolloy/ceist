@@ -1,5 +1,4 @@
-// Placeholder: ticket A builds the watch screen here.
-import { wsPath } from '../shared/protocol';
+// /watch?code=ABCD: read-only spectator screen (the host look, no controls).
+import { startShow } from '../host/app';
 
-const app = document.getElementById('app')!;
-app.textContent = 'Ceist! watch screen (coming soon). Socket path: ' + wsPath('ABCD', 'watch');
+startShow('watch', document.getElementById('app')!);
