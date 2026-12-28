@@ -378,3 +378,38 @@ describe('sound effects are present and credited', () => {
     for (const file of Object.values(SFX)) expect(credits).toContain(file.split('/').pop()!);
   });
 });
+
+describe("ticket D's real script (content/host/script.json)", () => {
+  const script = JSON.parse(readFileSync('content/host/script.json', 'utf8'));
+  const lines = normaliseScript(script);
+  it('every line is read, with audio that exists', () => {
+    expect(lines.length).toBe(script.lines.length);
+    for (const l of lines) expect(existsSync('public' + l.audio), l.audio).toBe(true);
+  });
+  it('every moment of a game has a line in family and in pub mode', () => {
+    const vars = { name: 'Aoife', points: 500, leader: 'Aoife', answer: 'Clare' };
+    for (const pubMode of [false, true]) {
+      const p = new LinePicker(lines, Math.random);
+      for (const kind of ['intro', 'correct', 'wrong', 'steal', 'bomb', 'final', 'outro', 'idle', 'slag'] as const)
+        expect(p.pick(kind, { pubMode, vars }), kind).not.toBeNull();
+      for (const round of ROUND_ORDER) expect(p.pick('round-intro', { pubMode, round, vars }), round).not.toBeNull();
+    }
+  });
+  it('a whole game of picks never repeats and never leaves a placeholder unfilled', () => {
+    const p = new LinePicker(lines, Math.random);
+    const seen = new Set<string>();
+    for (let i = 0; i < 30; i++)
+      for (const kind of ['correct', 'wrong'] as const) {
+        const l = p.pick(kind, { pubMode: true, vars: { name: 'Aoife', points: 500, leader: 'Ciarán', answer: 'Clare' } });
+        if (!l) continue;
+        expect(seen.has(l.id)).toBe(false);
+        seen.add(l.id);
+        expect(l.text).not.toMatch(/\{\w+\}/);
+      }
+  });
+  it('reveal moments pass the right answer for {answer}', () => {
+    const m = momentsFor(base({ phase: 'question', round: round('fastest'), question }), base({ phase: 'reveal', round: round('fastest'), question: { ...question, answer: 0 },
+      results: { perPlayer: [{ playerId: 'p1', choice: 1, correct: false, delta: 0, ms: 1 }] } }));
+    expect(m.find((x) => x.line)?.line?.vars.answer).toBe('Clare');
+  });
+});

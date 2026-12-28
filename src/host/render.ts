@@ -59,7 +59,7 @@ function podium(p: PlayerView, s: StateMsg, ctx: RenderCtx, res?: PlayerResult):
   if (s.phase === 'explode' && s.results?.explosion?.playerId === p.id) cls.push('exploded');
   if (res) cls.push(res.correct ? 'correct' : res.choice === null ? 'noanswer' : 'incorrect');
   const delta = res && res.delta !== 0 ? `<div class="delta ${res.delta > 0 ? 'up' : 'down'}">${signed(res.delta)}</div>` : '';
-  const pick = res && res.choice !== null ? `<div class="pick a${res.choice}">${ANSWER_COLOURS[res.choice].shape}</div>` : '';
+  const pick = res && res.choice !== null ? `<div class="pick a${res.choice}">${ANSWER_COLOURS[res.choice].letter}</div>` : '';
   return `<div class="podium ${cls.join(' ')}" data-player="${esc(p.id)}"><div class="light"></div>${delta}${pick}<div class="pod-avatar">${avatarSvg(p.avatar)}${s.bomb?.holderId === p.id && (s.phase === 'question' || s.phase === 'pass') ? bombSvg('mini') : ''}</div><div class="pod-name">${esc(p.name)}</div><div class="pod-score">${fmt(p.score)}</div></div>`;
 }
 
@@ -83,7 +83,7 @@ function answers(s: StateMsg): string {
     .map((c, i) => {
       const state = !reveal ? '' : i === q.answer ? ' right' : picked.has(i as 0) ? ' wrong' : ' dim';
       const who = reveal ? (s.results?.perPlayer ?? []).filter((r) => r.choice === i).map((r) => `<span class="who">${avatarSvg(s.players.find((p) => p.id === r.playerId)?.avatar ?? '')}</span>`).join('') : '';
-      return `<div class="answer a${i}${state}"><span class="shape">${ANSWER_COLOURS[i].shape}</span><span class="text">${esc(c)}</span><span class="whos">${who}</span></div>`;
+      return `<div class="answer a${i}${state}"><span class="shape">${ANSWER_COLOURS[i].letter}</span><span class="text">${esc(c)}</span><span class="whos">${who}</span></div>`;
     })
     .join('')}</div>`;
 }

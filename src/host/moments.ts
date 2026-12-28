@@ -62,6 +62,8 @@ export function momentsFor(prev: StateMsg | null, next: StateMsg): Moment[] {
       const best = nameOf(next, bestId);
       const vars: Vars = { ...leadVars };
       if (best) vars.name = best;
+      const q = next.question;
+      if (q && q.answer !== undefined) vars.answer = q.choices[q.answer];
       if (right[0]) vars.points = right[0].delta;
       else if (r?.pot) vars.points = r.pot.share;
       if (r?.steal?.targetId) out.push({ sfx: 'steal' });

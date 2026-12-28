@@ -166,6 +166,7 @@ export function startShow(role: Role, root: HTMLElement) {
 
   // ---------------------------------------------------------------- connection
   let backoff = 500;
+  let failedOpens = 0; // a saved room that never opens has expired: make a new one
   async function connect() {
     try {
       if (role === 'host' && !room) {
@@ -182,7 +183,10 @@ export function startShow(role: Role, root: HTMLElement) {
       if (!code) return askCode();
       const proto = location.protocol === 'https:' ? 'wss:' : 'ws:';
       ws = new WebSocket(`${proto}//${location.host}${wsPath(code, role, role === 'host' ? room!.hostToken : undefined)}`);
+      let opened = false;
       ws.onopen = () => {
+        opened = true;
+        failedOpens = 0;
         offline = false;
         backoff = 500;
         if (role === 'host') sendSettings();
@@ -195,9 +199,16 @@ export function startShow(role: Role, root: HTMLElement) {
           console.warn('bad frame', err);
         }
       };
-      ws.onclose = () => {
+      ws.onclose = (ev) => {
         offline = true;
         ws = null;
+        // 4000/4004: the room expired; three failed opens in a row: the saved room is gone (404) or not ours (403)
+        if (role === 'host' && (ev.code === 4000 || ev.code === 4004 || (!opened && ++failedOpens >= 3))) {
+          sessionStorage.removeItem(ROOM_KEY);
+          room = null;
+          state = null;
+          failedOpens = 0;
+        }
         draw();
         setTimeout(connect, backoff);
         backoff = Math.min(5000, backoff * 2);
