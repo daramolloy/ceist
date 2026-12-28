@@ -2451,5 +2451,550 @@
     "answer": 1,
     "source": "https://en.wikipedia.org/wiki/Holy_Hour",
     "checked": true
+  },
+  {
+    "id": "history-154",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Dublin's Ha'penny Bridge, built in 1816, is a pedestrian bridge over which river?",
+    "choices": [
+      "Poddle",
+      "Tolka",
+      "Liffey",
+      "Dodder"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Ha%27penny_Bridge",
+    "checked": true
+  },
+  {
+    "id": "history-155",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Paris fortress-prison was stormed by a crowd on 14 July 1789?",
+    "choices": [
+      "Versailles",
+      "The Louvre",
+      "The Conciergerie",
+      "The Bastille"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Storming_of_the_Bastille",
+    "checked": true
+  },
+  {
+    "id": "history-156",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which US President delivered the Gettysburg Address in 1863?",
+    "choices": [
+      "Abraham Lincoln",
+      "George Washington",
+      "Ulysses S. Grant",
+      "Andrew Jackson"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Gettysburg_Address",
+    "checked": true
+  },
+  {
+    "id": "history-157",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which year did the Second World War begin in Europe, when Germany invaded Poland?",
+    "choices": [
+      "1945",
+      "1941",
+      "1939",
+      "1937"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/World_War_II",
+    "checked": true
+  },
+  {
+    "id": "history-158",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which ship carried the Pilgrims across the Atlantic to North America in 1620?",
+    "choices": [
+      "The Golden Hind",
+      "The Endeavour",
+      "The Santa Maria",
+      "The Mayflower"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Mayflower",
+    "checked": true
+  },
+  {
+    "id": "history-159",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The bells of St Anne's Church, Shandon, are a landmark of which Irish city?",
+    "choices": [
+      "Waterford",
+      "Cork",
+      "Galway",
+      "Limerick"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Shandon,_Cork",
+    "checked": true
+  },
+  {
+    "id": "history-160",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In April 1912 the Titanic called at Queenstown, a port now known by which name?",
+    "choices": [
+      "Cobh",
+      "Dungarvan",
+      "Youghal",
+      "Kinsale"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Cobh",
+    "checked": true,
+    "note": "Cobh was Queenstown from 1850 to 1920."
+  },
+  {
+    "id": "history-161",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In 1588, storms wrecked many ships of which fleet along the coast of Ireland?",
+    "choices": [
+      "A Norman fleet",
+      "A Danish fleet",
+      "The Spanish Armada",
+      "The Dutch navy"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Spanish_Armada",
+    "checked": true
+  },
+  {
+    "id": "history-162",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The Victorian era is named after which long-reigning monarch, who died in 1901?",
+    "choices": [
+      "Queen Mary",
+      "Queen Victoria",
+      "Queen Elizabeth I",
+      "Queen Anne"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Victorian_era",
+    "checked": true
+  },
+  {
+    "id": "history-163",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The Dublin and Kingstown Railway opened in 1834. Which town is Kingstown called today?",
+    "choices": [
+      "Dalkey",
+      "Dún Laoghaire",
+      "Bray",
+      "Howth"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Dublin_and_Kingstown_Railway",
+    "checked": true
+  },
+  {
+    "id": "history-164",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Jonathan Swift, author of Gulliver's Travels, was Dean of which Dublin cathedral?",
+    "choices": [
+      "Christ Church",
+      "St Patrick's",
+      "St Mary's Pro-Cathedral",
+      "St Audoen's"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Jonathan_Swift",
+    "checked": true
+  },
+  {
+    "id": "history-165",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which organisation, founded in 1893, set out to keep the Irish language alive as a spoken language?",
+    "choices": [
+      "Sinn Féin",
+      "The GAA",
+      "Fianna Fáil",
+      "The Gaelic League"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Gaelic_League",
+    "checked": true
+  },
+  {
+    "id": "history-166",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "By which nickname is the sixteenth-century chieftain Grace O'Malley known in Irish tradition?",
+    "choices": [
+      "Banba",
+      "Granuaile",
+      "Deirdre",
+      "Fódla"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Gr%C3%A1inne_O%27Malley",
+    "checked": true
+  },
+  {
+    "id": "history-167",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Lady Gregory co-founded which Dublin theatre with W. B. Yeats?",
+    "choices": [
+      "The Gate Theatre",
+      "The Olympia Theatre",
+      "The Abbey Theatre",
+      "The Gaiety Theatre"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Lady_Gregory",
+    "checked": true
+  },
+  {
+    "id": "history-168",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In 1919 Alcock and Brown crash-landed their transatlantic aircraft in a bog near which Galway town?",
+    "choices": [
+      "Oughterard",
+      "Spiddal",
+      "Clifden",
+      "Roundstone"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Alcock_and_Brown",
+    "checked": true
+  },
+  {
+    "id": "history-169",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "After her time as President, Mary Robinson became the UN High Commissioner for what?",
+    "choices": [
+      "Children",
+      "Human Rights",
+      "Education",
+      "Refugees"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Mary_Robinson",
+    "checked": true
+  },
+  {
+    "id": "history-170",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Michael Davitt founded which organisation in 1879 to campaign for tenant farmers?",
+    "choices": [
+      "The Home Rule League",
+      "Young Ireland",
+      "The Gaelic League",
+      "The Land League"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Michael_Davitt",
+    "checked": true
+  },
+  {
+    "id": "history-171",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The poet Eva Gore-Booth, sister of Constance Markievicz, was born at Lissadell House in which county?",
+    "choices": [
+      "Donegal",
+      "Leitrim",
+      "Sligo",
+      "Mayo"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Eva_Gore-Booth",
+    "checked": true
+  },
+  {
+    "id": "history-172",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which woman founded the nationalist women's group Inghinidhe na hÉireann in 1900?",
+    "choices": [
+      "Hanna Sheehy-Skeffington",
+      "Maud Gonne",
+      "Kathleen Clarke",
+      "Margaret Cousins"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Maud_Gonne",
+    "checked": true
+  },
+  {
+    "id": "history-173",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which mathematician carved a famous equation on Broom Bridge, on the Royal Canal, in 1843?",
+    "choices": [
+      "William Rowan Hamilton",
+      "George Boole",
+      "Lord Kelvin",
+      "George Gabriel Stokes"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Broom_Bridge",
+    "checked": true
+  },
+  {
+    "id": "history-174",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "Which Westmeath town is home to a distillery founded in 1757, a handy stop for a whiskey tour?",
+    "choices": [
+      "Kilbeggan",
+      "Moate",
+      "Athlone",
+      "Mullingar"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Kilbeggan_Distillery",
+    "checked": true
+  },
+  {
+    "id": "history-175",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Heuston Station in Dublin was originally known by which name?",
+    "choices": [
+      "Kingsbridge",
+      "Amiens Street",
+      "Westland Row",
+      "Broadstone"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Heuston_railway_station",
+    "checked": true
+  },
+  {
+    "id": "history-176",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which architect designed Dublin's Custom House, which was completed in 1791?",
+    "choices": [
+      "Francis Johnston",
+      "Richard Cassels",
+      "James Gandon",
+      "Thomas Ivory"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Custom_House,_Dublin",
+    "checked": true
+  },
+  {
+    "id": "history-177",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which year did Irish voters narrowly approve removing the constitutional ban on divorce?",
+    "choices": [
+      "1995",
+      "2000",
+      "1986",
+      "1990"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Fifteenth_Amendment_of_the_Constitution_of_Ireland",
+    "checked": true
+  },
+  {
+    "id": "history-178",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "John Boyd Dunlop developed the practical pneumatic tyre in 1887 while living in which city?",
+    "choices": [
+      "Cork",
+      "Belfast",
+      "Dublin",
+      "Glasgow"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/John_Boyd_Dunlop",
+    "checked": true
+  },
+  {
+    "id": "history-179",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The Listowel and Ballybunion Railway, opened in 1888, ran on which unusual system?",
+    "choices": [
+      "A cable-hauled line",
+      "A steam tramway",
+      "A Lartigue monorail",
+      "A rack railway"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Listowel_and_Ballybunion_Railway",
+    "checked": true
+  },
+  {
+    "id": "history-180",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In the revolutionary Dáil of 1919, Constance Markievicz served as Minister for what?",
+    "choices": [
+      "Agriculture",
+      "Labour",
+      "Foreign Affairs",
+      "Finance"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Constance_Markievicz",
+    "checked": true
+  },
+  {
+    "id": "history-181",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Christ Church Cathedral in Dublin was founded in the early 11th century under which Viking king?",
+    "choices": [
+      "Sitric Silkenbeard",
+      "Olaf Cuaran",
+      "Harald Hardrada",
+      "Ivar the Boneless"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Christ_Church_Cathedral,_Dublin",
+    "checked": true
+  },
+  {
+    "id": "history-182",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Irish doctor Francis Rynd is known for inventing which medical item in 1844?",
+    "choices": [
+      "The clinical thermometer",
+      "The hypodermic needle",
+      "The stethoscope",
+      "The surgical saw"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Francis_Rynd",
+    "checked": true
+  },
+  {
+    "id": "history-183",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Louis Brennan, born in Castlebar, is best known for inventing which wire-guided weapon?",
+    "choices": [
+      "A mine",
+      "A depth charge",
+      "A rocket",
+      "A torpedo"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Louis_Brennan",
+    "checked": true
+  },
+  {
+    "id": "history-184",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In 1909 Harry Ferguson of County Down became the first in Ireland to design, build and fly what?",
+    "choices": [
+      "An aeroplane",
+      "A hot air balloon",
+      "A helicopter",
+      "A glider"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Harry_Ferguson",
+    "checked": true
+  },
+  {
+    "id": "history-185",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Cork woman founded the Presentation Sisters after teaching poor children in secret schools?",
+    "choices": [
+      "Catherine McAuley",
+      "Nano Nagle",
+      "Mary Aikenhead",
+      "Margaret Aylward"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Nano_Nagle",
+    "checked": true
+  },
+  {
+    "id": "history-186",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Young Irelander presented the green, white and orange tricolour flag in 1848?",
+    "choices": [
+      "William Smith O'Brien",
+      "Charles Gavan Duffy",
+      "John Mitchel",
+      "Thomas Francis Meagher"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Ireland",
+    "checked": true
+  },
+  {
+    "id": "history-187",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In Ireland, the period of the Second World War was officially known by what name?",
+    "choices": [
+      "The Interlude",
+      "The Crisis",
+      "The Emergency",
+      "The Struggle"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Ireland_during_World_War_II",
+    "checked": true
   }
 ]

@@ -242,23 +242,6 @@
     "category": "places",
     "difficulty": 1,
     "tone": "family",
-    "question": "From which Cork harbour town did the Titanic take on her last passengers in 1912?",
-    "choices": [
-      "Youghal",
-      "Kinsale",
-      "Crosshaven",
-      "Cobh"
-    ],
-    "answer": 3,
-    "source": "https://en.wikipedia.org/wiki/Cobh",
-    "checked": true,
-    "note": "Cobh was then called Queenstown."
-  },
-  {
-    "id": "places-016",
-    "category": "places",
-    "difficulty": 1,
-    "tone": "family",
     "question": "Which county is nicknamed the Rebel County?",
     "choices": [
       "Limerick",
@@ -272,7 +255,7 @@
     "note": "Cork people do like to remind you."
   },
   {
-    "id": "places-017",
+    "id": "places-016",
     "category": "places",
     "difficulty": 1,
     "tone": "family",
@@ -289,7 +272,7 @@
     "note": "It is about 120 metres tall."
   },
   {
-    "id": "places-018",
+    "id": "places-017",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -306,7 +289,7 @@
     "note": "The Butler family owned it for centuries."
   },
   {
-    "id": "places-019",
+    "id": "places-018",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -323,7 +306,7 @@
     "note": "It was formerly King's County."
   },
   {
-    "id": "places-020",
+    "id": "places-019",
     "category": "places",
     "difficulty": 2,
     "tone": "pub",
@@ -340,7 +323,7 @@
     "note": "Bring your best shirt."
   },
   {
-    "id": "places-021",
+    "id": "places-020",
     "category": "places",
     "difficulty": 2,
     "tone": "pub",
@@ -357,7 +340,7 @@
     "note": "The Jameson Experience is there."
   },
   {
-    "id": "places-022",
+    "id": "places-021",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -374,7 +357,7 @@
     "note": "Glendalough means valley of two lakes."
   },
   {
-    "id": "places-023",
+    "id": "places-022",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -391,7 +374,7 @@
     "note": "Waterford is Ireland's oldest city."
   },
   {
-    "id": "places-024",
+    "id": "places-023",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -408,7 +391,7 @@
     "note": "Messages took hours, not seconds."
   },
   {
-    "id": "places-025",
+    "id": "places-024",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -425,7 +408,7 @@
     "note": "Clonakilty black pudding is known worldwide."
   },
   {
-    "id": "places-026",
+    "id": "places-025",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -442,7 +425,7 @@
     "note": "It was founded by Saint Ciarán in the 540s."
   },
   {
-    "id": "places-027",
+    "id": "places-026",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -459,7 +442,7 @@
     "note": "The Slea Head Drive is a classic."
   },
   {
-    "id": "places-028",
+    "id": "places-027",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -476,7 +459,7 @@
     "note": "It dates back to the 1200s."
   },
   {
-    "id": "places-029",
+    "id": "places-028",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -493,7 +476,7 @@
     "note": "Adare Manor is nearby."
   },
   {
-    "id": "places-030",
+    "id": "places-029",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -510,7 +493,7 @@
     "note": "The Battle of the Boyne was fought nearby in 1690."
   },
   {
-    "id": "places-031",
+    "id": "places-030",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -527,7 +510,7 @@
     "note": "The Barrow is the second-longest river in Ireland."
   },
   {
-    "id": "places-032",
+    "id": "places-031",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -544,7 +527,7 @@
     "note": "Mullingar is known for its cattle trade."
   },
   {
-    "id": "places-033",
+    "id": "places-032",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -561,7 +544,7 @@
     "note": "Naas is also a racecourse town."
   },
   {
-    "id": "places-034",
+    "id": "places-033",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -578,7 +561,7 @@
     "note": "It is near Shannon Airport."
   },
   {
-    "id": "places-035",
+    "id": "places-034",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -595,7 +578,7 @@
     "note": "Home of the Rose of Tralee festival."
   },
   {
-    "id": "places-036",
+    "id": "places-035",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -612,7 +595,7 @@
     "note": "Clare hurlers have a banner of their own."
   },
   {
-    "id": "places-037",
+    "id": "places-036",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -629,7 +612,7 @@
     "note": "It is the highest mountain in Ireland outside Kerry."
   },
   {
-    "id": "places-038",
+    "id": "places-037",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -646,7 +629,7 @@
     "note": "It sits at the centre of the country."
   },
   {
-    "id": "places-039",
+    "id": "places-038",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -663,7 +646,7 @@
     "note": "It was named after Queen Mary I."
   },
   {
-    "id": "places-040",
+    "id": "places-039",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -680,7 +663,7 @@
     "note": "Vinegar Hill is just outside."
   },
   {
-    "id": "places-041",
+    "id": "places-040",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -697,7 +680,7 @@
     "note": "Seabirds love it."
   },
   {
-    "id": "places-042",
+    "id": "places-041",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -714,7 +697,7 @@
     "note": "It is a long-running opera festival."
   },
   {
-    "id": "places-043",
+    "id": "places-042",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -731,7 +714,7 @@
     "note": "It is topped with a TV mast."
   },
   {
-    "id": "places-044",
+    "id": "places-043",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -748,7 +731,7 @@
     "note": "It was a fortress and convict depot."
   },
   {
-    "id": "places-045",
+    "id": "places-044",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -765,7 +748,7 @@
     "note": "It lies off Kilrush, County Clare."
   },
   {
-    "id": "places-046",
+    "id": "places-045",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -782,7 +765,7 @@
     "note": "It is the second-largest lake on the Shannon."
   },
   {
-    "id": "places-047",
+    "id": "places-046",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -799,7 +782,7 @@
     "note": "It is about 5,000 years old."
   },
   {
-    "id": "places-048",
+    "id": "places-047",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -816,7 +799,7 @@
     "note": "It is the most south-westerly point of Ireland."
   },
   {
-    "id": "places-049",
+    "id": "places-048",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -833,7 +816,7 @@
     "note": "It led to the Flight of the Earls."
   },
   {
-    "id": "places-050",
+    "id": "places-049",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -850,7 +833,7 @@
     "note": "It is near Portlaoise."
   },
   {
-    "id": "places-051",
+    "id": "places-050",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -867,7 +850,7 @@
     "note": "The Leviathan telescope was built in 1845."
   },
   {
-    "id": "places-052",
+    "id": "places-051",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -884,7 +867,7 @@
     "note": "Brigid founded a monastery there."
   },
   {
-    "id": "places-053",
+    "id": "places-052",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -901,7 +884,7 @@
     "note": "Killarney is the usual starting point."
   },
   {
-    "id": "places-054",
+    "id": "places-053",
     "category": "places",
     "difficulty": 3,
     "tone": "pub",
@@ -918,7 +901,7 @@
     "note": "Kilkenny hurlers like the comparison."
   },
   {
-    "id": "places-055",
+    "id": "places-054",
     "category": "places",
     "difficulty": 3,
     "tone": "pub",
@@ -935,7 +918,7 @@
     "note": "Tipperary people were not asked."
   },
   {
-    "id": "places-056",
+    "id": "places-055",
     "category": "places",
     "difficulty": 3,
     "tone": "pub",
@@ -952,7 +935,7 @@
     "note": "Medieval Kilkenny, but the pint is modern."
   },
   {
-    "id": "places-057",
+    "id": "places-056",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -969,7 +952,7 @@
     "note": "Copper was mined there in the 1800s."
   },
   {
-    "id": "places-058",
+    "id": "places-057",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -986,7 +969,7 @@
     "note": "It is the stone of destiny."
   },
   {
-    "id": "places-059",
+    "id": "places-058",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -1003,7 +986,7 @@
     "note": "The capstone weighs around 100 tonnes."
   },
   {
-    "id": "places-060",
+    "id": "places-059",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -1020,7 +1003,7 @@
     "note": "The Táin legend is set in this area."
   },
   {
-    "id": "places-061",
+    "id": "places-060",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -1037,7 +1020,7 @@
     "note": "Home of the Blasket writers."
   },
   {
-    "id": "places-062",
+    "id": "places-061",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -1054,7 +1037,7 @@
     "note": "The island is also called Ilnacullin."
   },
   {
-    "id": "places-063",
+    "id": "places-062",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -1071,7 +1054,7 @@
     "note": "It has its own Gaeltacht."
   },
   {
-    "id": "places-064",
+    "id": "places-063",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -1088,7 +1071,7 @@
     "note": "It is privately owned."
   },
   {
-    "id": "places-065",
+    "id": "places-064",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -1105,7 +1088,7 @@
     "note": "It has a stone circle and a Stone Age settlement."
   },
   {
-    "id": "places-066",
+    "id": "places-065",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -1122,7 +1105,7 @@
     "note": "Legend says the Devil bit the mountain."
   },
   {
-    "id": "places-067",
+    "id": "places-066",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -1139,7 +1122,7 @@
     "note": "It is on the Guinness family's Luggala estate."
   },
   {
-    "id": "places-068",
+    "id": "places-067",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -1156,7 +1139,7 @@
     "note": "The three sisters meet in the south east."
   },
   {
-    "id": "places-069",
+    "id": "places-068",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -1173,7 +1156,7 @@
     "note": "Youghal was a filming location for Moby Dick."
   },
   {
-    "id": "places-070",
+    "id": "places-069",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -1190,7 +1173,7 @@
     "note": "It is on the River Blackwater."
   },
   {
-    "id": "places-071",
+    "id": "places-070",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -1207,7 +1190,7 @@
     "note": "She wrote Castle Rackrent."
   },
   {
-    "id": "places-072",
+    "id": "places-071",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -1224,7 +1207,7 @@
     "note": "Beltane fires were lit there."
   },
   {
-    "id": "places-073",
+    "id": "places-072",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -1241,7 +1224,7 @@
     "note": "It sits on the Hook Head peninsula."
   },
   {
-    "id": "places-074",
+    "id": "places-073",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -1258,7 +1241,7 @@
     "note": "It is known for its stone carvings."
   },
   {
-    "id": "places-075",
+    "id": "places-074",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -1275,7 +1258,7 @@
     "note": "It has a round tower too."
   },
   {
-    "id": "places-076",
+    "id": "places-075",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -1292,7 +1275,7 @@
     "note": "It crosses the Dursey Sound."
   },
   {
-    "id": "places-077",
+    "id": "places-076",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -1309,7 +1292,7 @@
     "note": "Ross Castle sits on its shore."
   },
   {
-    "id": "places-078",
+    "id": "places-077",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -1326,7 +1309,7 @@
     "note": "It is at Tully near Kildare town."
   },
   {
-    "id": "places-079",
+    "id": "places-078",
     "category": "places",
     "difficulty": 1,
     "tone": "family",
@@ -1342,7 +1325,7 @@
     "checked": true
   },
   {
-    "id": "places-080",
+    "id": "places-079",
     "category": "places",
     "difficulty": 1,
     "tone": "family",
@@ -1358,7 +1341,7 @@
     "checked": true
   },
   {
-    "id": "places-081",
+    "id": "places-080",
     "category": "places",
     "difficulty": 1,
     "tone": "family",
@@ -1375,7 +1358,7 @@
     "note": "Said to be built by the giant Fionn mac Cumhaill."
   },
   {
-    "id": "places-082",
+    "id": "places-081",
     "category": "places",
     "difficulty": 1,
     "tone": "family",
@@ -1391,7 +1374,7 @@
     "checked": true
   },
   {
-    "id": "places-083",
+    "id": "places-082",
     "category": "places",
     "difficulty": 1,
     "tone": "family",
@@ -1407,7 +1390,7 @@
     "checked": true
   },
   {
-    "id": "places-084",
+    "id": "places-083",
     "category": "places",
     "difficulty": 1,
     "tone": "family",
@@ -1423,7 +1406,7 @@
     "checked": true
   },
   {
-    "id": "places-085",
+    "id": "places-084",
     "category": "places",
     "difficulty": 1,
     "tone": "family",
@@ -1439,7 +1422,7 @@
     "checked": true
   },
   {
-    "id": "places-086",
+    "id": "places-085",
     "category": "places",
     "difficulty": 1,
     "tone": "family",
@@ -1455,7 +1438,7 @@
     "checked": true
   },
   {
-    "id": "places-087",
+    "id": "places-086",
     "category": "places",
     "difficulty": 1,
     "tone": "family",
@@ -1471,7 +1454,7 @@
     "checked": true
   },
   {
-    "id": "places-088",
+    "id": "places-087",
     "category": "places",
     "difficulty": 1,
     "tone": "family",
@@ -1487,7 +1470,7 @@
     "checked": true
   },
   {
-    "id": "places-089",
+    "id": "places-088",
     "category": "places",
     "difficulty": 1,
     "tone": "family",
@@ -1503,7 +1486,7 @@
     "checked": true
   },
   {
-    "id": "places-090",
+    "id": "places-089",
     "category": "places",
     "difficulty": 1,
     "tone": "family",
@@ -1519,7 +1502,7 @@
     "checked": true
   },
   {
-    "id": "places-091",
+    "id": "places-090",
     "category": "places",
     "difficulty": 1,
     "tone": "family",
@@ -1535,7 +1518,7 @@
     "checked": true
   },
   {
-    "id": "places-092",
+    "id": "places-091",
     "category": "places",
     "difficulty": 1,
     "tone": "family",
@@ -1551,7 +1534,7 @@
     "checked": true
   },
   {
-    "id": "places-093",
+    "id": "places-092",
     "category": "places",
     "difficulty": 1,
     "tone": "pub",
@@ -1568,7 +1551,7 @@
     "note": "Pete St. John wrote the song in 1979."
   },
   {
-    "id": "places-094",
+    "id": "places-093",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -1584,7 +1567,7 @@
     "checked": true
   },
   {
-    "id": "places-095",
+    "id": "places-094",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -1600,7 +1583,7 @@
     "checked": true
   },
   {
-    "id": "places-096",
+    "id": "places-095",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -1616,7 +1599,7 @@
     "checked": true
   },
   {
-    "id": "places-097",
+    "id": "places-096",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -1632,7 +1615,7 @@
     "checked": true
   },
   {
-    "id": "places-098",
+    "id": "places-097",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -1648,7 +1631,7 @@
     "checked": true
   },
   {
-    "id": "places-099",
+    "id": "places-098",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -1664,7 +1647,7 @@
     "checked": true
   },
   {
-    "id": "places-100",
+    "id": "places-099",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -1680,7 +1663,7 @@
     "checked": true
   },
   {
-    "id": "places-101",
+    "id": "places-100",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -1696,7 +1679,7 @@
     "checked": true
   },
   {
-    "id": "places-102",
+    "id": "places-101",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -1712,7 +1695,7 @@
     "checked": true
   },
   {
-    "id": "places-103",
+    "id": "places-102",
     "category": "places",
     "difficulty": 2,
     "tone": "pub",
@@ -1728,7 +1711,7 @@
     "checked": true
   },
   {
-    "id": "places-104",
+    "id": "places-103",
     "category": "places",
     "difficulty": 2,
     "tone": "pub",
@@ -1744,7 +1727,7 @@
     "checked": true
   },
   {
-    "id": "places-105",
+    "id": "places-104",
     "category": "places",
     "difficulty": 2,
     "tone": "pub",
@@ -1760,7 +1743,7 @@
     "checked": true
   },
   {
-    "id": "places-106",
+    "id": "places-105",
     "category": "places",
     "difficulty": 2,
     "tone": "pub",
@@ -1776,7 +1759,7 @@
     "checked": true
   },
   {
-    "id": "places-107",
+    "id": "places-106",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -1792,7 +1775,7 @@
     "checked": true
   },
   {
-    "id": "places-108",
+    "id": "places-107",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -1808,7 +1791,7 @@
     "checked": true
   },
   {
-    "id": "places-109",
+    "id": "places-108",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -1824,7 +1807,7 @@
     "checked": true
   },
   {
-    "id": "places-110",
+    "id": "places-109",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -1840,7 +1823,7 @@
     "checked": true
   },
   {
-    "id": "places-111",
+    "id": "places-110",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -1856,7 +1839,7 @@
     "checked": true
   },
   {
-    "id": "places-112",
+    "id": "places-111",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -1872,7 +1855,7 @@
     "checked": true
   },
   {
-    "id": "places-113",
+    "id": "places-112",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -1888,7 +1871,7 @@
     "checked": true
   },
   {
-    "id": "places-114",
+    "id": "places-113",
     "category": "places",
     "difficulty": 3,
     "tone": "pub",
@@ -1904,7 +1887,7 @@
     "checked": true
   },
   {
-    "id": "places-115",
+    "id": "places-114",
     "category": "places",
     "difficulty": 3,
     "tone": "pub",
@@ -1920,7 +1903,7 @@
     "checked": true
   },
   {
-    "id": "places-116",
+    "id": "places-115",
     "category": "places",
     "difficulty": 3,
     "tone": "pub",
@@ -1936,7 +1919,7 @@
     "checked": true
   },
   {
-    "id": "places-117",
+    "id": "places-116",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -1952,7 +1935,7 @@
     "checked": true
   },
   {
-    "id": "places-118",
+    "id": "places-117",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -1968,7 +1951,7 @@
     "checked": true
   },
   {
-    "id": "places-119",
+    "id": "places-118",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -1984,7 +1967,7 @@
     "checked": true
   },
   {
-    "id": "places-120",
+    "id": "places-119",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -2000,7 +1983,7 @@
     "checked": true
   },
   {
-    "id": "places-121",
+    "id": "places-120",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -2016,7 +1999,7 @@
     "checked": true
   },
   {
-    "id": "places-122",
+    "id": "places-121",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -2032,7 +2015,7 @@
     "checked": true
   },
   {
-    "id": "places-123",
+    "id": "places-122",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -2048,7 +2031,7 @@
     "checked": true
   },
   {
-    "id": "places-124",
+    "id": "places-123",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -2064,7 +2047,7 @@
     "checked": true
   },
   {
-    "id": "places-125",
+    "id": "places-124",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -2080,7 +2063,7 @@
     "checked": true
   },
   {
-    "id": "places-126",
+    "id": "places-125",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -2096,7 +2079,7 @@
     "checked": true
   },
   {
-    "id": "places-127",
+    "id": "places-126",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -2112,7 +2095,7 @@
     "checked": true
   },
   {
-    "id": "places-128",
+    "id": "places-127",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -2128,7 +2111,7 @@
     "checked": true
   },
   {
-    "id": "places-129",
+    "id": "places-128",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -2144,7 +2127,7 @@
     "checked": true
   },
   {
-    "id": "places-130",
+    "id": "places-129",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -2160,7 +2143,7 @@
     "checked": true
   },
   {
-    "id": "places-131",
+    "id": "places-130",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -2176,7 +2159,7 @@
     "checked": true
   },
   {
-    "id": "places-132",
+    "id": "places-131",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -2192,7 +2175,7 @@
     "checked": true
   },
   {
-    "id": "places-133",
+    "id": "places-132",
     "category": "places",
     "difficulty": 1,
     "tone": "family",
@@ -2208,7 +2191,7 @@
     "checked": true
   },
   {
-    "id": "places-134",
+    "id": "places-133",
     "category": "places",
     "difficulty": 1,
     "tone": "family",
@@ -2224,7 +2207,7 @@
     "checked": true
   },
   {
-    "id": "places-135",
+    "id": "places-134",
     "category": "places",
     "difficulty": 1,
     "tone": "family",
@@ -2240,7 +2223,7 @@
     "checked": true
   },
   {
-    "id": "places-136",
+    "id": "places-135",
     "category": "places",
     "difficulty": 1,
     "tone": "family",
@@ -2256,7 +2239,7 @@
     "checked": true
   },
   {
-    "id": "places-137",
+    "id": "places-136",
     "category": "places",
     "difficulty": 1,
     "tone": "family",
@@ -2272,7 +2255,7 @@
     "checked": true
   },
   {
-    "id": "places-138",
+    "id": "places-137",
     "category": "places",
     "difficulty": 1,
     "tone": "family",
@@ -2288,7 +2271,7 @@
     "checked": true
   },
   {
-    "id": "places-139",
+    "id": "places-138",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -2304,39 +2287,7 @@
     "checked": true
   },
   {
-    "id": "places-140",
-    "category": "places",
-    "difficulty": 2,
-    "tone": "family",
-    "question": "In which country is Mount Kilimanjaro?",
-    "choices": [
-      "Uganda",
-      "Tanzania",
-      "Ethiopia",
-      "Kenya"
-    ],
-    "answer": 1,
-    "source": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro",
-    "checked": true
-  },
-  {
-    "id": "places-141",
-    "category": "places",
-    "difficulty": 2,
-    "tone": "family",
-    "question": "Which city is the capital of Canada?",
-    "choices": [
-      "Ottawa",
-      "Vancouver",
-      "Toronto",
-      "Montreal"
-    ],
-    "answer": 0,
-    "source": "https://en.wikipedia.org/wiki/Ottawa",
-    "checked": true
-  },
-  {
-    "id": "places-142",
+    "id": "places-139",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -2352,7 +2303,7 @@
     "checked": true
   },
   {
-    "id": "places-143",
+    "id": "places-140",
     "category": "places",
     "difficulty": 2,
     "tone": "family",
@@ -2368,7 +2319,7 @@
     "checked": true
   },
   {
-    "id": "places-144",
+    "id": "places-141",
     "category": "places",
     "difficulty": 2,
     "tone": "pub",
@@ -2384,7 +2335,7 @@
     "checked": true
   },
   {
-    "id": "places-145",
+    "id": "places-142",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -2400,7 +2351,7 @@
     "checked": true
   },
   {
-    "id": "places-146",
+    "id": "places-143",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -2416,23 +2367,7 @@
     "checked": true
   },
   {
-    "id": "places-147",
-    "category": "places",
-    "difficulty": 3,
-    "tone": "family",
-    "question": "Which river flows through Baghdad?",
-    "choices": [
-      "Nile",
-      "Euphrates",
-      "Tigris",
-      "Jordan"
-    ],
-    "answer": 2,
-    "source": "https://en.wikipedia.org/wiki/Tigris",
-    "checked": true
-  },
-  {
-    "id": "places-148",
+    "id": "places-144",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -2448,7 +2383,7 @@
     "checked": true
   },
   {
-    "id": "places-149",
+    "id": "places-145",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
@@ -2464,7 +2399,7 @@
     "checked": true
   },
   {
-    "id": "places-150",
+    "id": "places-146",
     "category": "places",
     "difficulty": 3,
     "tone": "pub",
@@ -2480,7 +2415,7 @@
     "checked": true
   },
   {
-    "id": "places-151",
+    "id": "places-147",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -2496,7 +2431,7 @@
     "checked": true
   },
   {
-    "id": "places-152",
+    "id": "places-148",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
@@ -2512,7 +2447,7 @@
     "checked": true
   },
   {
-    "id": "places-153",
+    "id": "places-149",
     "category": "places",
     "difficulty": 4,
     "tone": "family",
