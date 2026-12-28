@@ -1,0 +1,3774 @@
+{
+ "host": {
+  "name": "Paudie Prendergast",
+  "sheet": "docs/host.md"
+ },
+ "voice": {
+  "engine": "piper",
+  "model": "rhasspy/piper-voices en_GB-vctk-medium",
+  "voice": "p298",
+  "speakerId": 67,
+  "lengthScale": 0.95,
+  "noiseScale": 0.5,
+  "noiseWScale": 0.6,
+  "accent": "Irish (VCTK speaker p298, male, Tipperary)",
+  "licence": "CC BY 4.0 (VCTK corpus, CSTR, University of Edinburgh; model finetuned from Hi-Fi TTS reader 92, CC BY 4.0). Attribution required; see public/audio/host/CREDITS.md"
+ },
+ "audio": {
+  "format": "ogg/opus",
+  "channels": 1,
+  "sampleRate": 48000,
+  "bitrate": "28k",
+  "loudnessLufs": -16,
+  "truePeakDb": -1.5,
+  "totalBytes": 5160845
+ },
+ "placeholders": [
+  "name",
+  "points",
+  "answer",
+  "leader",
+  "seconds"
+ ],
+ "lines": [
+  {
+   "id": "intro-family-01",
+   "kind": "intro",
+   "tone": "family",
+   "text": "Ceist! Ceist! Ceist! Good evening, Ireland, and welcome to Ceist! I'm Paudie Prendergast!",
+   "speech": "Ceist! Ceist! Ceist! Good evening, Ireland, and welcome to Ceist! I'm Paudie Prendergast!",
+   "audio": "/audio/host/intro-family-01.ogg",
+   "durationMs": 6511
+  },
+  {
+   "id": "intro-family-02",
+   "kind": "intro",
+   "tone": "family",
+   "text": "Fáilte, fáilte, fáilte! Welcome to the only quiz in the country with a host this handsome.",
+   "speech": "Fáilte, fáilte, fáilte! Welcome to the only quiz in the country with a host this handsome.",
+   "audio": "/audio/host/intro-family-02.ogg",
+   "durationMs": 4782
+  },
+  {
+   "id": "intro-family-03",
+   "kind": "intro",
+   "tone": "family",
+   "text": "Hello, hello, hello! It's me, Paudie Prendergast, and this is Ceist!",
+   "speech": "Hello, hello, hello! It's me, Paudie Prendergast, and this is Ceist!",
+   "audio": "/audio/host/intro-family-03.ogg",
+   "durationMs": 4101
+  },
+  {
+   "id": "intro-family-04",
+   "kind": "intro",
+   "tone": "family",
+   "text": "Lights on, buzzers ready, mammies watching at home. Welcome to Ceist!",
+   "speech": "Lights on, buzzers ready, mammies watching at home. Welcome to Ceist!",
+   "audio": "/audio/host/intro-family-04.ogg",
+   "durationMs": 4032
+  },
+  {
+   "id": "intro-family-05",
+   "kind": "intro",
+   "tone": "family",
+   "text": "Good evening and welcome! Tonight, one of you goes home a legend. The rest of you go home anyway.",
+   "speech": "Good evening and welcome! Tonight, one of you goes home a legend. The rest of you go home anyway.",
+   "audio": "/audio/host/intro-family-05.ogg",
+   "durationMs": 5398
+  },
+  {
+   "id": "intro-family-06",
+   "kind": "intro",
+   "tone": "family",
+   "text": "Welcome, welcome! Thirty years on the telly and I still get butterflies. Lovely ones. Green ones.",
+   "speech": "Welcome, welcome! Thirty years on the telly and I still get butterflies. Lovely ones. Green ones.",
+   "audio": "/audio/host/intro-family-06.ogg",
+   "durationMs": 6763
+  },
+  {
+   "id": "intro-family-07",
+   "kind": "intro",
+   "tone": "family",
+   "text": "Ceist! Ceist! Ceist! Give yourselves a round of applause, you've already done the hard part, you turned up.",
+   "speech": "Ceist! Ceist! Ceist! Give yourselves a round of applause, you've already done the hard part, you turned up.",
+   "audio": "/audio/host/intro-family-07.ogg",
+   "durationMs": 6493
+  },
+  {
+   "id": "intro-family-08",
+   "kind": "intro",
+   "tone": "family",
+   "text": "A big Ceist welcome to our contestants! I've seen the questions, and I'm not saying a word.",
+   "speech": "A big Ceist welcome to our contestants! I've seen the questions, and I'm not saying a word.",
+   "audio": "/audio/host/intro-family-08.ogg",
+   "durationMs": 5066
+  },
+  {
+   "id": "intro-family-09",
+   "kind": "intro",
+   "tone": "family",
+   "text": "Hello and fáilte! Fingers on buzzers, eyes on me, and if you can manage it, brains in gear.",
+   "speech": "Hello and fáilte! Fingers on buzzers, eyes on me, and if you can manage it, brains in gear.",
+   "audio": "/audio/host/intro-family-09.ogg",
+   "durationMs": 5067
+  },
+  {
+   "id": "intro-family-10",
+   "kind": "intro",
+   "tone": "family",
+   "text": "Welcome to Ceist, the quiz where the questions are hard, the buzzers are loud and the host is gorgeous.",
+   "speech": "Welcome to Ceist, the quiz where the questions are hard, the buzzers are loud and the host is gorgeous.",
+   "audio": "/audio/host/intro-family-10.ogg",
+   "durationMs": 4835
+  },
+  {
+   "id": "intro-family-11",
+   "kind": "intro",
+   "tone": "family",
+   "text": "Good evening! Pull up a chair, put on the kettle, and let's find out who knows their stuff.",
+   "speech": "Good evening! Pull up a chair, put on the kettle, and let's find out who knows their stuff.",
+   "audio": "/audio/host/intro-family-11.ogg",
+   "durationMs": 4675
+  },
+  {
+   "id": "intro-family-12",
+   "kind": "intro",
+   "tone": "family",
+   "text": "Ceist! Ceist! Ceist! It's quiz time, and I've had two cups of tea, so I am flying.",
+   "speech": "Ceist! Ceist! Ceist! It's quiz time, and I've had two cups of tea, so I am flying.",
+   "audio": "/audio/host/intro-family-12.ogg",
+   "durationMs": 5875
+  },
+  {
+   "id": "intro-family-13",
+   "kind": "intro",
+   "tone": "family",
+   "text": "Welcome, everyone, to Ceist! Five rounds, one winner, and a whole lot of shouting at the telly.",
+   "speech": "Welcome, everyone, to Ceist! Five rounds, one winner, and a whole lot of shouting at the telly.",
+   "audio": "/audio/host/intro-family-13.ogg",
+   "durationMs": 5385
+  },
+  {
+   "id": "intro-family-14",
+   "kind": "intro",
+   "tone": "family",
+   "text": "Hello there, and a very warm Ceist welcome! My mammy says hello too. She's watching.",
+   "speech": "Hello there, and a very warm Ceist welcome! My mammy says hello too. She's watching.",
+   "audio": "/audio/host/intro-family-14.ogg",
+   "durationMs": 5205
+  },
+  {
+   "id": "intro-family-15",
+   "kind": "intro",
+   "tone": "family",
+   "text": "Welcome to the show! I'm your host, Paudie Prendergast, the Prince of Prime Time, the Duke of the Buzzer.",
+   "speech": "Welcome to the show! I'm your host, Paudie Prendergast, the Prince of Prime Time, the Duke of the Buzzer.",
+   "audio": "/audio/host/intro-family-15.ogg",
+   "durationMs": 5939
+  },
+  {
+   "id": "intro-family-16",
+   "kind": "intro",
+   "tone": "family",
+   "text": "Ladies and gentlemen, boys and girls, it's time for Ceist!",
+   "speech": "Ladies and gentlemen, boys and girls, it's time for Ceist!",
+   "audio": "/audio/host/intro-family-16.ogg",
+   "durationMs": 3242
+  },
+  {
+   "id": "intro-family-17",
+   "kind": "intro",
+   "tone": "family",
+   "text": "Good evening, Ireland! And good evening to anyone watching from Boston, Sydney or the bathroom.",
+   "speech": "Good evening, Ireland! And good evening to anyone watching from Boston, Sydney or the bathroom.",
+   "audio": "/audio/host/intro-family-17.ogg",
+   "durationMs": 4950
+  },
+  {
+   "id": "intro-family-18",
+   "kind": "intro",
+   "tone": "family",
+   "text": "Welcome to Ceist! Tonight we'll laugh, we'll cry, and somebody will forget the capital of France.",
+   "speech": "Welcome to Ceist! Tonight we'll laugh, we'll cry, and somebody will forget the capital of France.",
+   "audio": "/audio/host/intro-family-18.ogg",
+   "durationMs": 5181
+  },
+  {
+   "id": "intro-family-19",
+   "kind": "intro",
+   "tone": "family",
+   "text": "Here we go! Contestants, take your places. Paudie is ready. Paudie was born ready.",
+   "speech": "Here we go! Contestants, take your places. Paudie is ready. Paudie was born ready.",
+   "audio": "/audio/host/intro-family-19.ogg",
+   "durationMs": 5629
+  },
+  {
+   "id": "intro-family-20",
+   "kind": "intro",
+   "tone": "family",
+   "text": "Fáilte romhat, and welcome to Ceist, the finest quiz this side of the Shannon!",
+   "speech": "Fáilte romhat, and welcome to Ceist, the finest quiz this side of the Shannon!",
+   "audio": "/audio/host/intro-family-20.ogg",
+   "durationMs": 3951
+  },
+  {
+   "id": "intro-family-21",
+   "kind": "intro",
+   "tone": "family",
+   "text": "Welcome, {name}! Lovely to have you with us.",
+   "speech": "And a big welcome to our newest contestant!",
+   "audio": "/audio/host/intro-family-21.ogg",
+   "durationMs": 2413
+  },
+  {
+   "id": "intro-family-22",
+   "kind": "intro",
+   "tone": "family",
+   "text": "{name} has joined the game! Give them a cheer!",
+   "speech": "Another contestant! Give them a cheer!",
+   "audio": "/audio/host/intro-family-22.ogg",
+   "durationMs": 2662
+  },
+  {
+   "id": "intro-family-23",
+   "kind": "intro",
+   "tone": "family",
+   "text": "We have {seconds} seconds until we start, so get those buzzers warmed up!",
+   "speech": "Not long now, so get those buzzers warmed up!",
+   "audio": "/audio/host/intro-family-23.ogg",
+   "durationMs": 2789
+  },
+  {
+   "id": "intro-pub-01",
+   "kind": "intro",
+   "tone": "pub",
+   "text": "Ceist! Ceist! Ceist! Good evening, you lovely shower, and welcome to the after the pub edition!",
+   "speech": "Ceist! Ceist! Ceist! Good evening, you lovely shower, and welcome to the after the pub edition!",
+   "audio": "/audio/host/intro-pub-01.ogg",
+   "durationMs": 5947
+  },
+  {
+   "id": "intro-pub-02",
+   "kind": "intro",
+   "tone": "pub",
+   "text": "Welcome back from the pub! I can tell. I can smell it from here.",
+   "speech": "Welcome back from the pub! I can tell. I can smell it from here.",
+   "audio": "/audio/host/intro-pub-02.ogg",
+   "durationMs": 4247
+  },
+  {
+   "id": "intro-pub-03",
+   "kind": "intro",
+   "tone": "pub",
+   "text": "Hello, hello! Tonight's quiz is sponsored by whatever you're drinking. Sláinte!",
+   "speech": "Hello, hello! Tonight's quiz is sponsored by whatever you're drinking. Sláinte!",
+   "audio": "/audio/host/intro-pub-03.ogg",
+   "durationMs": 4645
+  },
+  {
+   "id": "intro-pub-04",
+   "kind": "intro",
+   "tone": "pub",
+   "text": "Welcome to Ceist, after dark! The questions are cheekier, the host is cheekier, and the chipper is still open.",
+   "speech": "Welcome to Ceist, after dark! The questions are cheekier, the host is cheekier, and the chipper is still open.",
+   "audio": "/audio/host/intro-pub-04.ogg",
+   "durationMs": 5668
+  },
+  {
+   "id": "intro-pub-05",
+   "kind": "intro",
+   "tone": "pub",
+   "text": "Good evening! It's late, it's loud, and somebody here definitely had one too many. Let's quiz!",
+   "speech": "Good evening! It's late, it's loud, and somebody here definitely had one too many. Let's quiz!",
+   "audio": "/audio/host/intro-pub-05.ogg",
+   "durationMs": 5565
+  },
+  {
+   "id": "intro-pub-06",
+   "kind": "intro",
+   "tone": "pub",
+   "text": "Ceist! Ceist! Ceist! Pints down, phones up, it's the after the pub special!",
+   "speech": "Ceist! Ceist! Ceist! Pints down, phones up, it's the after the pub special!",
+   "audio": "/audio/host/intro-pub-06.ogg",
+   "durationMs": 5612
+  },
+  {
+   "id": "intro-pub-07",
+   "kind": "intro",
+   "tone": "pub",
+   "text": "Welcome, my lovely lot! The kids are in bed, the gloves are off, and Paudie has had a shandy.",
+   "speech": "Welcome, my lovely lot! The kids are in bed, the gloves are off, and Paudie has had a shandy.",
+   "audio": "/audio/host/intro-pub-07.ogg",
+   "durationMs": 5703
+  },
+  {
+   "id": "intro-pub-08",
+   "kind": "intro",
+   "tone": "pub",
+   "text": "Right, settle down, settle down! Yes, you at the back with the kebab. You too.",
+   "speech": "Right, settle down, settle down! Yes, you at the back with the kebab. You too.",
+   "audio": "/audio/host/intro-pub-08.ogg",
+   "durationMs": 5147
+  },
+  {
+   "id": "intro-pub-09",
+   "kind": "intro",
+   "tone": "pub",
+   "text": "Welcome to the late show! Remember, a wrong answer in here is just a story for tomorrow.",
+   "speech": "Welcome to the late show! Remember, a wrong answer in here is just a story for tomorrow.",
+   "audio": "/audio/host/intro-pub-09.ogg",
+   "durationMs": 4704
+  },
+  {
+   "id": "intro-pub-10",
+   "kind": "intro",
+   "tone": "pub",
+   "text": "Hello, night owls! Tonight's quiz is brought to you by bad decisions and a taxi rank.",
+   "speech": "Hello, night owls! Tonight's quiz is brought to you by bad decisions and a taxi rank.",
+   "audio": "/audio/host/intro-pub-10.ogg",
+   "durationMs": 4797
+  },
+  {
+   "id": "intro-pub-11",
+   "kind": "intro",
+   "tone": "pub",
+   "text": "Good evening! If you can still find the buzzer, you're already winning.",
+   "speech": "Good evening! If you can still find the buzzer, you're already winning.",
+   "audio": "/audio/host/intro-pub-11.ogg",
+   "durationMs": 3623
+  },
+  {
+   "id": "intro-pub-12",
+   "kind": "intro",
+   "tone": "pub",
+   "text": "Welcome to Ceist, the only quiz where the last orders are the questions!",
+   "speech": "Welcome to Ceist, the only quiz where the last orders are the questions!",
+   "audio": "/audio/host/intro-pub-12.ogg",
+   "durationMs": 3776
+  },
+  {
+   "id": "intro-pub-13",
+   "kind": "intro",
+   "tone": "pub",
+   "text": "{name} is in! Somebody get them a glass of water.",
+   "speech": "Another one in! Somebody get them a glass of water.",
+   "audio": "/audio/host/intro-pub-13.ogg",
+   "durationMs": 3220
+  },
+  {
+   "id": "round-intro-fastest-finger-family-01",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "fastest-finger",
+   "text": "Round one! It's fastest finger! The quicker you are, the more you score. No dawdling!",
+   "speech": "Round one! It's fastest finger! The quicker you are, the more you score. No dawdling!",
+   "audio": "/audio/host/round-intro-fastest-finger-family-01.ogg",
+   "durationMs": 5579
+  },
+  {
+   "id": "round-intro-fastest-finger-family-02",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "fastest-finger",
+   "text": "Fastest finger first! Get it right, get it right quick, and the points are yours.",
+   "speech": "Fastest finger first! Get it right, get it right quick, and the points are yours.",
+   "audio": "/audio/host/round-intro-fastest-finger-family-02.ogg",
+   "durationMs": 4760
+  },
+  {
+   "id": "round-intro-fastest-finger-family-03",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "fastest-finger",
+   "text": "Round one is all about speed. Think fast, buzz faster!",
+   "speech": "Round one is all about speed. Think fast, buzz faster!",
+   "audio": "/audio/host/round-intro-fastest-finger-family-03.ogg",
+   "durationMs": 3503
+  },
+  {
+   "id": "round-intro-fastest-finger-family-04",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "fastest-finger",
+   "text": "Here comes fastest finger! Points for being right, bonus points for being lightning.",
+   "speech": "Here comes fastest finger! Points for being right, bonus points for being lightning.",
+   "audio": "/audio/host/round-intro-fastest-finger-family-04.ogg",
+   "durationMs": 4567
+  },
+  {
+   "id": "round-intro-fastest-finger-family-05",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "fastest-finger",
+   "text": "Fastest finger, folks! If you're as quick as my mammy at a sale, you'll be grand.",
+   "speech": "Fastest finger, folks! If you're as quick as my mammy at a sale, you'll be grand.",
+   "audio": "/audio/host/round-intro-fastest-finger-family-05.ogg",
+   "durationMs": 4632
+  },
+  {
+   "id": "round-intro-fastest-finger-pub-01",
+   "kind": "round-intro",
+   "tone": "pub",
+   "round": "fastest-finger",
+   "text": "Fastest finger! Quick as you are reaching for your wallet when it's your round. So, not very.",
+   "speech": "Fastest finger! Quick as you are reaching for your wallet when it's your round. So, not very.",
+   "audio": "/audio/host/round-intro-fastest-finger-pub-01.ogg",
+   "durationMs": 5132
+  },
+  {
+   "id": "round-intro-fastest-finger-pub-02",
+   "kind": "round-intro",
+   "tone": "pub",
+   "round": "fastest-finger",
+   "text": "Round one! Fastest finger! Faster than a pint at last orders, please!",
+   "speech": "Round one! Fastest finger! Faster than a pint at last orders, please!",
+   "audio": "/audio/host/round-intro-fastest-finger-pub-02.ogg",
+   "durationMs": 4706
+  },
+  {
+   "id": "round-intro-fastest-finger-pub-03",
+   "kind": "round-intro",
+   "tone": "pub",
+   "round": "fastest-finger",
+   "text": "Fastest finger first! Buzz like the bouncer is about to turn on the lights!",
+   "speech": "Fastest finger first! Buzz like the bouncer is about to turn on the lights!",
+   "audio": "/audio/host/round-intro-fastest-finger-pub-03.ogg",
+   "durationMs": 4229
+  },
+  {
+   "id": "round-intro-point-steal-family-01",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "point-steal",
+   "text": "Round two! It's point steal! Get it right and you can rob points off a rival. Legally!",
+   "speech": "Round two! It's point steal! Get it right and you can rob points off a rival. Legally!",
+   "audio": "/audio/host/round-intro-point-steal-family-01.ogg",
+   "durationMs": 5757
+  },
+  {
+   "id": "round-intro-point-steal-family-02",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "point-steal",
+   "text": "Point steal! Answer correctly, then pick a victim. All in good fun. Mostly.",
+   "speech": "Point steal! Answer correctly, then pick a victim. All in good fun. Mostly.",
+   "audio": "/audio/host/round-intro-point-steal-family-02.ogg",
+   "durationMs": 5589
+  },
+  {
+   "id": "round-intro-point-steal-family-03",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "point-steal",
+   "text": "It's the point steal round! Friendships will be tested. Families will be tested.",
+   "speech": "It's the point steal round! Friendships will be tested. Families will be tested.",
+   "audio": "/audio/host/round-intro-point-steal-family-03.ogg",
+   "durationMs": 4683
+  },
+  {
+   "id": "round-intro-point-steal-family-04",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "point-steal",
+   "text": "Round two, point steal! Be quick, be right, and be a little bit sneaky.",
+   "speech": "Round two, point steal! Be quick, be right, and be a little bit sneaky.",
+   "audio": "/audio/host/round-intro-point-steal-family-04.ogg",
+   "durationMs": 4043
+  },
+  {
+   "id": "round-intro-point-steal-family-05",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "point-steal",
+   "text": "Point steal time! Remember, it's only a game. A game with very long memories.",
+   "speech": "Point steal time! Remember, it's only a game. A game with very long memories.",
+   "audio": "/audio/host/round-intro-point-steal-family-05.ogg",
+   "durationMs": 4981
+  },
+  {
+   "id": "round-intro-point-steal-pub-01",
+   "kind": "round-intro",
+   "tone": "pub",
+   "round": "point-steal",
+   "text": "Point steal! Like nicking a chip off someone's plate, only with points, and nobody gets a slap.",
+   "speech": "Point steal! Like nicking a chip off someone's plate, only with points, and nobody gets a slap.",
+   "audio": "/audio/host/round-intro-point-steal-pub-01.ogg",
+   "durationMs": 5309
+  },
+  {
+   "id": "round-intro-point-steal-pub-02",
+   "kind": "round-intro",
+   "tone": "pub",
+   "round": "point-steal",
+   "text": "Round two! Point steal! Time to settle a few scores from the pub.",
+   "speech": "Round two! Point steal! Time to settle a few scores from the pub.",
+   "audio": "/audio/host/round-intro-point-steal-pub-02.ogg",
+   "durationMs": 4288
+  },
+  {
+   "id": "round-intro-point-steal-pub-03",
+   "kind": "round-intro",
+   "tone": "pub",
+   "round": "point-steal",
+   "text": "Point steal! Rob them blind, I'll look the other way. I'll be looking at my notes.",
+   "speech": "Point steal! Rob them blind, I'll look the other way. I'll be looking at my notes.",
+   "audio": "/audio/host/round-intro-point-steal-pub-03.ogg",
+   "durationMs": 4924
+  },
+  {
+   "id": "round-intro-pass-the-bomb-family-01",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "pass-the-bomb",
+   "text": "Round three! Pass the bomb! Answer right to pass it on. Don't be holding it when the clock runs out!",
+   "speech": "Round three! Pass the bomb! Answer right to pass it on. Don't be holding it when the clock runs out!",
+   "audio": "/audio/host/round-intro-pass-the-bomb-family-01.ogg",
+   "durationMs": 5796
+  },
+  {
+   "id": "round-intro-pass-the-bomb-family-02",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "pass-the-bomb",
+   "text": "It's pass the bomb! Tick tock, tick tock. Answer quick and get rid of it!",
+   "speech": "It's pass the bomb! Tick tock, tick tock. Answer quick and get rid of it!",
+   "audio": "/audio/host/round-intro-pass-the-bomb-family-02.ogg",
+   "durationMs": 4566
+  },
+  {
+   "id": "round-intro-pass-the-bomb-family-03",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "pass-the-bomb",
+   "text": "Pass the bomb! The hottest potato in Irish television. Mind your fingers!",
+   "speech": "Pass the bomb! The hottest potato in Irish television. Mind your fingers!",
+   "audio": "/audio/host/round-intro-pass-the-bomb-family-03.ogg",
+   "durationMs": 4657
+  },
+  {
+   "id": "round-intro-pass-the-bomb-family-04",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "pass-the-bomb",
+   "text": "Round three! The bomb is ticking. Get your answer right and send it on its way.",
+   "speech": "Round three! The bomb is ticking. Get your answer right and send it on its way.",
+   "audio": "/audio/host/round-intro-pass-the-bomb-family-04.ogg",
+   "durationMs": 4423
+  },
+  {
+   "id": "round-intro-pass-the-bomb-family-05",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "pass-the-bomb",
+   "text": "Pass the bomb, everyone! Don't panic. Well, panic a small bit. It's more fun for me.",
+   "speech": "Pass the bomb, everyone! Don't panic. Well, panic a small bit. It's more fun for me.",
+   "audio": "/audio/host/round-intro-pass-the-bomb-family-05.ogg",
+   "durationMs": 5751
+  },
+  {
+   "id": "round-intro-pass-the-bomb-pub-01",
+   "kind": "round-intro",
+   "tone": "pub",
+   "round": "pass-the-bomb",
+   "text": "Pass the bomb! Hotter than a spice bag at two in the morning. Get rid of it!",
+   "speech": "Pass the bomb! Hotter than a spice bag at two in the morning. Get rid of it!",
+   "audio": "/audio/host/round-intro-pass-the-bomb-pub-01.ogg",
+   "durationMs": 4600
+  },
+  {
+   "id": "round-intro-pass-the-bomb-pub-02",
+   "kind": "round-intro",
+   "tone": "pub",
+   "round": "pass-the-bomb",
+   "text": "Round three! Pass the bomb! Like the bill at the end of the night, nobody wants to be left holding it.",
+   "speech": "Round three! Pass the bomb! Like the bill at the end of the night, nobody wants to be left holding it.",
+   "audio": "/audio/host/round-intro-pass-the-bomb-pub-02.ogg",
+   "durationMs": 5424
+  },
+  {
+   "id": "round-intro-pass-the-bomb-pub-03",
+   "kind": "round-intro",
+   "tone": "pub",
+   "round": "pass-the-bomb",
+   "text": "Pass the bomb! Tick tock! Like your head tomorrow morning!",
+   "speech": "Pass the bomb! Tick tock! Like your head tomorrow morning!",
+   "audio": "/audio/host/round-intro-pass-the-bomb-pub-03.ogg",
+   "durationMs": 3938
+  },
+  {
+   "id": "round-intro-countdown-family-01",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "countdown",
+   "text": "Round four! Countdown! The points start high and drain away while you think. So don't think too long!",
+   "speech": "Round four! Countdown! The points start high and drain away while you think. So don't think too long!",
+   "audio": "/audio/host/round-intro-countdown-family-01.ogg",
+   "durationMs": 6151
+  },
+  {
+   "id": "round-intro-countdown-family-02",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "countdown",
+   "text": "It's the countdown round! Every second you wait, the points get smaller. Like my hairline.",
+   "speech": "It's the countdown round! Every second you wait, the points get smaller. Like my hairline.",
+   "audio": "/audio/host/round-intro-countdown-family-02.ogg",
+   "durationMs": 5362
+  },
+  {
+   "id": "round-intro-countdown-family-03",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "countdown",
+   "text": "Countdown! Buzz in early for big points, or dither and get crumbs.",
+   "speech": "Countdown! Buzz in early for big points, or dither and get crumbs.",
+   "audio": "/audio/host/round-intro-countdown-family-03.ogg",
+   "durationMs": 3888
+  },
+  {
+   "id": "round-intro-countdown-family-04",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "countdown",
+   "text": "Round four, countdown! The clock is not your friend. I am your friend. The clock is not.",
+   "speech": "Round four, countdown! The clock is not your friend. I am your friend. The clock is not.",
+   "audio": "/audio/host/round-intro-countdown-family-04.ogg",
+   "durationMs": 6068
+  },
+  {
+   "id": "round-intro-countdown-family-05",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "countdown",
+   "text": "Countdown time! Watch those points melt like a choc ice in July.",
+   "speech": "Countdown time! Watch those points melt like a choc ice in July.",
+   "audio": "/audio/host/round-intro-countdown-family-05.ogg",
+   "durationMs": 3931
+  },
+  {
+   "id": "round-intro-countdown-pub-01",
+   "kind": "round-intro",
+   "tone": "pub",
+   "round": "countdown",
+   "text": "Countdown! The points drain away faster than your wages on a Friday night!",
+   "speech": "Countdown! The points drain away faster than your wages on a Friday night!",
+   "audio": "/audio/host/round-intro-countdown-pub-01.ogg",
+   "durationMs": 4090
+  },
+  {
+   "id": "round-intro-countdown-pub-02",
+   "kind": "round-intro",
+   "tone": "pub",
+   "round": "countdown",
+   "text": "Round four! Countdown! Like last orders, the longer you wait, the less you get.",
+   "speech": "Round four! Countdown! Like last orders, the longer you wait, the less you get.",
+   "audio": "/audio/host/round-intro-countdown-pub-02.ogg",
+   "durationMs": 5100
+  },
+  {
+   "id": "round-intro-countdown-pub-03",
+   "kind": "round-intro",
+   "tone": "pub",
+   "round": "countdown",
+   "text": "Countdown! Sobering up as we go, are we? Let's see!",
+   "speech": "Countdown! Sobering up as we go, are we? Let's see!",
+   "audio": "/audio/host/round-intro-countdown-pub-03.ogg",
+   "durationMs": 3986
+  },
+  {
+   "id": "round-intro-final-family-01",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "final",
+   "text": "The final round! Everyone plays, the pot is on the table, and the winner takes the glory!",
+   "speech": "The final round! Everyone plays, the pot is on the table, and the winner takes the glory!",
+   "audio": "/audio/host/round-intro-final-family-01.ogg",
+   "durationMs": 4783
+  },
+  {
+   "id": "round-intro-final-family-02",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "final",
+   "text": "Here it is, the big one, the final round! Everything you've earned is on the line.",
+   "speech": "Here it is, the big one, the final round! Everything you've earned is on the line.",
+   "audio": "/audio/host/round-intro-final-family-02.ogg",
+   "durationMs": 4391
+  },
+  {
+   "id": "round-intro-final-family-03",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "final",
+   "text": "It's the final! Hearts pounding, palms sweating, and that's just me.",
+   "speech": "It's the final! Hearts pounding, palms sweating, and that's just me.",
+   "audio": "/audio/host/round-intro-final-family-03.ogg",
+   "durationMs": 3591
+  },
+  {
+   "id": "round-intro-final-family-04",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "final",
+   "text": "Final round, everyone! This is where legends are made. And where some go home to their dinner.",
+   "speech": "Final round, everyone! This is where legends are made. And where some go home to their dinner.",
+   "audio": "/audio/host/round-intro-final-family-04.ogg",
+   "durationMs": 4997
+  },
+  {
+   "id": "round-intro-final-family-05",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "final",
+   "text": "The final round of Ceist! Everything to play for. Paudie is nearly crying already.",
+   "speech": "The final round of Ceist! Everything to play for. Paudie is nearly crying already.",
+   "audio": "/audio/host/round-intro-final-family-05.ogg",
+   "durationMs": 4951
+  },
+  {
+   "id": "round-intro-final-pub-01",
+   "kind": "round-intro",
+   "tone": "pub",
+   "round": "final",
+   "text": "The final round! Last orders on the quiz, my friends. Make it count!",
+   "speech": "The final round! Last orders on the quiz, my friends. Make it count!",
+   "audio": "/audio/host/round-intro-final-pub-01.ogg",
+   "durationMs": 4740
+  },
+  {
+   "id": "round-intro-final-pub-02",
+   "kind": "round-intro",
+   "tone": "pub",
+   "round": "final",
+   "text": "It's the final! Winner gets bragging rights until at least next Christmas!",
+   "speech": "It's the final! Winner gets bragging rights until at least next Christmas!",
+   "audio": "/audio/host/round-intro-final-pub-02.ogg",
+   "durationMs": 4147
+  },
+  {
+   "id": "round-intro-final-pub-03",
+   "kind": "round-intro",
+   "tone": "pub",
+   "round": "final",
+   "text": "The final round! Put the pint down. Well, hold it carefully. Let's go!",
+   "speech": "The final round! Put the pint down. Well, hold it carefully. Let's go!",
+   "audio": "/audio/host/round-intro-final-pub-03.ogg",
+   "durationMs": 5344
+  },
+  {
+   "id": "correct-family-01",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Ah, would ya stop! That's only brilliant!",
+   "speech": "Ah, would ya stop! That's only brilliant!",
+   "audio": "/audio/host/correct-family-01.ogg",
+   "durationMs": 2847
+  },
+  {
+   "id": "correct-family-02",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Correct! Not a bother on ya!",
+   "speech": "Correct! Not a bother on ya!",
+   "audio": "/audio/host/correct-family-02.ogg",
+   "durationMs": 2323
+  },
+  {
+   "id": "correct-family-03",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Yes! Yes! Yes! Lock it in, that's right!",
+   "speech": "Yes! Yes! Yes! Lock it in, that's right!",
+   "audio": "/audio/host/correct-family-03.ogg",
+   "durationMs": 4402
+  },
+  {
+   "id": "correct-family-04",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Spot on! Your mammy will be delighted.",
+   "speech": "Spot on! Your mammy will be delighted.",
+   "audio": "/audio/host/correct-family-04.ogg",
+   "durationMs": 2584
+  },
+  {
+   "id": "correct-family-05",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Correct! Give that person a biscuit!",
+   "speech": "Correct! Give that person a biscuit!",
+   "audio": "/audio/host/correct-family-05.ogg",
+   "durationMs": 2582
+  },
+  {
+   "id": "correct-family-06",
+   "kind": "correct",
+   "tone": "family",
+   "text": "That's the one! Mighty stuff altogether!",
+   "speech": "That's the one! Mighty stuff altogether!",
+   "audio": "/audio/host/correct-family-06.ogg",
+   "durationMs": 2844
+  },
+  {
+   "id": "correct-family-07",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Right answer! I knew you had it in you. I didn't, but I hoped.",
+   "speech": "Right answer! I knew you had it in you. I didn't, but I hoped.",
+   "audio": "/audio/host/correct-family-07.ogg",
+   "durationMs": 4354
+  },
+  {
+   "id": "correct-family-08",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Correct! You're a genius. An actual genius. I'm getting goosebumps.",
+   "speech": "Correct! You're a genius. An actual genius. I'm getting goosebumps.",
+   "audio": "/audio/host/correct-family-08.ogg",
+   "durationMs": 5133
+  },
+  {
+   "id": "correct-family-09",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Ah, lovely stuff! That's the right answer!",
+   "speech": "Ah, lovely stuff! That's the right answer!",
+   "audio": "/audio/host/correct-family-09.ogg",
+   "durationMs": 3242
+  },
+  {
+   "id": "correct-family-10",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Bang on! Like a free kick into the top corner!",
+   "speech": "Bang on! Like a free kick into the top corner!",
+   "audio": "/audio/host/correct-family-10.ogg",
+   "durationMs": 3126
+  },
+  {
+   "id": "correct-family-11",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Correct! Somebody's been reading the encyclopedia!",
+   "speech": "Correct! Somebody's been reading the encyclopedia!",
+   "audio": "/audio/host/correct-family-11.ogg",
+   "durationMs": 3242
+  },
+  {
+   "id": "correct-family-12",
+   "kind": "correct",
+   "tone": "family",
+   "text": "You got it! Points on the board!",
+   "speech": "You got it! Points on the board!",
+   "audio": "/audio/host/correct-family-12.ogg",
+   "durationMs": 2299
+  },
+  {
+   "id": "correct-family-13",
+   "kind": "correct",
+   "tone": "family",
+   "text": "That is correct! Take a bow!",
+   "speech": "That is correct! Take a bow!",
+   "audio": "/audio/host/correct-family-13.ogg",
+   "durationMs": 2319
+  },
+  {
+   "id": "correct-family-14",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Right! And they said it couldn't be done. Well, I said it couldn't be done.",
+   "speech": "Right! And they said it couldn't be done. Well, I said it couldn't be done.",
+   "audio": "/audio/host/correct-family-14.ogg",
+   "durationMs": 4184
+  },
+  {
+   "id": "correct-family-15",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Correct! Smart as a tack, so you are!",
+   "speech": "Correct! Smart as a tack, so you are!",
+   "audio": "/audio/host/correct-family-15.ogg",
+   "durationMs": 3114
+  },
+  {
+   "id": "correct-family-16",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Yes! The brain on you!",
+   "speech": "Yes! The brain on you!",
+   "audio": "/audio/host/correct-family-16.ogg",
+   "durationMs": 2021
+  },
+  {
+   "id": "correct-family-17",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Spot on! You're on fire tonight!",
+   "speech": "Spot on! You're on fire tonight!",
+   "audio": "/audio/host/correct-family-17.ogg",
+   "durationMs": 2603
+  },
+  {
+   "id": "correct-family-18",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Correct! That's a point scored and a heart warmed.",
+   "speech": "Correct! That's a point scored and a heart warmed.",
+   "audio": "/audio/host/correct-family-18.ogg",
+   "durationMs": 3056
+  },
+  {
+   "id": "correct-family-19",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Nailed it! Like a carpenter on a Monday morning!",
+   "speech": "Nailed it! Like a carpenter on a Monday morning!",
+   "audio": "/audio/host/correct-family-19.ogg",
+   "durationMs": 3052
+  },
+  {
+   "id": "correct-family-20",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Right answer! The crowd goes wild! Well, I go wild.",
+   "speech": "Right answer! The crowd goes wild! Well, I go wild.",
+   "audio": "/audio/host/correct-family-20.ogg",
+   "durationMs": 4029
+  },
+  {
+   "id": "correct-family-21",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Correct! Ah, you're only class!",
+   "speech": "Correct! Ah, you're only class!",
+   "audio": "/audio/host/correct-family-21.ogg",
+   "durationMs": 2413
+  },
+  {
+   "id": "correct-family-22",
+   "kind": "correct",
+   "tone": "family",
+   "text": "That's it! Beautiful, beautiful answer!",
+   "speech": "That's it! Beautiful, beautiful answer!",
+   "audio": "/audio/host/correct-family-22.ogg",
+   "durationMs": 2686
+  },
+  {
+   "id": "correct-family-23",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Correct! I'd give you a hug, but the producers say no.",
+   "speech": "Correct! I'd give you a hug, but the producers say no.",
+   "audio": "/audio/host/correct-family-23.ogg",
+   "durationMs": 3483
+  },
+  {
+   "id": "correct-family-24",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Right! You knew that like the back of your hand.",
+   "speech": "Right! You knew that like the back of your hand.",
+   "audio": "/audio/host/correct-family-24.ogg",
+   "durationMs": 2786
+  },
+  {
+   "id": "correct-family-25",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Correct! Fair play to ya!",
+   "speech": "Correct! Fair play to ya!",
+   "audio": "/audio/host/correct-family-25.ogg",
+   "durationMs": 2098
+  },
+  {
+   "id": "correct-family-26",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Lightning! Correct and quick as a hare!",
+   "speech": "Lightning! Correct and quick as a hare!",
+   "audio": "/audio/host/correct-family-26.ogg",
+   "durationMs": 2637
+  },
+  {
+   "id": "correct-family-27",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Correct! The professor has spoken!",
+   "speech": "Correct! The professor has spoken!",
+   "audio": "/audio/host/correct-family-27.ogg",
+   "durationMs": 2569
+  },
+  {
+   "id": "correct-family-28",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Yes! That is the right answer, and I'm very proud of you.",
+   "speech": "Yes! That is the right answer, and I'm very proud of you.",
+   "audio": "/audio/host/correct-family-28.ogg",
+   "durationMs": 3614
+  },
+  {
+   "id": "correct-family-29",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Correct! Sure, you're a natural!",
+   "speech": "Correct! Sure, you're a natural!",
+   "audio": "/audio/host/correct-family-29.ogg",
+   "durationMs": 2358
+  },
+  {
+   "id": "correct-family-30",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Right! Sound as a pound!",
+   "speech": "Right! Sound as a pound!",
+   "audio": "/audio/host/correct-family-30.ogg",
+   "durationMs": 2254
+  },
+  {
+   "id": "correct-family-31",
+   "kind": "correct",
+   "tone": "family",
+   "text": "{name}, ya beauty! {points} points!",
+   "speech": "Ya beauty! Points on the board!",
+   "audio": "/audio/host/correct-family-31.ogg",
+   "durationMs": 2346
+  },
+  {
+   "id": "correct-family-32",
+   "kind": "correct",
+   "tone": "family",
+   "text": "{name} gets it! {points} points! Fair play!",
+   "speech": "Got it! Fair play!",
+   "audio": "/audio/host/correct-family-32.ogg",
+   "durationMs": 1873
+  },
+  {
+   "id": "correct-family-33",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Correct, {name}! That's {points} points in the bag!",
+   "speech": "Correct! That's points in the bag!",
+   "audio": "/audio/host/correct-family-33.ogg",
+   "durationMs": 2349
+  },
+  {
+   "id": "correct-family-34",
+   "kind": "correct",
+   "tone": "family",
+   "text": "The answer was {answer}, and {name} knew it!",
+   "speech": "That's the answer, and you knew it!",
+   "audio": "/audio/host/correct-family-34.ogg",
+   "durationMs": 1766
+  },
+  {
+   "id": "correct-family-35",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Well done, {name}! You're climbing the table!",
+   "speech": "Well done! You're climbing the table!",
+   "audio": "/audio/host/correct-family-35.ogg",
+   "durationMs": 2411
+  },
+  {
+   "id": "correct-family-36",
+   "kind": "correct",
+   "tone": "family",
+   "text": "{points} points to {name}! The brain on that one!",
+   "speech": "Points on the board! The brain on that one!",
+   "audio": "/audio/host/correct-family-36.ogg",
+   "durationMs": 2708
+  },
+  {
+   "id": "correct-family-37",
+   "kind": "correct",
+   "tone": "family",
+   "text": "{name} is flying! Correct!",
+   "speech": "Somebody is flying! Correct!",
+   "audio": "/audio/host/correct-family-37.ogg",
+   "durationMs": 2394
+  },
+  {
+   "id": "correct-family-38",
+   "kind": "correct",
+   "tone": "family",
+   "text": "{answer} is right! Well done, {name}!",
+   "speech": "That's right! Well done!",
+   "audio": "/audio/host/correct-family-38.ogg",
+   "durationMs": 1996
+  },
+  {
+   "id": "correct-family-39",
+   "kind": "correct",
+   "tone": "family",
+   "text": "{name}, you're a legend! {points} points!",
+   "speech": "You're a legend! Points for you!",
+   "audio": "/audio/host/correct-family-39.ogg",
+   "durationMs": 2270
+  },
+  {
+   "id": "correct-family-40",
+   "kind": "correct",
+   "tone": "family",
+   "text": "Quick as you like, {name}! {points} points!",
+   "speech": "Quick as you like! Big points!",
+   "audio": "/audio/host/correct-family-40.ogg",
+   "durationMs": 2472
+  },
+  {
+   "id": "correct-pub-01",
+   "kind": "correct",
+   "tone": "pub",
+   "text": "Correct! Somebody buy that person a pint!",
+   "speech": "Correct! Somebody buy that person a pint!",
+   "audio": "/audio/host/correct-pub-01.ogg",
+   "durationMs": 3012
+  },
+  {
+   "id": "correct-pub-02",
+   "kind": "correct",
+   "tone": "pub",
+   "text": "Right answer! Still sharp after a few, fair play!",
+   "speech": "Right answer! Still sharp after a few, fair play!",
+   "audio": "/audio/host/correct-pub-02.ogg",
+   "durationMs": 3504
+  },
+  {
+   "id": "correct-pub-03",
+   "kind": "correct",
+   "tone": "pub",
+   "text": "Correct! You're like a pub quiz machine on legs!",
+   "speech": "Correct! You're like a pub quiz machine on legs!",
+   "audio": "/audio/host/correct-pub-03.ogg",
+   "durationMs": 3101
+  },
+  {
+   "id": "correct-pub-04",
+   "kind": "correct",
+   "tone": "pub",
+   "text": "Yes! That answer was smoother than a creamy pint!",
+   "speech": "Yes! That answer was smoother than a creamy pint!",
+   "audio": "/audio/host/correct-pub-04.ogg",
+   "durationMs": 3268
+  },
+  {
+   "id": "correct-pub-05",
+   "kind": "correct",
+   "tone": "pub",
+   "text": "Correct! The drink hasn't touched the brain at all!",
+   "speech": "Correct! The drink hasn't touched the brain at all!",
+   "audio": "/audio/host/correct-pub-05.ogg",
+   "durationMs": 2754
+  },
+  {
+   "id": "correct-pub-06",
+   "kind": "correct",
+   "tone": "pub",
+   "text": "Spot on! You'll be telling everyone about that one tomorrow!",
+   "speech": "Spot on! You'll be telling everyone about that one tomorrow!",
+   "audio": "/audio/host/correct-pub-06.ogg",
+   "durationMs": 3295
+  },
+  {
+   "id": "correct-pub-07",
+   "kind": "correct",
+   "tone": "pub",
+   "text": "Correct! Pure class, like a fresh pint on a Friday!",
+   "speech": "Correct! Pure class, like a fresh pint on a Friday!",
+   "audio": "/audio/host/correct-pub-07.ogg",
+   "durationMs": 3448
+  },
+  {
+   "id": "correct-pub-08",
+   "kind": "correct",
+   "tone": "pub",
+   "text": "Right answer! Well, would ya look at the head on that!",
+   "speech": "Right answer! Well, would ya look at the head on that!",
+   "audio": "/audio/host/correct-pub-08.ogg",
+   "durationMs": 3060
+  },
+  {
+   "id": "correct-pub-09",
+   "kind": "correct",
+   "tone": "pub",
+   "text": "Correct! Even the barman is impressed.",
+   "speech": "Correct! Even the barman is impressed.",
+   "audio": "/audio/host/correct-pub-09.ogg",
+   "durationMs": 2683
+  },
+  {
+   "id": "correct-pub-10",
+   "kind": "correct",
+   "tone": "pub",
+   "text": "Correct! That's a round you won't have to buy!",
+   "speech": "Correct! That's a round you won't have to buy!",
+   "audio": "/audio/host/correct-pub-10.ogg",
+   "durationMs": 2685
+  },
+  {
+   "id": "correct-pub-11",
+   "kind": "correct",
+   "tone": "pub",
+   "text": "Yes! You're on fire! Not literally, put down the sambuca.",
+   "speech": "Yes! You're on fire! Not literally, put down the sambuca.",
+   "audio": "/audio/host/correct-pub-11.ogg",
+   "durationMs": 4207
+  },
+  {
+   "id": "correct-pub-12",
+   "kind": "correct",
+   "tone": "pub",
+   "text": "Right! That's the best thing anybody's said all night.",
+   "speech": "Right! That's the best thing anybody's said all night.",
+   "audio": "/audio/host/correct-pub-12.ogg",
+   "durationMs": 3146
+  },
+  {
+   "id": "correct-pub-13",
+   "kind": "correct",
+   "tone": "pub",
+   "text": "Correct! Mighty! Get that person a packet of crisps!",
+   "speech": "Correct! Mighty! Get that person a packet of crisps!",
+   "audio": "/audio/host/correct-pub-13.ogg",
+   "durationMs": 3833
+  },
+  {
+   "id": "correct-pub-14",
+   "kind": "correct",
+   "tone": "pub",
+   "text": "Spot on! Sharper than a chipper's vinegar!",
+   "speech": "Spot on! Sharper than a chipper's vinegar!",
+   "audio": "/audio/host/correct-pub-14.ogg",
+   "durationMs": 2786
+  },
+  {
+   "id": "correct-pub-15",
+   "kind": "correct",
+   "tone": "pub",
+   "text": "Correct! The legend of the local!",
+   "speech": "Correct! The legend of the local!",
+   "audio": "/audio/host/correct-pub-15.ogg",
+   "durationMs": 2368
+  },
+  {
+   "id": "correct-pub-16",
+   "kind": "correct",
+   "tone": "pub",
+   "text": "{name}, ya absolute weapon! {points} points!",
+   "speech": "Ya absolute weapon! Big points!",
+   "audio": "/audio/host/correct-pub-16.ogg",
+   "durationMs": 2557
+  },
+  {
+   "id": "correct-pub-17",
+   "kind": "correct",
+   "tone": "pub",
+   "text": "{name} gets it! Somebody buy them a pint!",
+   "speech": "Got it! Somebody buy them a pint!",
+   "audio": "/audio/host/correct-pub-17.ogg",
+   "durationMs": 2672
+  },
+  {
+   "id": "correct-pub-18",
+   "kind": "correct",
+   "tone": "pub",
+   "text": "{points} points to {name}! Sláinte!",
+   "speech": "Points on the board! Sláinte!",
+   "audio": "/audio/host/correct-pub-18.ogg",
+   "durationMs": 2372
+  },
+  {
+   "id": "correct-pub-19",
+   "kind": "correct",
+   "tone": "pub",
+   "text": "{answer}! Correct! {name}, you're some operator!",
+   "speech": "Correct! You're some operator!",
+   "audio": "/audio/host/correct-pub-19.ogg",
+   "durationMs": 2245
+  },
+  {
+   "id": "correct-pub-20",
+   "kind": "correct",
+   "tone": "pub",
+   "text": "Correct, {name}! Not bad for someone who can barely see the screen!",
+   "speech": "Correct! Not bad for someone who can barely see the screen!",
+   "audio": "/audio/host/correct-pub-20.ogg",
+   "durationMs": 3515
+  },
+  {
+   "id": "correct-pub-21",
+   "kind": "correct",
+   "tone": "pub",
+   "text": "{name}! Correct! Hold my pint, I'm emotional!",
+   "speech": "Correct! Hold my pint, I'm emotional!",
+   "audio": "/audio/host/correct-pub-21.ogg",
+   "durationMs": 2616
+  },
+  {
+   "id": "correct-pub-22",
+   "kind": "correct",
+   "tone": "pub",
+   "text": "Right, {name}! {points} points, and the night is young!",
+   "speech": "Right! Points on the board, and the night is young!",
+   "audio": "/audio/host/correct-pub-22.ogg",
+   "durationMs": 2992
+  },
+  {
+   "id": "wrong-family-01",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Ah no. Ah no, no, no.",
+   "speech": "Ah no. Ah no, no, no.",
+   "audio": "/audio/host/wrong-family-01.ogg",
+   "durationMs": 2596
+  },
+  {
+   "id": "wrong-family-02",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Oh, so close! Well, not that close.",
+   "speech": "Oh, so close! Well, not that close.",
+   "audio": "/audio/host/wrong-family-02.ogg",
+   "durationMs": 3020
+  },
+  {
+   "id": "wrong-family-03",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Wrong, I'm afraid! But a lovely guess.",
+   "speech": "Wrong, I'm afraid! But a lovely guess.",
+   "audio": "/audio/host/wrong-family-03.ogg",
+   "durationMs": 2944
+  },
+  {
+   "id": "wrong-family-04",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Ah, no. My heart. My poor heart.",
+   "speech": "Ah, no. My heart. My poor heart.",
+   "audio": "/audio/host/wrong-family-04.ogg",
+   "durationMs": 3303
+  },
+  {
+   "id": "wrong-family-05",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "That's not it! But you said it with great confidence.",
+   "speech": "That's not it! But you said it with great confidence.",
+   "audio": "/audio/host/wrong-family-05.ogg",
+   "durationMs": 3159
+  },
+  {
+   "id": "wrong-family-06",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Wrong! Don't worry, I've done worse. On live television.",
+   "speech": "Wrong! Don't worry, I've done worse. On live television.",
+   "audio": "/audio/host/wrong-family-06.ogg",
+   "durationMs": 3995
+  },
+  {
+   "id": "wrong-family-07",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Oh no! The answer was hiding, and it hid well.",
+   "speech": "Oh no! The answer was hiding, and it hid well.",
+   "audio": "/audio/host/wrong-family-07.ogg",
+   "durationMs": 3021
+  },
+  {
+   "id": "wrong-family-08",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Not quite! Shake it off, there's plenty more where that came from.",
+   "speech": "Not quite! Shake it off, there's plenty more where that came from.",
+   "audio": "/audio/host/wrong-family-08.ogg",
+   "durationMs": 3904
+  },
+  {
+   "id": "wrong-family-09",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Ah, unlucky! That's a wrong one.",
+   "speech": "Ah, unlucky! That's a wrong one.",
+   "audio": "/audio/host/wrong-family-09.ogg",
+   "durationMs": 2574
+  },
+  {
+   "id": "wrong-family-10",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Wrong! But you've a lovely buzzing technique.",
+   "speech": "Wrong! But you've a lovely buzzing technique.",
+   "audio": "/audio/host/wrong-family-10.ogg",
+   "durationMs": 2802
+  },
+  {
+   "id": "wrong-family-11",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Oh dear, oh dear. That's not the one.",
+   "speech": "Oh dear, oh dear. That's not the one.",
+   "audio": "/audio/host/wrong-family-11.ogg",
+   "durationMs": 2580
+  },
+  {
+   "id": "wrong-family-12",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Ah, no! The buzzer believed in you. I believed in you.",
+   "speech": "Ah, no! The buzzer believed in you. I believed in you.",
+   "audio": "/audio/host/wrong-family-12.ogg",
+   "durationMs": 3584
+  },
+  {
+   "id": "wrong-family-13",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Wrong! Somewhere a teacher just sighed.",
+   "speech": "Wrong! Somewhere a teacher just sighed.",
+   "audio": "/audio/host/wrong-family-13.ogg",
+   "durationMs": 2627
+  },
+  {
+   "id": "wrong-family-14",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Not this time! Chin up, the next one has your name on it.",
+   "speech": "Not this time! Chin up, the next one has your name on it.",
+   "audio": "/audio/host/wrong-family-14.ogg",
+   "durationMs": 3335
+  },
+  {
+   "id": "wrong-family-15",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Oh, that's a no from me, and a no from the scoreboard.",
+   "speech": "Oh, that's a no from me, and a no from the scoreboard.",
+   "audio": "/audio/host/wrong-family-15.ogg",
+   "durationMs": 2852
+  },
+  {
+   "id": "wrong-family-16",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Ah, sure look it. Wrong, but grand.",
+   "speech": "Ah, sure look it. Wrong, but grand.",
+   "audio": "/audio/host/wrong-family-16.ogg",
+   "durationMs": 2651
+  },
+  {
+   "id": "wrong-family-17",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Incorrect! But nobody here is judging. Except me. A small bit.",
+   "speech": "Incorrect! But nobody here is judging. Except me. A small bit.",
+   "audio": "/audio/host/wrong-family-17.ogg",
+   "durationMs": 5013
+  },
+  {
+   "id": "wrong-family-18",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "No! The question has beaten you, but the war goes on!",
+   "speech": "No! The question has beaten you, but the war goes on!",
+   "audio": "/audio/host/wrong-family-18.ogg",
+   "durationMs": 3112
+  },
+  {
+   "id": "wrong-family-19",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Wrong answer! Never mind, you'll get the next one. Probably.",
+   "speech": "Wrong answer! Never mind, you'll get the next one. Probably.",
+   "audio": "/audio/host/wrong-family-19.ogg",
+   "durationMs": 4100
+  },
+  {
+   "id": "wrong-family-20",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Ah, no. That one went wide of the posts.",
+   "speech": "Ah, no. That one went wide of the posts.",
+   "audio": "/audio/host/wrong-family-20.ogg",
+   "durationMs": 2939
+  },
+  {
+   "id": "wrong-family-21",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Not right, I'm afraid! A brave effort though.",
+   "speech": "Not right, I'm afraid! A brave effort though.",
+   "audio": "/audio/host/wrong-family-21.ogg",
+   "durationMs": 2931
+  },
+  {
+   "id": "wrong-family-22",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Oh, so close! If close counted, you'd be champion.",
+   "speech": "Oh, so close! If close counted, you'd be champion.",
+   "audio": "/audio/host/wrong-family-22.ogg",
+   "durationMs": 3549
+  },
+  {
+   "id": "wrong-family-23",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "That's a wrong answer! Deep breaths, everyone.",
+   "speech": "That's a wrong answer! Deep breaths, everyone.",
+   "audio": "/audio/host/wrong-family-23.ogg",
+   "durationMs": 2836
+  },
+  {
+   "id": "wrong-family-24",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Wrong! Ah, it happens to the best of us. It happens to me every morning.",
+   "speech": "Wrong! Ah, it happens to the best of us. It happens to me every morning.",
+   "audio": "/audio/host/wrong-family-24.ogg",
+   "durationMs": 4688
+  },
+  {
+   "id": "wrong-family-25",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Not quite! You were in the right county, just the wrong townland.",
+   "speech": "Not quite! You were in the right county, just the wrong townland.",
+   "audio": "/audio/host/wrong-family-25.ogg",
+   "durationMs": 3752
+  },
+  {
+   "id": "wrong-family-26",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Oh no, {name}! That's not it!",
+   "speech": "Oh no! That's not it!",
+   "audio": "/audio/host/wrong-family-26.ogg",
+   "durationMs": 1996
+  },
+  {
+   "id": "wrong-family-27",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Ah, {name}! So close! The answer was {answer}.",
+   "speech": "Ah! So close!",
+   "audio": "/audio/host/wrong-family-27.ogg",
+   "durationMs": 2008
+  },
+  {
+   "id": "wrong-family-28",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "The answer was {answer}. Hard luck, {name}!",
+   "speech": "Hard luck! That's not the one!",
+   "audio": "/audio/host/wrong-family-28.ogg",
+   "durationMs": 2190
+  },
+  {
+   "id": "wrong-family-29",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "{name}, I'm sorry, that's wrong! Chin up!",
+   "speech": "I'm sorry, that's wrong! Chin up!",
+   "audio": "/audio/host/wrong-family-29.ogg",
+   "durationMs": 2382
+  },
+  {
+   "id": "wrong-family-30",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Unlucky, {name}! Better luck with the next one!",
+   "speech": "Unlucky! Better luck with the next one!",
+   "audio": "/audio/host/wrong-family-30.ogg",
+   "durationMs": 2445
+  },
+  {
+   "id": "wrong-family-31",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Wrong, {name}! But I love the enthusiasm!",
+   "speech": "Wrong! But I love the enthusiasm!",
+   "audio": "/audio/host/wrong-family-31.ogg",
+   "durationMs": 2581
+  },
+  {
+   "id": "wrong-family-32",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Ah no, {name}! It was {answer}!",
+   "speech": "Ah no! Not that one!",
+   "audio": "/audio/host/wrong-family-32.ogg",
+   "durationMs": 2133
+  },
+  {
+   "id": "wrong-family-33",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Nobody got it! The answer was {answer}.",
+   "speech": "Nobody got it! Ah well.",
+   "audio": "/audio/host/wrong-family-33.ogg",
+   "durationMs": 2213
+  },
+  {
+   "id": "wrong-family-34",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Nobody? Not one of you? Ah, lads.",
+   "speech": "Nobody? Not one of you? Ah, lads.",
+   "audio": "/audio/host/wrong-family-34.ogg",
+   "durationMs": 3308
+  },
+  {
+   "id": "wrong-family-35",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Time's up! And nobody knew. I'm not angry, I'm just disappointed.",
+   "speech": "Time's up! And nobody knew. I'm not angry, I'm just disappointed.",
+   "audio": "/audio/host/wrong-family-35.ogg",
+   "durationMs": 4417
+  },
+  {
+   "id": "wrong-family-36",
+   "kind": "wrong",
+   "tone": "family",
+   "text": "Too slow! The clock beat you all to it.",
+   "speech": "Too slow! The clock beat you all to it.",
+   "audio": "/audio/host/wrong-family-36.ogg",
+   "durationMs": 2614
+  },
+  {
+   "id": "wrong-pub-01",
+   "kind": "wrong",
+   "tone": "pub",
+   "text": "Wrong! Was that the drink talking?",
+   "speech": "Wrong! Was that the drink talking?",
+   "audio": "/audio/host/wrong-pub-01.ogg",
+   "durationMs": 2303
+  },
+  {
+   "id": "wrong-pub-02",
+   "kind": "wrong",
+   "tone": "pub",
+   "text": "Ah no! That answer needs a glass of water and a lie down.",
+   "speech": "Ah no! That answer needs a glass of water and a lie down.",
+   "audio": "/audio/host/wrong-pub-02.ogg",
+   "durationMs": 3682
+  },
+  {
+   "id": "wrong-pub-03",
+   "kind": "wrong",
+   "tone": "pub",
+   "text": "Wrong! You'll be cringing about that one in the morning.",
+   "speech": "Wrong! You'll be cringing about that one in the morning.",
+   "audio": "/audio/host/wrong-pub-03.ogg",
+   "durationMs": 2876
+  },
+  {
+   "id": "wrong-pub-04",
+   "kind": "wrong",
+   "tone": "pub",
+   "text": "Incorrect! Did you leave your brain in the smoking area?",
+   "speech": "Incorrect! Did you leave your brain in the smoking area?",
+   "audio": "/audio/host/wrong-pub-04.ogg",
+   "durationMs": 3185
+  },
+  {
+   "id": "wrong-pub-05",
+   "kind": "wrong",
+   "tone": "pub",
+   "text": "Ah, ya eejit! In the nicest possible way.",
+   "speech": "Ah, ya eejit! In the nicest possible way.",
+   "audio": "/audio/host/wrong-pub-05.ogg",
+   "durationMs": 3127
+  },
+  {
+   "id": "wrong-pub-06",
+   "kind": "wrong",
+   "tone": "pub",
+   "text": "Wrong! That's going in the group chat.",
+   "speech": "Wrong! That's going in the group chat.",
+   "audio": "/audio/host/wrong-pub-06.ogg",
+   "durationMs": 2512
+  },
+  {
+   "id": "wrong-pub-07",
+   "kind": "wrong",
+   "tone": "pub",
+   "text": "No! Sure that's not even close. Who's driving you home?",
+   "speech": "No! Sure that's not even close. Who's driving you home?",
+   "audio": "/audio/host/wrong-pub-07.ogg",
+   "durationMs": 3813
+  },
+  {
+   "id": "wrong-pub-08",
+   "kind": "wrong",
+   "tone": "pub",
+   "text": "Wrong! That was a pint of a guess and a shot of hope.",
+   "speech": "Wrong! That was a pint of a guess and a shot of hope.",
+   "audio": "/audio/host/wrong-pub-08.ogg",
+   "durationMs": 3276
+  },
+  {
+   "id": "wrong-pub-09",
+   "kind": "wrong",
+   "tone": "pub",
+   "text": "Ah, feck! Wrong one, I'm afraid!",
+   "speech": "Ah, feck! Wrong one, I'm afraid!",
+   "audio": "/audio/host/wrong-pub-09.ogg",
+   "durationMs": 2620
+  },
+  {
+   "id": "wrong-pub-10",
+   "kind": "wrong",
+   "tone": "pub",
+   "text": "Incorrect! It's the hope that kills ya.",
+   "speech": "Incorrect! It's the hope that kills ya.",
+   "audio": "/audio/host/wrong-pub-10.ogg",
+   "durationMs": 2802
+  },
+  {
+   "id": "wrong-pub-11",
+   "kind": "wrong",
+   "tone": "pub",
+   "text": "Wrong! Somebody cut them off, they've had enough answers for one night.",
+   "speech": "Wrong! Somebody cut them off, they've had enough answers for one night.",
+   "audio": "/audio/host/wrong-pub-11.ogg",
+   "durationMs": 4321
+  },
+  {
+   "id": "wrong-pub-12",
+   "kind": "wrong",
+   "tone": "pub",
+   "text": "That's wrong! But you're still the best looking person in this room. Except me.",
+   "speech": "That's wrong! But you're still the best looking person in this room. Except me.",
+   "audio": "/audio/host/wrong-pub-12.ogg",
+   "durationMs": 4532
+  },
+  {
+   "id": "wrong-pub-13",
+   "kind": "wrong",
+   "tone": "pub",
+   "text": "Wrong! Banjaxed, absolutely banjaxed.",
+   "speech": "Wrong! Banjaxed, absolutely banjaxed.",
+   "audio": "/audio/host/wrong-pub-13.ogg",
+   "durationMs": 3124
+  },
+  {
+   "id": "wrong-pub-14",
+   "kind": "wrong",
+   "tone": "pub",
+   "text": "Ah no! You buzzed in like you were ordering at last orders.",
+   "speech": "Ah no! You buzzed in like you were ordering at last orders.",
+   "audio": "/audio/host/wrong-pub-14.ogg",
+   "durationMs": 3355
+  },
+  {
+   "id": "wrong-pub-15",
+   "kind": "wrong",
+   "tone": "pub",
+   "text": "Wrong! Ah well, there's always the chipper.",
+   "speech": "Wrong! Ah well, there's always the chipper.",
+   "audio": "/audio/host/wrong-pub-15.ogg",
+   "durationMs": 2755
+  },
+  {
+   "id": "wrong-pub-16",
+   "kind": "wrong",
+   "tone": "pub",
+   "text": "Wrong, {name}! Have a sip of water there!",
+   "speech": "Wrong! Have a sip of water there!",
+   "audio": "/audio/host/wrong-pub-16.ogg",
+   "durationMs": 2433
+  },
+  {
+   "id": "wrong-pub-17",
+   "kind": "wrong",
+   "tone": "pub",
+   "text": "{name}, no! It was {answer}, ya gom!",
+   "speech": "No! Ah, ya gom!",
+   "audio": "/audio/host/wrong-pub-17.ogg",
+   "durationMs": 1915
+  },
+  {
+   "id": "wrong-pub-18",
+   "kind": "wrong",
+   "tone": "pub",
+   "text": "Ah {name}, that's a pint of shame for you!",
+   "speech": "Ah, that's a pint of shame for you!",
+   "audio": "/audio/host/wrong-pub-18.ogg",
+   "durationMs": 1874
+  },
+  {
+   "id": "wrong-pub-19",
+   "kind": "wrong",
+   "tone": "pub",
+   "text": "The answer was {answer}. Ah, {name}, you'll be up all night thinking about that!",
+   "speech": "You'll be up all night thinking about that one!",
+   "audio": "/audio/host/wrong-pub-19.ogg",
+   "durationMs": 2174
+  },
+  {
+   "id": "wrong-pub-20",
+   "kind": "wrong",
+   "tone": "pub",
+   "text": "Wrong, {name}! I've heard better answers at a taxi rank at three in the morning!",
+   "speech": "Wrong! I've heard better answers at a taxi rank at three in the morning!",
+   "audio": "/audio/host/wrong-pub-20.ogg",
+   "durationMs": 3980
+  },
+  {
+   "id": "wrong-pub-21",
+   "kind": "wrong",
+   "tone": "pub",
+   "text": "Nobody got it! The lot of yiz should be ashamed!",
+   "speech": "Nobody got it! The lot of yiz should be ashamed!",
+   "audio": "/audio/host/wrong-pub-21.ogg",
+   "durationMs": 3029
+  },
+  {
+   "id": "wrong-pub-22",
+   "kind": "wrong",
+   "tone": "pub",
+   "text": "Too slow! Were you all at the bar?",
+   "speech": "Too slow! Were you all at the bar?",
+   "audio": "/audio/host/wrong-pub-22.ogg",
+   "durationMs": 2288
+  },
+  {
+   "id": "steal-family-01",
+   "kind": "steal",
+   "tone": "family",
+   "text": "You got it right, so now you get to steal! Pick a victim!",
+   "speech": "You got it right, so now you get to steal! Pick a victim!",
+   "audio": "/audio/host/steal-family-01.ogg",
+   "durationMs": 3499
+  },
+  {
+   "id": "steal-family-02",
+   "kind": "steal",
+   "tone": "family",
+   "text": "Steal time! Who are you robbing?",
+   "speech": "Steal time! Who are you robbing?",
+   "audio": "/audio/host/steal-family-02.ogg",
+   "durationMs": 2334
+  },
+  {
+   "id": "steal-family-03",
+   "kind": "steal",
+   "tone": "family",
+   "text": "Go on, take their points! It's all allowed!",
+   "speech": "Go on, take their points! It's all allowed!",
+   "audio": "/audio/host/steal-family-03.ogg",
+   "durationMs": 2987
+  },
+  {
+   "id": "steal-family-04",
+   "kind": "steal",
+   "tone": "family",
+   "text": "A steal! Sneaky, sneaky, sneaky!",
+   "speech": "A steal! Sneaky, sneaky, sneaky!",
+   "audio": "/audio/host/steal-family-04.ogg",
+   "durationMs": 2993
+  },
+  {
+   "id": "steal-family-05",
+   "kind": "steal",
+   "tone": "family",
+   "text": "Daylight robbery! And all perfectly legal.",
+   "speech": "Daylight robbery! And all perfectly legal.",
+   "audio": "/audio/host/steal-family-05.ogg",
+   "durationMs": 2857
+  },
+  {
+   "id": "steal-family-06",
+   "kind": "steal",
+   "tone": "family",
+   "text": "You've earned a steal! Choose wisely. Choose ruthlessly.",
+   "speech": "You've earned a steal! Choose wisely. Choose ruthlessly.",
+   "audio": "/audio/host/steal-family-06.ogg",
+   "durationMs": 3613
+  },
+  {
+   "id": "steal-family-07",
+   "kind": "steal",
+   "tone": "family",
+   "text": "Steal! The points are moving house!",
+   "speech": "Steal! The points are moving house!",
+   "audio": "/audio/host/steal-family-07.ogg",
+   "durationMs": 2522
+  },
+  {
+   "id": "steal-family-08",
+   "kind": "steal",
+   "tone": "family",
+   "text": "Ooh, a steal! That's the kind of drama I live for.",
+   "speech": "Ooh, a steal! That's the kind of drama I live for.",
+   "audio": "/audio/host/steal-family-08.ogg",
+   "durationMs": 3074
+  },
+  {
+   "id": "steal-family-09",
+   "kind": "steal",
+   "tone": "family",
+   "text": "Robbed! Fair and square!",
+   "speech": "Robbed! Fair and square!",
+   "audio": "/audio/host/steal-family-09.ogg",
+   "durationMs": 2047
+  },
+  {
+   "id": "steal-family-10",
+   "kind": "steal",
+   "tone": "family",
+   "text": "They'll not forget that steal in a hurry!",
+   "speech": "They'll not forget that steal in a hurry!",
+   "audio": "/audio/host/steal-family-10.ogg",
+   "durationMs": 1999
+  },
+  {
+   "id": "steal-family-11",
+   "kind": "steal",
+   "tone": "family",
+   "text": "Steal! I hope you're not sharing a car home.",
+   "speech": "Steal! I hope you're not sharing a car home.",
+   "audio": "/audio/host/steal-family-11.ogg",
+   "durationMs": 2900
+  },
+  {
+   "id": "steal-family-12",
+   "kind": "steal",
+   "tone": "family",
+   "text": "Oh, that's cold! Lovely, but cold.",
+   "speech": "Oh, that's cold! Lovely, but cold.",
+   "audio": "/audio/host/steal-family-12.ogg",
+   "durationMs": 2914
+  },
+  {
+   "id": "steal-family-13",
+   "kind": "steal",
+   "tone": "family",
+   "text": "The points are gone! Like a sandwich at a funeral!",
+   "speech": "The points are gone! Like a sandwich at a funeral!",
+   "audio": "/audio/host/steal-family-13.ogg",
+   "durationMs": 3053
+  },
+  {
+   "id": "steal-family-14",
+   "kind": "steal",
+   "tone": "family",
+   "text": "Somebody's been robbed! Ring the guards! Actually, don't.",
+   "speech": "Somebody's been robbed! Ring the guards! Actually, don't.",
+   "audio": "/audio/host/steal-family-14.ogg",
+   "durationMs": 4094
+  },
+  {
+   "id": "steal-family-15",
+   "kind": "steal",
+   "tone": "family",
+   "text": "Who will you steal from? Take your time. Actually, don't, the clock is ticking.",
+   "speech": "Who will you steal from? Take your time. Actually, don't, the clock is ticking.",
+   "audio": "/audio/host/steal-family-15.ogg",
+   "durationMs": 4609
+  },
+  {
+   "id": "steal-family-16",
+   "kind": "steal",
+   "tone": "family",
+   "text": "{name} steals {points} points from {leader}! Scandal!",
+   "speech": "A steal! Scandal!",
+   "audio": "/audio/host/steal-family-16.ogg",
+   "durationMs": 1975
+  },
+  {
+   "id": "steal-family-17",
+   "kind": "steal",
+   "tone": "family",
+   "text": "{name} robs {leader}! {points} points gone!",
+   "speech": "Robbed! Points gone!",
+   "audio": "/audio/host/steal-family-17.ogg",
+   "durationMs": 1889
+  },
+  {
+   "id": "steal-family-18",
+   "kind": "steal",
+   "tone": "family",
+   "text": "Ah, {leader}, you've been robbed by {name}!",
+   "speech": "Ah, you've been robbed!",
+   "audio": "/audio/host/steal-family-18.ogg",
+   "durationMs": 1419
+  },
+  {
+   "id": "steal-family-19",
+   "kind": "steal",
+   "tone": "family",
+   "text": "{name}, who are you stealing from?",
+   "speech": "Who are you stealing from?",
+   "audio": "/audio/host/steal-family-19.ogg",
+   "durationMs": 1437
+  },
+  {
+   "id": "steal-family-20",
+   "kind": "steal",
+   "tone": "family",
+   "text": "{points} points move from {leader} to {name}! Cheeky!",
+   "speech": "The points are on the move! Cheeky!",
+   "audio": "/audio/host/steal-family-20.ogg",
+   "durationMs": 2544
+  },
+  {
+   "id": "steal-family-21",
+   "kind": "steal",
+   "tone": "family",
+   "text": "Nobody to steal from! Everyone's on nothing. Grand job, lads.",
+   "speech": "Nobody to steal from! Everyone's on nothing. Grand job, lads.",
+   "audio": "/audio/host/steal-family-21.ogg",
+   "durationMs": 4229
+  },
+  {
+   "id": "steal-pub-01",
+   "kind": "steal",
+   "tone": "pub",
+   "text": "Steal! Like nicking someone's chips while they're in the jacks!",
+   "speech": "Steal! Like nicking someone's chips while they're in the jacks!",
+   "audio": "/audio/host/steal-pub-01.ogg",
+   "durationMs": 3449
+  },
+  {
+   "id": "steal-pub-02",
+   "kind": "steal",
+   "tone": "pub",
+   "text": "Robbed! Worse than a taxi fare at Christmas!",
+   "speech": "Robbed! Worse than a taxi fare at Christmas!",
+   "audio": "/audio/host/steal-pub-02.ogg",
+   "durationMs": 3102
+  },
+  {
+   "id": "steal-pub-03",
+   "kind": "steal",
+   "tone": "pub",
+   "text": "A steal! That's grounds for a row in the car park! Don't, though.",
+   "speech": "A steal! That's grounds for a row in the car park! Don't, though.",
+   "audio": "/audio/host/steal-pub-03.ogg",
+   "durationMs": 4075
+  },
+  {
+   "id": "steal-pub-04",
+   "kind": "steal",
+   "tone": "pub",
+   "text": "Steal time! Who's getting mugged?",
+   "speech": "Steal time! Who's getting mugged?",
+   "audio": "/audio/host/steal-pub-04.ogg",
+   "durationMs": 2485
+  },
+  {
+   "id": "steal-pub-05",
+   "kind": "steal",
+   "tone": "pub",
+   "text": "Oh, that's dirty! Lovely, but dirty!",
+   "speech": "Oh, that's dirty! Lovely, but dirty!",
+   "audio": "/audio/host/steal-pub-05.ogg",
+   "durationMs": 2689
+  },
+  {
+   "id": "steal-pub-06",
+   "kind": "steal",
+   "tone": "pub",
+   "text": "The points are gone! Like your wages after a Saturday!",
+   "speech": "The points are gone! Like your wages after a Saturday!",
+   "audio": "/audio/host/steal-pub-06.ogg",
+   "durationMs": 3205
+  },
+  {
+   "id": "steal-pub-07",
+   "kind": "steal",
+   "tone": "pub",
+   "text": "Steal! You'll be buying the next round to make up for that!",
+   "speech": "Steal! You'll be buying the next round to make up for that!",
+   "audio": "/audio/host/steal-pub-07.ogg",
+   "durationMs": 3325
+  },
+  {
+   "id": "steal-pub-08",
+   "kind": "steal",
+   "tone": "pub",
+   "text": "Robbed blind! Ah, the cheek of it!",
+   "speech": "Robbed blind! Ah, the cheek of it!",
+   "audio": "/audio/host/steal-pub-08.ogg",
+   "durationMs": 2535
+  },
+  {
+   "id": "steal-pub-09",
+   "kind": "steal",
+   "tone": "pub",
+   "text": "{name} has robbed {leader}! Somebody hold them back!",
+   "speech": "A robbery! Somebody hold them back!",
+   "audio": "/audio/host/steal-pub-09.ogg",
+   "durationMs": 2550
+  },
+  {
+   "id": "steal-pub-10",
+   "kind": "steal",
+   "tone": "pub",
+   "text": "{name} takes {points} points off {leader}! Sláinte to that!",
+   "speech": "Points robbed! Sláinte to that!",
+   "audio": "/audio/host/steal-pub-10.ogg",
+   "durationMs": 2557
+  },
+  {
+   "id": "steal-pub-11",
+   "kind": "steal",
+   "tone": "pub",
+   "text": "{leader}, you've been done! By {name} of all people!",
+   "speech": "You've been done! Of all people!",
+   "audio": "/audio/host/steal-pub-11.ogg",
+   "durationMs": 2267
+  },
+  {
+   "id": "steal-pub-12",
+   "kind": "steal",
+   "tone": "pub",
+   "text": "Who's getting robbed, {name}? Don't be shy!",
+   "speech": "Who's getting robbed? Don't be shy!",
+   "audio": "/audio/host/steal-pub-12.ogg",
+   "durationMs": 2449
+  },
+  {
+   "id": "bomb-family-01",
+   "kind": "bomb",
+   "tone": "family",
+   "text": "Here's the bomb! Tick, tock, tick, tock!",
+   "speech": "Here's the bomb! Tick, tock, tick, tock!",
+   "audio": "/audio/host/bomb-family-01.ogg",
+   "durationMs": 2741
+  },
+  {
+   "id": "bomb-family-02",
+   "kind": "bomb",
+   "tone": "family",
+   "text": "Pass it on! Quick, quick, quick!",
+   "speech": "Pass it on! Quick, quick, quick!",
+   "audio": "/audio/host/bomb-family-02.ogg",
+   "durationMs": 2621
+  },
+  {
+   "id": "bomb-family-03",
+   "kind": "bomb",
+   "tone": "family",
+   "text": "Correct! Get rid of that bomb!",
+   "speech": "Correct! Get rid of that bomb!",
+   "audio": "/audio/host/bomb-family-03.ogg",
+   "durationMs": 2314
+  },
+  {
+   "id": "bomb-family-04",
+   "kind": "bomb",
+   "tone": "family",
+   "text": "The bomb is with you now! Mind it!",
+   "speech": "The bomb is with you now! Mind it!",
+   "audio": "/audio/host/bomb-family-04.ogg",
+   "durationMs": 2474
+  },
+  {
+   "id": "bomb-family-05",
+   "kind": "bomb",
+   "tone": "family",
+   "text": "Tick tock! Don't hold on to it too long!",
+   "speech": "Tick tock! Don't hold on to it too long!",
+   "audio": "/audio/host/bomb-family-05.ogg",
+   "durationMs": 2694
+  },
+  {
+   "id": "bomb-family-06",
+   "kind": "bomb",
+   "tone": "family",
+   "text": "Ooh, it's getting warm! Answer, answer!",
+   "speech": "Ooh, it's getting warm! Answer, answer!",
+   "audio": "/audio/host/bomb-family-06.ogg",
+   "durationMs": 2579
+  },
+  {
+   "id": "bomb-family-07",
+   "kind": "bomb",
+   "tone": "family",
+   "text": "Hot potato! Hot potato! Pass it on!",
+   "speech": "Hot potato! Hot potato! Pass it on!",
+   "audio": "/audio/host/bomb-family-07.ogg",
+   "durationMs": 3364
+  },
+  {
+   "id": "bomb-family-08",
+   "kind": "bomb",
+   "tone": "family",
+   "text": "Boom! Oh, that's going to leave a mark!",
+   "speech": "Boom! Oh, that's going to leave a mark!",
+   "audio": "/audio/host/bomb-family-08.ogg",
+   "durationMs": 2615
+  },
+  {
+   "id": "bomb-family-09",
+   "kind": "bomb",
+   "tone": "family",
+   "text": "Boom! Ah, you were holding it at the wrong time!",
+   "speech": "Boom! Ah, you were holding it at the wrong time!",
+   "audio": "/audio/host/bomb-family-09.ogg",
+   "durationMs": 3532
+  },
+  {
+   "id": "bomb-family-10",
+   "kind": "bomb",
+   "tone": "family",
+   "text": "Kaboom! Unlucky! Everyone else, breathe again!",
+   "speech": "Kaboom! Unlucky! Everyone else, breathe again!",
+   "audio": "/audio/host/bomb-family-10.ogg",
+   "durationMs": 3529
+  },
+  {
+   "id": "bomb-family-11",
+   "kind": "bomb",
+   "tone": "family",
+   "text": "It's ticking faster! I'm sweating and I'm only holding the microphone!",
+   "speech": "It's ticking faster! I'm sweating and I'm only holding the microphone!",
+   "audio": "/audio/host/bomb-family-11.ogg",
+   "durationMs": 3830
+  },
+  {
+   "id": "bomb-family-12",
+   "kind": "bomb",
+   "tone": "family",
+   "text": "Correct, and away it goes! Run!",
+   "speech": "Correct, and away it goes! Run!",
+   "audio": "/audio/host/bomb-family-12.ogg",
+   "durationMs": 2600
+  },
+  {
+   "id": "bomb-family-13",
+   "kind": "bomb",
+   "tone": "family",
+   "text": "Wrong answer! You're still holding the bomb! Try again!",
+   "speech": "Wrong answer! You're still holding the bomb! Try again!",
+   "audio": "/audio/host/bomb-family-13.ogg",
+   "durationMs": 3724
+  },
+  {
+   "id": "bomb-family-14",
+   "kind": "bomb",
+   "tone": "family",
+   "text": "Mind the bomb, it's not a sandwich!",
+   "speech": "Mind the bomb, it's not a sandwich!",
+   "audio": "/audio/host/bomb-family-14.ogg",
+   "durationMs": 2287
+  },
+  {
+   "id": "bomb-family-15",
+   "kind": "bomb",
+   "tone": "family",
+   "text": "Boom! That's the end of that! Lovely explosion, though.",
+   "speech": "Boom! That's the end of that! Lovely explosion, though.",
+   "audio": "/audio/host/bomb-family-15.ogg",
+   "durationMs": 3485
+  },
+  {
+   "id": "bomb-family-16",
+   "kind": "bomb",
+   "tone": "family",
+   "text": "Pass it! Pass it! I'm hiding behind the podium!",
+   "speech": "Pass it! Pass it! I'm hiding behind the podium!",
+   "audio": "/audio/host/bomb-family-16.ogg",
+   "durationMs": 3656
+  },
+  {
+   "id": "bomb-family-17",
+   "kind": "bomb",
+   "tone": "family",
+   "text": "The fuse is getting short! Like my temper in traffic!",
+   "speech": "The fuse is getting short! Like my temper in traffic!",
+   "audio": "/audio/host/bomb-family-17.ogg",
+   "durationMs": 3301
+  },
+  {
+   "id": "bomb-family-18",
+   "kind": "bomb",
+   "tone": "family",
+   "text": "{name} has the bomb! Quick, answer!",
+   "speech": "You have the bomb! Quick, answer!",
+   "audio": "/audio/host/bomb-family-18.ogg",
+   "durationMs": 2290
+  },
+  {
+   "id": "bomb-family-19",
+   "kind": "bomb",
+   "tone": "family",
+   "text": "{name} passes it on! Phew!",
+   "speech": "Passed on! Phew!",
+   "audio": "/audio/host/bomb-family-19.ogg",
+   "durationMs": 1780
+  },
+  {
+   "id": "bomb-family-20",
+   "kind": "bomb",
+   "tone": "family",
+   "text": "Boom! {name} was holding it! Unlucky!",
+   "speech": "Boom! Unlucky!",
+   "audio": "/audio/host/bomb-family-20.ogg",
+   "durationMs": 1755
+  },
+  {
+   "id": "bomb-family-21",
+   "kind": "bomb",
+   "tone": "family",
+   "text": "The bomb goes to {name}! Tick tock!",
+   "speech": "The bomb is on the move! Tick tock!",
+   "audio": "/audio/host/bomb-family-21.ogg",
+   "durationMs": 2497
+  },
+  {
+   "id": "bomb-family-22",
+   "kind": "bomb",
+   "tone": "family",
+   "text": "{seconds} seconds left on the bomb!",
+   "speech": "Not long left on the bomb!",
+   "audio": "/audio/host/bomb-family-22.ogg",
+   "durationMs": 1675
+  },
+  {
+   "id": "bomb-family-23",
+   "kind": "bomb",
+   "tone": "family",
+   "text": "Boom! {name} loses {points} points!",
+   "speech": "Boom! There go the points!",
+   "audio": "/audio/host/bomb-family-23.ogg",
+   "durationMs": 2208
+  },
+  {
+   "id": "bomb-family-24",
+   "kind": "bomb",
+   "tone": "family",
+   "text": "Get rid of it, {name}! Get rid of it!",
+   "speech": "Get rid of it! Get rid of it!",
+   "audio": "/audio/host/bomb-family-24.ogg",
+   "durationMs": 2282
+  },
+  {
+   "id": "bomb-pub-01",
+   "kind": "bomb",
+   "tone": "pub",
+   "text": "Here's the bomb! Hotter than a curry chips at two in the morning!",
+   "speech": "Here's the bomb! Hotter than a curry chips at two in the morning!",
+   "audio": "/audio/host/bomb-pub-01.ogg",
+   "durationMs": 3462
+  },
+  {
+   "id": "bomb-pub-02",
+   "kind": "bomb",
+   "tone": "pub",
+   "text": "Pass it on! Like the last shot nobody wants!",
+   "speech": "Pass it on! Like the last shot nobody wants!",
+   "audio": "/audio/host/bomb-pub-02.ogg",
+   "durationMs": 3135
+  },
+  {
+   "id": "bomb-pub-03",
+   "kind": "bomb",
+   "tone": "pub",
+   "text": "Boom! Ah, feck! That's a mess!",
+   "speech": "Boom! Ah, feck! That's a mess!",
+   "audio": "/audio/host/bomb-pub-03.ogg",
+   "durationMs": 3079
+  },
+  {
+   "id": "bomb-pub-04",
+   "kind": "bomb",
+   "tone": "pub",
+   "text": "Tick tock! Faster than your heart when the bouncer looks at your ID!",
+   "speech": "Tick tock! Faster than your heart when the bouncer looks at your ID!",
+   "audio": "/audio/host/bomb-pub-04.ogg",
+   "durationMs": 3607
+  },
+  {
+   "id": "bomb-pub-05",
+   "kind": "bomb",
+   "tone": "pub",
+   "text": "Boom! You'll be feeling that one more than your hangover!",
+   "speech": "Boom! You'll be feeling that one more than your hangover!",
+   "audio": "/audio/host/bomb-pub-05.ogg",
+   "durationMs": 3011
+  },
+  {
+   "id": "bomb-pub-06",
+   "kind": "bomb",
+   "tone": "pub",
+   "text": "Hold it any longer and I'll start charging you rent!",
+   "speech": "Hold it any longer and I'll start charging you rent!",
+   "audio": "/audio/host/bomb-pub-06.ogg",
+   "durationMs": 2477
+  },
+  {
+   "id": "bomb-pub-07",
+   "kind": "bomb",
+   "tone": "pub",
+   "text": "Correct! Throw it! Throw it like a kebab at a seagull!",
+   "speech": "Correct! Throw it! Throw it like a kebab at a seagull!",
+   "audio": "/audio/host/bomb-pub-07.ogg",
+   "durationMs": 3475
+  },
+  {
+   "id": "bomb-pub-08",
+   "kind": "bomb",
+   "tone": "pub",
+   "text": "Kaboom! Well, that's the night ruined.",
+   "speech": "Kaboom! Well, that's the night ruined.",
+   "audio": "/audio/host/bomb-pub-08.ogg",
+   "durationMs": 2805
+  },
+  {
+   "id": "bomb-pub-09",
+   "kind": "bomb",
+   "tone": "pub",
+   "text": "The bomb's getting hot! Like the dance floor after midnight!",
+   "speech": "The bomb's getting hot! Like the dance floor after midnight!",
+   "audio": "/audio/host/bomb-pub-09.ogg",
+   "durationMs": 3506
+  },
+  {
+   "id": "bomb-pub-10",
+   "kind": "bomb",
+   "tone": "pub",
+   "text": "Pass it on, ya eejit! Pass it on!",
+   "speech": "Pass it on, ya eejit! Pass it on!",
+   "audio": "/audio/host/bomb-pub-10.ogg",
+   "durationMs": 2905
+  },
+  {
+   "id": "bomb-pub-11",
+   "kind": "bomb",
+   "tone": "pub",
+   "text": "{name} is holding the bomb! Like a hot spice bag!",
+   "speech": "You're holding the bomb! Like a hot spice bag!",
+   "audio": "/audio/host/bomb-pub-11.ogg",
+   "durationMs": 3057
+  },
+  {
+   "id": "bomb-pub-12",
+   "kind": "bomb",
+   "tone": "pub",
+   "text": "Boom! {name} is banjaxed!",
+   "speech": "Boom! Banjaxed!",
+   "audio": "/audio/host/bomb-pub-12.ogg",
+   "durationMs": 1896
+  },
+  {
+   "id": "bomb-pub-13",
+   "kind": "bomb",
+   "tone": "pub",
+   "text": "{name}, get rid of it before it goes off!",
+   "speech": "Get rid of it before it goes off!",
+   "audio": "/audio/host/bomb-pub-13.ogg",
+   "durationMs": 1817
+  },
+  {
+   "id": "bomb-pub-14",
+   "kind": "bomb",
+   "tone": "pub",
+   "text": "Boom! There goes {name}, and {points} points with them!",
+   "speech": "Boom! There go the points!",
+   "audio": "/audio/host/bomb-pub-14.ogg",
+   "durationMs": 2173
+  },
+  {
+   "id": "final-family-01",
+   "kind": "final",
+   "tone": "family",
+   "text": "It all comes down to this. The final question. Hold your nerve!",
+   "speech": "It all comes down to this. The final question. Hold your nerve!",
+   "audio": "/audio/host/final-family-01.ogg",
+   "durationMs": 4310
+  },
+  {
+   "id": "final-family-02",
+   "kind": "final",
+   "tone": "family",
+   "text": "The pot is on the table! Answer right and take your share!",
+   "speech": "The pot is on the table! Answer right and take your share!",
+   "audio": "/audio/host/final-family-02.ogg",
+   "durationMs": 3201
+  },
+  {
+   "id": "final-family-03",
+   "kind": "final",
+   "tone": "family",
+   "text": "Final question coming up! Nobody breathe. Well, breathe a little.",
+   "speech": "Final question coming up! Nobody breathe. Well, breathe a little.",
+   "audio": "/audio/host/final-family-03.ogg",
+   "durationMs": 4300
+  },
+  {
+   "id": "final-family-04",
+   "kind": "final",
+   "tone": "family",
+   "text": "This is it! This is the moment! I'm nearly in tears!",
+   "speech": "This is it! This is the moment! I'm nearly in tears!",
+   "audio": "/audio/host/final-family-04.ogg",
+   "durationMs": 3869
+  },
+  {
+   "id": "final-family-05",
+   "kind": "final",
+   "tone": "family",
+   "text": "Everyone plays! Everyone has a chance! Let's go!",
+   "speech": "Everyone plays! Everyone has a chance! Let's go!",
+   "audio": "/audio/host/final-family-05.ogg",
+   "durationMs": 3959
+  },
+  {
+   "id": "final-family-06",
+   "kind": "final",
+   "tone": "family",
+   "text": "The final scores are in! Drum roll, please!",
+   "speech": "The final scores are in! Drum roll, please!",
+   "audio": "/audio/host/final-family-06.ogg",
+   "durationMs": 3042
+  },
+  {
+   "id": "final-family-07",
+   "kind": "final",
+   "tone": "family",
+   "text": "And the winner of Ceist is... hold on, let me build the tension... nearly... yes!",
+   "speech": "And the winner of Ceist is... hold on, let me build the tension... nearly... yes!",
+   "audio": "/audio/host/final-family-07.ogg",
+   "durationMs": 3904
+  },
+  {
+   "id": "final-family-08",
+   "kind": "final",
+   "tone": "family",
+   "text": "What a game! What a final! What a host!",
+   "speech": "What a game! What a final! What a host!",
+   "audio": "/audio/host/final-family-08.ogg",
+   "durationMs": 3250
+  },
+  {
+   "id": "final-family-09",
+   "kind": "final",
+   "tone": "family",
+   "text": "We have a champion! Give them a massive round of applause!",
+   "speech": "We have a champion! Give them a massive round of applause!",
+   "audio": "/audio/host/final-family-09.ogg",
+   "durationMs": 3287
+  },
+  {
+   "id": "final-family-10",
+   "kind": "final",
+   "tone": "family",
+   "text": "Second place! Brilliant effort. The silver is the gold of the heart.",
+   "speech": "Second place! Brilliant effort. The silver is the gold of the heart.",
+   "audio": "/audio/host/final-family-10.ogg",
+   "durationMs": 4459
+  },
+  {
+   "id": "final-family-11",
+   "kind": "final",
+   "tone": "family",
+   "text": "Third place! On the podium! Your mammy will frame that.",
+   "speech": "Third place! On the podium! Your mammy will frame that.",
+   "audio": "/audio/host/final-family-11.ogg",
+   "durationMs": 3830
+  },
+  {
+   "id": "final-family-12",
+   "kind": "final",
+   "tone": "family",
+   "text": "It's a draw! A draw! I can't cope with a draw!",
+   "speech": "It's a draw! A draw! I can't cope with a draw!",
+   "audio": "/audio/host/final-family-12.ogg",
+   "durationMs": 3531
+  },
+  {
+   "id": "final-family-13",
+   "kind": "final",
+   "tone": "family",
+   "text": "Lock in your final answers! No changes, no take-backs!",
+   "speech": "Lock in your final answers! No changes, no take-backs!",
+   "audio": "/audio/host/final-family-13.ogg",
+   "durationMs": 3664
+  },
+  {
+   "id": "final-family-14",
+   "kind": "final",
+   "tone": "family",
+   "text": "The final pot is shared! Everyone who got it right gets a slice!",
+   "speech": "The final pot is shared! Everyone who got it right gets a slice!",
+   "audio": "/audio/host/final-family-14.ogg",
+   "durationMs": 3882
+  },
+  {
+   "id": "final-family-15",
+   "kind": "final",
+   "tone": "family",
+   "text": "Last question of the night! Make it a good one!",
+   "speech": "Last question of the night! Make it a good one!",
+   "audio": "/audio/host/final-family-15.ogg",
+   "durationMs": 2937
+  },
+  {
+   "id": "final-family-16",
+   "kind": "final",
+   "tone": "family",
+   "text": "{name} wins Ceist! Champion! Legend!",
+   "speech": "We have a winner! Champion! Legend!",
+   "audio": "/audio/host/final-family-16.ogg",
+   "durationMs": 3057
+  },
+  {
+   "id": "final-family-17",
+   "kind": "final",
+   "tone": "family",
+   "text": "{name} is our champion, with {points} points!",
+   "speech": "We have our champion! What a score!",
+   "audio": "/audio/host/final-family-17.ogg",
+   "durationMs": 2501
+  },
+  {
+   "id": "final-family-18",
+   "kind": "final",
+   "tone": "family",
+   "text": "Congratulations, {name}! You're the brain of the house!",
+   "speech": "Congratulations! You're the brain of the house!",
+   "audio": "/audio/host/final-family-18.ogg",
+   "durationMs": 3021
+  },
+  {
+   "id": "final-family-19",
+   "kind": "final",
+   "tone": "family",
+   "text": "{name} takes {points} points from the pot!",
+   "speech": "A slice of the pot for you!",
+   "audio": "/audio/host/final-family-19.ogg",
+   "durationMs": 1628
+  },
+  {
+   "id": "final-family-20",
+   "kind": "final",
+   "tone": "family",
+   "text": "And in the lead going into the final, it's {leader}!",
+   "speech": "And in the lead going into the final, what a performance!",
+   "audio": "/audio/host/final-family-20.ogg",
+   "durationMs": 2848
+  },
+  {
+   "id": "final-pub-01",
+   "kind": "final",
+   "tone": "pub",
+   "text": "The final question! Put the drinks down, this is serious!",
+   "speech": "The final question! Put the drinks down, this is serious!",
+   "audio": "/audio/host/final-pub-01.ogg",
+   "durationMs": 3761
+  },
+  {
+   "id": "final-pub-02",
+   "kind": "final",
+   "tone": "pub",
+   "text": "The pot is on the table, and so are half of your elbows!",
+   "speech": "The pot is on the table, and so are half of your elbows!",
+   "audio": "/audio/host/final-pub-02.ogg",
+   "durationMs": 2729
+  },
+  {
+   "id": "final-pub-03",
+   "kind": "final",
+   "tone": "pub",
+   "text": "This is it! Last orders on the quiz!",
+   "speech": "This is it! Last orders on the quiz!",
+   "audio": "/audio/host/final-pub-03.ogg",
+   "durationMs": 2872
+  },
+  {
+   "id": "final-pub-04",
+   "kind": "final",
+   "tone": "pub",
+   "text": "We have a winner! Drinks are on them! I'm joking. Unless?",
+   "speech": "We have a winner! Drinks are on them! I'm joking. Unless?",
+   "audio": "/audio/host/final-pub-04.ogg",
+   "durationMs": 4392
+  },
+  {
+   "id": "final-pub-05",
+   "kind": "final",
+   "tone": "pub",
+   "text": "What a final! I need a sit down and a pint!",
+   "speech": "What a final! I need a sit down and a pint!",
+   "audio": "/audio/host/final-pub-05.ogg",
+   "durationMs": 2866
+  },
+  {
+   "id": "final-pub-06",
+   "kind": "final",
+   "tone": "pub",
+   "text": "It's a draw! Somebody get the barman to settle it!",
+   "speech": "It's a draw! Somebody get the barman to settle it!",
+   "audio": "/audio/host/final-pub-06.ogg",
+   "durationMs": 3210
+  },
+  {
+   "id": "final-pub-07",
+   "kind": "final",
+   "tone": "pub",
+   "text": "Lock in your answers! Like your ex's number, no going back!",
+   "speech": "Lock in your answers! Like your ex's number, no going back!",
+   "audio": "/audio/host/final-pub-07.ogg",
+   "durationMs": 3827
+  },
+  {
+   "id": "final-pub-08",
+   "kind": "final",
+   "tone": "pub",
+   "text": "And the winner is... ah, you can see it on the screen, but I'm saying it anyway!",
+   "speech": "And the winner is... ah, you can see it on the screen, but I'm saying it anyway!",
+   "audio": "/audio/host/final-pub-08.ogg",
+   "durationMs": 3811
+  },
+  {
+   "id": "final-pub-09",
+   "kind": "final",
+   "tone": "pub",
+   "text": "{name} wins! The champion of the late night quiz!",
+   "speech": "We have a winner! The champion of the late night quiz!",
+   "audio": "/audio/host/final-pub-09.ogg",
+   "durationMs": 3045
+  },
+  {
+   "id": "final-pub-10",
+   "kind": "final",
+   "tone": "pub",
+   "text": "{name}, you're the king or queen of the pub! {points} points!",
+   "speech": "You're royalty of the pub tonight!",
+   "audio": "/audio/host/final-pub-10.ogg",
+   "durationMs": 1780
+  },
+  {
+   "id": "final-pub-11",
+   "kind": "final",
+   "tone": "pub",
+   "text": "Congratulations, {name}! You'll be insufferable for a week!",
+   "speech": "Congratulations! You'll be insufferable for a week!",
+   "audio": "/audio/host/final-pub-11.ogg",
+   "durationMs": 3133
+  },
+  {
+   "id": "final-pub-12",
+   "kind": "final",
+   "tone": "pub",
+   "text": "{name} takes {points} points from the pot! Sláinte!",
+   "speech": "A slice of the pot! Sláinte!",
+   "audio": "/audio/host/final-pub-12.ogg",
+   "durationMs": 2511
+  },
+  {
+   "id": "outro-family-01",
+   "kind": "outro",
+   "tone": "family",
+   "text": "That's all from Ceist! Mind yourselves, and mind the buzzer!",
+   "speech": "That's all from Ceist! Mind yourselves, and mind the buzzer!",
+   "audio": "/audio/host/outro-family-01.ogg",
+   "durationMs": 3486
+  },
+  {
+   "id": "outro-family-02",
+   "kind": "outro",
+   "tone": "family",
+   "text": "Thank you for playing! You were all brilliant. Some of you more than others.",
+   "speech": "Thank you for playing! You were all brilliant. Some of you more than others.",
+   "audio": "/audio/host/outro-family-02.ogg",
+   "durationMs": 4426
+  },
+  {
+   "id": "outro-family-03",
+   "kind": "outro",
+   "tone": "family",
+   "text": "Goodnight, Ireland! I've been Paudie Prendergast, and you've been wonderful!",
+   "speech": "Goodnight, Ireland! I've been Paudie Prendergast, and you've been wonderful!",
+   "audio": "/audio/host/outro-family-03.ogg",
+   "durationMs": 4098
+  },
+  {
+   "id": "outro-family-04",
+   "kind": "outro",
+   "tone": "family",
+   "text": "That's the end of the show! Same time next week? Go on.",
+   "speech": "That's the end of the show! Same time next week? Go on.",
+   "audio": "/audio/host/outro-family-04.ogg",
+   "durationMs": 3928
+  },
+  {
+   "id": "outro-family-05",
+   "kind": "outro",
+   "tone": "family",
+   "text": "What a game! Thanks to all our contestants. Safe home, everyone!",
+   "speech": "What a game! Thanks to all our contestants. Safe home, everyone!",
+   "audio": "/audio/host/outro-family-05.ogg",
+   "durationMs": 4527
+  },
+  {
+   "id": "outro-family-06",
+   "kind": "outro",
+   "tone": "family",
+   "text": "Goodnight and God bless! And remember, if in doubt, buzz anyway!",
+   "speech": "Goodnight and God bless! And remember, if in doubt, buzz anyway!",
+   "audio": "/audio/host/outro-family-06.ogg",
+   "durationMs": 3842
+  },
+  {
+   "id": "outro-family-07",
+   "kind": "outro",
+   "tone": "family",
+   "text": "That's Ceist for tonight! Go on, have a cup of tea, you've earned it.",
+   "speech": "That's Ceist for tonight! Go on, have a cup of tea, you've earned it.",
+   "audio": "/audio/host/outro-family-07.ogg",
+   "durationMs": 3595
+  },
+  {
+   "id": "outro-family-08",
+   "kind": "outro",
+   "tone": "family",
+   "text": "Thanks for playing! Slán go fóill, and mind yourselves!",
+   "speech": "Thanks for playing! Slán go fóill, and mind yourselves!",
+   "audio": "/audio/host/outro-family-08.ogg",
+   "durationMs": 3544
+  },
+  {
+   "id": "outro-family-09",
+   "kind": "outro",
+   "tone": "family",
+   "text": "Well, that was mighty! Thank you all. Paudie has to go and lie down.",
+   "speech": "Well, that was mighty! Thank you all. Paudie has to go and lie down.",
+   "audio": "/audio/host/outro-family-09.ogg",
+   "durationMs": 4138
+  },
+  {
+   "id": "outro-family-10",
+   "kind": "outro",
+   "tone": "family",
+   "text": "And that's a wrap! Play again? I'm free. I'm always free.",
+   "speech": "And that's a wrap! Play again? I'm free. I'm always free.",
+   "audio": "/audio/host/outro-family-10.ogg",
+   "durationMs": 4555
+  },
+  {
+   "id": "outro-family-11",
+   "kind": "outro",
+   "tone": "family",
+   "text": "That's it from me! Brush your teeth, say your prayers, and practise your buzzing.",
+   "speech": "That's it from me! Brush your teeth, say your prayers, and practise your buzzing.",
+   "audio": "/audio/host/outro-family-11.ogg",
+   "durationMs": 4020
+  },
+  {
+   "id": "outro-family-12",
+   "kind": "outro",
+   "tone": "family",
+   "text": "Goodnight! I'll be here all week. Actually, I'm here every week.",
+   "speech": "Goodnight! I'll be here all week. Actually, I'm here every week.",
+   "audio": "/audio/host/outro-family-12.ogg",
+   "durationMs": 4124
+  },
+  {
+   "id": "outro-family-13",
+   "kind": "outro",
+   "tone": "family",
+   "text": "Thanks for playing, {name}! Come back soon!",
+   "speech": "Thanks for playing! Come back soon!",
+   "audio": "/audio/host/outro-family-13.ogg",
+   "durationMs": 2464
+  },
+  {
+   "id": "outro-family-14",
+   "kind": "outro",
+   "tone": "family",
+   "text": "{name} is the champion, and you're all heroes! Goodnight!",
+   "speech": "We have a champion, and you're all heroes! Goodnight!",
+   "audio": "/audio/host/outro-family-14.ogg",
+   "durationMs": 3325
+  },
+  {
+   "id": "outro-pub-01",
+   "kind": "outro",
+   "tone": "pub",
+   "text": "That's all from the late show! Drink some water, and mind yourselves!",
+   "speech": "That's all from the late show! Drink some water, and mind yourselves!",
+   "audio": "/audio/host/outro-pub-01.ogg",
+   "durationMs": 3832
+  },
+  {
+   "id": "outro-pub-02",
+   "kind": "outro",
+   "tone": "pub",
+   "text": "Goodnight, you gorgeous lot! Safe home, and don't text your ex!",
+   "speech": "Goodnight, you gorgeous lot! Safe home, and don't text your ex!",
+   "audio": "/audio/host/outro-pub-02.ogg",
+   "durationMs": 3936
+  },
+  {
+   "id": "outro-pub-03",
+   "kind": "outro",
+   "tone": "pub",
+   "text": "That's Ceist after dark! Taxis are outside. Probably.",
+   "speech": "That's Ceist after dark! Taxis are outside. Probably.",
+   "audio": "/audio/host/outro-pub-03.ogg",
+   "durationMs": 4163
+  },
+  {
+   "id": "outro-pub-04",
+   "kind": "outro",
+   "tone": "pub",
+   "text": "Thanks for playing! The chipper closes in ten minutes. Run!",
+   "speech": "Thanks for playing! The chipper closes in ten minutes. Run!",
+   "audio": "/audio/host/outro-pub-04.ogg",
+   "durationMs": 4020
+  },
+  {
+   "id": "outro-pub-05",
+   "kind": "outro",
+   "tone": "pub",
+   "text": "That's the night! Hydrate, go to bed, and deny everything tomorrow!",
+   "speech": "That's the night! Hydrate, go to bed, and deny everything tomorrow!",
+   "audio": "/audio/host/outro-pub-05.ogg",
+   "durationMs": 4149
+  },
+  {
+   "id": "outro-pub-06",
+   "kind": "outro",
+   "tone": "pub",
+   "text": "Goodnight! I'll see you at the next one. Or at the chipper.",
+   "speech": "Goodnight! I'll see you at the next one. Or at the chipper.",
+   "audio": "/audio/host/outro-pub-06.ogg",
+   "durationMs": 3777
+  },
+  {
+   "id": "outro-pub-07",
+   "kind": "outro",
+   "tone": "pub",
+   "text": "Slán abhaile, you legends! Mind the steps on the way out!",
+   "speech": "Slán abhaile, you legends! Mind the steps on the way out!",
+   "audio": "/audio/host/outro-pub-07.ogg",
+   "durationMs": 3673
+  },
+  {
+   "id": "outro-pub-08",
+   "kind": "outro",
+   "tone": "pub",
+   "text": "That's a wrap! Paudie is off for a nightcap. A cup of tea. It's a cup of tea.",
+   "speech": "That's a wrap! Paudie is off for a nightcap. A cup of tea. It's a cup of tea.",
+   "audio": "/audio/host/outro-pub-08.ogg",
+   "durationMs": 5214
+  },
+  {
+   "id": "outro-pub-09",
+   "kind": "outro",
+   "tone": "pub",
+   "text": "Thanks for playing, {name}! Mind yourself on the way home!",
+   "speech": "Thanks for playing! Mind yourself on the way home!",
+   "audio": "/audio/host/outro-pub-09.ogg",
+   "durationMs": 3086
+  },
+  {
+   "id": "outro-pub-10",
+   "kind": "outro",
+   "tone": "pub",
+   "text": "Goodnight, {name}! Same time next week, same hangover!",
+   "speech": "Goodnight! Same time next week, same hangover!",
+   "audio": "/audio/host/outro-pub-10.ogg",
+   "durationMs": 3435
+  },
+  {
+   "id": "idle-family-01",
+   "kind": "idle",
+   "tone": "family",
+   "text": "Waiting for the players! Don't be shy, the water's lovely.",
+   "speech": "Waiting for the players! Don't be shy, the water's lovely.",
+   "audio": "/audio/host/idle-family-01.ogg",
+   "durationMs": 3328
+  },
+  {
+   "id": "idle-family-02",
+   "kind": "idle",
+   "tone": "family",
+   "text": "Is anybody there? Hello? Paudie is getting lonely.",
+   "speech": "Is anybody there? Hello? Paudie is getting lonely.",
+   "audio": "/audio/host/idle-family-02.ogg",
+   "durationMs": 3547
+  },
+  {
+   "id": "idle-family-03",
+   "kind": "idle",
+   "tone": "family",
+   "text": "Come on, join in! Grab your phone and type in the code!",
+   "speech": "Come on, join in! Grab your phone and type in the code!",
+   "audio": "/audio/host/idle-family-03.ogg",
+   "durationMs": 3382
+  },
+  {
+   "id": "idle-family-04",
+   "kind": "idle",
+   "tone": "family",
+   "text": "Still waiting! I could sing a song while we wait. No? Fair enough.",
+   "speech": "Still waiting! I could sing a song while we wait. No? Fair enough.",
+   "audio": "/audio/host/idle-family-04.ogg",
+   "durationMs": 4830
+  },
+  {
+   "id": "idle-family-05",
+   "kind": "idle",
+   "tone": "family",
+   "text": "Tick tock! I've had time to fix my hair twice.",
+   "speech": "Tick tock! I've had time to fix my hair twice.",
+   "audio": "/audio/host/idle-family-05.ogg",
+   "durationMs": 3336
+  },
+  {
+   "id": "idle-family-06",
+   "kind": "idle",
+   "tone": "family",
+   "text": "Any second now! Any second. Any. Second.",
+   "speech": "Any second now! Any second. Any. Second.",
+   "audio": "/audio/host/idle-family-06.ogg",
+   "durationMs": 4241
+  },
+  {
+   "id": "idle-family-07",
+   "kind": "idle",
+   "tone": "family",
+   "text": "Take your time! Actually, don't, I've a bus to catch.",
+   "speech": "Take your time! Actually, don't, I've a bus to catch.",
+   "audio": "/audio/host/idle-family-07.ogg",
+   "durationMs": 3567
+  },
+  {
+   "id": "idle-family-08",
+   "kind": "idle",
+   "tone": "family",
+   "text": "While we wait, a fun fact: I've never lost a quiz I was hosting.",
+   "speech": "While we wait, a fun fact: I've never lost a quiz I was hosting.",
+   "audio": "/audio/host/idle-family-08.ogg",
+   "durationMs": 3569
+  },
+  {
+   "id": "idle-family-09",
+   "kind": "idle",
+   "tone": "family",
+   "text": "Room code is on the screen! Get those phones out!",
+   "speech": "Room code is on the screen! Get those phones out!",
+   "audio": "/audio/host/idle-family-09.ogg",
+   "durationMs": 3125
+  },
+  {
+   "id": "idle-family-10",
+   "kind": "idle",
+   "tone": "family",
+   "text": "Come on, the buzzers are getting cold!",
+   "speech": "Come on, the buzzers are getting cold!",
+   "audio": "/audio/host/idle-family-10.ogg",
+   "durationMs": 2253
+  },
+  {
+   "id": "idle-family-11",
+   "kind": "idle",
+   "tone": "family",
+   "text": "Are you still thinking? I can hear the cogs from here.",
+   "speech": "Are you still thinking? I can hear the cogs from here.",
+   "audio": "/audio/host/idle-family-11.ogg",
+   "durationMs": 3085
+  },
+  {
+   "id": "idle-family-12",
+   "kind": "idle",
+   "tone": "family",
+   "text": "Waiting, waiting. It's like waiting for the bus in Ballymaguff.",
+   "speech": "Waiting, waiting. It's like waiting for the bus in Ballymaguff.",
+   "audio": "/audio/host/idle-family-12.ogg",
+   "durationMs": 3552
+  },
+  {
+   "id": "idle-family-13",
+   "kind": "idle",
+   "tone": "family",
+   "text": "Lovely to see you all. Well, I can't see you. But I can feel you.",
+   "speech": "Lovely to see you all. Well, I can't see you. But I can feel you.",
+   "audio": "/audio/host/idle-family-13.ogg",
+   "durationMs": 4065
+  },
+  {
+   "id": "idle-family-14",
+   "kind": "idle",
+   "tone": "family",
+   "text": "Somebody answer! Anyone! I'll take anything!",
+   "speech": "Somebody answer! Anyone! I'll take anything!",
+   "audio": "/audio/host/idle-family-14.ogg",
+   "durationMs": 3499
+  },
+  {
+   "id": "idle-family-15",
+   "kind": "idle",
+   "tone": "family",
+   "text": "I'm just going to stand here and look handsome until you're ready.",
+   "speech": "I'm just going to stand here and look handsome until you're ready.",
+   "audio": "/audio/host/idle-family-15.ogg",
+   "durationMs": 2886
+  },
+  {
+   "id": "idle-family-16",
+   "kind": "idle",
+   "tone": "family",
+   "text": "Is everyone ready? Thumbs up! Lovely. I'll take that as a yes.",
+   "speech": "Is everyone ready? Thumbs up! Lovely. I'll take that as a yes.",
+   "audio": "/audio/host/idle-family-16.ogg",
+   "durationMs": 4798
+  },
+  {
+   "id": "idle-family-17",
+   "kind": "idle",
+   "tone": "family",
+   "text": "Don't leave me hanging! Paudie needs his answers!",
+   "speech": "Don't leave me hanging! Paudie needs his answers!",
+   "audio": "/audio/host/idle-family-17.ogg",
+   "durationMs": 3009
+  },
+  {
+   "id": "idle-family-18",
+   "kind": "idle",
+   "tone": "family",
+   "text": "Ready when you are! I'm always ready. I sleep in my suit.",
+   "speech": "Ready when you are! I'm always ready. I sleep in my suit.",
+   "audio": "/audio/host/idle-family-18.ogg",
+   "durationMs": 3810
+  },
+  {
+   "id": "idle-family-19",
+   "kind": "idle",
+   "tone": "family",
+   "text": "Still deciding? Go with your gut! My gut is usually wrong, but yours might be lovely.",
+   "speech": "Still deciding? Go with your gut! My gut is usually wrong, but yours might be lovely.",
+   "audio": "/audio/host/idle-family-19.ogg",
+   "durationMs": 5158
+  },
+  {
+   "id": "idle-family-20",
+   "kind": "idle",
+   "tone": "family",
+   "text": "Hurry up! My tan is fading under these lights!",
+   "speech": "Hurry up! My tan is fading under these lights!",
+   "audio": "/audio/host/idle-family-20.ogg",
+   "durationMs": 3092
+  },
+  {
+   "id": "idle-family-21",
+   "kind": "idle",
+   "tone": "family",
+   "text": "Waiting for {name}! Come on, {name}!",
+   "speech": "Waiting for one more! Come on!",
+   "audio": "/audio/host/idle-family-21.ogg",
+   "durationMs": 2355
+  },
+  {
+   "id": "idle-family-22",
+   "kind": "idle",
+   "tone": "family",
+   "text": "We need at least two players! The code is on the screen.",
+   "speech": "We need at least two players! The code is on the screen.",
+   "audio": "/audio/host/idle-family-22.ogg",
+   "durationMs": 3195
+  },
+  {
+   "id": "idle-pub-01",
+   "kind": "idle",
+   "tone": "pub",
+   "text": "Still waiting? Have you all gone to the bar?",
+   "speech": "Still waiting? Have you all gone to the bar?",
+   "audio": "/audio/host/idle-pub-01.ogg",
+   "durationMs": 2575
+  },
+  {
+   "id": "idle-pub-02",
+   "kind": "idle",
+   "tone": "pub",
+   "text": "Hello? Is anyone there, or is everyone in the jacks?",
+   "speech": "Hello? Is anyone there, or is everyone in the jacks?",
+   "audio": "/audio/host/idle-pub-02.ogg",
+   "durationMs": 3499
+  },
+  {
+   "id": "idle-pub-03",
+   "kind": "idle",
+   "tone": "pub",
+   "text": "Come on, I'm sobering up here!",
+   "speech": "Come on, I'm sobering up here!",
+   "audio": "/audio/host/idle-pub-03.ogg",
+   "durationMs": 1884
+  },
+  {
+   "id": "idle-pub-04",
+   "kind": "idle",
+   "tone": "pub",
+   "text": "Waiting! I've seen faster service at a wedding bar.",
+   "speech": "Waiting! I've seen faster service at a wedding bar.",
+   "audio": "/audio/host/idle-pub-04.ogg",
+   "durationMs": 3278
+  },
+  {
+   "id": "idle-pub-05",
+   "kind": "idle",
+   "tone": "pub",
+   "text": "Somebody answer before I start telling stories about my holidays!",
+   "speech": "Somebody answer before I start telling stories about my holidays!",
+   "audio": "/audio/host/idle-pub-05.ogg",
+   "durationMs": 3361
+  },
+  {
+   "id": "idle-pub-06",
+   "kind": "idle",
+   "tone": "pub",
+   "text": "Tick tock! The chipper won't wait for us, you know.",
+   "speech": "Tick tock! The chipper won't wait for us, you know.",
+   "audio": "/audio/host/idle-pub-06.ogg",
+   "durationMs": 2796
+  },
+  {
+   "id": "idle-pub-07",
+   "kind": "idle",
+   "tone": "pub",
+   "text": "Are you thinking, or are you just staring at your pint?",
+   "speech": "Are you thinking, or are you just staring at your pint?",
+   "audio": "/audio/host/idle-pub-07.ogg",
+   "durationMs": 2683
+  },
+  {
+   "id": "idle-pub-08",
+   "kind": "idle",
+   "tone": "pub",
+   "text": "Still here! Still gorgeous! Still waiting!",
+   "speech": "Still here! Still gorgeous! Still waiting!",
+   "audio": "/audio/host/idle-pub-08.ogg",
+   "durationMs": 3591
+  },
+  {
+   "id": "idle-pub-09",
+   "kind": "idle",
+   "tone": "pub",
+   "text": "Get your phones out! Not to text your ex, to join the game!",
+   "speech": "Get your phones out! Not to text your ex, to join the game!",
+   "audio": "/audio/host/idle-pub-09.ogg",
+   "durationMs": 3622
+  },
+  {
+   "id": "idle-pub-10",
+   "kind": "idle",
+   "tone": "pub",
+   "text": "Right, I'll wait. I'll just stand here in silence. Like a bouncer.",
+   "speech": "Right, I'll wait. I'll just stand here in silence. Like a bouncer.",
+   "audio": "/audio/host/idle-pub-10.ogg",
+   "durationMs": 4515
+  },
+  {
+   "id": "idle-pub-11",
+   "kind": "idle",
+   "tone": "pub",
+   "text": "Waiting on {name}! Somebody nudge them!",
+   "speech": "Waiting on one more! Somebody give them a nudge!",
+   "audio": "/audio/host/idle-pub-11.ogg",
+   "durationMs": 3193
+  },
+  {
+   "id": "idle-pub-12",
+   "kind": "idle",
+   "tone": "pub",
+   "text": "Hurry up! Last orders were an hour ago!",
+   "speech": "Hurry up! Last orders were an hour ago!",
+   "audio": "/audio/host/idle-pub-12.ogg",
+   "durationMs": 2703
+  },
+  {
+   "id": "slag-family-01",
+   "kind": "slag",
+   "tone": "family",
+   "text": "Ah, you buzzed in so fast, you forgot to think!",
+   "speech": "Ah, you buzzed in so fast, you forgot to think!",
+   "audio": "/audio/host/slag-family-01.ogg",
+   "durationMs": 2915
+  },
+  {
+   "id": "slag-family-02",
+   "kind": "slag",
+   "tone": "family",
+   "text": "That's a bold answer. Bold as brass, wrong as a three euro note.",
+   "speech": "That's a bold answer. Bold as brass, wrong as a three euro note.",
+   "audio": "/audio/host/slag-family-02.ogg",
+   "durationMs": 3887
+  },
+  {
+   "id": "slag-family-03",
+   "kind": "slag",
+   "tone": "family",
+   "text": "You're doing great! Well, you're doing.",
+   "speech": "You're doing great! Well, you're doing.",
+   "audio": "/audio/host/slag-family-03.ogg",
+   "durationMs": 2487
+  },
+  {
+   "id": "slag-family-04",
+   "kind": "slag",
+   "tone": "family",
+   "text": "I've seen faster thinking from a sheep on a Sunday!",
+   "speech": "I've seen faster thinking from a sheep on a Sunday!",
+   "audio": "/audio/host/slag-family-04.ogg",
+   "durationMs": 2517
+  },
+  {
+   "id": "slag-family-05",
+   "kind": "slag",
+   "tone": "family",
+   "text": "Sure, you're only warming up. For the last twenty minutes.",
+   "speech": "Sure, you're only warming up. For the last twenty minutes.",
+   "audio": "/audio/host/slag-family-05.ogg",
+   "durationMs": 3323
+  },
+  {
+   "id": "slag-family-06",
+   "kind": "slag",
+   "tone": "family",
+   "text": "That face! I'd love to know what's going on behind it.",
+   "speech": "That face! I'd love to know what's going on behind it.",
+   "audio": "/audio/host/slag-family-06.ogg",
+   "durationMs": 3131
+  },
+  {
+   "id": "slag-family-07",
+   "kind": "slag",
+   "tone": "family",
+   "text": "Is the phone working? Because the buzzer seems to be on a tea break!",
+   "speech": "Is the phone working? Because the buzzer seems to be on a tea break!",
+   "audio": "/audio/host/slag-family-07.ogg",
+   "durationMs": 3590
+  },
+  {
+   "id": "slag-family-08",
+   "kind": "slag",
+   "tone": "family",
+   "text": "Lovely buzzing! Shame about the answer!",
+   "speech": "Lovely buzzing! Shame about the answer!",
+   "audio": "/audio/host/slag-family-08.ogg",
+   "durationMs": 2580
+  },
+  {
+   "id": "slag-family-09",
+   "kind": "slag",
+   "tone": "family",
+   "text": "You're like a weather forecast. Confident, and usually wrong!",
+   "speech": "You're like a weather forecast. Confident, and usually wrong!",
+   "audio": "/audio/host/slag-family-09.ogg",
+   "durationMs": 3603
+  },
+  {
+   "id": "slag-family-10",
+   "kind": "slag",
+   "tone": "family",
+   "text": "I'm not saying you're slow, but the clock had time for a nap.",
+   "speech": "I'm not saying you're slow, but the clock had time for a nap.",
+   "audio": "/audio/host/slag-family-10.ogg",
+   "durationMs": 2933
+  },
+  {
+   "id": "slag-family-11",
+   "kind": "slag",
+   "tone": "family",
+   "text": "Don't worry, I failed my driving test three times. You're in good company.",
+   "speech": "Don't worry, I failed my driving test three times. You're in good company.",
+   "audio": "/audio/host/slag-family-11.ogg",
+   "durationMs": 4168
+  },
+  {
+   "id": "slag-family-12",
+   "kind": "slag",
+   "tone": "family",
+   "text": "You keep that up and you'll be on the podium. The bottom of it.",
+   "speech": "You keep that up and you'll be on the podium. The bottom of it.",
+   "audio": "/audio/host/slag-family-12.ogg",
+   "durationMs": 3322
+  },
+  {
+   "id": "slag-family-13",
+   "kind": "slag",
+   "tone": "family",
+   "text": "Ah, you're doing your best, and that's what counts. It doesn't count for points, mind.",
+   "speech": "Ah, you're doing your best, and that's what counts. It doesn't count for points, mind.",
+   "audio": "/audio/host/slag-family-13.ogg",
+   "durationMs": 4636
+  },
+  {
+   "id": "slag-family-14",
+   "kind": "slag",
+   "tone": "family",
+   "text": "That was a guess, wasn't it? I can always tell.",
+   "speech": "That was a guess, wasn't it? I can always tell.",
+   "audio": "/audio/host/slag-family-14.ogg",
+   "durationMs": 2976
+  },
+  {
+   "id": "slag-family-15",
+   "kind": "slag",
+   "tone": "family",
+   "text": "You've the face of someone who knows the answer, and the buzzer of someone who doesn't!",
+   "speech": "You've the face of someone who knows the answer, and the buzzer of someone who doesn't!",
+   "audio": "/audio/host/slag-family-15.ogg",
+   "durationMs": 3650
+  },
+  {
+   "id": "slag-family-16",
+   "kind": "slag",
+   "tone": "family",
+   "text": "Sure, it's the taking part that counts. That's what I tell myself every Christmas.",
+   "speech": "Sure, it's the taking part that counts. That's what I tell myself every Christmas.",
+   "audio": "/audio/host/slag-family-16.ogg",
+   "durationMs": 4636
+  },
+  {
+   "id": "slag-family-17",
+   "kind": "slag",
+   "tone": "family",
+   "text": "You looked so sure! You looked like a professor! A professor of guessing!",
+   "speech": "You looked so sure! You looked like a professor! A professor of guessing!",
+   "audio": "/audio/host/slag-family-17.ogg",
+   "durationMs": 4259
+  },
+  {
+   "id": "slag-family-18",
+   "kind": "slag",
+   "tone": "family",
+   "text": "I love your confidence. I'd love it more if it came with right answers.",
+   "speech": "I love your confidence. I'd love it more if it came with right answers.",
+   "audio": "/audio/host/slag-family-18.ogg",
+   "durationMs": 3929
+  },
+  {
+   "id": "slag-family-19",
+   "kind": "slag",
+   "tone": "family",
+   "text": "Everybody gets one wrong. And two. And sometimes three.",
+   "speech": "Everybody gets one wrong. And two. And sometimes three.",
+   "audio": "/audio/host/slag-family-19.ogg",
+   "durationMs": 4056
+  },
+  {
+   "id": "slag-family-20",
+   "kind": "slag",
+   "tone": "family",
+   "text": "You've gone quiet! Thinking, or napping?",
+   "speech": "You've gone quiet! Thinking, or napping?",
+   "audio": "/audio/host/slag-family-20.ogg",
+   "durationMs": 2723
+  },
+  {
+   "id": "slag-family-21",
+   "kind": "slag",
+   "tone": "family",
+   "text": "Ooh, the scoreboard is not your friend tonight!",
+   "speech": "Ooh, the scoreboard is not your friend tonight!",
+   "audio": "/audio/host/slag-family-21.ogg",
+   "durationMs": 2534
+  },
+  {
+   "id": "slag-family-22",
+   "kind": "slag",
+   "tone": "family",
+   "text": "Even my mammy got that one, and she thinks the internet is a fishing net!",
+   "speech": "Even my mammy got that one, and she thinks the internet is a fishing net!",
+   "audio": "/audio/host/slag-family-22.ogg",
+   "durationMs": 3510
+  },
+  {
+   "id": "slag-family-23",
+   "kind": "slag",
+   "tone": "family",
+   "text": "Bottom of the table, but top of my heart!",
+   "speech": "Bottom of the table, but top of my heart!",
+   "audio": "/audio/host/slag-family-23.ogg",
+   "durationMs": 2381
+  },
+  {
+   "id": "slag-family-24",
+   "kind": "slag",
+   "tone": "family",
+   "text": "Don't look at me like that! I only read the questions!",
+   "speech": "Don't look at me like that! I only read the questions!",
+   "audio": "/audio/host/slag-family-24.ogg",
+   "durationMs": 3167
+  },
+  {
+   "id": "slag-family-25",
+   "kind": "slag",
+   "tone": "family",
+   "text": "Last place! But last is just first, backwards.",
+   "speech": "Last place! But last is just first, backwards.",
+   "audio": "/audio/host/slag-family-25.ogg",
+   "durationMs": 3200
+  },
+  {
+   "id": "slag-family-26",
+   "kind": "slag",
+   "tone": "family",
+   "text": "Steady on, Einstein! Leave some points for the rest of them!",
+   "speech": "Steady on, Einstein! Leave some points for the rest of them!",
+   "audio": "/audio/host/slag-family-26.ogg",
+   "durationMs": 3556
+  },
+  {
+   "id": "slag-family-27",
+   "kind": "slag",
+   "tone": "family",
+   "text": "{name} is top of the table! Somebody stop them!",
+   "speech": "We have a runaway leader! Somebody stop them!",
+   "audio": "/audio/host/slag-family-27.ogg",
+   "durationMs": 2871
+  },
+  {
+   "id": "slag-family-28",
+   "kind": "slag",
+   "tone": "family",
+   "text": "{name}, are you even playing, or just admiring my suit?",
+   "speech": "Are you playing, or just admiring my suit?",
+   "audio": "/audio/host/slag-family-28.ogg",
+   "durationMs": 2273
+  },
+  {
+   "id": "slag-family-29",
+   "kind": "slag",
+   "tone": "family",
+   "text": "{name} is having a quiet one tonight. A very quiet one.",
+   "speech": "Somebody is having a quiet one tonight. A very quiet one.",
+   "audio": "/audio/host/slag-family-29.ogg",
+   "durationMs": 3649
+  },
+  {
+   "id": "slag-family-30",
+   "kind": "slag",
+   "tone": "family",
+   "text": "{leader} is miles ahead! The rest of you, wake up!",
+   "speech": "Our leader is miles ahead! The rest of you, wake up!",
+   "audio": "/audio/host/slag-family-30.ogg",
+   "durationMs": 3139
+  },
+  {
+   "id": "slag-family-31",
+   "kind": "slag",
+   "tone": "family",
+   "text": "{name} is on a roll! Could somebody give them a challenge?",
+   "speech": "Somebody's on a roll! Could anyone give them a challenge?",
+   "audio": "/audio/host/slag-family-31.ogg",
+   "durationMs": 3265
+  },
+  {
+   "id": "slag-family-32",
+   "kind": "slag",
+   "tone": "family",
+   "text": "Look at {name}, flying it! I've a tear in my eye!",
+   "speech": "Look at that, flying it! I've a tear in my eye!",
+   "audio": "/audio/host/slag-family-32.ogg",
+   "durationMs": 2912
+  },
+  {
+   "id": "slag-pub-01",
+   "kind": "slag",
+   "tone": "pub",
+   "text": "Ah, you answered that like a man explaining the offside rule after six pints!",
+   "speech": "Ah, you answered that like a man explaining the offside rule after six pints!",
+   "audio": "/audio/host/slag-pub-01.ogg",
+   "durationMs": 3972
+  },
+  {
+   "id": "slag-pub-02",
+   "kind": "slag",
+   "tone": "pub",
+   "text": "That answer was as wobbly as your walk home!",
+   "speech": "That answer was as wobbly as your walk home!",
+   "audio": "/audio/host/slag-pub-02.ogg",
+   "durationMs": 2242
+  },
+  {
+   "id": "slag-pub-03",
+   "kind": "slag",
+   "tone": "pub",
+   "text": "You've the brains of a genius and the timing of a dodgy alarm clock!",
+   "speech": "You've the brains of a genius and the timing of a dodgy alarm clock!",
+   "audio": "/audio/host/slag-pub-03.ogg",
+   "durationMs": 3193
+  },
+  {
+   "id": "slag-pub-04",
+   "kind": "slag",
+   "tone": "pub",
+   "text": "I'm not saying you've had a few, but you're answering in slow motion!",
+   "speech": "I'm not saying you've had a few, but you're answering in slow motion!",
+   "audio": "/audio/host/slag-pub-04.ogg",
+   "durationMs": 3032
+  },
+  {
+   "id": "slag-pub-05",
+   "kind": "slag",
+   "tone": "pub",
+   "text": "You're like the last bus home. Late, and nobody's sure where you're going!",
+   "speech": "You're like the last bus home. Late, and nobody's sure where you're going!",
+   "audio": "/audio/host/slag-pub-05.ogg",
+   "durationMs": 3951
+  },
+  {
+   "id": "slag-pub-06",
+   "kind": "slag",
+   "tone": "pub",
+   "text": "You buzz like you're trying to get the barman's attention!",
+   "speech": "You buzz like you're trying to get the barman's attention!",
+   "audio": "/audio/host/slag-pub-06.ogg",
+   "durationMs": 2674
+  },
+  {
+   "id": "slag-pub-07",
+   "kind": "slag",
+   "tone": "pub",
+   "text": "I've seen better guesses at a tipsy table quiz in a GAA club!",
+   "speech": "I've seen better guesses at a tipsy table quiz in a GAA club!",
+   "audio": "/audio/host/slag-pub-07.ogg",
+   "durationMs": 3416
+  },
+  {
+   "id": "slag-pub-08",
+   "kind": "slag",
+   "tone": "pub",
+   "text": "That's the confidence of someone with three pints in them!",
+   "speech": "That's the confidence of someone with three pints in them!",
+   "audio": "/audio/host/slag-pub-08.ogg",
+   "durationMs": 2638
+  },
+  {
+   "id": "slag-pub-09",
+   "kind": "slag",
+   "tone": "pub",
+   "text": "Don't worry, you're only losing to people who are also drunk!",
+   "speech": "Don't worry, you're only losing to people who are also drunk!",
+   "audio": "/audio/host/slag-pub-09.ogg",
+   "durationMs": 3103
+  },
+  {
+   "id": "slag-pub-10",
+   "kind": "slag",
+   "tone": "pub",
+   "text": "Your answers are like a kebab. Seemed like a good idea at the time!",
+   "speech": "Your answers are like a kebab. Seemed like a good idea at the time!",
+   "audio": "/audio/host/slag-pub-10.ogg",
+   "durationMs": 3765
+  },
+  {
+   "id": "slag-pub-11",
+   "kind": "slag",
+   "tone": "pub",
+   "text": "Ah, you're like a hangover. You keep coming back, but nobody's happy about it!",
+   "speech": "Ah, you're like a hangover. You keep coming back, but nobody's happy about it!",
+   "audio": "/audio/host/slag-pub-11.ogg",
+   "durationMs": 4290
+  },
+  {
+   "id": "slag-pub-12",
+   "kind": "slag",
+   "tone": "pub",
+   "text": "The bottom of the table again! You're like a beer mat, always at the bottom!",
+   "speech": "The bottom of the table again! You're like a beer mat, always at the bottom!",
+   "audio": "/audio/host/slag-pub-12.ogg",
+   "durationMs": 4113
+  },
+  {
+   "id": "slag-pub-13",
+   "kind": "slag",
+   "tone": "pub",
+   "text": "Is it the drink, or were you always like this? Don't answer that.",
+   "speech": "Is it the drink, or were you always like this? Don't answer that.",
+   "audio": "/audio/host/slag-pub-13.ogg",
+   "durationMs": 3679
+  },
+  {
+   "id": "slag-pub-14",
+   "kind": "slag",
+   "tone": "pub",
+   "text": "You're doing grand! For someone who thought Dublin was a county in Kerry!",
+   "speech": "You're doing grand! For someone who thought Dublin was a county in Kerry!",
+   "audio": "/audio/host/slag-pub-14.ogg",
+   "durationMs": 3764
+  },
+  {
+   "id": "slag-pub-15",
+   "kind": "slag",
+   "tone": "pub",
+   "text": "Ah, you're some eejit! A lovely eejit, but an eejit!",
+   "speech": "Ah, you're some eejit! A lovely eejit, but an eejit!",
+   "audio": "/audio/host/slag-pub-15.ogg",
+   "durationMs": 3613
+  },
+  {
+   "id": "slag-pub-16",
+   "kind": "slag",
+   "tone": "pub",
+   "text": "You're slower than the queue for the jacks!",
+   "speech": "You're slower than the queue for the jacks!",
+   "audio": "/audio/host/slag-pub-16.ogg",
+   "durationMs": 1966
+  },
+  {
+   "id": "slag-pub-17",
+   "kind": "slag",
+   "tone": "pub",
+   "text": "{name} is top of the table and unbearable with it!",
+   "speech": "Our leader is top of the table and unbearable with it!",
+   "audio": "/audio/host/slag-pub-17.ogg",
+   "durationMs": 2601
+  },
+  {
+   "id": "slag-pub-18",
+   "kind": "slag",
+   "tone": "pub",
+   "text": "{name}, I've seen more life in a pint of flat stout!",
+   "speech": "I've seen more life in a pint of flat stout!",
+   "audio": "/audio/host/slag-pub-18.ogg",
+   "durationMs": 2394
+  },
+  {
+   "id": "slag-pub-19",
+   "kind": "slag",
+   "tone": "pub",
+   "text": "{name} is losing! Somebody buy them a sympathy drink!",
+   "speech": "Somebody's losing! Buy them a sympathy drink!",
+   "audio": "/audio/host/slag-pub-19.ogg",
+   "durationMs": 2983
+  },
+  {
+   "id": "slag-pub-20",
+   "kind": "slag",
+   "tone": "pub",
+   "text": "{leader} is miles ahead! The rest of yiz, put down the pints and focus!",
+   "speech": "Our leader is miles ahead! The rest of yiz, put down the pints and focus!",
+   "audio": "/audio/host/slag-pub-20.ogg",
+   "durationMs": 4218
+  },
+  {
+   "id": "slag-pub-21",
+   "kind": "slag",
+   "tone": "pub",
+   "text": "{name} has gone very quiet. I think they're in the jacks.",
+   "speech": "Somebody's gone very quiet. I think they're in the jacks.",
+   "audio": "/audio/host/slag-pub-21.ogg",
+   "durationMs": 3563
+  },
+  {
+   "id": "slag-pub-22",
+   "kind": "slag",
+   "tone": "pub",
+   "text": "Look at {name}! Smug as a cat with the last chicken nugget!",
+   "speech": "Look at that! Smug as a cat with the last chicken nugget!",
+   "audio": "/audio/host/slag-pub-22.ogg",
+   "durationMs": 3416
+  }
+ ]
+}

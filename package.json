@@ -14,7 +14,8 @@
     "test": "npm run content && vitest run",
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit -p . && tsc --noEmit -p worker",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "host:build": "python3 scripts/build_host.py"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261223.1",
@@ -22,6 +23,7 @@
     "typescript": "^5.9.3",
     "vite": "^8.4.6",
     "vitest": "^5.1.2",
-    "wrangler": "^4.177.0"
+    "wrangler": "^4.177.0",
+    "@types/node": "^26.6.12"
   }
 }
