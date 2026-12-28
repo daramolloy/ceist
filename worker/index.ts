@@ -1,6 +1,10 @@
 // Ceist! Worker: /api/* goes to the Room Durable Objects, everything else is a static asset.
 import { ROOM_CODE_ALPHABET, ROOM_CODE_LENGTH, type CreateRoomResponse } from '../src/shared/protocol';
+import { KeyedLimiter } from './rate';
 export { Room } from './room';
+
+// Best effort (per isolate): 10 new rooms per client IP, refilling one every 30 s.
+const roomCreation = new KeyedLimiter(10, 1 / 30);
 
 export interface Env {
   ASSETS: Fetcher;
@@ -20,6 +24,8 @@ export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
     if (url.pathname === '/api/rooms' && request.method === 'POST') {
+      const ip = request.headers.get('cf-connecting-ip') ?? 'local';
+      if (!roomCreation.take(ip, Date.now())) return json({ error: 'rate_limited' }, 429);
       for (let i = 0; i < 8; i++) {
         const code = randomRoomCode();
         const stub = env.ROOMS.get(env.ROOMS.idFromName(code));
@@ -31,9 +37,9 @@ export default {
       }
       return json({ error: 'no free room code' }, 503);
     }
-    const m = url.pathname.match(/^\/api\/rooms\/([A-Z]{4})\/ws$/);
+    const m = url.pathname.match(/^\/api\/rooms\/([A-Za-z]{4})\/ws$/);
     if (m) {
-      const stub = env.ROOMS.get(env.ROOMS.idFromName(m[1]));
+      const stub = env.ROOMS.get(env.ROOMS.idFromName(m[1].toUpperCase()));
       return stub.fetch(request);
     }
     if (url.pathname.startsWith('/api/')) return json({ error: 'not found' }, 404);
