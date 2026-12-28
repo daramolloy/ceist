@@ -1,0 +1,86 @@
+// Host lines from content/host/script.json (ticket D): pick by kind and tone, no
+// repeats in a game. Accepts D's wrapped manifest ({host, voice, lines: [...]},
+// `durationMs`, optional `round`) and the bare-array contract shape (`duration`).
+import type { HostLineKind, Tone } from '../shared/content';
+import type { RoundKind } from '../shared/protocol';
+
+export interface Line {
+  id: string;
+  kind: HostLineKind;
+  tone: Tone;
+  /** round-intro only: D's round slug (fastest-finger, point-steal, pass-the-bomb, countdown, final). */
+  round?: string;
+  text: string;
+  audio: string;
+  durationMs: number;
+}
+
+export interface PickedLine extends Line {
+  /** text with the placeholders filled in */
+  text: string;
+}
+
+export type Vars = Record<string, string | number>;
+
+const SLUGS: Record<RoundKind, string> = {
+  fastest: 'fastest-finger',
+  steal: 'point-steal',
+  bomb: 'pass-the-bomb',
+  countdown: 'countdown',
+  final: 'final',
+};
+export const roundSlug = (k: RoundKind) => SLUGS[k];
+
+export function normaliseScript(raw: unknown): Line[] {
+  const arr = Array.isArray(raw) ? raw : raw && typeof raw === 'object' && Array.isArray((raw as { lines?: unknown }).lines) ? (raw as { lines: unknown[] }).lines : [];
+  const out: Line[] = [];
+  for (const v of arr) {
+    if (!v || typeof v !== 'object') continue;
+    const o = v as Record<string, unknown>;
+    if (typeof o.id !== 'string' || typeof o.kind !== 'string' || typeof o.text !== 'string') continue;
+    const audio = typeof o.audio === 'string' ? (o.audio.startsWith('/') ? o.audio : '/audio/host/' + o.audio) : '';
+    const dur = typeof o.durationMs === 'number' ? o.durationMs : typeof o.duration === 'number' ? o.duration : 2500;
+    out.push({
+      id: o.id,
+      kind: o.kind as HostLineKind,
+      tone: o.tone === 'pub' ? 'pub' : 'family',
+      ...(typeof o.round === 'string' ? { round: o.round } : {}),
+      text: o.text,
+      audio,
+      durationMs: dur,
+    });
+  }
+  return out;
+}
+
+const PH = /\{(\w+)\}/g;
+export function fillText(text: string, vars: Vars): string {
+  return text.replace(PH, (m, k: string) => (k in vars ? String(vars[k]) : m));
+}
+const fillable = (text: string, vars: Vars) => [...text.matchAll(PH)].every((m) => m[1] in vars);
+
+export class LinePicker {
+  private used = new Set<string>();
+  constructor(private lines: Line[], private rng: () => number = Math.random) {}
+
+  /** Forget what was said (a new game). */
+  reset() {
+    this.used.clear();
+  }
+
+  pick(kind: HostLineKind, opts: { pubMode: boolean; round?: RoundKind; vars: Vars }): PickedLine | null {
+    const slug = opts.round ? roundSlug(opts.round) : undefined;
+    const cands = this.lines.filter(
+      (l) =>
+        l.kind === kind &&
+        !this.used.has(l.id) &&
+        (opts.pubMode || l.tone === 'family') &&
+        (kind !== 'round-intro' || !l.round || l.round === slug) &&
+        fillable(l.text, opts.vars),
+    );
+    if (!cands.length) return null;
+    const l = cands[Math.min(cands.length - 1, Math.floor(this.rng() * cands.length))];
+    this.used.add(l.id);
+    return { ...l, text: fillText(l.text, opts.vars) };
+  }
+}
