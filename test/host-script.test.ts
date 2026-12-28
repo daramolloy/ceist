@@ -34,8 +34,10 @@ describe("host script: top level", () => {
   it("names the host, the voice and the placeholders", () => {
     expect(typeof script.host?.name).toBe("string");
     expect(script.host.name.length).toBeGreaterThan(2);
-    expect(script.voice?.model).toBe("speaches-ai/Kokoro-82M-v1.0-ONNX");
+    expect(["piper", "kokoro"]).toContain(script.voice?.engine);
+    expect(typeof script.voice?.model).toBe("string");
     expect(typeof script.voice?.voice).toBe("string");
+    expect(typeof script.voice?.licence).toBe("string");
     expect(Array.isArray(script.placeholders)).toBe(true);
     expect(script.placeholders).toContain("name");
     expect(script.placeholders).toContain("points");
