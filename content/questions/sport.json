@@ -1,0 +1,2680 @@
+[
+  {
+    "id": "sport-001",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which county has won the most All-Ireland Senior Hurling Championships?",
+    "choices": [
+      "Cork",
+      "Kilkenny",
+      "Limerick",
+      "Tipperary"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/All-Ireland_Senior_Hurling_Championship",
+    "checked": true
+  },
+  {
+    "id": "sport-002",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which county has won the most All-Ireland Senior Football Championships?",
+    "choices": [
+      "Dublin",
+      "Galway",
+      "Kerry",
+      "Cork"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/All-Ireland_Senior_Football_Championship",
+    "checked": true
+  },
+  {
+    "id": "sport-003",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Dublin stadium is the headquarters of the GAA?",
+    "choices": [
+      "Pearse Stadium",
+      "Croke Park",
+      "Semple Stadium",
+      "Páirc Uí Chaoimh"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Croke_Park",
+    "checked": true
+  },
+  {
+    "id": "sport-004",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "At which Olympic Games did Katie Taylor win her gold medal in boxing?",
+    "choices": [
+      "Rio 2016",
+      "London 2012",
+      "Beijing 2008",
+      "Athens 2004"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Katie_Taylor",
+    "checked": true
+  },
+  {
+    "id": "sport-005",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How many players are on a hurling team on the pitch?",
+    "choices": [
+      "13",
+      "11",
+      "21",
+      "15"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Hurling",
+    "checked": true
+  },
+  {
+    "id": "sport-006",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Camogie is the women's version of which sport?",
+    "choices": [
+      "Rounders",
+      "Hurling",
+      "Gaelic football",
+      "Handball"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Camogie",
+    "checked": true
+  },
+  {
+    "id": "sport-007",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the name of the ball used in hurling?",
+    "choices": [
+      "Bodhrán",
+      "Camán",
+      "Pelota",
+      "Sliotar"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Sliotar",
+    "checked": true
+  },
+  {
+    "id": "sport-008",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The Sam Maguire Cup is awarded to the winners of which championship?",
+    "choices": [
+      "All-Ireland Handball Championship",
+      "All-Ireland Senior Hurling Championship",
+      "All-Ireland Camogie Championship",
+      "All-Ireland Senior Football Championship"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Sam_Maguire_Cup",
+    "checked": true
+  },
+  {
+    "id": "sport-009",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The Liam MacCarthy Cup is awarded to the winners of which championship?",
+    "choices": [
+      "All-Ireland Senior Football Championship",
+      "All-Ireland Senior Hurling Championship",
+      "All-Ireland Rounders Championship",
+      "All-Ireland Camogie Championship"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Liam_MacCarthy_Cup",
+    "checked": true
+  },
+  {
+    "id": "sport-010",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What do the five Olympic rings represent?",
+    "choices": [
+      "The five inhabited continents",
+      "Five ancient Greek gods",
+      "The first five Games",
+      "Five original sports"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Olympic_symbols",
+    "checked": true
+  },
+  {
+    "id": "sport-011",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Rounders is often said to be the ancestor of which American sport?",
+    "choices": [
+      "Ice hockey",
+      "American football",
+      "Baseball",
+      "Basketball"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Rounders",
+    "checked": true
+  },
+  {
+    "id": "sport-012",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In Gaelic football, how many points is a goal worth?",
+    "choices": [
+      "Three",
+      "One",
+      "Five",
+      "Two"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Gaelic_football",
+    "checked": true
+  },
+  {
+    "id": "sport-013",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the Irish name of the Gaelic Athletic Association?",
+    "choices": [
+      "Conradh na Gaeilge",
+      "Cumann na mBan",
+      "Comhaltas Ceoltóirí Éireann",
+      "Cumann Lúthchleas Gael"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Gaelic_Athletic_Association",
+    "checked": true
+  },
+  {
+    "id": "sport-014",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Páirc Uí Chaoimh, a major GAA stadium, is in which Irish city?",
+    "choices": [
+      "Cork",
+      "Galway",
+      "Limerick",
+      "Waterford"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/P%C3%A1irc_U%C3%AD_Chaoimh",
+    "checked": true
+  },
+  {
+    "id": "sport-015",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Katie Taylor, the Olympic boxing champion, comes from Bray in which county?",
+    "choices": [
+      "Wicklow",
+      "Kildare",
+      "Wexford",
+      "Dublin"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Katie_Taylor",
+    "checked": true
+  },
+  {
+    "id": "sport-016",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Brazilian city hosted the 2016 Summer Olympics?",
+    "choices": [
+      "Brasília",
+      "Rio de Janeiro",
+      "São Paulo",
+      "Salvador"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/2016_Summer_Olympics",
+    "checked": true
+  },
+  {
+    "id": "sport-017",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which city hosted the first modern Olympic Games in 1896?",
+    "choices": [
+      "Paris",
+      "Athens",
+      "Rome",
+      "London"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/1896_Summer_Olympics",
+    "checked": true
+  },
+  {
+    "id": "sport-018",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What was Muhammad Ali's name at birth?",
+    "choices": [
+      "Sonny Liston",
+      "Cassius Clay",
+      "Rocky Marciano",
+      "Joe Frazier"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Muhammad_Ali",
+    "checked": true,
+    "note": "Ali changed his name in 1964."
+  },
+  {
+    "id": "sport-019",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Jamaican sprinter won the 100 metres at the Olympics in 2008, 2012 and 2016?",
+    "choices": [
+      "Usain Bolt",
+      "Yohan Blake",
+      "Asafa Powell",
+      "Justin Gatlin"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Usain_Bolt",
+    "checked": true
+  },
+  {
+    "id": "sport-020",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "Which boxer famously bit a chunk out of Evander Holyfield's ear in 1997?",
+    "choices": [
+      "George Foreman",
+      "Mike Tyson",
+      "Frank Bruno",
+      "Lennox Lewis"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Evander_Holyfield",
+    "checked": true,
+    "note": "Tyson was disqualified."
+  },
+  {
+    "id": "sport-021",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "A hurley, the stick used in hurling, is traditionally made from which wood?",
+    "choices": [
+      "Yew",
+      "Ash",
+      "Willow",
+      "Oak"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Hurling",
+    "checked": true,
+    "note": "Not to be confused with what you'll feel after a long night."
+  },
+  {
+    "id": "sport-022",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Michael Carruth won Olympic boxing gold for Ireland at which Games?",
+    "choices": [
+      "Seoul 1988",
+      "Sydney 2000",
+      "Barcelona 1992",
+      "Atlanta 1996"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Michael_Carruth",
+    "checked": true
+  },
+  {
+    "id": "sport-023",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In which city did Ronnie Delany win the Olympic 1500 metres in 1956?",
+    "choices": [
+      "Helsinki",
+      "Tokyo",
+      "Rome",
+      "Melbourne"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Ronnie_Delany",
+    "checked": true
+  },
+  {
+    "id": "sport-024",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Croke Park is named after Thomas Croke, an early patron of the GAA, who held which office?",
+    "choices": [
+      "Archbishop",
+      "Lord Mayor of Dublin",
+      "President of Ireland",
+      "Chief Justice"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Croke_Park",
+    "checked": true
+  },
+  {
+    "id": "sport-025",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Pearse Stadium, home of Galway GAA, is in which part of Galway?",
+    "choices": [
+      "Knocknacarra",
+      "Salthill",
+      "Oranmore",
+      "Renmore"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Pearse_Stadium",
+    "checked": true
+  },
+  {
+    "id": "sport-026",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Casement Park, a GAA ground, is in which city?",
+    "choices": [
+      "Armagh",
+      "Derry",
+      "Belfast",
+      "Newry"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Casement_Park",
+    "checked": true
+  },
+  {
+    "id": "sport-027",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Scottish sport is closely related to hurling?",
+    "choices": [
+      "Shinty",
+      "Lacrosse",
+      "Curling",
+      "Bandy"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Shinty",
+    "checked": true
+  },
+  {
+    "id": "sport-028",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In the International Rules series, Ireland play Gaelic football hybrid games against which country?",
+    "choices": [
+      "United States",
+      "Australia",
+      "Canada",
+      "New Zealand"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/International_rules_football",
+    "checked": true
+  },
+  {
+    "id": "sport-029",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In rounders, how many posts must a batter reach to score a full rounder?",
+    "choices": [
+      "Three",
+      "Five",
+      "Four",
+      "Six"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Rounders",
+    "checked": true
+  },
+  {
+    "id": "sport-030",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Sonia O'Sullivan won Olympic silver in Sydney 2000 in which event?",
+    "choices": [
+      "5000 metres",
+      "800 metres",
+      "1500 metres",
+      "10,000 metres"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Sonia_O%27Sullivan",
+    "checked": true
+  },
+  {
+    "id": "sport-031",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Kellie Harrington won Olympic boxing gold in Tokyo and again in which other host city?",
+    "choices": [
+      "London",
+      "Beijing",
+      "Rio de Janeiro",
+      "Paris"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Kellie_Harrington",
+    "checked": true
+  },
+  {
+    "id": "sport-032",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Rhys McClenaghan won Olympic gold in 2024 in which gymnastics apparatus?",
+    "choices": [
+      "Vault",
+      "Rings",
+      "Pommel horse",
+      "High bar"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Rhys_McClenaghan",
+    "checked": true
+  },
+  {
+    "id": "sport-033",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What was Barry McGuigan's nickname?",
+    "choices": [
+      "The Belfast Bomber",
+      "The Cork Cobra",
+      "The Dublin Destroyer",
+      "The Clones Cyclone"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Barry_McGuigan",
+    "checked": true
+  },
+  {
+    "id": "sport-034",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The Olympic motto 'Citius, Altius, Fortius' means what in English?",
+    "choices": [
+      "Swifter, Braver, Wiser",
+      "Together, Always, Forward",
+      "Run, Jump, Throw",
+      "Faster, Higher, Stronger"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Olympic_motto",
+    "checked": true
+  },
+  {
+    "id": "sport-035",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "At which ancient site is the Olympic flame lit before each Games?",
+    "choices": [
+      "Sparta",
+      "Athens",
+      "Olympia",
+      "Delphi"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Olympic_flame",
+    "checked": true
+  },
+  {
+    "id": "sport-036",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which American swimmer holds the record of 23 Olympic gold medals?",
+    "choices": [
+      "Michael Phelps",
+      "Ian Thorpe",
+      "Mark Spitz",
+      "Ryan Lochte"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Michael_Phelps",
+    "checked": true
+  },
+  {
+    "id": "sport-037",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which gymnast scored the first perfect 10 at the Olympics, in Montreal in 1976?",
+    "choices": [
+      "Nadia Comăneci",
+      "Mary Lou Retton",
+      "Olga Korbut",
+      "Simone Biles"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Nadia_Com%C4%83neci",
+    "checked": true
+  },
+  {
+    "id": "sport-038",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The ancient Olympic Games were held in honour of which god?",
+    "choices": [
+      "Apollo",
+      "Poseidon",
+      "Hermes",
+      "Zeus"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Ancient_Olympic_Games",
+    "checked": true
+  },
+  {
+    "id": "sport-039",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Frenchman is regarded as the founder of the modern Olympic Games?",
+    "choices": [
+      "Pierre de Coubertin",
+      "Georges Carpentier",
+      "Jules Rimet",
+      "Henri Desgrange"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Pierre_de_Coubertin",
+    "checked": true
+  },
+  {
+    "id": "sport-040",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Modern professional world title boxing fights are scheduled for how many rounds?",
+    "choices": [
+      "Eight",
+      "Ten",
+      "Twelve",
+      "Fifteen"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Boxing",
+    "checked": true
+  },
+  {
+    "id": "sport-041",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The 1974 'Rumble in the Jungle' between Ali and Foreman was held in Kinshasa, in which country at the time?",
+    "choices": [
+      "Nigeria",
+      "Zaire",
+      "Kenya",
+      "Ghana"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/The_Rumble_in_the_Jungle",
+    "checked": true
+  },
+  {
+    "id": "sport-042",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Taoiseach won six All-Ireland medals in a row with Cork in the 1940s?",
+    "choices": [
+      "Garret FitzGerald",
+      "Seán Lemass",
+      "Charles Haughey",
+      "Jack Lynch"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Jack_Lynch",
+    "checked": true
+  },
+  {
+    "id": "sport-043",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "Conor McGregor swapped the octagon for the boxing ring in 2017. Which unbeaten champion did he face in Las Vegas?",
+    "choices": [
+      "Canelo Álvarez",
+      "Manny Pacquiao",
+      "Oscar De La Hoya",
+      "Floyd Mayweather"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Floyd_Mayweather_Jr.",
+    "checked": true,
+    "note": "McGregor lost by TKO in the tenth round."
+  },
+  {
+    "id": "sport-044",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "How many All-Ireland senior hurling medals did Cork's Christy Ring win?",
+    "choices": [
+      "Six",
+      "Ten",
+      "Twelve",
+      "Eight"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Christy_Ring",
+    "checked": true
+  },
+  {
+    "id": "sport-045",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "How many All-Ireland senior hurling medals did Henry Shefflin win as a player for Kilkenny?",
+    "choices": [
+      "Nine",
+      "Twelve",
+      "Ten",
+      "Eight"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Henry_Shefflin",
+    "checked": true
+  },
+  {
+    "id": "sport-046",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Sam Maguire, after whom the football cup is named, was from Dunmanway in which county?",
+    "choices": [
+      "Mayo",
+      "Dublin",
+      "Kerry",
+      "Cork"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Sam_Maguire",
+    "checked": true
+  },
+  {
+    "id": "sport-047",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In 1947 the All-Ireland football final between Cavan and Kerry was played in which city?",
+    "choices": [
+      "New York",
+      "Boston",
+      "London",
+      "Chicago"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/1947_All-Ireland_Senior_Football_Championship_final",
+    "checked": true
+  },
+  {
+    "id": "sport-048",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Galway's 1980 All-Ireland hurling win ended a wait for the title since which year?",
+    "choices": [
+      "1943",
+      "1953",
+      "1933",
+      "1923"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/1980_All-Ireland_Senior_Hurling_Championship",
+    "checked": true
+  },
+  {
+    "id": "sport-049",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Dublin's run of six All-Ireland senior football titles in a row ended with the 2020 win. Which year did it start?",
+    "choices": [
+      "2015",
+      "2013",
+      "2014",
+      "2016"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Dublin_GAA",
+    "checked": true
+  },
+  {
+    "id": "sport-050",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which county won four All-Ireland senior hurling titles in a row from 1941 to 1944?",
+    "choices": [
+      "Cork",
+      "Limerick",
+      "Kilkenny",
+      "Tipperary"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Cork_GAA",
+    "checked": true
+  },
+  {
+    "id": "sport-051",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which county won its first All-Ireland senior football title in 2002?",
+    "choices": [
+      "Monaghan",
+      "Armagh",
+      "Tyrone",
+      "Derry"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/2002_All-Ireland_Senior_Football_Championship",
+    "checked": true
+  },
+  {
+    "id": "sport-052",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The O'Duffy Cup is awarded to the senior champions of which sport?",
+    "choices": [
+      "Handball",
+      "Ladies' football",
+      "Rounders",
+      "Camogie"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/O%27Duffy_Cup",
+    "checked": true
+  },
+  {
+    "id": "sport-053",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which year was the GAA's Rule 27, banning members from playing 'foreign games', abolished?",
+    "choices": [
+      "1971",
+      "1981",
+      "1951",
+      "1961"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Gaelic_Athletic_Association",
+    "checked": true
+  },
+  {
+    "id": "sport-054",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Hill 16 at Croke Park is reputed to have been built partly from rubble from which event?",
+    "choices": [
+      "The Emergency",
+      "The 1913 Lockout",
+      "The Great Famine",
+      "The 1916 Easter Rising"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Hill_16",
+    "checked": true
+  },
+  {
+    "id": "sport-055",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "John Treacy won Olympic silver in 1984 in which event?",
+    "choices": [
+      "Marathon",
+      "Steeplechase",
+      "10,000 metres",
+      "5000 metres"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/John_Treacy",
+    "checked": true
+  },
+  {
+    "id": "sport-056",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Pat O'Callaghan won Ireland's first Olympic gold as an independent state, in 1928, in which event?",
+    "choices": [
+      "Discus throw",
+      "Shot put",
+      "Javelin",
+      "Hammer throw"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Pat_O%27Callaghan",
+    "checked": true
+  },
+  {
+    "id": "sport-057",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Eamonn Coghlan won the 1983 World Championships 5000 metres in which city?",
+    "choices": [
+      "Gothenburg",
+      "Helsinki",
+      "Stuttgart",
+      "Rome"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Eamonn_Coghlan",
+    "checked": true
+  },
+  {
+    "id": "sport-058",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "Which boxing legend fought Al 'Blue' Lewis at Croke Park in 1972, drawing a bigger crowd than most Dublin pubs on a Friday?",
+    "choices": [
+      "Sonny Liston",
+      "Joe Frazier",
+      "Muhammad Ali",
+      "George Foreman"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Muhammad_Ali",
+    "checked": true
+  },
+  {
+    "id": "sport-059",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "Which flamboyant English boxer lost twice to Steve Collins in 1995 after plenty of pre-fight talking?",
+    "choices": [
+      "Naseem Hamed",
+      "Nigel Benn",
+      "Chris Eubank",
+      "Joe Calzaghe"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Steve_Collins",
+    "checked": true
+  },
+  {
+    "id": "sport-060",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "Which Kerry footballer has the nickname 'The Gooch'?",
+    "choices": [
+      "Paul Galvin",
+      "Colm Cooper",
+      "Kieran Donaghy",
+      "Declan O'Sullivan"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Colm_Cooper",
+    "checked": true
+  },
+  {
+    "id": "sport-061",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "The Poc Fada, a long-distance hurling competition, takes place in which mountains?",
+    "choices": [
+      "Cooley Mountains",
+      "Wicklow Mountains",
+      "Slieve Bloom Mountains",
+      "Galtee Mountains"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Poc_Fada",
+    "checked": true
+  },
+  {
+    "id": "sport-062",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "Kilkenny's hurlers, loved by their fans and hated by everyone else in the pub, have which nickname?",
+    "choices": [
+      "The Tribesmen",
+      "The Dubs",
+      "The Rebels",
+      "The Cats"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Kilkenny_GAA",
+    "checked": true
+  },
+  {
+    "id": "sport-063",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Kenny Egan won Olympic silver in Beijing 2008 in which boxing division?",
+    "choices": [
+      "Welterweight",
+      "Light-heavyweight",
+      "Heavyweight",
+      "Middleweight"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Kenneth_Egan",
+    "checked": true
+  },
+  {
+    "id": "sport-064",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "pub",
+    "question": "Which Kerry legend ran a famous pub in Ceann Trá (Ventry) in the Dingle Peninsula Gaeltacht?",
+    "choices": [
+      "Pat Spillane",
+      "Páidí Ó Sé",
+      "Jack O'Shea",
+      "Mick O'Dwyer"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/P%C3%A1id%C3%AD_%C3%93_S%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "sport-065",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "pub",
+    "question": "Michael Conlan's 2016 Olympic bantamweight loss prompted an angry public rant. Who beat him?",
+    "choices": [
+      "Murodjon Akhmadaliev",
+      "Robeisy Ramírez",
+      "Vladimir Nikitin",
+      "Shakur Stevenson"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Michael_Conlan_(boxer)",
+    "checked": true
+  },
+  {
+    "id": "sport-066",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "John Pius Boland, from Dublin, won gold at the 1896 Athens Olympics in which sport?",
+    "choices": [
+      "Shooting",
+      "Cycling",
+      "Tennis",
+      "Fencing"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/John_Pius_Boland",
+    "checked": true
+  },
+  {
+    "id": "sport-067",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Artist Jack B. Yeats won an Olympic silver medal in 1924 in which event?",
+    "choices": [
+      "Painting",
+      "Sculpture",
+      "Music",
+      "Poetry"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Jack_Butler_Yeats",
+    "checked": true
+  },
+  {
+    "id": "sport-068",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Bob Tisdall won Olympic gold for Ireland in 1932 in which event?",
+    "choices": [
+      "400 metres hurdles",
+      "110 metres hurdles",
+      "High jump",
+      "3000 metres steeplechase"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Bob_Tisdall",
+    "checked": true
+  },
+  {
+    "id": "sport-069",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Paddy Barnes won Olympic bronze medals in 2008 and 2012 in which weight class?",
+    "choices": [
+      "Bantamweight",
+      "Lightweight",
+      "Light flyweight",
+      "Welterweight"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Paddy_Barnes",
+    "checked": true
+  },
+  {
+    "id": "sport-070",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The standard marathon distance of 42.195 km is derived from the course of the Olympic Games held in which year?",
+    "choices": [
+      "1908",
+      "1948",
+      "1896",
+      "1924"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Marathon",
+    "checked": true
+  },
+  {
+    "id": "sport-071",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In which year was the Camogie Association founded?",
+    "choices": [
+      "1924",
+      "1904",
+      "1934",
+      "1884"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Camogie",
+    "checked": true
+  },
+  {
+    "id": "sport-072",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In which year was the Ladies' Gaelic Football Association founded?",
+    "choices": [
+      "1924",
+      "1984",
+      "1974",
+      "1944"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Ladies%27_Gaelic_Football_Association",
+    "checked": true
+  },
+  {
+    "id": "sport-073",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Clare's 1995 All-Ireland hurling title was their first since which year?",
+    "choices": [
+      "1914",
+      "1948",
+      "1895",
+      "1932"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/1995_All-Ireland_Senior_Hurling_Championship",
+    "checked": true
+  },
+  {
+    "id": "sport-074",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who managed Wexford to the 1996 All-Ireland senior hurling title?",
+    "choices": [
+      "Cyril Farrell",
+      "Ger Loughnane",
+      "Babs Keating",
+      "Liam Griffin"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/1996_All-Ireland_Senior_Hurling_Championship",
+    "checked": true
+  },
+  {
+    "id": "sport-075",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Croke Park hosted the opening ceremony of which international event in 2003?",
+    "choices": [
+      "Europe's Ryder Cup",
+      "Commonwealth Games",
+      "Special Olympics World Summer Games",
+      "World Student Games"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Croke_Park",
+    "checked": true
+  },
+  {
+    "id": "sport-076",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Kerry's Mick O'Connell, a great of Gaelic football, came from which island?",
+    "choices": [
+      "Great Blasket",
+      "Achill Island",
+      "Inishmore",
+      "Valentia Island"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Mick_O%27Connell",
+    "checked": true
+  },
+  {
+    "id": "sport-077",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Belfast's Wayne McCullough won Olympic silver in 1992 in which boxing weight class?",
+    "choices": [
+      "Lightweight",
+      "Bantamweight",
+      "Flyweight",
+      "Welterweight"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Wayne_McCullough",
+    "checked": true
+  },
+  {
+    "id": "sport-078",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Sonia O'Sullivan won the 1995 World Championships 5000 metres title in which city?",
+    "choices": [
+      "Athens",
+      "Gothenburg",
+      "Seville",
+      "Stuttgart"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Sonia_O%27Sullivan",
+    "checked": true
+  },
+  {
+    "id": "sport-079",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In 1960, which county became the first from Northern Ireland to win the Sam Maguire Cup?",
+    "choices": [
+      "Derry",
+      "Tyrone",
+      "Down",
+      "Armagh"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Down_GAA",
+    "checked": true
+  },
+  {
+    "id": "sport-080",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Muhammad Ali's Irish great-grandfather Abe Grady came from which Clare town?",
+    "choices": [
+      "Ennis",
+      "Kilrush",
+      "Shannon",
+      "Ennistymon"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Muhammad_Ali",
+    "checked": true
+  },
+  {
+    "id": "sport-081",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Mary Peters won Olympic pentathlon gold for Britain in 1972 in which city?",
+    "choices": [
+      "Moscow",
+      "Munich",
+      "Mexico City",
+      "Montreal"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Mary_Peters_(athlete)",
+    "checked": true
+  },
+  {
+    "id": "sport-082",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The Ulster Football Championship final is traditionally played at St Tiernach's Park in which Monaghan town?",
+    "choices": [
+      "Castleblayney",
+      "Carrickmacross",
+      "Ballybay",
+      "Clones"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/St_Tiernach%27s_Park",
+    "checked": true
+  },
+  {
+    "id": "sport-083",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In which year did Ireland first compete at the Olympics as an independent nation?",
+    "choices": [
+      "1912",
+      "1924",
+      "1932",
+      "1920"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Ireland_at_the_Olympics",
+    "checked": true
+  },
+  {
+    "id": "sport-084",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is boxer Carl Frampton's nickname?",
+    "choices": [
+      "The Wolf",
+      "The Jackal",
+      "The Hitman",
+      "The Cobra"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Carl_Frampton",
+    "checked": true
+  },
+  {
+    "id": "sport-085",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Paul O'Donovan and Fintan McCarthy won Olympic gold in 2020 in which rowing event?",
+    "choices": [
+      "Single sculls",
+      "Coxless four",
+      "Men's eight",
+      "Lightweight double sculls"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Paul_O%27Donovan",
+    "checked": true
+  },
+  {
+    "id": "sport-086",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In 2014, which Northern Irish golfer won the Open Championship at Royal Liverpool?",
+    "choices": [
+      "Graeme McDowell",
+      "Rory McIlroy",
+      "Darren Clarke",
+      "Pádraig Harrington"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/2014_Open_Championship",
+    "checked": true
+  },
+  {
+    "id": "sport-087",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Who managed the Republic of Ireland team that reached the quarter-finals of the 1990 World Cup?",
+    "choices": [
+      "Jack Charlton",
+      "Brian Kerr",
+      "Eoin Hand",
+      "Mick McCarthy"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Jack_Charlton",
+    "checked": true
+  },
+  {
+    "id": "sport-088",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The Grand National is run each year at which English racecourse?",
+    "choices": [
+      "Ascot",
+      "Aintree",
+      "Cheltenham",
+      "Epsom"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Grand_National",
+    "checked": true
+  },
+  {
+    "id": "sport-089",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "Belfast snooker wizard and legendary hellraiser Alex Higgins was nicknamed what?",
+    "choices": [
+      "The Hurricane",
+      "The Whirlwind",
+      "The Wizard",
+      "The Rocket"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Alex_Higgins",
+    "checked": true,
+    "note": "He won the world title in 1972 and 1982."
+  },
+  {
+    "id": "sport-090",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Irishman won the 1987 Tour de France?",
+    "choices": [
+      "Dan Martin",
+      "Seán Kelly",
+      "Stephen Roche",
+      "Nicolas Roche"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Stephen_Roche",
+    "checked": true
+  },
+  {
+    "id": "sport-091",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which racehorse won the Grand National three times, in 1973, 1974 and 1977?",
+    "choices": [
+      "Arkle",
+      "Aldaniti",
+      "Desert Orchid",
+      "Red Rum"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Red_Rum",
+    "checked": true
+  },
+  {
+    "id": "sport-092",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Ireland player headed the winner against England at Euro 1988?",
+    "choices": [
+      "Paul McGrath",
+      "Ray Houghton",
+      "Tony Cascarino",
+      "Frank Stapleton"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Ray_Houghton",
+    "checked": true
+  },
+  {
+    "id": "sport-093",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The O'Donovan brothers, famous Olympic rowers, come from which west Cork town?",
+    "choices": [
+      "Bantry",
+      "Skibbereen",
+      "Clonakilty",
+      "Kinsale"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Paul_O%27Donovan",
+    "checked": true
+  },
+  {
+    "id": "sport-094",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Irish golfer won the Open Championship in both 2007 and 2008?",
+    "choices": [
+      "Shane Lowry",
+      "Pádraig Harrington",
+      "Darren Clarke",
+      "Paul McGinley"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/P%C3%A1draig_Harrington",
+    "checked": true
+  },
+  {
+    "id": "sport-095",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Irish province did rugby great Brian O'Driscoll play for?",
+    "choices": [
+      "Munster",
+      "Leinster",
+      "Ulster",
+      "Connacht"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Brian_O%27Driscoll",
+    "checked": true
+  },
+  {
+    "id": "sport-096",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which country hosted the 2010 FIFA World Cup?",
+    "choices": [
+      "Brazil",
+      "South Africa",
+      "Japan",
+      "Germany"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup",
+    "checked": true
+  },
+  {
+    "id": "sport-097",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which country won the 2014 FIFA World Cup, played in Brazil?",
+    "choices": [
+      "Argentina",
+      "Spain",
+      "Netherlands",
+      "Germany"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup",
+    "checked": true
+  },
+  {
+    "id": "sport-098",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Belfast footballer George Best won the 1968 European Cup with which club?",
+    "choices": [
+      "Celtic",
+      "Arsenal",
+      "Manchester United",
+      "Liverpool"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/George_Best",
+    "checked": true
+  },
+  {
+    "id": "sport-099",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The Tour de France traditionally finishes on the Champs-Élysées in which city?",
+    "choices": [
+      "Paris",
+      "Marseille",
+      "Lyon",
+      "Nice"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Tour_de_France",
+    "checked": true
+  },
+  {
+    "id": "sport-100",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the highest possible break in a frame of snooker, without a free ball?",
+    "choices": [
+      "155",
+      "147",
+      "140",
+      "180"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Maximum_break",
+    "checked": true
+  },
+  {
+    "id": "sport-101",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In 2019, Shane Lowry won the Open at which Northern Irish course?",
+    "choices": [
+      "Ardglass",
+      "Portstewart",
+      "Royal County Down",
+      "Royal Portrush"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/2019_Open_Championship",
+    "checked": true
+  },
+  {
+    "id": "sport-102",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "In 1986, Diego Maradona scored his notorious 'Hand of God' goal against which country?",
+    "choices": [
+      "Ireland",
+      "England",
+      "Germany",
+      "Belgium"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Argentina_v_England_(1986_FIFA_World_Cup)",
+    "checked": true,
+    "note": "He scored a wonder goal minutes later."
+  },
+  {
+    "id": "sport-103",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "In golf slang, what is the '19th hole'?",
+    "choices": [
+      "The clubhouse bar",
+      "The practice range",
+      "The car park",
+      "The putting green"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Glossary_of_golf",
+    "checked": true
+  },
+  {
+    "id": "sport-104",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How many points is a try worth in rugby union?",
+    "choices": [
+      "5",
+      "4",
+      "7",
+      "3"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Try_(rugby_union)",
+    "checked": true
+  },
+  {
+    "id": "sport-105",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In golf, what is a score of one under par on a hole called?",
+    "choices": [
+      "Eagle",
+      "Albatross",
+      "Birdie",
+      "Bogey"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Glossary_of_golf",
+    "checked": true
+  },
+  {
+    "id": "sport-106",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which country's rugby team is known as the All Blacks?",
+    "choices": [
+      "Australia",
+      "New Zealand",
+      "Fiji",
+      "South Africa"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_national_rugby_union_team",
+    "checked": true
+  },
+  {
+    "id": "sport-107",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What colour jersey does the overall leader of the Tour de France wear?",
+    "choices": [
+      "Yellow",
+      "Red",
+      "Blue",
+      "Green"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Yellow_jersey",
+    "checked": true
+  },
+  {
+    "id": "sport-108",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Who scored the winning penalty in Ireland's shootout against Romania at the 1990 World Cup?",
+    "choices": [
+      "David O'Leary",
+      "Ronnie Whelan",
+      "Kevin Sheedy",
+      "Niall Quinn"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_knockout_stage",
+    "checked": true
+  },
+  {
+    "id": "sport-109",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Irish-trained horse won the Grand National in both 2018 and 2019?",
+    "choices": [
+      "Many Clouds",
+      "Rule The World",
+      "Minella Times",
+      "Tiger Roll"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Tiger_Roll",
+    "checked": true
+  },
+  {
+    "id": "sport-110",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Northern Ireland beat which host nation at the 1982 World Cup, with a goal from Gerry Armstrong?",
+    "choices": [
+      "Italy",
+      "France",
+      "Mexico",
+      "Spain"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Gerry_Armstrong_(footballer)",
+    "checked": true
+  },
+  {
+    "id": "sport-111",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Against which team did Ireland clinch the 2018 Six Nations Grand Slam on St Patrick's Day?",
+    "choices": [
+      "Scotland",
+      "France",
+      "England",
+      "Wales"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/2018_Six_Nations_Championship",
+    "checked": true
+  },
+  {
+    "id": "sport-112",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Northern Irishman won the 2011 Open at Royal St George's?",
+    "choices": [
+      "Michael Hoey",
+      "Rory McIlroy",
+      "Darren Clarke",
+      "Graeme McDowell"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/2011_Open_Championship",
+    "checked": true
+  },
+  {
+    "id": "sport-113",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Northern Irish golfer won the 2010 US Open at Pebble Beach?",
+    "choices": [
+      "Darren Clarke",
+      "Paul Casey",
+      "Graeme McDowell",
+      "Rory McIlroy"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/2010_U.S._Open_(golf)",
+    "checked": true
+  },
+  {
+    "id": "sport-114",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Irish-trained hurdler won the Champion Hurdle at Cheltenham in 1998, 1999 and 2000?",
+    "choices": [
+      "Istabraq",
+      "Dawn Run",
+      "Brave Inca",
+      "Hardy Eustace"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Istabraq",
+    "checked": true
+  },
+  {
+    "id": "sport-115",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Irish chaser won three Cheltenham Gold Cups in a row from 1964 to 1966?",
+    "choices": [
+      "Dawn Run",
+      "Kauto Star",
+      "Arkle",
+      "Best Mate"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Arkle",
+    "checked": true
+  },
+  {
+    "id": "sport-116",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The Irish Derby is run at which racecourse?",
+    "choices": [
+      "Leopardstown",
+      "Fairyhouse",
+      "Galway",
+      "The Curragh"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Irish_Derby",
+    "checked": true
+  },
+  {
+    "id": "sport-117",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Dublin snooker player won the 1997 World Championship?",
+    "choices": [
+      "Joe Swail",
+      "Fergal O'Brien",
+      "Dennis Taylor",
+      "Ken Doherty"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Ken_Doherty",
+    "checked": true
+  },
+  {
+    "id": "sport-118",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Dennis Taylor won the 1985 World Snooker final on the last black, against which player?",
+    "choices": [
+      "Ray Reardon",
+      "Steve Davis",
+      "Jimmy White",
+      "Stephen Hendry"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/1985_World_Snooker_Championship",
+    "checked": true
+  },
+  {
+    "id": "sport-119",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "Which Northern Ireland striker had fans chanting that he was 'on fire' at Euro 2016, despite never playing?",
+    "choices": [
+      "Kyle Lafferty",
+      "Conor Washington",
+      "Will Grigg",
+      "Josh Magennis"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Will_Grigg",
+    "checked": true
+  },
+  {
+    "id": "sport-120",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "Roy Keane was sent home from the 2002 World Cup after a row with which Ireland manager?",
+    "choices": [
+      "Jack Charlton",
+      "Mick McCarthy",
+      "Brian Kerr",
+      "Steve Staunton"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Saipan_incident",
+    "checked": true
+  },
+  {
+    "id": "sport-121",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "In the 2006 World Cup final, Zinedine Zidane was sent off for headbutting which Italian defender?",
+    "choices": [
+      "Marco Materazzi",
+      "Fabio Cannavaro",
+      "Andrea Pirlo",
+      "Gianluca Zambrotta"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_final",
+    "checked": true
+  },
+  {
+    "id": "sport-122",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In which county is the K Club, which hosted the 2006 Ryder Cup?",
+    "choices": [
+      "Kildare",
+      "Wicklow",
+      "Dublin",
+      "Meath"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/2006_Ryder_Cup",
+    "checked": true
+  },
+  {
+    "id": "sport-123",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "Which Irish stout became title sponsor of the Six Nations Championship from 2019?",
+    "choices": [
+      "Murphy's",
+      "Guinness",
+      "Beamish",
+      "Smithwick's"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Six_Nations_Championship",
+    "checked": true
+  },
+  {
+    "id": "sport-124",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "Which beer brand gave its name to rugby's European Cup from 1995 to 2014?",
+    "choices": [
+      "Heineken",
+      "Budweiser",
+      "Guinness",
+      "Carlsberg"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Heineken_Cup",
+    "checked": true
+  },
+  {
+    "id": "sport-125",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "Which French footballer notoriously aimed a 'kung-fu' kick at a fan at Selhurst Park in 1995?",
+    "choices": [
+      "Michel Platini",
+      "Didier Deschamps",
+      "Eric Cantona",
+      "Jean-Pierre Papin"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Eric_Cantona",
+    "checked": true
+  },
+  {
+    "id": "sport-126",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The Irish Grand National is run each year at which racecourse in County Meath?",
+    "choices": [
+      "Leopardstown",
+      "Fairyhouse",
+      "Navan",
+      "Punchestown"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Irish_Grand_National",
+    "checked": true
+  },
+  {
+    "id": "sport-127",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The Tour de France started in 1998 in which Irish city?",
+    "choices": [
+      "Cork",
+      "Galway",
+      "Dublin",
+      "Belfast"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/1998_Tour_de_France",
+    "checked": true
+  },
+  {
+    "id": "sport-128",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Munster won their first Heineken Cup in 2006, beating which French club in Cardiff?",
+    "choices": [
+      "Toulouse",
+      "Stade Français",
+      "Perpignan",
+      "Biarritz"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/2005%E2%80%9306_Heineken_Cup",
+    "checked": true
+  },
+  {
+    "id": "sport-129",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Leinster won their first Heineken Cup in 2009, beating which English club at Murrayfield?",
+    "choices": [
+      "Wasps",
+      "Northampton Saints",
+      "Saracens",
+      "Leicester Tigers"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Heineken_Cup",
+    "checked": true
+  },
+  {
+    "id": "sport-130",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "At which course did Rory McIlroy win his first major, the 2011 US Open?",
+    "choices": [
+      "Oakmont",
+      "Pinehurst",
+      "Congressional",
+      "Pebble Beach"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/2011_U.S._Open_(golf)",
+    "checked": true
+  },
+  {
+    "id": "sport-131",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In 1986, which Irish mare became the first horse to win both the Champion Hurdle and the Cheltenham Gold Cup?",
+    "choices": [
+      "Arkle",
+      "Dawn Run",
+      "Istabraq",
+      "Moscow Flyer"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Dawn_Run",
+    "checked": true
+  },
+  {
+    "id": "sport-132",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "The 1993 Grand National at Aintree was declared void after which problem at the start?",
+    "choices": [
+      "A false start",
+      "Thick fog",
+      "A flooded course",
+      "A jockeys' strike"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/1993_Grand_National",
+    "checked": true
+  },
+  {
+    "id": "sport-133",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "Which 100-1 outsider won the 1967 Grand National after a pile-up at the 23rd fence?",
+    "choices": [
+      "Honey End",
+      "Foinavon",
+      "Aldaniti",
+      "Red Alligator"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/1967_Grand_National",
+    "checked": true
+  },
+  {
+    "id": "sport-134",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Snooker's Dennis Taylor comes from Coalisland in which county?",
+    "choices": [
+      "Down",
+      "Tyrone",
+      "Antrim",
+      "Armagh"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Dennis_Taylor",
+    "checked": true
+  },
+  {
+    "id": "sport-135",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In 1987, Stephen Roche also won which other Grand Tour?",
+    "choices": [
+      "Tour de Suisse",
+      "Tour of Britain",
+      "Giro d'Italia",
+      "Vuelta a España"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Stephen_Roche",
+    "checked": true
+  },
+  {
+    "id": "sport-136",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Grand Tour did Seán Kelly win in 1988?",
+    "choices": [
+      "Giro d'Italia",
+      "Vuelta a España",
+      "Tour of Ireland",
+      "Tour de France"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Sean_Kelly_(cyclist)",
+    "checked": true
+  },
+  {
+    "id": "sport-137",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Who scored the only goal when Italy beat Ireland in the 1990 World Cup quarter-final in Rome?",
+    "choices": [
+      "Roberto Baggio",
+      "Gianluca Vialli",
+      "Salvatore Schillaci",
+      "Paolo Maldini"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_knockout_stage",
+    "checked": true
+  },
+  {
+    "id": "sport-138",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which year did Northern Ireland first play at the men's World Cup finals?",
+    "choices": [
+      "1982",
+      "1958",
+      "1966",
+      "1950"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "sport-139",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Northern Irishman won the 1947 Open Championship at Hoylake?",
+    "choices": [
+      "Harry Bradshaw",
+      "Christy O'Connor Snr",
+      "Fred Daly",
+      "Norman Drew"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/1947_Open_Championship",
+    "checked": true
+  },
+  {
+    "id": "sport-140",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The 2012 Ryder Cup comeback by Europe is known as the Miracle at which course?",
+    "choices": [
+      "Valhalla",
+      "Medinah",
+      "Oak Hill",
+      "Whistling Straits"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/2012_Ryder_Cup",
+    "checked": true
+  },
+  {
+    "id": "sport-141",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Irish golfer holed the putt that won the 2002 Ryder Cup for Europe at the Belfry?",
+    "choices": [
+      "Pádraig Harrington",
+      "Darren Clarke",
+      "Philip Walton",
+      "Paul McGinley"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/2002_Ryder_Cup",
+    "checked": true
+  },
+  {
+    "id": "sport-142",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Sea The Stars won the 2009 Epsom Derby for which Irish trainer?",
+    "choices": [
+      "Jim Bolger",
+      "John Oxx",
+      "Dermot Weld",
+      "Aidan O'Brien"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Sea_the_Stars",
+    "checked": true
+  },
+  {
+    "id": "sport-143",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In 2016, Ireland beat the All Blacks for the first time, in which American city?",
+    "choices": [
+      "Chicago",
+      "Houston",
+      "New York",
+      "Boston"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Ireland_national_rugby_union_team",
+    "checked": true
+  },
+  {
+    "id": "sport-144",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Dubliner won Serie A titles with Juventus in the early 1980s?",
+    "choices": [
+      "Liam Brady",
+      "Ronnie Whelan",
+      "Johnny Giles",
+      "Frank Stapleton"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Liam_Brady",
+    "checked": true
+  },
+  {
+    "id": "sport-145",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In 2014, which Northern Irish city hosted the opening stage of the Giro d'Italia?",
+    "choices": [
+      "Derry",
+      "Armagh",
+      "Newry",
+      "Belfast"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/2014_Giro_d%27Italia",
+    "checked": true
+  },
+  {
+    "id": "sport-146",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Irishman hit a 50-ball century against England at the 2011 Cricket World Cup?",
+    "choices": [
+      "Ed Joyce",
+      "Niall O'Brien",
+      "William Porterfield",
+      "Kevin O'Brien"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Kevin_O%27Brien_(cricketer)",
+    "checked": true
+  },
+  {
+    "id": "sport-147",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "At the 1949 Open at Royal St George's, Harry Bradshaw's ball finished in what unusual place?",
+    "choices": [
+      "A rabbit hole",
+      "A bird's nest",
+      "A broken bottle",
+      "A divot"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/1949_Open_Championship",
+    "checked": true
+  },
+  {
+    "id": "sport-148",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "At which course did Pádraig Harrington win the 2008 PGA Championship?",
+    "choices": [
+      "Oakland Hills",
+      "Southern Hills",
+      "Baltusrol",
+      "Hazeltine"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/2008_PGA_Championship",
+    "checked": true
+  },
+  {
+    "id": "sport-149",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Seán Kelly won which race seven years in a row from 1982 to 1988?",
+    "choices": [
+      "Tour of Flanders",
+      "Critérium du Dauphiné",
+      "Milan–San Remo",
+      "Paris–Nice"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Sean_Kelly_(cyclist)",
+    "checked": true
+  },
+  {
+    "id": "sport-150",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which hooker captained Ireland's 1948 Grand Slam side?",
+    "choices": [
+      "Ronnie Dawson",
+      "Tony O'Reilly",
+      "Karl Mullen",
+      "Jack Kyle"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Karl_Mullen",
+    "checked": true
+  },
+  {
+    "id": "sport-151",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Dublin club won the first FAI Cup in 1922?",
+    "choices": [
+      "Bohemians",
+      "St James's Gate",
+      "Shamrock Rovers",
+      "Shelbourne"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/FAI_Cup",
+    "checked": true
+  },
+  {
+    "id": "sport-152",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In 1949 the Republic of Ireland became the first team from outside the UK to beat England at home, at which ground?",
+    "choices": [
+      "Old Trafford",
+      "Villa Park",
+      "Goodison Park",
+      "Wembley"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "sport-153",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Snooker's Ken Doherty was born in which Dublin suburb?",
+    "choices": [
+      "Tallaght",
+      "Ranelagh",
+      "Clontarf",
+      "Finglas"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Ken_Doherty",
+    "checked": true
+  },
+  {
+    "id": "sport-154",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which monument classic did Dan Martin win in 2013?",
+    "choices": [
+      "Liège–Bastogne–Liège",
+      "Tour of Flanders",
+      "Paris–Roubaix",
+      "Milan–San Remo"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Dan_Martin_(cyclist)",
+    "checked": true
+  },
+  {
+    "id": "sport-155",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The Royal Cork Yacht Club, said to be the world's oldest, traces its origins to which year?",
+    "choices": [
+      "1775",
+      "1720",
+      "1815",
+      "1851"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Royal_Cork_Yacht_Club",
+    "checked": true
+  },
+  {
+    "id": "sport-156",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In which year was the first Boat Race between Oxford and Cambridge held?",
+    "choices": [
+      "1877",
+      "1856",
+      "1829",
+      "1900"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/The_Boat_Race",
+    "checked": true
+  },
+  {
+    "id": "sport-157",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who won the 1951 Open at Royal Portrush?",
+    "choices": [
+      "Max Faulkner",
+      "Peter Thomson",
+      "Fred Daly",
+      "Bobby Locke"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/1951_Open_Championship",
+    "checked": true
+  },
+  {
+    "id": "sport-158",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Eddie Jordan's F1 team won its first Grand Prix in 1998. Which one?",
+    "choices": [
+      "Belgian",
+      "British",
+      "French",
+      "Italian"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Jordan_Grand_Prix",
+    "checked": true
+  },
+  {
+    "id": "sport-159",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Vincent O'Brien trained three Grand National winners in a row from 1953; which won in 1955?",
+    "choices": [
+      "Quare Times",
+      "Early Mist",
+      "Royal Tan",
+      "Teal"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Vincent_O%27Brien",
+    "checked": true
+  },
+  {
+    "id": "sport-160",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The first America's Cup race, in 1851, was held around which island?",
+    "choices": [
+      "Jersey",
+      "Isle of Wight",
+      "Anglesey",
+      "Isle of Man"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/America%27s_Cup",
+    "checked": true
+  },
+  {
+    "id": "sport-161",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Alex Higgins won his first world title in 1972, beating which player in the final?",
+    "choices": [
+      "Eddie Charlton",
+      "John Spencer",
+      "Ray Reardon",
+      "Fred Davis"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/1972_World_Snooker_Championship",
+    "checked": true
+  },
+  {
+    "id": "sport-162",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Munster beat the All Blacks 12–0 in 1978 at which ground?",
+    "choices": [
+      "Lansdowne Road",
+      "Ravenhill",
+      "Musgrave Park",
+      "Thomond Park"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Munster_Rugby",
+    "checked": true
+  },
+  {
+    "id": "sport-163",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which jockey rode Arkle in his Cheltenham Gold Cup wins?",
+    "choices": [
+      "Bobby Beasley",
+      "Pat Taaffe",
+      "Charlie Swan",
+      "Tommy Carberry"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Arkle",
+    "checked": true
+  },
+  {
+    "id": "sport-164",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which jockey rode Istabraq to his Champion Hurdle wins?",
+    "choices": [
+      "Charlie Swan",
+      "Pat Taaffe",
+      "Barry Geraghty",
+      "Ruby Walsh"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Istabraq",
+    "checked": true
+  },
+  {
+    "id": "sport-165",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "At the 1989 Ryder Cup, Christy O'Connor Jr hit which club into the 18th green to win his match?",
+    "choices": [
+      "A 2-iron",
+      "A 5-iron",
+      "A 9-iron",
+      "A 7-iron"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Christy_O%27Connor_Jr.",
+    "checked": true
+  },
+  {
+    "id": "sport-166",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who managed Northern Ireland at the 1958 World Cup?",
+    "choices": [
+      "Billy Bingham",
+      "Danny Blanchflower",
+      "Peter Doherty",
+      "Bertie Peacock"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Peter_Doherty_(footballer)",
+    "checked": true
+  },
+  {
+    "id": "sport-167",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Ireland beat Pakistan at the 2007 Cricket World Cup by how many wickets?",
+    "choices": [
+      "Five",
+      "One",
+      "Three",
+      "Seven"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Ireland_national_cricket_team",
+    "checked": true
+  }
+]

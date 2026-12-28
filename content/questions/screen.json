@@ -1,0 +1,3056 @@
+[
+  {
+    "id": "screen-001",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Who won the Best Actor Oscar for playing Christy Brown in My Left Foot?",
+    "choices": [
+      "Richard Harris",
+      "Gabriel Byrne",
+      "Daniel Day-Lewis",
+      "Liam Neeson"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/My_Left_Foot",
+    "checked": true,
+    "note": "He won again for There Will Be Blood and Lincoln."
+  },
+  {
+    "id": "screen-002",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "On which fictional island is the sitcom Father Ted set?",
+    "choices": [
+      "Craggy Island",
+      "Barna Island",
+      "Rocky Island",
+      "Skellig Isle"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Father_Ted",
+    "checked": true
+  },
+  {
+    "id": "screen-003",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Colin Farrell and which Irish actor play hitmen in the 2008 film In Bruges?",
+    "choices": [
+      "Cillian Murphy",
+      "Brendan Gleeson",
+      "Gabriel Byrne",
+      "Colm Meaney"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/In_Bruges",
+    "checked": true
+  },
+  {
+    "id": "screen-004",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Roddy Doyle's The Commitments is about a soul band from which city?",
+    "choices": [
+      "Limerick",
+      "Dublin",
+      "Cork",
+      "Belfast"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/The_Commitments_(film)",
+    "checked": true
+  },
+  {
+    "id": "screen-005",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Irish actress won the Best Supporting Actress Oscar for My Left Foot?",
+    "choices": [
+      "Fionnula Flanagan",
+      "Brenda Fricker",
+      "Saoirse Ronan",
+      "Maureen O'Hara"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Brenda_Fricker",
+    "checked": true
+  },
+  {
+    "id": "screen-006",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Who writes and plays the title role of Agnes Brown in Mrs Brown's Boys?",
+    "choices": [
+      "Dara Ó Briain",
+      "Brendan O'Carroll",
+      "Pat Shortt",
+      "Ardal O'Hanlon"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Mrs._Brown%27s_Boys",
+    "checked": true,
+    "note": "Yes, a man in a dress."
+  },
+  {
+    "id": "screen-007",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The sitcom Derry Girls is set in which city?",
+    "choices": [
+      "Armagh",
+      "Derry",
+      "Galway",
+      "Belfast"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Derry_Girls",
+    "checked": true
+  },
+  {
+    "id": "screen-008",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Irish actress starred opposite John Wayne in The Quiet Man (1952)?",
+    "choices": [
+      "Greer Garson",
+      "Siobhán McKenna",
+      "Maureen O'Hara",
+      "Deborah Kerr"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/The_Quiet_Man",
+    "checked": true
+  },
+  {
+    "id": "screen-009",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Kerry island's monastery appears in Star Wars: The Force Awakens?",
+    "choices": [
+      "Inishvickillane",
+      "Valentia Island",
+      "Great Blasket",
+      "Skellig Michael"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Skellig_Michael",
+    "checked": true
+  },
+  {
+    "id": "screen-010",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Irish actor played Connell in the TV adaptation of Sally Rooney's Normal People?",
+    "choices": [
+      "Barry Keoghan",
+      "Domhnall Gleeson",
+      "Andrew Scott",
+      "Paul Mescal"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Normal_People_(TV_series)",
+    "checked": true,
+    "note": "Mescal is from Maynooth, Kildare."
+  },
+  {
+    "id": "screen-011",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Irish actor played James Bond in GoldenEye in 1995?",
+    "choices": [
+      "Pierce Brosnan",
+      "Sean Connery",
+      "Colin Farrell",
+      "Liam Neeson"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Pierce_Brosnan",
+    "checked": true
+  },
+  {
+    "id": "screen-012",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The 1997 film Titanic won how many Oscars, equalling the record set by Ben-Hur?",
+    "choices": [
+      "9",
+      "14",
+      "12",
+      "11"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+    "checked": true
+  },
+  {
+    "id": "screen-013",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "For which 2023 film did Cillian Murphy win Best Actor at the 2024 Oscars?",
+    "choices": [
+      "Poor Things",
+      "Killers of the Flower Moon",
+      "Oppenheimer",
+      "Barbie"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Cillian_Murphy",
+    "checked": true
+  },
+  {
+    "id": "screen-014",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which fictional continent is the TV series Game of Thrones mostly set?",
+    "choices": [
+      "Narnia",
+      "Hyrule",
+      "Westeros",
+      "Middle-earth"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Game_of_Thrones",
+    "checked": true
+  },
+  {
+    "id": "screen-015",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which 1993 Steven Spielberg film features dinosaurs cloned on an island theme park?",
+    "choices": [
+      "Jaws",
+      "E.T.",
+      "Jurassic Park",
+      "Hook"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Jurassic_Park_(film)",
+    "checked": true
+  },
+  {
+    "id": "screen-016",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In the Pixar film Ratatouille, what is the main character, Remy, by species?",
+    "choices": [
+      "A rat",
+      "A mouse",
+      "A squirrel",
+      "A hedgehog"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Ratatouille_(film)",
+    "checked": true
+  },
+  {
+    "id": "screen-017",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "Which Father Ted character is famous for shouting 'Drink! Feck! Arse! Girls!'?",
+    "choices": [
+      "Father Noel Furlong",
+      "Father Jack Hackett",
+      "Bishop Brennan",
+      "Father Dougal McGuire"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Father_Jack_Hackett",
+    "checked": true,
+    "note": "Played by the late Frank Kelly."
+  },
+  {
+    "id": "screen-018",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "Which brand of beer does Homer Simpson drink?",
+    "choices": [
+      "Duff",
+      "Springfield Gold",
+      "Buzz",
+      "Lager Lad"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Duff_Beer",
+    "checked": true
+  },
+  {
+    "id": "screen-019",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Disney film features the song 'Let It Go'?",
+    "choices": [
+      "Frozen",
+      "Moana",
+      "Brave",
+      "Tangled"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Frozen_(2013_film)",
+    "checked": true
+  },
+  {
+    "id": "screen-020",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "Which Irish comedian played the dim-witted Father Dougal in Father Ted?",
+    "choices": [
+      "Dermot Morgan",
+      "Tommy Tiernan",
+      "Ardal O'Hanlon",
+      "Graham Norton"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Ardal_O%27Hanlon",
+    "checked": true,
+    "note": "'Ah, go on, go on, go on.'"
+  },
+  {
+    "id": "screen-021",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is the fictional Dublin suburb where RTÉ's soap Fair City is set?",
+    "choices": [
+      "Carrigstown",
+      "Ballybeg",
+      "Ballymun Vale",
+      "Castleknock"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Fair_City",
+    "checked": true
+  },
+  {
+    "id": "screen-022",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Ryan's Daughter (1970) was largely filmed on which Kerry peninsula?",
+    "choices": [
+      "Beara Peninsula",
+      "Iveragh Peninsula",
+      "Dingle Peninsula",
+      "Inishowen"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Ryan%27s_Daughter",
+    "checked": true
+  },
+  {
+    "id": "screen-023",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Who succeeded Gay Byrne as host of The Late Late Show in 1999?",
+    "choices": [
+      "Gerry Ryan",
+      "Ryan Tubridy",
+      "Marty Whelan",
+      "Pat Kenny"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/The_Late_Late_Show_(Irish_talk_show)",
+    "checked": true
+  },
+  {
+    "id": "screen-024",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Who directed The Banshees of Inisherin (2022)?",
+    "choices": [
+      "Jim Sheridan",
+      "Neil Jordan",
+      "Lenny Abrahamson",
+      "Martin McDonagh"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/The_Banshees_of_Inisherin",
+    "checked": true
+  },
+  {
+    "id": "screen-025",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Irish actor played Dumbledore in the first two Harry Potter films?",
+    "choices": [
+      "Peter O'Toole",
+      "Michael Gambon",
+      "Brendan Gleeson",
+      "Richard Harris"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Richard_Harris",
+    "checked": true
+  },
+  {
+    "id": "screen-026",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In the film Brooklyn, Eilis Lacey leaves which Wexford town for New York?",
+    "choices": [
+      "Wexford",
+      "Enniscorthy",
+      "New Ross",
+      "Gorey"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Brooklyn_(2015_film)",
+    "checked": true
+  },
+  {
+    "id": "screen-027",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The TV series Peaky Blinders is set in which English city?",
+    "choices": [
+      "Birmingham",
+      "Leeds",
+      "Liverpool",
+      "Manchester"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Peaky_Blinders_(TV_series)",
+    "checked": true
+  },
+  {
+    "id": "screen-028",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Irish actor played Chief Miles O'Brien in Star Trek: The Next Generation?",
+    "choices": [
+      "Stephen Rea",
+      "Colm Meaney",
+      "Liam Cunningham",
+      "Gabriel Byrne"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Colm_Meaney",
+    "checked": true
+  },
+  {
+    "id": "screen-029",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "Which Friends star appeared in the 1993 horror film Leprechaun?",
+    "choices": [
+      "Lisa Kudrow",
+      "Jennifer Aniston",
+      "Courteney Cox",
+      "Matt LeBlanc"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Leprechaun_(film)",
+    "checked": true,
+    "note": "She has reportedly been slagged about it ever since."
+  },
+  {
+    "id": "screen-030",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "Barman Sam Malone in Cheers was formerly a pitcher for which baseball team?",
+    "choices": [
+      "Boston Red Sox",
+      "Los Angeles Dodgers",
+      "New York Yankees",
+      "Chicago Cubs"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Sam_Malone",
+    "checked": true
+  },
+  {
+    "id": "screen-031",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "Dara Ó Briain was long-time host of which BBC panel show?",
+    "choices": [
+      "8 Out of 10 Cats",
+      "Mock the Week",
+      "QI",
+      "Have I Got News for You"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Dara_%C3%93_Briain",
+    "checked": true
+  },
+  {
+    "id": "screen-032",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "Michael Fassbender grew up in which Kerry town, famous for its lakes and pubs?",
+    "choices": [
+      "Tralee",
+      "Killarney",
+      "Kenmare",
+      "Dingle"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Michael_Fassbender",
+    "checked": true
+  },
+  {
+    "id": "screen-033",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The song 'Falling Slowly' won the 2008 Best Original Song Oscar. From which film?",
+    "choices": [
+      "Sing Street",
+      "Brooklyn",
+      "Once",
+      "The Commitments"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Falling_Slowly",
+    "checked": true
+  },
+  {
+    "id": "screen-034",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Game of Thrones was largely filmed at Titanic Studios in which city?",
+    "choices": [
+      "Cork",
+      "Belfast",
+      "Derry",
+      "Dublin"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Game_of_Thrones",
+    "checked": true
+  },
+  {
+    "id": "screen-035",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "For which 2007 film did Saoirse Ronan receive her first Oscar nomination, aged 13?",
+    "choices": [
+      "Brooklyn",
+      "Hanna",
+      "Lady Bird",
+      "Atonement"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Saoirse_Ronan",
+    "checked": true
+  },
+  {
+    "id": "screen-036",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Irish actor played Bill Weasley in the Harry Potter films?",
+    "choices": [
+      "Cillian Murphy",
+      "Barry Keoghan",
+      "Paul Mescal",
+      "Domhnall Gleeson"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Domhnall_Gleeson",
+    "checked": true
+  },
+  {
+    "id": "screen-037",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In which decade did RTÉ's famous Late Late Toy Show first air?",
+    "choices": [
+      "The 1980s",
+      "The 1960s",
+      "The 1990s",
+      "The 1970s"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/The_Late_Late_Toy_Show",
+    "checked": true,
+    "note": "First aired in 1975."
+  },
+  {
+    "id": "screen-038",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The film Angela's Ashes (1999) is set mainly in which Irish city?",
+    "choices": [
+      "Cork",
+      "Limerick",
+      "Waterford",
+      "Galway"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Angela%27s_Ashes_(film)",
+    "checked": true
+  },
+  {
+    "id": "screen-039",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which character does Cillian Murphy play in Peaky Blinders?",
+    "choices": [
+      "Arthur Shelby",
+      "Michael Gray",
+      "Tommy Shelby",
+      "Alfie Solomons"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Peaky_Blinders_(TV_series)",
+    "checked": true
+  },
+  {
+    "id": "screen-040",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Who created the sitcom Derry Girls?",
+    "choices": [
+      "Lisa McGee",
+      "Roma Downey",
+      "Sharon Horgan",
+      "Joanna Scanlan"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Derry_Girls",
+    "checked": true
+  },
+  {
+    "id": "screen-041",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Neil Jordan won the 1993 Oscar for Best Original Screenplay for which film?",
+    "choices": [
+      "Michael Collins",
+      "Interview with the Vampire",
+      "The Crying Game",
+      "Mona Lisa"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Neil_Jordan",
+    "checked": true
+  },
+  {
+    "id": "screen-042",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Who directed the 1989 film My Left Foot?",
+    "choices": [
+      "Jim Sheridan",
+      "Alan Parker",
+      "Pat O'Connor",
+      "Neil Jordan"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/My_Left_Foot",
+    "checked": true
+  },
+  {
+    "id": "screen-043",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Irish actor starred in Martin McDonagh's Oscar-winning short film Six Shooter?",
+    "choices": [
+      "Brendan Gleeson",
+      "Brian Cox",
+      "Colin Farrell",
+      "Stephen Rea"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Six_Shooter_(film)",
+    "checked": true
+  },
+  {
+    "id": "screen-044",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Kilkenny animation studio made The Secret of Kells and Wolfwalkers?",
+    "choices": [
+      "Boulder Media",
+      "Giant Animation",
+      "Brown Bag Films",
+      "Cartoon Saloon"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Cartoon_Saloon",
+    "checked": true
+  },
+  {
+    "id": "screen-045",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The animated film Wolfwalkers (2020) is set in which Irish town in 1650?",
+    "choices": [
+      "Drogheda",
+      "Kilkenny",
+      "Wexford",
+      "Kinsale"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Wolfwalkers",
+    "checked": true
+  },
+  {
+    "id": "screen-046",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Irish director was nominated for Best Director for the 2015 film Room?",
+    "choices": [
+      "Lenny Abrahamson",
+      "Jim Sheridan",
+      "Paddy Breathnach",
+      "John Crowley"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Lenny_Abrahamson",
+    "checked": true
+  },
+  {
+    "id": "screen-047",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "For which 2022 film was Paul Mescal nominated for the Best Actor Oscar?",
+    "choices": [
+      "Foe",
+      "God's Creatures",
+      "Aftersun",
+      "Normal People"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Paul_Mescal",
+    "checked": true
+  },
+  {
+    "id": "screen-048",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "For which 2022 film was Colin Farrell nominated for the Best Actor Oscar?",
+    "choices": [
+      "The Batman",
+      "After Yang",
+      "The Banshees of Inisherin",
+      "Thirteen Lives"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Colin_Farrell",
+    "checked": true
+  },
+  {
+    "id": "screen-049",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Daniel Day-Lewis won his third Best Actor Oscar for which 2012 film?",
+    "choices": [
+      "Gangs of New York",
+      "Lincoln",
+      "There Will Be Blood",
+      "Phantom Thread"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Daniel_Day-Lewis",
+    "checked": true
+  },
+  {
+    "id": "screen-050",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Who co-wrote Father Ted with Graham Linehan?",
+    "choices": [
+      "Stephen Merchant",
+      "Dermot Morgan",
+      "Ardal O'Hanlon",
+      "Arthur Mathews"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Father_Ted",
+    "checked": true
+  },
+  {
+    "id": "screen-051",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which actress played the tea-pouring housekeeper Mrs Doyle in Father Ted?",
+    "choices": [
+      "Kathy Burke",
+      "Pauline McLynn",
+      "Fionnula Flanagan",
+      "Brenda Fricker"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Pauline_McLynn",
+    "checked": true,
+    "note": "'Ah go on, go on, go on.'"
+  },
+  {
+    "id": "screen-052",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which year did RTÉ's Fair City first air?",
+    "choices": [
+      "1984",
+      "1989",
+      "1979",
+      "1994"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Fair_City",
+    "checked": true
+  },
+  {
+    "id": "screen-053",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The Quiet Man (1952) was filmed around which County Mayo village?",
+    "choices": [
+      "Cong",
+      "Westport",
+      "Belmullet",
+      "Ballina"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Cong,_County_Mayo",
+    "checked": true
+  },
+  {
+    "id": "screen-054",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The Omaha Beach scenes of Saving Private Ryan were filmed at Curracloe Beach in which county?",
+    "choices": [
+      "Donegal",
+      "Clare",
+      "Wexford",
+      "Kerry"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Saving_Private_Ryan",
+    "checked": true
+  },
+  {
+    "id": "screen-055",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The exterior of the Craggy Island parochial house in Father Ted is in which county?",
+    "choices": [
+      "Galway",
+      "Kerry",
+      "Clare",
+      "Mayo"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Father_Ted",
+    "checked": true
+  },
+  {
+    "id": "screen-056",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "Which regular at the Cheers bar has the surname Peterson?",
+    "choices": [
+      "Woody",
+      "Cliff",
+      "Norm",
+      "Frasier"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Norm_Peterson",
+    "checked": true
+  },
+  {
+    "id": "screen-057",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "Which English director made The Snapper, the 1993 film about Sharon Curley's unplanned pregnancy?",
+    "choices": [
+      "Ken Loach",
+      "Alan Parker",
+      "Stephen Frears",
+      "Mike Leigh"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/The_Snapper_(film)",
+    "checked": true,
+    "note": "Based on the Roddy Doyle novel."
+  },
+  {
+    "id": "screen-058",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "Which future James Bond starred in Disney's Darby O'Gill and the Little People (1959)?",
+    "choices": [
+      "Roger Moore",
+      "Sean Connery",
+      "George Lazenby",
+      "Pierce Brosnan"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Darby_O%27Gill_and_the_Little_People",
+    "checked": true
+  },
+  {
+    "id": "screen-059",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "Graham Norton grew up in which County Cork town?",
+    "choices": [
+      "Skibbereen",
+      "Bandon",
+      "Clonakilty",
+      "Mallow"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Graham_Norton",
+    "checked": true,
+    "note": "Cork has claimed him ever since."
+  },
+  {
+    "id": "screen-060",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "In Lenny Abrahamson's Garage (2007), Pat Shortt plays a petrol station attendant named what?",
+    "choices": [
+      "Mossie",
+      "Seán",
+      "Josie",
+      "Packie"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Garage_(film)",
+    "checked": true
+  },
+  {
+    "id": "screen-061",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "In Peaky Blinders, what is the name of the Shelby family's local pub?",
+    "choices": [
+      "The Old Crown",
+      "The Garrison",
+      "The Blind Beggar",
+      "The Rose"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Peaky_Blinders_(TV_series)",
+    "checked": true
+  },
+  {
+    "id": "screen-062",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Ruth Negga was nominated for the Best Actress Oscar for which 2016 film?",
+    "choices": [
+      "Loving",
+      "Jackie",
+      "Hidden Figures",
+      "Moonlight"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Ruth_Negga",
+    "checked": true
+  },
+  {
+    "id": "screen-063",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Richard Harris was nominated for the Best Actor Oscar for which 1990 Irish-set film?",
+    "choices": [
+      "Patriot Games",
+      "The Commitments",
+      "The Field",
+      "Cry, the Beloved Country"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/The_Field_(1990_film)",
+    "checked": true
+  },
+  {
+    "id": "screen-064",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Gabriel Byrne starred in which 1990 gangster film by the Coen brothers?",
+    "choices": [
+      "Raising Arizona",
+      "Fargo",
+      "Miller's Crossing",
+      "Barton Fink"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Miller%27s_Crossing",
+    "checked": true
+  },
+  {
+    "id": "screen-065",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Irish actor was nominated for the Best Actor Oscar for The Crying Game?",
+    "choices": [
+      "Stephen Rea",
+      "Brendan Gleeson",
+      "Liam Neeson",
+      "Gabriel Byrne"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Stephen_Rea",
+    "checked": true
+  },
+  {
+    "id": "screen-066",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "RTÉ's 1980 drama Strumpet City is set around which 1913 event?",
+    "choices": [
+      "The Land War",
+      "The Great Famine",
+      "The Easter Rising",
+      "The Dublin Lockout"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Strumpet_City",
+    "checked": true
+  },
+  {
+    "id": "screen-067",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who created the RTÉ crime drama Love/Hate?",
+    "choices": [
+      "Stuart Carolan",
+      "Tom Murphy",
+      "Allan Cubitt",
+      "Joe O'Byrne"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Love/Hate_(TV_series)",
+    "checked": true
+  },
+  {
+    "id": "screen-068",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Zig and Zag first became famous as puppets on which RTÉ children's programme?",
+    "choices": [
+      "Wanderly Wagon",
+      "Jigsaw",
+      "The Den",
+      "Bosco"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Zig_and_Zag",
+    "checked": true
+  },
+  {
+    "id": "screen-069",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which RTÉ satirical show of the 1970s was presented by Frank Hall?",
+    "choices": [
+      "Scrap Saturday",
+      "The Network Show",
+      "Hall's Pictorial Weekly",
+      "Nighthawks"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Hall%27s_Pictorial_Weekly",
+    "checked": true
+  },
+  {
+    "id": "screen-070",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In the Name of the Father (1993) tells the story of which wrongly convicted group?",
+    "choices": [
+      "The Birmingham Six",
+      "The Tooting Three",
+      "The Maguire Seven",
+      "The Guildford Four"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/In_the_Name_of_the_Father_(film)",
+    "checked": true
+  },
+  {
+    "id": "screen-071",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Ardmore Studios, home to many Irish productions, is in which Wicklow town?",
+    "choices": [
+      "Bray",
+      "Arklow",
+      "Greystones",
+      "Wicklow Town"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Ardmore_Studios",
+    "checked": true
+  },
+  {
+    "id": "screen-072",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Ken Loach's The Wind That Shakes the Barley won which top prize at Cannes in 2006?",
+    "choices": [
+      "The Palme d'Or",
+      "The Jury Prize",
+      "The Caméra d'Or",
+      "The Grand Prix"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/The_Wind_That_Shakes_the_Barley_(film)",
+    "checked": true
+  },
+  {
+    "id": "screen-073",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who wrote the screenplay of the 2015 film Brooklyn?",
+    "choices": [
+      "Jim Sheridan",
+      "Roddy Doyle",
+      "Nick Hornby",
+      "Colm Tóibín"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Brooklyn_(2015_film)",
+    "checked": true
+  },
+  {
+    "id": "screen-074",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The 2011 Brendan Gleeson film The Guard is set in which Irish region?",
+    "choices": [
+      "The Burren",
+      "The Rosses",
+      "Connemara",
+      "Inishowen"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/The_Guard_(2011_film)",
+    "checked": true
+  },
+  {
+    "id": "screen-075",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The 2014 film Calvary, starring Brendan Gleeson as a priest, is set in which county?",
+    "choices": [
+      "Leitrim",
+      "Longford",
+      "Roscommon",
+      "Sligo"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Calvary_(2014_film)",
+    "checked": true
+  },
+  {
+    "id": "screen-076",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Irish-language rap-trio film was Ireland's submission for the 2025 Oscars?",
+    "choices": [
+      "Kneecap",
+      "An Cailín Ciúin",
+      "Róise & Frank",
+      "Arracht"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Kneecap_(film)",
+    "checked": true
+  },
+  {
+    "id": "screen-077",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which director's final film, in 1987, was an adaptation of James Joyce's The Dead?",
+    "choices": [
+      "Orson Welles",
+      "John Huston",
+      "David Lean",
+      "John Ford"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/The_Dead_(1987_film)",
+    "checked": true
+  },
+  {
+    "id": "screen-078",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who directed Ryan's Daughter (1970)?",
+    "choices": [
+      "Carol Reed",
+      "John Ford",
+      "Michael Powell",
+      "David Lean"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Ryan%27s_Daughter",
+    "checked": true
+  },
+  {
+    "id": "screen-079",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which director filmed much of Barry Lyndon (1975) in Ireland?",
+    "choices": [
+      "Stanley Kubrick",
+      "John Boorman",
+      "Roman Polanski",
+      "Ridley Scott"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Barry_Lyndon",
+    "checked": true
+  },
+  {
+    "id": "screen-080",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which actor played Jimmy Rabbitte Sr, the father of the band manager, in The Commitments?",
+    "choices": [
+      "Gabriel Byrne",
+      "Colm Meaney",
+      "Brendan Gleeson",
+      "Ciarán Hinds"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/The_Commitments_(film)",
+    "checked": true
+  },
+  {
+    "id": "screen-081",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who directed The Commitments (1991)?",
+    "choices": [
+      "Terry Gilliam",
+      "Stephen Frears",
+      "Alan Parker",
+      "Jim Sheridan"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/The_Commitments_(film)",
+    "checked": true
+  },
+  {
+    "id": "screen-082",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Irish-language film was nominated for Best International Feature at the 2023 Oscars?",
+    "choices": [
+      "Wolfwalkers",
+      "The Quiet Girl",
+      "Arracht",
+      "Kneecap"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/The_Quiet_Girl",
+    "checked": true
+  },
+  {
+    "id": "screen-083",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which band, formed in Dublin in 1976, released The Joshua Tree in 1987?",
+    "choices": [
+      "U2",
+      "Horslips",
+      "The Boomtown Rats",
+      "Thin Lizzy"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/U2",
+    "checked": true
+  },
+  {
+    "id": "screen-084",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Who was the lead singer of The Cranberries, the band from Limerick?",
+    "choices": [
+      "Enya",
+      "Dolores O'Riordan",
+      "Mary Black",
+      "Sinéad O'Connor"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/The_Cranberries",
+    "checked": true
+  },
+  {
+    "id": "screen-085",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which band released 'Fairytale of New York' in 1987 with Kirsty MacColl?",
+    "choices": [
+      "The Pogues",
+      "The Undertones",
+      "Thin Lizzy",
+      "The Dubliners"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Fairytale_of_New_York",
+    "checked": true
+  },
+  {
+    "id": "screen-086",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which Irish town were the boy band Westlife formed in 1998?",
+    "choices": [
+      "Dundalk",
+      "Galway",
+      "Tralee",
+      "Sligo"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Westlife",
+    "checked": true
+  },
+  {
+    "id": "screen-087",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Irish singer-songwriter had a 2013 hit with 'Take Me to Church'?",
+    "choices": [
+      "Gavin James",
+      "Hozier",
+      "Damien Rice",
+      "Dermot Kennedy"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Take_Me_to_Church_(Hozier_song)",
+    "checked": true
+  },
+  {
+    "id": "screen-088",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Irish musician organised the Live Aid concerts of 1985 with Midge Ure?",
+    "choices": [
+      "Van Morrison",
+      "Bob Geldof",
+      "Phil Lynott",
+      "Bono"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Live_Aid",
+    "checked": true
+  },
+  {
+    "id": "screen-089",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which dance show began as the interval act of the 1994 Eurovision Song Contest in Dublin?",
+    "choices": [
+      "Riverdance",
+      "Celtic Woman",
+      "Feet of Flames",
+      "Lord of the Dance"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Riverdance",
+    "checked": true
+  },
+  {
+    "id": "screen-090",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Irish music manager, later a talent-show judge, put together Boyzone in 1993?",
+    "choices": [
+      "Larry Gogan",
+      "Ronan Keating",
+      "Louis Walsh",
+      "Simon Cowell"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Boyzone",
+    "checked": true
+  },
+  {
+    "id": "screen-091",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Jamaican reggae star recorded 'No Woman, No Cry'?",
+    "choices": [
+      "Desmond Dekker",
+      "Peter Tosh",
+      "Jimmy Cliff",
+      "Bob Marley"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/No_Woman,_No_Cry",
+    "checked": true
+  },
+  {
+    "id": "screen-092",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which band released 'Bohemian Rhapsody' in 1975?",
+    "choices": [
+      "The Beatles",
+      "Queen",
+      "Pink Floyd",
+      "Led Zeppelin"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Bohemian_Rhapsody",
+    "checked": true
+  },
+  {
+    "id": "screen-093",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which singer released the album Thriller in 1982?",
+    "choices": [
+      "Prince",
+      "Michael Jackson",
+      "Lionel Richie",
+      "Stevie Wonder"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Thriller_(album)",
+    "checked": true
+  },
+  {
+    "id": "screen-094",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Swedish group won Eurovision in 1974 with 'Waterloo'?",
+    "choices": [
+      "Roxette",
+      "Europe",
+      "Ace of Base",
+      "ABBA"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Waterloo_(song)",
+    "checked": true
+  },
+  {
+    "id": "screen-095",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How many strings does a standard acoustic guitar have?",
+    "choices": [
+      "Five",
+      "Four",
+      "Eight",
+      "Six"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Guitar",
+    "checked": true
+  },
+  {
+    "id": "screen-096",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which band released the album Abbey Road in 1969?",
+    "choices": [
+      "The Who",
+      "The Rolling Stones",
+      "The Beatles",
+      "The Kinks"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Abbey_Road",
+    "checked": true
+  },
+  {
+    "id": "screen-097",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "From which Irish city did The Cranberries come?",
+    "choices": [
+      "Cork",
+      "Waterford",
+      "Galway",
+      "Limerick"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/The_Cranberries",
+    "checked": true
+  },
+  {
+    "id": "screen-098",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Clannad, formed in the early 1970s, come from the Gaeltacht of Gweedore in which county?",
+    "choices": [
+      "Galway",
+      "Mayo",
+      "Kerry",
+      "Donegal"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Clannad",
+    "checked": true
+  },
+  {
+    "id": "screen-099",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which singer was a founder member of the folk group Planxty in 1972?",
+    "choices": [
+      "Ronnie Drew",
+      "Christy Moore",
+      "Paddy Reilly",
+      "Luke Kelly"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Planxty",
+    "checked": true
+  },
+  {
+    "id": "screen-100",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which organisation runs the annual Fleadh Cheoil na hÉireann?",
+    "choices": [
+      "Gael Linn",
+      "Conradh na Gaeilge",
+      "Comhaltas Ceoltóirí Éireann",
+      "Irish Music Rights Organisation"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Comhaltas_Ceolt%C3%B3ir%C3%AD_%C3%89ireann",
+    "checked": true
+  },
+  {
+    "id": "screen-101",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which singer won Eurovision for Ireland in 1992 with 'Why Me?'",
+    "choices": [
+      "Dana",
+      "Eimear Quinn",
+      "Niamh Kavanagh",
+      "Linda Martin"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1992",
+    "checked": true
+  },
+  {
+    "id": "screen-102",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In which year did Thin Lizzy frontman Phil Lynott die?",
+    "choices": [
+      "1979",
+      "1981",
+      "1991",
+      "1986"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Phil_Lynott",
+    "checked": true
+  },
+  {
+    "id": "screen-103",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "On US television in 1992, Sinéad O'Connor tore up a photograph of which public figure?",
+    "choices": [
+      "Pope John Paul II",
+      "Ronald Reagan",
+      "Queen Elizabeth II",
+      "Mary Robinson"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Sin%C3%A9ad_O%27Connor",
+    "checked": true
+  },
+  {
+    "id": "screen-104",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Sharon Shannon, from Co. Clare, is best known for playing which instrument?",
+    "choices": [
+      "Uilleann pipes",
+      "Flute",
+      "Harp",
+      "Accordion"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Sharon_Shannon",
+    "checked": true
+  },
+  {
+    "id": "screen-105",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "What cheeky nickname do some Dubliners give the Molly Malone statue on Suffolk Street?",
+    "choices": [
+      "The Belle with the Bell",
+      "The Tart with the Cart",
+      "The Girl with the Whirl",
+      "The Lass with the Glass"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Molly_Malone",
+    "checked": true
+  },
+  {
+    "id": "screen-106",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "Which puppet turkey sang 'Irelande Douze Pointe' for Ireland at Eurovision 2008?",
+    "choices": [
+      "Zig and Zag",
+      "Podge and Rodge",
+      "Dustin the Turkey",
+      "Bosco"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Ireland_in_the_Eurovision_Song_Contest_2008",
+    "checked": true
+  },
+  {
+    "id": "screen-107",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "Which 1967 Dubliners hit tells of a drunk husband finding odd things at home on each night of the week?",
+    "choices": [
+      "Raglan Road",
+      "Black Velvet Band",
+      "The Rocky Road to Dublin",
+      "Seven Drunken Nights"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Seven_Drunken_Nights",
+    "checked": true
+  },
+  {
+    "id": "screen-108",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "With which band did The Pogues score a UK top ten hit in 1987 with 'The Irish Rover'?",
+    "choices": [
+      "Planxty",
+      "The Wolfe Tones",
+      "The Clancy Brothers",
+      "The Dubliners"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/The_Irish_Rover",
+    "checked": true
+  },
+  {
+    "id": "screen-109",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "'Fairytale of New York' opens with a man sobering up on Christmas Eve in which place?",
+    "choices": [
+      "A hospital ward",
+      "A pawn shop",
+      "A Broadway theatre",
+      "A drunk tank"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Fairytale_of_New_York",
+    "checked": true
+  },
+  {
+    "id": "screen-110",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "According to historian T. M. Devine, 'The Wild Rover' was originally written as what kind of song?",
+    "choices": [
+      "A sea shanty",
+      "A hunting song",
+      "A lullaby",
+      "A temperance song"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Wild_Rover",
+    "checked": true,
+    "note": "Ironic, given how it is sung in pubs."
+  },
+  {
+    "id": "screen-111",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which composer wrote the Ninth Symphony, which ends with the 'Ode to Joy'?",
+    "choices": [
+      "Mozart",
+      "Haydn",
+      "Brahms",
+      "Beethoven"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)",
+    "checked": true
+  },
+  {
+    "id": "screen-112",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which band released The Dark Side of the Moon in 1973?",
+    "choices": [
+      "Genesis",
+      "Deep Purple",
+      "Led Zeppelin",
+      "Pink Floyd"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon",
+    "checked": true
+  },
+  {
+    "id": "screen-113",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which girl group had a 1996 debut hit with 'Wannabe'?",
+    "choices": [
+      "Spice Girls",
+      "All Saints",
+      "Eternal",
+      "Girls Aloud"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Wannabe",
+    "checked": true
+  },
+  {
+    "id": "screen-114",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In which Austrian city was Mozart born in 1756?",
+    "choices": [
+      "Vienna",
+      "Salzburg",
+      "Innsbruck",
+      "Linz"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+    "checked": true
+  },
+  {
+    "id": "screen-115",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which year were The Chieftains formed in Dublin?",
+    "choices": [
+      "1970",
+      "1962",
+      "1955",
+      "1975"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/The_Chieftains",
+    "checked": true
+  },
+  {
+    "id": "screen-116",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which singer won Eurovision in Oslo in 1996 for Ireland with 'The Voice'?",
+    "choices": [
+      "Eimear Quinn",
+      "Marie Reidy",
+      "Niamh Kavanagh",
+      "Linda Martin"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1996",
+    "checked": true
+  },
+  {
+    "id": "screen-117",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which song won Eurovision for Ireland in Dublin in 1994?",
+    "choices": [
+      "Rock 'n' Roll Kids",
+      "The Voice",
+      "In Your Eyes",
+      "Why Me?"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1994",
+    "checked": true
+  },
+  {
+    "id": "screen-118",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which song did Jedward perform for Ireland at Eurovision 2011 in Düsseldorf?",
+    "choices": [
+      "Dynamite",
+      "Bad Romance",
+      "Waterline",
+      "Lipstick"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Ireland_in_the_Eurovision_Song_Contest_2011",
+    "checked": true
+  },
+  {
+    "id": "screen-119",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Donegal-born blues-rock guitarist led the band Taste in the late 1960s?",
+    "choices": [
+      "Phil Lynott",
+      "Rory Gallagher",
+      "Gary Moore",
+      "Eric Bell"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Rory_Gallagher",
+    "checked": true
+  },
+  {
+    "id": "screen-120",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The Cranberries' 'Zombie' (1994) responded to a 1993 bombing in which English town?",
+    "choices": [
+      "Warrington",
+      "Birmingham",
+      "Coventry",
+      "Manchester"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Zombie_(The_Cranberries_song)",
+    "checked": true
+  },
+  {
+    "id": "screen-121",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which year did Pete St. John write 'The Fields of Athenry'?",
+    "choices": [
+      "1989",
+      "1969",
+      "1959",
+      "1979"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/The_Fields_of_Athenry",
+    "checked": true
+  },
+  {
+    "id": "screen-122",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which English lawyer wrote the lyrics of 'Danny Boy' in 1910?",
+    "choices": [
+      "Frederic Weatherly",
+      "Percy French",
+      "Charles Kickham",
+      "Thomas Moore"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Danny_Boy",
+    "checked": true
+  },
+  {
+    "id": "screen-123",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Dublin band released their debut album Dogrel in 2019?",
+    "choices": [
+      "Inhaler",
+      "Kodaline",
+      "The Murder Capital",
+      "Fontaines D.C."
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Fontaines_D.C.",
+    "checked": true
+  },
+  {
+    "id": "screen-124",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "The Pogues were first called Pogue Mahone, from the Irish 'póg mo thóin', meaning what?",
+    "choices": [
+      "Pour me a pint",
+      "Hold my coat",
+      "Mind your head",
+      "Kiss my arse"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/The_Pogues",
+    "checked": true
+  },
+  {
+    "id": "screen-125",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "In which Dublin pub on Merrion Row did The Dubliners start playing in 1962?",
+    "choices": [
+      "Doheny & Nesbitt's",
+      "The Brazen Head",
+      "O'Donoghue's",
+      "Toner's"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/The_Dubliners",
+    "checked": true
+  },
+  {
+    "id": "screen-126",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "In the ballad 'The Black Velvet Band', what fate befalls the narrator after he is tricked into theft?",
+    "choices": [
+      "Transported to Australia",
+      "Hanged in Dublin",
+      "Fined a hundred pounds",
+      "Pressed into the navy"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Black_Velvet_Band",
+    "checked": true
+  },
+  {
+    "id": "screen-127",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which city was Handel's Messiah first performed, in April 1742?",
+    "choices": [
+      "Hamburg",
+      "Vienna",
+      "London",
+      "Dublin"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Messiah_(Handel)",
+    "checked": true,
+    "note": "Fishamble Street, in aid of local charities."
+  },
+  {
+    "id": "screen-128",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Nigerian musician is regarded as the pioneer of Afrobeat?",
+    "choices": [
+      "Salif Keita",
+      "Hugh Masekela",
+      "King Sunny Adé",
+      "Fela Kuti"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Fela_Kuti",
+    "checked": true
+  },
+  {
+    "id": "screen-129",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The 1997 album Buena Vista Social Club, produced by Ry Cooder, celebrated music from which country?",
+    "choices": [
+      "Mexico",
+      "Puerto Rico",
+      "Brazil",
+      "Cuba"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Buena_Vista_Social_Club_(album)",
+    "checked": true
+  },
+  {
+    "id": "screen-130",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "'The Girl from Ipanema', a 1964 hit, is a classic of which Brazilian style?",
+    "choices": [
+      "Tango",
+      "Calypso",
+      "Bossa nova",
+      "Samba"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/The_Girl_from_Ipanema",
+    "checked": true
+  },
+  {
+    "id": "screen-131",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Céline Dion won Eurovision in 1988 for Switzerland in which city?",
+    "choices": [
+      "Brussels",
+      "Cork",
+      "Lausanne",
+      "Dublin"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1988",
+    "checked": true
+  },
+  {
+    "id": "screen-132",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who wrote 'Why Me?', Linda Martin's Eurovision winner of 1992?",
+    "choices": [
+      "Phil Coulter",
+      "Bill Whelan",
+      "Johnny Logan",
+      "Brendan Graham"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Why_Me%3F_%28Linda_Martin_song%29",
+    "checked": true
+  },
+  {
+    "id": "screen-133",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The blind harper Turlough O'Carolan died in which year?",
+    "choices": [
+      "1692",
+      "1845",
+      "1798",
+      "1738"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Turlough_O%27Carolan",
+    "checked": true
+  },
+  {
+    "id": "screen-134",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who composed the score for the 1959 Irish documentary film Mise Éire?",
+    "choices": [
+      "Brian Boydell",
+      "Seóirse Bodley",
+      "Seán Ó Riada",
+      "Aloys Fleischmann"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Mise_%C3%89ire_(film)",
+    "checked": true
+  },
+  {
+    "id": "screen-135",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which future Chieftains founder played in Seán Ó Riada's ensemble Ceoltóirí Chualann?",
+    "choices": [
+      "Paddy Moloney",
+      "Matt Molloy",
+      "Séan Potts",
+      "Liam O'Flynn"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Ceolt%C3%B3ir%C3%AD_Chualann",
+    "checked": true
+  },
+  {
+    "id": "screen-136",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In which year was Comhaltas Ceoltóirí Éireann founded?",
+    "choices": [
+      "1932",
+      "1922",
+      "1951",
+      "1966"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Comhaltas_Ceolt%C3%B3ir%C3%AD_%C3%89ireann",
+    "checked": true
+  },
+  {
+    "id": "screen-137",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Irish band released the 1973 album The Táin, based on the Cattle Raid of Cooley?",
+    "choices": [
+      "Planxty",
+      "Horslips",
+      "Moving Hearts",
+      "Clannad"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Horslips",
+    "checked": true
+  },
+  {
+    "id": "screen-138",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Van Morrison fronted which Belfast band whose 1964 song 'Gloria' became a garage-rock standard?",
+    "choices": [
+      "Them",
+      "The Undertones",
+      "Ash",
+      "Taste"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Them_(band)",
+    "checked": true
+  },
+  {
+    "id": "screen-139",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Belfast punk band released 'Alternative Ulster' in 1978?",
+    "choices": [
+      "Rudi",
+      "Stiff Little Fingers",
+      "The Undertones",
+      "The Outcasts"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Stiff_Little_Fingers",
+    "checked": true
+  },
+  {
+    "id": "screen-140",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In which country was Chris de Burgh, of 'The Lady in Red' (1986), born?",
+    "choices": [
+      "Ireland",
+      "South Africa",
+      "Argentina",
+      "Canada"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Chris_de_Burgh",
+    "checked": true
+  },
+  {
+    "id": "screen-141",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Waterford-born singer had a 1972 US number one with 'Alone Again (Naturally)'?",
+    "choices": [
+      "Chris de Burgh",
+      "Johnny Logan",
+      "Joe Dolan",
+      "Gilbert O'Sullivan"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Gilbert_O%27Sullivan",
+    "checked": true
+  },
+  {
+    "id": "screen-142",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Niamh Kavanagh won Eurovision for Ireland in 1993, in Millstreet, with which song?",
+    "choices": [
+      "Hold Me Now",
+      "Why Me?",
+      "The Voice",
+      "In Your Eyes"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1993",
+    "checked": true
+  },
+  {
+    "id": "screen-143",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which showband singer from Mullingar had a 1969 hit with 'Make Me an Island'?",
+    "choices": [
+      "Joe Dolan",
+      "Brendan Bowyer",
+      "Dickie Rock",
+      "Big Tom"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Joe_Dolan",
+    "checked": true
+  },
+  {
+    "id": "screen-144",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What was the title of The Pogues' 1984 debut album?",
+    "choices": [
+      "Red Roses for Me",
+      "Peace and Love",
+      "Hell's Ditch",
+      "Rum Sodomy & the Lash"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/The_Pogues",
+    "checked": true
+  },
+  {
+    "id": "screen-145",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Neneh Cherry's 1994 hit 'Seven Seconds' was a duet with which Senegalese singer?",
+    "choices": [
+      "Ismaël Lô",
+      "Youssou N'Dour",
+      "Baaba Maal",
+      "Salif Keita"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Seven_Seconds_(song)",
+    "checked": true
+  },
+  {
+    "id": "screen-146",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which country won the first Eurovision Song Contest, held in Lugano in 1956?",
+    "choices": [
+      "Netherlands",
+      "France",
+      "Switzerland",
+      "Italy"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1956",
+    "checked": true
+  },
+  {
+    "id": "screen-147",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In which year was Tuvan throat singing added to UNESCO's Representative List of the Intangible Cultural Heritage of Humanity?",
+    "choices": [
+      "2015",
+      "1998",
+      "2009",
+      "2003"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Tuvan_throat_singing",
+    "checked": true
+  },
+  {
+    "id": "screen-148",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The kora, a 21-string harp-lute, comes from which region?",
+    "choices": [
+      "Central Asia",
+      "The Balkans",
+      "West Africa",
+      "The Andes"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Kora_(instrument)",
+    "checked": true
+  },
+  {
+    "id": "screen-149",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In Doctor Who, what is the name of the Doctor's time-travelling spaceship?",
+    "choices": [
+      "Time Rover",
+      "Vortex Cruiser",
+      "Chrono Cab",
+      "TARDIS"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Doctor_Who",
+    "checked": true,
+    "note": "It looks like a British police box on the outside."
+  },
+  {
+    "id": "screen-150",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In the sitcom Friends, what is the name of the coffee house where the gang hangs out?",
+    "choices": [
+      "Bean There",
+      "Central Perk",
+      "The Daily Grind",
+      "Java Joe's"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Friends",
+    "checked": true
+  },
+  {
+    "id": "screen-151",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In Toy Story, what is the name of the space ranger action figure that Andy receives?",
+    "choices": [
+      "Buzz Lightyear",
+      "Slinky",
+      "Hamm",
+      "Rex"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Toy_Story",
+    "checked": true
+  },
+  {
+    "id": "screen-152",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "What is the name of the bar owned by Moe Szyslak in The Simpsons?",
+    "choices": [
+      "The Drunken Clam",
+      "Moe's Tavern",
+      "Duff's Bar",
+      "The Kwik Pub"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/The_Simpsons",
+    "checked": true
+  },
+  {
+    "id": "screen-153",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "What is the name of the pub run by Annie Walker and others in Coronation Street?",
+    "choices": [
+      "The Bull",
+      "The Rovers Return",
+      "The Woolpack",
+      "The Queen Victoria"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Coronation_Street",
+    "checked": true
+  },
+  {
+    "id": "screen-154",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which director made the 1960 thriller Psycho?",
+    "choices": [
+      "Alfred Hitchcock",
+      "Orson Welles",
+      "Steven Spielberg",
+      "Stanley Kubrick"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Psycho_(1960_film)",
+    "checked": true
+  },
+  {
+    "id": "screen-155",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which director made the 1972 gangster film The Godfather?",
+    "choices": [
+      "Francis Ford Coppola",
+      "Sidney Lumet",
+      "Martin Scorsese",
+      "Brian De Palma"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/The_Godfather",
+    "checked": true
+  },
+  {
+    "id": "screen-156",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In Disney's 1937 film Snow White, how many dwarfs does Snow White meet?",
+    "choices": [
+      "Nine",
+      "Five",
+      "Six",
+      "Seven"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
+    "checked": true
+  },
+  {
+    "id": "screen-157",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In the film Jaws, which kind of man-eating shark attacks beachgoers at a New England resort town?",
+    "choices": [
+      "Bull shark",
+      "Hammerhead",
+      "Tiger shark",
+      "Great white"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Jaws_(film)",
+    "checked": true
+  },
+  {
+    "id": "screen-158",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Ros na Rún, shown on TG4, is a soap opera in which language?",
+    "choices": [
+      "Breton",
+      "Irish",
+      "Welsh",
+      "Scottish Gaelic"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Ros_na_Rún",
+    "checked": true
+  },
+  {
+    "id": "screen-159",
+    "category": "screen",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In The Wizard of Oz (1939), what is the name of Dorothy's dog?",
+    "choices": [
+      "Rufus",
+      "Toto",
+      "Scout",
+      "Benji"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/The_Wizard_of_Oz_(1939_film)",
+    "checked": true
+  },
+  {
+    "id": "screen-160",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which actor plays nightclub owner Rick Blaine in the classic film Casablanca?",
+    "choices": [
+      "James Stewart",
+      "Humphrey Bogart",
+      "Clark Gable",
+      "Cary Grant"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Casablanca_(film)",
+    "checked": true
+  },
+  {
+    "id": "screen-161",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which film won the Academy Award for Best Picture at the 92nd Academy Awards?",
+    "choices": [
+      "Ford v Ferrari",
+      "1917",
+      "Joker",
+      "Parasite"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Parasite_(2019_film)",
+    "checked": true
+  },
+  {
+    "id": "screen-162",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The sitcom Fawlty Towers is set in a hotel in which English seaside town?",
+    "choices": [
+      "Scarborough",
+      "Blackpool",
+      "Torquay",
+      "Brighton"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Fawlty_Towers",
+    "checked": true
+  },
+  {
+    "id": "screen-163",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which actor plays the title role in the 1996 film Michael Collins?",
+    "choices": [
+      "Gabriel Byrne",
+      "Pierce Brosnan",
+      "Liam Neeson",
+      "Brendan Gleeson"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Michael_Collins_(film)",
+    "checked": true
+  },
+  {
+    "id": "screen-164",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In Wallace and Gromit, which type of cheese is Wallace especially fond of?",
+    "choices": [
+      "Brie",
+      "Cheddar",
+      "Stilton",
+      "Wensleydale"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Wallace_and_Gromit",
+    "checked": true
+  },
+  {
+    "id": "screen-165",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "What is the name of the local pub where Del Boy and his mates drink in Only Fools and Horses?",
+    "choices": [
+      "The Nag's Head",
+      "The Rovers Return",
+      "The Winchester",
+      "The Dog and Duck"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Only_Fools_and_Horses",
+    "checked": true
+  },
+  {
+    "id": "screen-166",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In the comedy Waking Ned, the villagers of Tullymore try to claim the money of a dead man who won what?",
+    "choices": [
+      "The football pools",
+      "A horse race",
+      "A raffle",
+      "The Irish National Lottery"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Waking_Ned",
+    "checked": true
+  },
+  {
+    "id": "screen-167",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "In Shaun of the Dead, which pub do Shaun and Ed make for when the zombies take over?",
+    "choices": [
+      "The Winchester",
+      "The Slaughtered Lamb",
+      "The Nag's Head",
+      "The Rovers Return"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Shaun_of_the_Dead",
+    "checked": true,
+    "note": "Have a nice cold pint and wait for all of this to blow over."
+  },
+  {
+    "id": "screen-168",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "Which Irish rock band hit the charts in 1973 with their version of the folk song 'Whiskey in the Jar'?",
+    "choices": [
+      "Stiff Little Fingers",
+      "The Undertones",
+      "Horslips",
+      "Thin Lizzy"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Whiskey_in_the_Jar",
+    "checked": true
+  },
+  {
+    "id": "screen-169",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The Corrs, the family band behind 'Breathless', come from which County Louth town?",
+    "choices": [
+      "Ardee",
+      "Carlingford",
+      "Dundalk",
+      "Drogheda"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/The_Corrs",
+    "checked": true
+  },
+  {
+    "id": "screen-170",
+    "category": "screen",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In the Cartoon Saloon film Song of the Sea, the young girl Saoirse is revealed to be which mythical creature?",
+    "choices": [
+      "A púca",
+      "A selkie",
+      "A banshee",
+      "A leprechaun"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Song_of_the_Sea_(2014_film)",
+    "checked": true
+  },
+  {
+    "id": "screen-171",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Brendan Gleeson played which wizard in the fifth and seventh Harry Potter films?",
+    "choices": [
+      "Sirius Black",
+      "Alastor 'Mad-Eye' Moody",
+      "Rubeus Hagrid",
+      "Remus Lupin"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Brendan_Gleeson",
+    "checked": true
+  },
+  {
+    "id": "screen-172",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Chris O'Dowd's sitcom Moone Boy follows a boy growing up in which County Roscommon town?",
+    "choices": [
+      "Strokestown",
+      "Castlerea",
+      "Boyle",
+      "Roscommon"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Moone_Boy",
+    "checked": true
+  },
+  {
+    "id": "screen-173",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In Cartoon Saloon's The Breadwinner, young Parvana lives under the Taliban in which city?",
+    "choices": [
+      "Tehran",
+      "Kandahar",
+      "Herat",
+      "Kabul"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/The_Breadwinner_(2017_film)",
+    "checked": true
+  },
+  {
+    "id": "screen-174",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which 1987 film used the Cliffs of Moher as the filming location for its 'Cliffs of Insanity'?",
+    "choices": [
+      "Willow",
+      "Labyrinth",
+      "The Princess Bride",
+      "The NeverEnding Story"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Cliffs_of_Moher",
+    "checked": true
+  },
+  {
+    "id": "screen-175",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Johnny Logan won the Eurovision Song Contest in 1980 with which song?",
+    "choices": [
+      "Rock 'n' Roll Kids",
+      "Why Me",
+      "Hold Me Now",
+      "What's Another Year"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Johnny_Logan_(singer)",
+    "checked": true
+  },
+  {
+    "id": "screen-176",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Thin Lizzy album includes 'The Boys Are Back in Town'?",
+    "choices": [
+      "Jailbreak",
+      "Black Rose",
+      "Vagabonds of the Western World",
+      "Live and Dangerous"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Jailbreak_(album)",
+    "checked": true
+  },
+  {
+    "id": "screen-177",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which actor played Fr. Peter Clifford in series one to three of Ballykissangel?",
+    "choices": [
+      "Martin Clunes",
+      "Robson Green",
+      "Stephen Tompkinson",
+      "Dermot Morgan"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Ballykissangel",
+    "checked": true
+  },
+  {
+    "id": "screen-178",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Japanese director made the 1954 film Seven Samurai?",
+    "choices": [
+      "Takeshi Kitano",
+      "Akira Kurosawa",
+      "Hayao Miyazaki",
+      "Yasujirō Ozu"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Seven_Samurai",
+    "checked": true
+  },
+  {
+    "id": "screen-179",
+    "category": "screen",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which 2013 TV series was filmed at Ashford Studios and in County Wicklow?",
+    "choices": [
+      "Game of Thrones",
+      "Vikings",
+      "Downton Abbey",
+      "Peaky Blinders"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Vikings_(2013_TV_series)",
+    "checked": true
+  },
+  {
+    "id": "screen-180",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "pub",
+    "question": "Fitzgerald's, a pub in Avoca, was used as a primary exterior set in which TV series?",
+    "choices": [
+      "Ballyfermot Blues",
+      "The Riordans",
+      "Ballykissangel",
+      "Glenroe"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Ballykissangel",
+    "checked": true
+  },
+  {
+    "id": "screen-181",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who was announced as the director of the 2022 Cartoon Saloon film My Father's Dragon?",
+    "choices": [
+      "Nora Twomey",
+      "Ross Stewart",
+      "Paul Young",
+      "Tomm Moore"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/My_Father%27s_Dragon",
+    "checked": true
+  },
+  {
+    "id": "screen-182",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The Dark Hedges was used as which road in the TV series Game of Thrones?",
+    "choices": [
+      "The Rose Road",
+      "The King's Road",
+      "The Iron Road",
+      "The Red Road"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Dark_Hedges",
+    "checked": true
+  },
+  {
+    "id": "screen-183",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In which year did the rural drama The Riordans begin on RTÉ?",
+    "choices": [
+      "1972",
+      "1961",
+      "1965",
+      "1969"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/The_Riordans",
+    "checked": true
+  },
+  {
+    "id": "screen-184",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who directed the 2015 film The Lobster, shot largely in Dublin and County Kerry?",
+    "choices": [
+      "Yorgos Lanthimos",
+      "Lenny Abrahamson",
+      "Martin McDonagh",
+      "John Michael McDonagh"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/The_Lobster_(film)",
+    "checked": true
+  },
+  {
+    "id": "screen-185",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "David Lynch co-created the TV series Twin Peaks with which writer?",
+    "choices": [
+      "Mark Frost",
+      "Chris Carter",
+      "David Chase",
+      "Aaron Sorkin"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Twin_Peaks",
+    "checked": true
+  },
+  {
+    "id": "screen-186",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Though set in Ireland, the comedy Waking Ned was actually filmed on which island?",
+    "choices": [
+      "Orkney",
+      "The Isle of Wight",
+      "Anglesey",
+      "The Isle of Man"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Waking_Ned",
+    "checked": true
+  },
+  {
+    "id": "screen-187",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Trim Castle in County Meath was presented as the walled city of York in which Mel Gibson film?",
+    "choices": [
+      "The Patriot",
+      "Apocalypto",
+      "Braveheart",
+      "Mad Max"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Trim_Castle",
+    "checked": true
+  },
+  {
+    "id": "screen-188",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Dana won the Eurovision Song Contest in 1970 with which song?",
+    "choices": [
+      "What's Another Year",
+      "Hold Me Now",
+      "All Kinds of Everything",
+      "Why Me"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Dana_(Irish_singer)",
+    "checked": true
+  },
+  {
+    "id": "screen-189",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The long-running RTÉ drama Glenroe is set in a fictional village in which county?",
+    "choices": [
+      "Kilkenny",
+      "Mayo",
+      "Wicklow",
+      "Kerry"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Glenroe",
+    "checked": true
+  },
+  {
+    "id": "screen-190",
+    "category": "screen",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who directed the 1981 film Excalibur, shot on location in County Wicklow, County Tipperary and County Kerry?",
+    "choices": [
+      "Terry Gilliam",
+      "Ridley Scott",
+      "John Boorman",
+      "Neil Jordan"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Excalibur_(film)",
+    "checked": true
+  }
+]

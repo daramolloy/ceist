@@ -1,0 +1,2490 @@
+[
+  {
+    "id": "abroad-001",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which crop failure caused the Great Famine of the 1840s in Ireland?",
+    "choices": [
+      "Wheat",
+      "Turnip",
+      "Potato",
+      "Oats"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)",
+    "checked": true
+  },
+  {
+    "id": "abroad-002",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Ellis Island, the great immigration station, lies in the harbour of which US city?",
+    "choices": [
+      "Philadelphia",
+      "Baltimore",
+      "New York",
+      "Boston"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Ellis_Island",
+    "checked": true
+  },
+  {
+    "id": "abroad-003",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Each St Patrick's Day, which US city dyes its river green?",
+    "choices": [
+      "Chicago",
+      "New York",
+      "Philadelphia",
+      "Boston"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Chicago_River",
+    "checked": true,
+    "note": "The dyeing began in the 1960s."
+  },
+  {
+    "id": "abroad-004",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Outlaw Ned Kelly, son of an Irish convict, is a folk hero in which country?",
+    "choices": [
+      "South Africa",
+      "Canada",
+      "Australia",
+      "New Zealand"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Ned_Kelly",
+    "checked": true
+  },
+  {
+    "id": "abroad-005",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Caribbean island is nicknamed the Emerald Isle of the Caribbean for its Irish heritage?",
+    "choices": [
+      "Barbados",
+      "Montserrat",
+      "Jamaica",
+      "Antigua"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Montserrat",
+    "checked": true
+  },
+  {
+    "id": "abroad-006",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In Irish, the Great Famine is called An Gorta what?",
+    "choices": [
+      "Mór",
+      "Fada",
+      "Dubh",
+      "Géar"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)",
+    "checked": true,
+    "note": "An Gorta Mór means the Great Hunger."
+  },
+  {
+    "id": "abroad-007",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What grim nickname was given to the overcrowded ships that carried many Famine emigrants?",
+    "choices": [
+      "Death liners",
+      "Famine barges",
+      "Coffin ships",
+      "Ghost ships"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Coffin_ship",
+    "checked": true
+  },
+  {
+    "id": "abroad-008",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which university's sports teams are nicknamed the Fighting Irish?",
+    "choices": [
+      "Notre Dame",
+      "Villanova",
+      "Georgetown",
+      "Boston College"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Notre_Dame_Fighting_Irish",
+    "checked": true
+  },
+  {
+    "id": "abroad-009",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which English port city took in huge numbers of Irish Famine refugees and has a large Irish-descended community?",
+    "choices": [
+      "Liverpool",
+      "Birmingham",
+      "Bristol",
+      "Leeds"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Irish_migration_to_Great_Britain",
+    "checked": true
+  },
+  {
+    "id": "abroad-010",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which year did the potato blight first strike Ireland, starting the Great Famine?",
+    "choices": [
+      "1865",
+      "1845",
+      "1815",
+      "1745"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)",
+    "checked": true
+  },
+  {
+    "id": "abroad-011",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is St Patrick's Day called in Irish?",
+    "choices": [
+      "Lá Fhéile Pádraig",
+      "Lá Fhéile Mhichíl",
+      "Lá Fhéile Bríde",
+      "Lá Fhéile Colm Cille"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Saint_Patrick's_Day",
+    "checked": true
+  },
+  {
+    "id": "abroad-012",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which famous statue stands in New York Harbour close to Ellis Island?",
+    "choices": [
+      "Statue of Zeus",
+      "Christ the Redeemer",
+      "Statue of Liberty",
+      "Little Mermaid"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Ellis_Island",
+    "checked": true
+  },
+  {
+    "id": "abroad-013",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "What does the Irish toast 'sláinte' mean?",
+    "choices": [
+      "Friends",
+      "Health",
+      "Another round",
+      "Luck"
+    ],
+    "answer": 1,
+    "source": "https://www.teanglann.ie/en/fgb/sl%C3%A1inte",
+    "checked": true
+  },
+  {
+    "id": "abroad-014",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Roughly how many people died during the Great Famine in Ireland?",
+    "choices": [
+      "About one million",
+      "About 100,000",
+      "About 10,000",
+      "About five million"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)",
+    "checked": true
+  },
+  {
+    "id": "abroad-015",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Boston basketball team's mascot is a leprechaun?",
+    "choices": [
+      "Boston Red Sox",
+      "New England Patriots",
+      "Boston Bruins",
+      "Boston Celtics"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Boston_Celtics",
+    "checked": true,
+    "note": "Lucky the Leprechaun."
+  },
+  {
+    "id": "abroad-016",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "On St Patrick's Day, the old Irish custom is to 'drown' which symbol with a drink?",
+    "choices": [
+      "Harp",
+      "Shamrock",
+      "Clover",
+      "Leprechaun"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Saint_Patrick's_Day",
+    "checked": true
+  },
+  {
+    "id": "abroad-017",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "The Pogues and Kirsty MacColl's Christmas song is a 'Fairytale of' which city?",
+    "choices": [
+      "Dublin",
+      "New York",
+      "London",
+      "Boston"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Fairytale_of_New_York",
+    "checked": true
+  },
+  {
+    "id": "abroad-018",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "The sitcom Cheers, where everybody knows your name, is set in a bar in which Irish-American stronghold?",
+    "choices": [
+      "Chicago",
+      "Boston",
+      "Baltimore",
+      "Philadelphia"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Cheers",
+    "checked": true
+  },
+  {
+    "id": "abroad-019",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Annie Moore, the first immigrant processed at Ellis Island, came from which Irish county?",
+    "choices": [
+      "Kerry",
+      "Clare",
+      "Mayo",
+      "Cork"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Annie_Moore_(immigrant)",
+    "checked": true,
+    "note": "She was 17 and arrived on 1 January 1892."
+  },
+  {
+    "id": "abroad-020",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "William Brown, born in Foxford, County Mayo, is the founder of the navy of which country?",
+    "choices": [
+      "Argentina",
+      "Chile",
+      "Peru",
+      "Brazil"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/William_Brown_(admiral)",
+    "checked": true
+  },
+  {
+    "id": "abroad-021",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Joe Biden's Irish ancestors came from which pair of counties?",
+    "choices": [
+      "Mayo and Louth",
+      "Donegal and Derry",
+      "Galway and Clare",
+      "Cork and Kerry"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Family_of_Joe_Biden",
+    "checked": true
+  },
+  {
+    "id": "abroad-022",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Tipperary village did Ronald Reagan visit in 1984 to trace his roots?",
+    "choices": [
+      "Ballyporeen",
+      "Cahir",
+      "Carrick-on-Suir",
+      "Cashel"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Ballyporeen",
+    "checked": true
+  },
+  {
+    "id": "abroad-023",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The Dunbrody famine ship replica is moored in which Wexford town?",
+    "choices": [
+      "New Ross",
+      "Wexford town",
+      "Gorey",
+      "Enniscorthy"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/New_Ross",
+    "checked": true
+  },
+  {
+    "id": "abroad-024",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The Jeanie Johnston famine ship, which lost no passengers at sea, sailed from which Kerry town?",
+    "choices": [
+      "Dingle",
+      "Killarney",
+      "Listowel",
+      "Tralee"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Jeanie_Johnston",
+    "checked": true
+  },
+  {
+    "id": "abroad-025",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Famine year is remembered as 'Black '47'?",
+    "choices": [
+      "1845",
+      "1846",
+      "1848",
+      "1847"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)",
+    "checked": true
+  },
+  {
+    "id": "abroad-026",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Young Irelander Thomas Francis Meagher was transported to which island, today an Australian state?",
+    "choices": [
+      "Tasmania",
+      "Norfolk Island",
+      "Queensland",
+      "Western Australia"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Thomas_Francis_Meagher",
+    "checked": true
+  },
+  {
+    "id": "abroad-027",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Boston band is known for Celtic punk and the song 'I'm Shipping Up to Boston'?",
+    "choices": [
+      "The Pogues",
+      "Dropkick Murphys",
+      "Flogging Molly",
+      "Black 47"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Dropkick_Murphys",
+    "checked": true
+  },
+  {
+    "id": "abroad-028",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "In which US city was Irish coffee popularised at the Buena Vista cafe in the 1950s?",
+    "choices": [
+      "New York",
+      "San Francisco",
+      "Chicago",
+      "Seattle"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Irish_coffee",
+    "checked": true
+  },
+  {
+    "id": "abroad-029",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Andrew Jackson's parents emigrated in 1765 from which Irish province?",
+    "choices": [
+      "Leinster",
+      "Munster",
+      "Connacht",
+      "Ulster"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Andrew_Jackson",
+    "checked": true
+  },
+  {
+    "id": "abroad-030",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In which war did the Union Army's Irish Brigade fight?",
+    "choices": [
+      "Mexican-American War",
+      "American Civil War",
+      "War of 1812",
+      "Spanish-American War"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Irish_Brigade_(Union_Army)",
+    "checked": true
+  },
+  {
+    "id": "abroad-031",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Native American nation sent money to Famine-stricken Ireland in 1847?",
+    "choices": [
+      "Cherokee",
+      "Sioux",
+      "Navajo",
+      "Choctaw"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Kindred_Spirits_(sculpture)",
+    "checked": true
+  },
+  {
+    "id": "abroad-032",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Annie Moore sailed to Ellis Island aboard a Guion Line steamship named what?",
+    "choices": [
+      "Alaska",
+      "Wyoming",
+      "Nevada",
+      "Arizona"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Annie_Moore_(immigrant)",
+    "checked": true
+  },
+  {
+    "id": "abroad-033",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What do Irish-Americans traditionally eat with cabbage on St Patrick's Day?",
+    "choices": [
+      "Bacon",
+      "Lamb",
+      "Ham",
+      "Corned beef"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Corned_beef",
+    "checked": true
+  },
+  {
+    "id": "abroad-034",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Celtic FC was founded in 1887 in which city to help its Irish immigrant community?",
+    "choices": [
+      "Edinburgh",
+      "Dundee",
+      "Glasgow",
+      "Liverpool"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Celtic_F.C.",
+    "checked": true
+  },
+  {
+    "id": "abroad-035",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The film Gangs of New York is set in which Manhattan neighbourhood, home to many Irish?",
+    "choices": [
+      "Soho",
+      "Tribeca",
+      "Five Points",
+      "Harlem"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Five_Points,_Manhattan",
+    "checked": true
+  },
+  {
+    "id": "abroad-036",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In 1963 John F. Kennedy visited the family homestead in which Wexford village?",
+    "choices": [
+      "Bunclody",
+      "Taghmon",
+      "Dunganstown",
+      "Ballycullane"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/John_F._Kennedy",
+    "checked": true
+  },
+  {
+    "id": "abroad-037",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "The Dubliners had a hit with 'Dirty Old Town', a song about which English town?",
+    "choices": [
+      "Bolton",
+      "Salford",
+      "Wigan",
+      "Oldham"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Dirty_Old_Town",
+    "checked": true
+  },
+  {
+    "id": "abroad-038",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What name was given to the Irish labourers who built Britain's canals and railways?",
+    "choices": [
+      "Navvies",
+      "Roustabouts",
+      "Gandy dancers",
+      "Stevedores"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Navvy",
+    "checked": true
+  },
+  {
+    "id": "abroad-039",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What name is given to Irish soldiers who left to serve in continental armies after 1691?",
+    "choices": [
+      "The Black Swans",
+      "The Grey Ravens",
+      "The Wild Geese",
+      "The Red Hawks"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Wild_Geese_(soldiers)",
+    "checked": true
+  },
+  {
+    "id": "abroad-040",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Just before the Famine, roughly how many people lived on the island of Ireland?",
+    "choices": [
+      "About 12 million",
+      "About 6 million",
+      "About 8 million",
+      "About 4 million"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)",
+    "checked": true
+  },
+  {
+    "id": "abroad-041",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the Irish name for Newfoundland?",
+    "choices": [
+      "Talamh an Éisc",
+      "Oileán Úr",
+      "Tír na nÓg",
+      "An Tír Nua"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Irish_Newfoundlanders",
+    "checked": true,
+    "note": "It means land of fish."
+  },
+  {
+    "id": "abroad-042",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Grosse Île, a quarantine station for Irish Famine emigrants, lies in which river?",
+    "choices": [
+      "Ottawa",
+      "Saguenay",
+      "St Lawrence",
+      "Hudson"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Grosse_Isle,_Quebec",
+    "checked": true
+  },
+  {
+    "id": "abroad-043",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "The Boston pub that inspired the sitcom Cheers was called the Bull and what?",
+    "choices": [
+      "Bear",
+      "Finch",
+      "Fox",
+      "Falcon"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Cheers",
+    "checked": true
+  },
+  {
+    "id": "abroad-044",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Labour activist Mary 'Mother' Jones was born in which Irish county?",
+    "choices": [
+      "Derry",
+      "Louth",
+      "Cork",
+      "Mayo"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Mary_Harris_Jones",
+    "checked": true
+  },
+  {
+    "id": "abroad-045",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Eureka Stockade leader Peter Lalor was born in which Irish county?",
+    "choices": [
+      "Offaly",
+      "Kildare",
+      "Laois",
+      "Carlow"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Peter_Lalor",
+    "checked": true
+  },
+  {
+    "id": "abroad-046",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Thomas D'Arcy McGee, a Father of Canadian Confederation, was born in which Irish county?",
+    "choices": [
+      "Meath",
+      "Dublin",
+      "Louth",
+      "Down"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Thomas_D'Arcy_McGee",
+    "checked": true
+  },
+  {
+    "id": "abroad-047",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Irish settlers arrived in Montserrat in 1632, mostly from which nearby island?",
+    "choices": [
+      "Barbados",
+      "Antigua",
+      "Guadeloupe",
+      "Saint Kitts"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Montserrat",
+    "checked": true
+  },
+  {
+    "id": "abroad-048",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Che Guevara's paternal ancestors, the Lynch family, came from which Irish county?",
+    "choices": [
+      "Waterford",
+      "Galway",
+      "Sligo",
+      "Kerry"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Che_Guevara",
+    "checked": true
+  },
+  {
+    "id": "abroad-049",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Grace Kelly's paternal family came from which Irish county?",
+    "choices": [
+      "Wicklow",
+      "Mayo",
+      "Roscommon",
+      "Cork"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Grace_Kelly",
+    "checked": true
+  },
+  {
+    "id": "abroad-050",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The Irish Hunger Memorial in New York includes a real cottage from which Irish county?",
+    "choices": [
+      "Clare",
+      "Mayo",
+      "Limerick",
+      "Donegal"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Irish_Hunger_Memorial",
+    "checked": true
+  },
+  {
+    "id": "abroad-051",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Who, in 1928, became the first Catholic nominated for US president by a major party?",
+    "choices": [
+      "Robert Wagner",
+      "Fiorello La Guardia",
+      "Al Smith",
+      "Jimmy Walker"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Al_Smith",
+    "checked": true
+  },
+  {
+    "id": "abroad-052",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The Molly Maguires were a secret society of Irish coal miners in which US state?",
+    "choices": [
+      "West Virginia",
+      "Ohio",
+      "Colorado",
+      "Pennsylvania"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Molly_Maguires",
+    "checked": true
+  },
+  {
+    "id": "abroad-053",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The 1876 Catalpa rescue freed Fenian prisoners from which Australian state?",
+    "choices": [
+      "Victoria",
+      "Tasmania",
+      "Western Australia",
+      "South Australia"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Catalpa_rescue",
+    "checked": true
+  },
+  {
+    "id": "abroad-054",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The Memorial golf tournament is held at Muirfield Village in Dublin in which US state?",
+    "choices": [
+      "Ohio",
+      "Georgia",
+      "Virginia",
+      "Texas"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Dublin,_Ohio",
+    "checked": true
+  },
+  {
+    "id": "abroad-055",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Commodore John Barry, 'father of the American Navy', was born in which Irish county?",
+    "choices": [
+      "Kerry",
+      "Wexford",
+      "Cork",
+      "Waterford"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/John_Barry_(naval_officer)",
+    "checked": true
+  },
+  {
+    "id": "abroad-056",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which explorer sailed a leather boat from Ireland to Newfoundland in 1976-77 to test the legend of St Brendan?",
+    "choices": [
+      "Thor Heyerdahl",
+      "Ranulph Fiennes",
+      "Robin Knox-Johnston",
+      "Tim Severin"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Tim_Severin",
+    "checked": true
+  },
+  {
+    "id": "abroad-057",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Ned Kelly's father, John 'Red' Kelly, was transported to Australia from which Irish county?",
+    "choices": [
+      "Cork",
+      "Tipperary",
+      "Limerick",
+      "Clare"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Ned_Kelly",
+    "checked": true
+  },
+  {
+    "id": "abroad-058",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Ambrosio O'Higgins, father of Chile's liberator Bernardo O'Higgins, was born in which Irish county?",
+    "choices": [
+      "Sligo",
+      "Mayo",
+      "Meath",
+      "Cork"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Ambrosio_O'Higgins",
+    "checked": true
+  },
+  {
+    "id": "abroad-059",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The San Patricio Battalion, largely made up of Irish soldiers, fought for which country in the 1840s?",
+    "choices": [
+      "Cuba",
+      "Brazil",
+      "Mexico",
+      "Spain"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Saint_Patrick's_Battalion",
+    "checked": true
+  },
+  {
+    "id": "abroad-060",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In 1745 the Irish Brigade of the French army helped win which battle?",
+    "choices": [
+      "Waterloo",
+      "Fontenoy",
+      "Blenheim",
+      "Austerlitz"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Fontenoy",
+    "checked": true
+  },
+  {
+    "id": "abroad-061",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "Irish coffee is said to have been invented in the 1940s at an airbase in which Limerick village?",
+    "choices": [
+      "Kilmallock",
+      "Foynes",
+      "Adare",
+      "Askeaton"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Irish_coffee",
+    "checked": true
+  },
+  {
+    "id": "abroad-062",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The Kindred Spirits sculpture in Midleton, County Cork, is made of how many steel eagle feathers?",
+    "choices": [
+      "Seven",
+      "Thirteen",
+      "Twelve",
+      "Nine"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Kindred_Spirits_(sculpture)",
+    "checked": true
+  },
+  {
+    "id": "abroad-063",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The earliest recorded St Patrick's Day parade in what is now the US was in 1601 in which Florida city?",
+    "choices": [
+      "Miami",
+      "Pensacola",
+      "St Augustine",
+      "Tampa"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Saint_Patrick's_Day_in_the_United_States",
+    "checked": true
+  },
+  {
+    "id": "abroad-064",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who became Boston's first Irish-born mayor in the 1880s?",
+    "choices": [
+      "Hugh O'Brien",
+      "John F. Fitzgerald",
+      "James Michael Curley",
+      "Patrick Collins"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Hugh_O'Brien",
+    "checked": true
+  },
+  {
+    "id": "abroad-065",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Admiral William Brown won the 1827 Battle of Juncal against the navy of which country?",
+    "choices": [
+      "Uruguay",
+      "Brazil",
+      "Spain",
+      "Britain"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Juncal",
+    "checked": true
+  },
+  {
+    "id": "abroad-066",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "At which 1862 battle did the Union's Irish Brigade assault Marye's Heights?",
+    "choices": [
+      "Fredericksburg",
+      "Bull Run",
+      "Shiloh",
+      "Gettysburg"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Irish_Brigade_(Union_Army)",
+    "checked": true
+  },
+  {
+    "id": "abroad-067",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Admiral William Brown was born in which Mayo town?",
+    "choices": [
+      "Foxford",
+      "Ballina",
+      "Swinford",
+      "Westport"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/William_Brown_(admiral)",
+    "checked": true
+  },
+  {
+    "id": "abroad-068",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In 1866 Fenians defeated Canadian militia at which battle near Lake Erie?",
+    "choices": [
+      "Pigeon Hill",
+      "Trout River",
+      "Eccles Hill",
+      "Ridgeway"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Ridgeway",
+    "checked": true
+  },
+  {
+    "id": "abroad-069",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which famous Bordeaux wine takes part of its name from a family of Irish origin?",
+    "choices": [
+      "Lynch-Bages",
+      "Latour",
+      "Margaux",
+      "Haut-Brion"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Lynch-Bages",
+    "checked": true
+  },
+  {
+    "id": "abroad-070",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Many Irish emigrants to Argentina came from Westmeath, Longford and which southeastern county?",
+    "choices": [
+      "Cork",
+      "Kerry",
+      "Wexford",
+      "Waterford"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Irish_Argentines",
+    "checked": true
+  },
+  {
+    "id": "abroad-071",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Fenian John Boyle O'Reilly escaped Western Australia in 1869 aboard which American whaler?",
+    "choices": [
+      "Hougoumont",
+      "Catalpa",
+      "Pequod",
+      "Gazelle"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/John_Boyle_O'Reilly",
+    "checked": true
+  },
+  {
+    "id": "abroad-072",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Cork-born Eliza Lynch became partner of the dictator of which South American country?",
+    "choices": [
+      "Paraguay",
+      "Bolivia",
+      "Peru",
+      "Uruguay"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Eliza_Lynch",
+    "checked": true
+  },
+  {
+    "id": "abroad-073",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Irish settlers in Newfoundland came overwhelmingly from which county?",
+    "choices": [
+      "Donegal",
+      "Cavan",
+      "Mayo",
+      "Waterford"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Irish_diaspora",
+    "checked": true
+  },
+  {
+    "id": "abroad-074",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Thomas Francis Meagher died in 1867 while acting governor of which US territory?",
+    "choices": [
+      "Wyoming",
+      "Idaho",
+      "Montana",
+      "Dakota"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Thomas_Francis_Meagher",
+    "checked": true
+  },
+  {
+    "id": "abroad-075",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "On arrival at Ellis Island, Annie Moore was given a gold coin worth how many dollars?",
+    "choices": [
+      "$10",
+      "$5",
+      "$1",
+      "$50"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Annie_Moore_(immigrant)",
+    "checked": true
+  },
+  {
+    "id": "abroad-076",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "President Chester A. Arthur's father emigrated from which Irish county?",
+    "choices": [
+      "Down",
+      "Armagh",
+      "Derry",
+      "Antrim"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Chester_A._Arthur",
+    "checked": true
+  },
+  {
+    "id": "abroad-077",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Savannah, Georgia has hosted St Patrick's Day celebrations since which year?",
+    "choices": [
+      "1774",
+      "1874",
+      "1824",
+      "1924"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Saint_Patrick's_Day_in_the_United_States",
+    "checked": true
+  },
+  {
+    "id": "abroad-078",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "On Tipperary Hill in which New York city does a traffic light fly green above red?",
+    "choices": [
+      "Buffalo",
+      "Syracuse",
+      "Albany",
+      "Rochester"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Tipperary_Hill",
+    "checked": true
+  },
+  {
+    "id": "abroad-079",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In which year did Ellis Island close as an immigration station?",
+    "choices": [
+      "1954",
+      "1924",
+      "1934",
+      "1944"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Ellis_Island",
+    "checked": true
+  },
+  {
+    "id": "abroad-080",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Irish writer's novel Ulysses was first published in Paris in 1922?",
+    "choices": [
+      "James Joyce",
+      "Oscar Wilde",
+      "Bram Stoker",
+      "Samuel Beckett"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Ulysses_(novel)",
+    "checked": true
+  },
+  {
+    "id": "abroad-081",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Dublin-born writer wrote The Picture of Dorian Gray?",
+    "choices": [
+      "W. B. Yeats",
+      "Oscar Wilde",
+      "Bram Stoker",
+      "Jonathan Swift"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/The_Picture_of_Dorian_Gray",
+    "checked": true
+  },
+  {
+    "id": "abroad-082",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Dublin-born author wrote the vampire novel Dracula?",
+    "choices": [
+      "Oscar Wilde",
+      "George Bernard Shaw",
+      "Bram Stoker",
+      "Sheridan Le Fanu"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Bram_Stoker",
+    "checked": true
+  },
+  {
+    "id": "abroad-083",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Irish-born explorer led the Endurance expedition to Antarctica in 1914?",
+    "choices": [
+      "Robert Peary",
+      "Roald Amundsen",
+      "Ernest Shackleton",
+      "Robert Falcon Scott"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Endurance_(1912_ship)",
+    "checked": true
+  },
+  {
+    "id": "abroad-084",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Irish writer, who lived in Paris, wrote the play Waiting for Godot?",
+    "choices": [
+      "James Joyce",
+      "Oscar Wilde",
+      "Samuel Beckett",
+      "Brendan Behan"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Waiting_for_Godot",
+    "checked": true
+  },
+  {
+    "id": "abroad-085",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "On which date is St Patrick's Day celebrated?",
+    "choices": [
+      "16 March",
+      "1 March",
+      "17 March",
+      "25 March"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Saint_Patrick%27s_Day",
+    "checked": true
+  },
+  {
+    "id": "abroad-086",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Dublin-born playwright wrote Pygmalion, the basis for My Fair Lady?",
+    "choices": [
+      "Oscar Wilde",
+      "J. M. Synge",
+      "Samuel Beckett",
+      "George Bernard Shaw"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Pygmalion_(play)",
+    "checked": true
+  },
+  {
+    "id": "abroad-087",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "On which famous New York avenue does the city's big St Patrick's Day parade march?",
+    "choices": [
+      "Fifth Avenue",
+      "Park Avenue",
+      "Madison Avenue",
+      "Broadway"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/New_York_City_St._Patrick%27s_Day_Parade",
+    "checked": true
+  },
+  {
+    "id": "abroad-088",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Irish soldiers who left to serve in European armies after 1691 were nicknamed after which bird?",
+    "choices": [
+      "Golden eagles",
+      "Wild swans",
+      "Black crows",
+      "Wild geese"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Wild_Geese_(soldiers)",
+    "checked": true
+  },
+  {
+    "id": "abroad-089",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "The word 'whiskey' comes from the Irish 'uisce beatha', meaning what?",
+    "choices": [
+      "Barley tears",
+      "Water of life",
+      "Fire water",
+      "Golden water"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Irish_whiskey",
+    "checked": true,
+    "note": "Sláinte!"
+  },
+  {
+    "id": "abroad-090",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The English word 'banshee' comes from the Irish bean sí, meaning what?",
+    "choices": [
+      "Woman of the fairy mound",
+      "Night wind",
+      "Wailing child",
+      "Lost soul"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Banshee",
+    "checked": true
+  },
+  {
+    "id": "abroad-091",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Irish pubs abroad advertise 'the craic'. What does craic mean?",
+    "choices": [
+      "Good beer",
+      "A song",
+      "Fun",
+      "Cold weather"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/craic",
+    "checked": true
+  },
+  {
+    "id": "abroad-092",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The Duke of Wellington, who beat Napoleon at Waterloo, was born in which country?",
+    "choices": [
+      "Scotland",
+      "Ireland",
+      "England",
+      "Wales"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Arthur_Wellesley,_1st_Duke_of_Wellington",
+    "checked": true
+  },
+  {
+    "id": "abroad-093",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "According to tradition, which plant did St Patrick use to explain the Holy Trinity?",
+    "choices": [
+      "Thistle",
+      "Shamrock",
+      "Holly",
+      "Ivy"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Saint_Patrick",
+    "checked": true
+  },
+  {
+    "id": "abroad-094",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "According to legend, which animals did St Patrick drive out of Ireland?",
+    "choices": [
+      "Foxes",
+      "Rats",
+      "Snakes",
+      "Wolves"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Saint_Patrick",
+    "checked": true
+  },
+  {
+    "id": "abroad-095",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which city is James Joyce's Ulysses set, although he wrote it abroad?",
+    "choices": [
+      "Paris",
+      "Dublin",
+      "Trieste",
+      "Cork"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Ulysses_(novel)",
+    "checked": true
+  },
+  {
+    "id": "abroad-096",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In Bram Stoker's Dracula, in which region of Europe does the Count live?",
+    "choices": [
+      "Transylvania",
+      "Bavaria",
+      "Wallachia Valley",
+      "Bohemia"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Dracula",
+    "checked": true
+  },
+  {
+    "id": "abroad-097",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In Wilde's novel, what ages and decays in the attic while Dorian Gray stays young?",
+    "choices": [
+      "His statue",
+      "His portrait",
+      "His diary",
+      "His mirror"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/The_Picture_of_Dorian_Gray",
+    "checked": true
+  },
+  {
+    "id": "abroad-098",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Dublin-born writer and clergyman wrote Gulliver's Travels?",
+    "choices": [
+      "Jonathan Swift",
+      "Laurence Sterne",
+      "Daniel Defoe",
+      "Oliver Goldsmith"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Jonathan_Swift",
+    "checked": true
+  },
+  {
+    "id": "abroad-099",
+    "category": "abroad",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Samuel Beckett and James Joyce both spent many years living in which capital city?",
+    "choices": [
+      "Rome",
+      "Paris",
+      "Berlin",
+      "Madrid"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Samuel_Beckett",
+    "checked": true
+  },
+  {
+    "id": "abroad-100",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In which city's Père Lachaise cemetery is Oscar Wilde buried?",
+    "choices": [
+      "London",
+      "Paris",
+      "Dublin",
+      "Rome"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Oscar_Wilde",
+    "checked": true
+  },
+  {
+    "id": "abroad-101",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In which language did Samuel Beckett first write En attendant Godot?",
+    "choices": [
+      "English",
+      "Irish",
+      "French",
+      "German"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Waiting_for_Godot",
+    "checked": true
+  },
+  {
+    "id": "abroad-102",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "St Colmcille (Columba) founded a famous monastery on which island off Scotland?",
+    "choices": [
+      "Islay",
+      "Arran",
+      "Iona",
+      "Skye"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Columba",
+    "checked": true
+  },
+  {
+    "id": "abroad-103",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Swiss town is named after the Irish monk St Gall?",
+    "choices": [
+      "Lucerne",
+      "Interlaken",
+      "St. Gallen",
+      "Zermatt"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Saint_Gall",
+    "checked": true
+  },
+  {
+    "id": "abroad-104",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "St Brendan the Navigator is said to have been born near which Kerry town?",
+    "choices": [
+      "Killarney",
+      "Listowel",
+      "Dingle",
+      "Tralee"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Saint_Brendan",
+    "checked": true
+  },
+  {
+    "id": "abroad-105",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Bernardo O'Higgins, son of an Irish-born father, is a national hero of which country?",
+    "choices": [
+      "Peru",
+      "Chile",
+      "Colombia",
+      "Mexico"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Bernardo_O%27Higgins",
+    "checked": true
+  },
+  {
+    "id": "abroad-106",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The Kelvin temperature scale is named after a scientist born in which city?",
+    "choices": [
+      "Dublin",
+      "Belfast",
+      "Glasgow",
+      "Cork"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/William_Thomson,_1st_Baron_Kelvin",
+    "checked": true
+  },
+  {
+    "id": "abroad-107",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Lismore-born scientist is often called a father of modern chemistry?",
+    "choices": [
+      "Joseph Priestley",
+      "Michael Faraday",
+      "Robert Boyle",
+      "John Dalton"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Robert_Boyle",
+    "checked": true
+  },
+  {
+    "id": "abroad-108",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Tom Crean, who served on three Antarctic expeditions, was born in which county?",
+    "choices": [
+      "Donegal",
+      "Cork",
+      "Kerry",
+      "Mayo"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Tom_Crean_(explorer)",
+    "checked": true
+  },
+  {
+    "id": "abroad-109",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "After his polar career, Tom Crean ran which pub in Annascaul, County Kerry?",
+    "choices": [
+      "The Penguin",
+      "The Endurance Arms",
+      "The South Pole Inn",
+      "The Antarctic Bar"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Tom_Crean_(explorer)",
+    "checked": true,
+    "note": "Still pulling pints in his honour."
+  },
+  {
+    "id": "abroad-110",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "Wild Goose Richard Hennessy of Cork founded a famous house making which spirit in France?",
+    "choices": [
+      "Cognac",
+      "Calvados",
+      "Absinthe",
+      "Armagnac"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Hennessy",
+    "checked": true
+  },
+  {
+    "id": "abroad-111",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "The Irish word 'síbín' gave English which word for an illegal drinking den?",
+    "choices": [
+      "Speakeasy",
+      "Taproom",
+      "Shebeen",
+      "Snug"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Shebeen",
+    "checked": true
+  },
+  {
+    "id": "abroad-112",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The English word 'galore' comes from which Irish phrase?",
+    "choices": [
+      "Go brách",
+      "Mór go leor",
+      "Gach lá",
+      "Go leor"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/galore",
+    "checked": true
+  },
+  {
+    "id": "abroad-113",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "St Patrick was born in which land before being taken to Ireland?",
+    "choices": [
+      "Italy",
+      "Gaul",
+      "Roman Britain",
+      "Spain"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Saint_Patrick",
+    "checked": true
+  },
+  {
+    "id": "abroad-114",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "To which island did Shackleton sail the lifeboat James Caird in 1916?",
+    "choices": [
+      "Tierra del Fuego",
+      "South Georgia",
+      "Falkland Islands",
+      "Elephant Island"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/James_Caird_(boat)",
+    "checked": true
+  },
+  {
+    "id": "abroad-115",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In which prison was Oscar Wilde held, inspiring his poem The Ballad of Reading Gaol?",
+    "choices": [
+      "Kilmainham",
+      "Dartmoor",
+      "Reading Gaol",
+      "Newgate"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Oscar_Wilde",
+    "checked": true
+  },
+  {
+    "id": "abroad-116",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Wilde comedy features the formidable Lady Bracknell?",
+    "choices": [
+      "Lady Windermere's Fan",
+      "The Importance of Being Earnest",
+      "Salome",
+      "An Ideal Husband"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/The_Importance_of_Being_Earnest",
+    "checked": true
+  },
+  {
+    "id": "abroad-117",
+    "category": "abroad",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In 1976-77 Tim Severin crossed the Atlantic in a replica of St Brendan's boat, made mostly of what?",
+    "choices": [
+      "Reeds",
+      "Bark",
+      "Leather over a wooden frame",
+      "Canvas"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Tim_Severin",
+    "checked": true
+  },
+  {
+    "id": "abroad-118",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Ernest Walton of Dungarvan helped split the atom in the 1930s at which English university?",
+    "choices": [
+      "Oxford",
+      "Cambridge",
+      "Durham",
+      "Manchester"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Ernest_Walton",
+    "checked": true
+  },
+  {
+    "id": "abroad-119",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Admiral Francis Beaufort, creator of the wind force scale, was born in which county?",
+    "choices": [
+      "Wicklow",
+      "Meath",
+      "Louth",
+      "Waterford"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Francis_Beaufort",
+    "checked": true
+  },
+  {
+    "id": "abroad-120",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Clare-born John Philip Holland is best known as a pioneer of which invention?",
+    "choices": [
+      "The parachute",
+      "The submarine",
+      "The aeroplane",
+      "The telephone"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/John_Philip_Holland",
+    "checked": true
+  },
+  {
+    "id": "abroad-121",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Tony O'Reilly, Irish rugby star, later became head of which US food company?",
+    "choices": [
+      "Campbell's",
+      "Kraft",
+      "Kellogg's",
+      "Heinz"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Tony_O%27Reilly",
+    "checked": true
+  },
+  {
+    "id": "abroad-122",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Banbridge-born Francis Crozier died during which doomed expedition?",
+    "choices": [
+      "Franklin's lost expedition",
+      "Scott's Terra Nova",
+      "Shackleton's Nimrod",
+      "Burke and Wills"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Francis_Crozier",
+    "checked": true
+  },
+  {
+    "id": "abroad-123",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The Irish monk Columbanus founded a monastery at Bobbio in which country?",
+    "choices": [
+      "Spain",
+      "Italy",
+      "Austria",
+      "Belgium"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Columbanus",
+    "checked": true
+  },
+  {
+    "id": "abroad-124",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Irish-born Young Irelander commanded the Irish Brigade in the American Civil War?",
+    "choices": [
+      "Charles Gavan Duffy",
+      "William Smith O'Brien",
+      "Thomas Francis Meagher",
+      "John Mitchel"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Thomas_Francis_Meagher",
+    "checked": true
+  },
+  {
+    "id": "abroad-125",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Plumbers tracing pollution with dye gave Chicago the idea of dyeing its river green. In which year?",
+    "choices": [
+      "1981",
+      "1971",
+      "1961",
+      "1951"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Chicago_River",
+    "checked": true,
+    "note": "The first official dyeing followed soon after."
+  },
+  {
+    "id": "abroad-126",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Sydney landmark was among the first to be lit green in Tourism Ireland's Global Greening in 2010?",
+    "choices": [
+      "Sydney Harbour Bridge",
+      "Luna Park",
+      "Bondi Icefjord",
+      "Sydney Opera House"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Saint_Patrick%27s_Day",
+    "checked": true
+  },
+  {
+    "id": "abroad-127",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Irish city held the first St Patrick's Day parade in Ireland, in 1903?",
+    "choices": [
+      "Dublin",
+      "Waterford",
+      "Galway",
+      "Cork"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Saint_Patrick%27s_Day",
+    "checked": true
+  },
+  {
+    "id": "abroad-128",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "James Joyce spent years teaching English in which Adriatic port city?",
+    "choices": [
+      "Genoa",
+      "Venice",
+      "Trieste",
+      "Naples"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/James_Joyce",
+    "checked": true
+  },
+  {
+    "id": "abroad-129",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Paris bookshop, run by Sylvia Beach, published the first edition of Ulysses?",
+    "choices": [
+      "Shakespeare and Company",
+      "Librairie Galignani",
+      "La Hune",
+      "Gibert Jeune"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Sylvia_Beach",
+    "checked": true
+  },
+  {
+    "id": "abroad-130",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The word 'slogan' comes from the Gaelic 'sluagh-ghairm'. What did this originally mean?",
+    "choices": [
+      "A boast",
+      "A toast",
+      "A lullaby",
+      "A battle cry"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Slogan",
+    "checked": true
+  },
+  {
+    "id": "abroad-131",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The verb 'to boycott' comes from a land agent in which Irish county?",
+    "choices": [
+      "Kerry",
+      "Mayo",
+      "Clare",
+      "Roscommon"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Charles_Boycott",
+    "checked": true
+  },
+  {
+    "id": "abroad-132",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which county was Ernest Shackleton born?",
+    "choices": [
+      "Kildare",
+      "Dublin",
+      "Cork",
+      "Wicklow"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Ernest_Shackleton",
+    "checked": true
+  },
+  {
+    "id": "abroad-133",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "Crates of Scotch whisky left by Shackleton's 1907 expedition were recovered from beneath the ice about a century later. Where?",
+    "choices": [
+      "The Arctic",
+      "Antarctica",
+      "South Georgia",
+      "Greenland"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Nimrod_Expedition",
+    "checked": true
+  },
+  {
+    "id": "abroad-134",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "Which San Francisco cafe introduced Irish coffee to America in 1952?",
+    "choices": [
+      "The Tosca",
+      "The Buena Vista",
+      "The Saloon",
+      "Cafe Du Nord"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Irish_coffee",
+    "checked": true
+  },
+  {
+    "id": "abroad-135",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "John Jameson, founder of the Irish whiskey firm, was originally from which country?",
+    "choices": [
+      "Wales",
+      "England",
+      "France",
+      "Scotland"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Jameson_Irish_Whiskey",
+    "checked": true
+  },
+  {
+    "id": "abroad-136",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The French word 'fiacre' for a hackney cab is named after which Irish-born saint?",
+    "choices": [
+      "St Virgil",
+      "St Gall",
+      "St Columbanus",
+      "St Fiacre"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Saint_Fiacre",
+    "checked": true
+  },
+  {
+    "id": "abroad-137",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Irish-born monk became Bishop of Salzburg in the 8th century?",
+    "choices": [
+      "Kilian",
+      "Virgil",
+      "Columbanus",
+      "Gall"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Virgil_of_Salzburg",
+    "checked": true
+  },
+  {
+    "id": "abroad-138",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Philosopher John Scotus Eriugena worked at the court of which Frankish king?",
+    "choices": [
+      "Pepin the Short",
+      "Clovis",
+      "Charlemagne",
+      "Charles the Bald"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/John_Scotus_Eriugena",
+    "checked": true
+  },
+  {
+    "id": "abroad-139",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which 1880s Austrian prime minister was also a Viscount in the Peerage of Ireland?",
+    "choices": [
+      "Klemens von Metternich",
+      "Felix Schwarzenberg",
+      "Karl von Stürgkh",
+      "Eduard Taaffe"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Eduard_Taaffe,_11th_Viscount_Taaffe",
+    "checked": true
+  },
+  {
+    "id": "abroad-140",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Kildare-born Kathleen Lonsdale was one of the first two women elected to which society in 1945?",
+    "choices": [
+      "The American Philosophical Society",
+      "The Royal Society of Edinburgh",
+      "The French Academy of Sciences",
+      "The Royal Society"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Kathleen_Lonsdale",
+    "checked": true
+  },
+  {
+    "id": "abroad-141",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Nenagh-born J. D. Bernal was a pioneer of which technique for studying molecules?",
+    "choices": [
+      "Electron microscopy",
+      "X-ray crystallography",
+      "Mass spectrometry",
+      "Chromatography"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/J._D._Bernal",
+    "checked": true
+  },
+  {
+    "id": "abroad-142",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Wexford-born Robert McClure is credited with discovering which sea route?",
+    "choices": [
+      "The Northwest Passage",
+      "The Drake Passage",
+      "The Cape route",
+      "The Northeast Passage"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Robert_McClure",
+    "checked": true
+  },
+  {
+    "id": "abroad-143",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Irish-descended Marshal of France was President of France from 1873 to 1879?",
+    "choices": [
+      "Patrice de MacMahon",
+      "Philippe Pétain",
+      "Joseph Joffre",
+      "Ferdinand Foch"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Patrice_de_MacMahon",
+    "checked": true
+  },
+  {
+    "id": "abroad-144",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Besides Ireland, which Canadian province has a public holiday on St Patrick's Day?",
+    "choices": [
+      "Newfoundland and Labrador",
+      "Ontario",
+      "Manitoba",
+      "Nova Scotia"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Saint_Patrick%27s_Day",
+    "checked": true
+  },
+  {
+    "id": "abroad-145",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who led the San Patricio Battalion, born in Clifden, County Galway?",
+    "choices": [
+      "Michael Corcoran",
+      "Myles Keogh",
+      "John Barry",
+      "John Riley"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/John_Riley_(soldier)",
+    "checked": true
+  },
+  {
+    "id": "abroad-146",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Castlebar-born Louis Brennan developed which weapon, working in Australia and Britain?",
+    "choices": [
+      "A tank",
+      "A naval mine",
+      "A machine gun",
+      "A wire-guided torpedo"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Louis_Brennan",
+    "checked": true
+  },
+  {
+    "id": "abroad-147",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In which Paris hotel did Oscar Wilde die in 1900?",
+    "choices": [
+      "Hôtel d'Alsace",
+      "Hôtel Ritz",
+      "Hôtel de Crillon",
+      "Hôtel Lutetia"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Oscar_Wilde",
+    "checked": true
+  },
+  {
+    "id": "abroad-148",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "George Bernard Shaw spent his later life at Shaw's Corner in which English county?",
+    "choices": [
+      "Kent",
+      "Devon",
+      "Norfolk",
+      "Hertfordshire"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Shaw%27s_Corner",
+    "checked": true
+  },
+  {
+    "id": "abroad-149",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Samuel Beckett was awarded which French honour for his work in the Resistance?",
+    "choices": [
+      "Légion d'honneur",
+      "Ordre du Mérite",
+      "Croix de Guerre",
+      "Médaille Militaire"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Samuel_Beckett",
+    "checked": true
+  },
+  {
+    "id": "abroad-150",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In which year was James Joyce's Finnegans Wake published?",
+    "choices": [
+      "1922",
+      "1945",
+      "1939",
+      "1927"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Finnegans_Wake",
+    "checked": true
+  },
+  {
+    "id": "abroad-151",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "St Gall founded a hermitage near which lake?",
+    "choices": [
+      "Lake Constance",
+      "Lake Geneva",
+      "Lake Lucerne",
+      "Lake Zurich"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Saint_Gall",
+    "checked": true
+  },
+  {
+    "id": "abroad-152",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Ambrosio O'Higgins, born in County Sligo, became Viceroy of which Spanish territory?",
+    "choices": [
+      "New Granada",
+      "Rio de la Plata",
+      "Peru",
+      "Mexico"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Ambrosio_O%27Higgins",
+    "checked": true
+  },
+  {
+    "id": "abroad-153",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Alejandro O'Reilly, Irish-born Spanish general, was sent to take control of which colony in 1769?",
+    "choices": [
+      "Cuba",
+      "Florida",
+      "Puerto Rico",
+      "Louisiana"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Alejandro_O%27Reilly",
+    "checked": true
+  },
+  {
+    "id": "abroad-154",
+    "category": "abroad",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Hans Sloane, born in Killyleagh, County Down, left a collection that founded which institution?",
+    "choices": [
+      "The Ashmolean",
+      "The Louvre",
+      "The Smithsonian",
+      "The British Museum"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Hans_Sloane",
+    "checked": true
+  },
+  {
+    "id": "abroad-155",
+    "category": "abroad",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Physicist John Tyndall, famed for his work on light scattering in England, was born in which county?",
+    "choices": [
+      "Wexford",
+      "Laois",
+      "Kilkenny",
+      "Carlow"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/John_Tyndall",
+    "checked": true
+  }
+]

@@ -1,0 +1,2682 @@
+[
+  {
+    "id": "slang-001",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In Irish slang, what does 'the craic' mean?",
+    "choices": [
+      "Fun and good company",
+      "A loud bang",
+      "A type of biscuit",
+      "A stony path"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/craic",
+    "checked": true,
+    "note": "What's the craic?"
+  },
+  {
+    "id": "slang-002",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In an Irish kitchen, what is a 'press'?",
+    "choices": [
+      "A kettle",
+      "A tea towel",
+      "A cupboard",
+      "A bin"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/press",
+    "checked": true
+  },
+  {
+    "id": "slang-003",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "If your mam is 'going for the messages', what is she doing?",
+    "choices": [
+      "Posting letters",
+      "Visiting the neighbours",
+      "Sending texts",
+      "Shopping for groceries"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/messages",
+    "checked": true
+  },
+  {
+    "id": "slang-004",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is an 'eejit'?",
+    "choices": [
+      "A cattle dealer",
+      "A sheepdog",
+      "An idiot",
+      "A small bird"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/eejit",
+    "checked": true
+  },
+  {
+    "id": "slang-005",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In Irish slang, what is your 'gaff'?",
+    "choices": [
+      "Your place of residence",
+      "Your pet",
+      "Your job",
+      "Your best friend"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/gaff",
+    "checked": true,
+    "note": "Free gaff, anyone?"
+  },
+  {
+    "id": "slang-006",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "A Dubliner replies 'I'm grand, thanks' when asked how they are. How are they?",
+    "choices": [
+      "Very tall",
+      "Very rich",
+      "Furious",
+      "Fine"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/grand",
+    "checked": true
+  },
+  {
+    "id": "slang-007",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "'Culchie' is Irish slang for a person from where?",
+    "choices": [
+      "The Irish countryside",
+      "Belfast",
+      "Dublin city",
+      "Abroad"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Culchie",
+    "checked": true
+  },
+  {
+    "id": "slang-008",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "If an Irish teenager says the concert was 'deadly', what do they mean?",
+    "choices": [
+      "It was dangerous",
+      "It was boring",
+      "It was too loud",
+      "It was excellent"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/deadly",
+    "checked": true
+  },
+  {
+    "id": "slang-009",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In 'it's fierce cold out', what does 'fierce' mean?",
+    "choices": [
+      "Extremely",
+      "Occasionally",
+      "Slightly",
+      "Strangely"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/fierce",
+    "checked": true
+  },
+  {
+    "id": "slang-010",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "If something is 'gas' in Irish slang, what is it?",
+    "choices": [
+      "Expensive",
+      "Amusing",
+      "Smelly",
+      "Dangerous"
+    ],
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/gas",
+    "checked": true
+  },
+  {
+    "id": "slang-011",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In Belfast, what does 'wee' mean in 'a wee cup of tea'?",
+    "choices": [
+      "Hot",
+      "Small",
+      "Strong",
+      "Free"
+    ],
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/wee",
+    "checked": true
+  },
+  {
+    "id": "slang-012",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "A mother tells her child off for being 'bold'. What is the child being?",
+    "choices": [
+      "Hungry",
+      "Brave",
+      "Loud",
+      "Naughty"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/bold",
+    "checked": true
+  },
+  {
+    "id": "slang-013",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In Irish English, what does it mean when your mam is 'giving out'?",
+    "choices": [
+      "To go out",
+      "To complain",
+      "To hand out sweets",
+      "To give a speech"
+    ],
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/give_out",
+    "checked": true
+  },
+  {
+    "id": "slang-014",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is a 'céilí' in Ireland?",
+    "choices": [
+      "A hurling match",
+      "A type of shop",
+      "A kind of hat",
+      "A social gathering with traditional dancing"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Ceilidh",
+    "checked": true
+  },
+  {
+    "id": "slang-015",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In Ulster, what is a 'wean'?",
+    "choices": [
+      "A dog",
+      "A neighbour",
+      "A child",
+      "A cousin"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/wean",
+    "checked": true
+  },
+  {
+    "id": "slang-016",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Describing someone as 'sound' in Irish slang means they are what?",
+    "choices": [
+      "Deaf",
+      "Good or decent",
+      "Noisy",
+      "Rich"
+    ],
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/sound",
+    "checked": true
+  },
+  {
+    "id": "slang-017",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "If your car is 'banjaxed', what state is it in?",
+    "choices": [
+      "Stolen",
+      "Brand new",
+      "Spotless",
+      "Broken"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/banjaxed",
+    "checked": true
+  },
+  {
+    "id": "slang-018",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "If your football boots are 'manky', what are they?",
+    "choices": [
+      "Brand new",
+      "Too small",
+      "Unpleasantly dirty",
+      "Left at home"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/manky",
+    "checked": true
+  },
+  {
+    "id": "slang-019",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "A man in a pub says he's 'just nipping to the jacks'. Where is he going?",
+    "choices": [
+      "To the lavatory",
+      "To the car park",
+      "To the bar",
+      "To the snug"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/jacks",
+    "checked": true
+  },
+  {
+    "id": "slang-020",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "In Irish slang, what does it mean to be talking 'gobshite'?",
+    "choices": [
+      "Talking nonsense",
+      "Singing loudly",
+      "Whispering",
+      "Telling the truth"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/gobshite",
+    "checked": true
+  },
+  {
+    "id": "slang-021",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "Down the pub, someone offers you 'a jar'. What are they offering?",
+    "choices": [
+      "A pint of beer",
+      "A pickle",
+      "A cup of tea",
+      "A bag of crisps"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/jar",
+    "checked": true
+  },
+  {
+    "id": "slang-022",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "After a long night out, a Cork man says he's 'scuttered'. What is he?",
+    "choices": [
+      "Very hungry",
+      "Very drunk",
+      "Very cold",
+      "Very late"
+    ],
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/scuttered",
+    "checked": true
+  },
+  {
+    "id": "slang-023",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "In Cork slang, calling someone a 'langer' means they are what?",
+    "choices": [
+      "An annoying person",
+      "A great hurler",
+      "A fine singer",
+      "A stranger"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/langer",
+    "checked": true
+  },
+  {
+    "id": "slang-024",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "'Jackeen' is a slightly rude country word for a person from where?",
+    "choices": [
+      "Dublin",
+      "Cork",
+      "Galway",
+      "Belfast"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/jackeen",
+    "checked": true
+  },
+  {
+    "id": "slang-025",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "If someone says 'pass me that yoke', what are they asking for?",
+    "choices": [
+      "A coat",
+      "A hot drink",
+      "A gadget or object",
+      "A farm animal"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/yoke",
+    "checked": true
+  },
+  {
+    "id": "slang-026",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In modern Irish slang, 'gombeen' is usually applied to which group of people?",
+    "choices": [
+      "Politicians",
+      "Priests",
+      "Teachers",
+      "Fishermen"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/gombeen",
+    "checked": true,
+    "note": "Think gombeen man."
+  },
+  {
+    "id": "slang-027",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In Northern Irish slang, if you are 'scundered', what are you?",
+    "choices": [
+      "Fed up",
+      "Starving",
+      "Soaked",
+      "Delighted"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/scundered",
+    "checked": true
+  },
+  {
+    "id": "slang-028",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "If an Irish grandmother says 'whisht!', what does she want?",
+    "choices": [
+      "Speed",
+      "A dance",
+      "Dinner",
+      "Silence"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/whisht",
+    "checked": true
+  },
+  {
+    "id": "slang-029",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "If you 'make a hames of it' in Ireland, what have you made?",
+    "choices": [
+      "A mess",
+      "A cake",
+      "A fire",
+      "A fortune"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/hames",
+    "checked": true
+  },
+  {
+    "id": "slang-030",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In Ireland, what is a 'blow-in'?",
+    "choices": [
+      "A rude visitor",
+      "A newcomer to the area",
+      "A local legend",
+      "A strong gust"
+    ],
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/blow-in",
+    "checked": true
+  },
+  {
+    "id": "slang-031",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is a 'gansey' in Ireland and Scotland?",
+    "choices": [
+      "A jumper or guernsey",
+      "A small boat",
+      "A tin whistle",
+      "A goose"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/gansey",
+    "checked": true
+  },
+  {
+    "id": "slang-032",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In Dublin slang, what is a 'gurrier'?",
+    "choices": [
+      "A loutish young man",
+      "A dairy farmer",
+      "A taxi driver",
+      "A poet"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/gurrier",
+    "checked": true
+  },
+  {
+    "id": "slang-033",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "If an Irish granny calls a baby 'a dote', what does she mean?",
+    "choices": [
+      "A sleepyhead",
+      "A bundle of laundry",
+      "A darling",
+      "A nuisance"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/dote",
+    "checked": true
+  },
+  {
+    "id": "slang-034",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In Northern Ireland, what is a 'thran' person?",
+    "choices": [
+      "Stubborn",
+      "Thirsty",
+      "Thin",
+      "Generous"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/thran",
+    "checked": true
+  },
+  {
+    "id": "slang-035",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is a 'boreen' in Ireland?",
+    "choices": [
+      "A small pub",
+      "A narrow country road",
+      "A baby goat",
+      "A turf fire"
+    ],
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/boreen",
+    "checked": true
+  },
+  {
+    "id": "slang-036",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "If a chair is 'bockety', what is wrong with it?",
+    "choices": [
+      "It is wobbly",
+      "It is wet",
+      "It is on fire",
+      "It is too high"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/bockety",
+    "checked": true
+  },
+  {
+    "id": "slang-037",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Besides 'broken', what else can 'banjaxed' mean in Irish slang?",
+    "choices": [
+      "Tired",
+      "Tipsy",
+      "Lost",
+      "Famous"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/banjaxed",
+    "checked": true,
+    "note": "I'm completely banjaxed!"
+  },
+  {
+    "id": "slang-038",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "'That was a fierce song' - which other meaning can 'fierce' have in Irish slang?",
+    "choices": [
+      "Terrifying",
+      "Excellent",
+      "Too quiet",
+      "Very old"
+    ],
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/fierce",
+    "checked": true
+  },
+  {
+    "id": "slang-039",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In Ireland, if something is 'quare', what is it?",
+    "choices": [
+      "Square",
+      "Delicious",
+      "Strange",
+      "Cheap"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/quare",
+    "checked": true
+  },
+  {
+    "id": "slang-040",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In Ulster Scots, what is a 'dander'?",
+    "choices": [
+      "A dance",
+      "A gentle stroll",
+      "A fistfight",
+      "A fever"
+    ],
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/dander",
+    "checked": true
+  },
+  {
+    "id": "slang-041",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "In Dublin slang, a lad might call his girlfriend his 'mot'. What does 'mot' mean?",
+    "choices": [
+      "A mother",
+      "A motorbike",
+      "A woman",
+      "A boat"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/mot",
+    "checked": true
+  },
+  {
+    "id": "slang-042",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "At a teenage disco, what is 'the shift' in Irish slang?",
+    "choices": [
+      "A dance step",
+      "A dress code",
+      "Kissing passionately",
+      "A change of job"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/shift",
+    "checked": true
+  },
+  {
+    "id": "slang-043",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "What is a 'shebeen'?",
+    "choices": [
+      "An unlicensed drinking den",
+      "A pawn shop",
+      "A tea room",
+      "A small boat"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/shebeen",
+    "checked": true
+  },
+  {
+    "id": "slang-044",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "In Ireland, a 'naggin' is a small amount of what?",
+    "choices": [
+      "Petrol",
+      "Milk",
+      "Spirits",
+      "Butter"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/naggin",
+    "checked": true
+  },
+  {
+    "id": "slang-045",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "An Irish friend says you look 'stocious'. What state are you in?",
+    "choices": [
+      "Very pale",
+      "Very drunk",
+      "Very sleepy",
+      "Very rich"
+    ],
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/stocious",
+    "checked": true
+  },
+  {
+    "id": "slang-046",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "If someone is 'fluthered' after the wedding, what are they?",
+    "choices": [
+      "Very drunk",
+      "Very married",
+      "Very sunburnt",
+      "Very quiet"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/fluthered",
+    "checked": true
+  },
+  {
+    "id": "slang-047",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Originally, who was a 'gombeen man' in Famine-era Ireland?",
+    "choices": [
+      "A workhouse cook",
+      "A ship's captain",
+      "A potato blight inspector",
+      "A moneylender"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/gombeen",
+    "checked": true
+  },
+  {
+    "id": "slang-048",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "One claimed origin of 'culchie' is a remote town in which county?",
+    "choices": [
+      "Donegal",
+      "Kerry",
+      "Wexford",
+      "Mayo"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Culchie",
+    "checked": true,
+    "note": "Kiltimagh gets the credit, maybe."
+  },
+  {
+    "id": "slang-049",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which of these places also uses 'messages' to mean shopping or errands, besides Ireland?",
+    "choices": [
+      "Canada",
+      "South Africa",
+      "Scotland",
+      "Wales"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/messages",
+    "checked": true
+  },
+  {
+    "id": "slang-050",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The slang 'deadly' meaning 'excellent' is used in Ireland and also especially by which group in Australia?",
+    "choices": [
+      "Indigenous Australians",
+      "Miners",
+      "Surfers",
+      "Cattle farmers"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/deadly",
+    "checked": true
+  },
+  {
+    "id": "slang-051",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "'Eejit' is the Hiberno-English pronunciation of 'idiot'. Which other country's English shares it?",
+    "choices": [
+      "Scotland",
+      "New Zealand",
+      "South Africa",
+      "Wales"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/eejit",
+    "checked": true
+  },
+  {
+    "id": "slang-052",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Irish writer's 1939 novel At Swim-Two-Birds is quoted for 'banjaxed'?",
+    "choices": [
+      "Flann O'Brien",
+      "Brendan Behan",
+      "Roddy Doyle",
+      "Samuel Beckett"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/banjaxed",
+    "checked": true
+  },
+  {
+    "id": "slang-053",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which writer used 'jackeen' in his 1916 novel A Portrait of the Artist as a Young Man?",
+    "choices": [
+      "Bram Stoker",
+      "Oscar Wilde",
+      "W. B. Yeats",
+      "James Joyce"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/jackeen",
+    "checked": true
+  },
+  {
+    "id": "slang-054",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In Dublin slang, a 'scanger' is a person associated with what?",
+    "choices": [
+      "Petty criminality",
+      "Poetry",
+      "Fine dining",
+      "Competitive dancing"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/scanger",
+    "checked": true
+  },
+  {
+    "id": "slang-055",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In Belfast slang, if you are caught off guard and feel 'scundered', what are you?",
+    "choices": [
+      "Angry",
+      "Overjoyed",
+      "Embarrassed",
+      "Fast asleep"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/scundered",
+    "checked": true
+  },
+  {
+    "id": "slang-056",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The word 'craic' entered Hiberno-English from Scots through which province?",
+    "choices": [
+      "Connacht",
+      "Ulster",
+      "Leinster",
+      "Munster"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Craic",
+    "checked": true
+  },
+  {
+    "id": "slang-057",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the Irish English construction 'I'm after eating my dinner' often called?",
+    "choices": [
+      "Dinner perfect",
+      "Polite plural",
+      "Future simple",
+      "Hot news perfect"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Hiberno-English",
+    "checked": true
+  },
+  {
+    "id": "slang-058",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In Hiberno-English, what does 'amn't' stand for?",
+    "choices": [
+      "Are not",
+      "Am not",
+      "Aren't there",
+      "Almost not"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Hiberno-English",
+    "checked": true
+  },
+  {
+    "id": "slang-059",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In Hiberno-English, what does the word 'ye' mean?",
+    "choices": [
+      "Your",
+      "Yes",
+      "Yesterday",
+      "The plural you"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Hiberno-English",
+    "checked": true
+  },
+  {
+    "id": "slang-060",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In Hiberno-English, where is the plural 'yous' used primarily?",
+    "choices": [
+      "Dublin and across Ulster",
+      "Galway and Mayo",
+      "Wexford and Waterford",
+      "Cork and Kerry"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Hiberno-English",
+    "checked": true
+  },
+  {
+    "id": "slang-061",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In Ireland, what does a 'hotpress' mean?",
+    "choices": [
+      "An airing cupboard",
+      "A quick bus",
+      "A newspaper",
+      "A hot drink"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Hiberno-English",
+    "checked": true
+  },
+  {
+    "id": "slang-062",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "In an Irish pub, what is a 'snug'?",
+    "choices": [
+      "A short measure of whiskey",
+      "A warm scarf",
+      "A bar stool",
+      "A small, comfortable back room"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/snug",
+    "checked": true
+  },
+  {
+    "id": "slang-063",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "The word 'poitín', for Irish moonshine, roughly means 'little' what?",
+    "choices": [
+      "Path",
+      "Pot",
+      "Priest",
+      "Pint"
+    ],
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/poit%C3%ADn",
+    "checked": true
+  },
+  {
+    "id": "slang-064",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "Besides being a mild swear, what can the Irish slang verb 'to feck' mean?",
+    "choices": [
+      "To steal",
+      "To sing",
+      "To argue",
+      "To fish"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/feck",
+    "checked": true
+  },
+  {
+    "id": "slang-065",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "In Dublin slang, a 'gick' is what?",
+    "choices": [
+      "A fool",
+      "Excrement",
+      "A pickpocket",
+      "A quick drink"
+    ],
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/gick",
+    "checked": true
+  },
+  {
+    "id": "slang-066",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "In Irish slang, 'the craythur' is a nickname for which drink?",
+    "choices": [
+      "Tea",
+      "Whiskey",
+      "Cider",
+      "Milk"
+    ],
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/craythur",
+    "checked": true
+  },
+  {
+    "id": "slang-067",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "One theory links 'culchie' to the Irish 'cúl an tí'. What does that phrase mean?",
+    "choices": [
+      "Top of the hill",
+      "Back of the house",
+      "Front of the shop",
+      "End of the road"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Culchie",
+    "checked": true
+  },
+  {
+    "id": "slang-068",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In Belfast, who is a 'culchie'?",
+    "choices": [
+      "Someone from outside the city proper",
+      "A shipyard worker",
+      "A bus driver",
+      "A lifelong Belfast dweller"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Culchie",
+    "checked": true
+  },
+  {
+    "id": "slang-069",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which RTÉ chat show host from 1976 to 1982 helped popularise the spelling 'craic'?",
+    "choices": [
+      "Terry Wogan",
+      "Pat Kenny",
+      "Gay Byrne",
+      "Seán Bán Breathnach"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Craic",
+    "checked": true
+  },
+  {
+    "id": "slang-070",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The Hiberno-English word 'gombeen' comes from which Irish word?",
+    "choices": [
+      "Gaimbín",
+      "Gaimsín",
+      "Gamba",
+      "Geimhreadh"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/gombeen",
+    "checked": true
+  },
+  {
+    "id": "slang-071",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The word 'yoke', which Irish English also uses for a gadget, comes from which Old English word?",
+    "choices": [
+      "Gaman",
+      "Ceol",
+      "Gaest",
+      "Geoc"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/yoke",
+    "checked": true
+  },
+  {
+    "id": "slang-072",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The old sense of 'quare' meaning 'strange' survives in Ireland and in which US region?",
+    "choices": [
+      "The Pacific Northwest",
+      "The Deep South",
+      "Appalachia",
+      "New England"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/quare",
+    "checked": true
+  },
+  {
+    "id": "slang-073",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Besides telling people to be quiet, 'whisht' is a sound used to calm what?",
+    "choices": [
+      "Dogs only",
+      "Livestock",
+      "Babies",
+      "Musicians"
+    ],
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/whisht",
+    "checked": true
+  },
+  {
+    "id": "slang-074",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which other country shares 'blow-in', meaning a recent arrival, with Ireland?",
+    "choices": [
+      "India",
+      "Australia",
+      "South Africa",
+      "Canada"
+    ],
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/blow-in",
+    "checked": true
+  },
+  {
+    "id": "slang-075",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "'Gansey' is an alternative form of which English word?",
+    "choices": [
+      "Guernsey",
+      "Gooseberry",
+      "Gansy",
+      "Gander"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/gansey",
+    "checked": true
+  },
+  {
+    "id": "slang-076",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In Ireland, Australia and New Zealand, what is 'a lash' in 'give it a lash'?",
+    "choices": [
+      "A fall",
+      "A rest",
+      "An attempt",
+      "A drink"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/lash",
+    "checked": true
+  },
+  {
+    "id": "slang-077",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "If an Irish teenager says a gig was 'savage', what do they mean?",
+    "choices": [
+      "Boring",
+      "Freezing",
+      "Violent",
+      "Brilliant"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/savage",
+    "checked": true
+  },
+  {
+    "id": "slang-078",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "According to Wikipedia, what is the origin of 'banjaxed'?",
+    "choices": [
+      "It comes from Norse",
+      "It is disputed or unknown",
+      "It comes from Welsh",
+      "It comes from Latin"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Hiberno-English",
+    "checked": true
+  },
+  {
+    "id": "slang-079",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Besides Ireland, which part of England also uses 'grand' to mean fine or lovely?",
+    "choices": [
+      "Northern England",
+      "The Home Counties",
+      "South West England",
+      "East Anglia"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/grand",
+    "checked": true
+  },
+  {
+    "id": "slang-080",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In Dublin slang, the 'scanger' stereotype is tied to a strong love of what?",
+    "choices": [
+      "Chess",
+      "Gardening",
+      "Opera",
+      "Brand names"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/scanger",
+    "checked": true
+  },
+  {
+    "id": "slang-081",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In the mid-1960s, Dubliners adopted 'culchie' as a retort to which country word?",
+    "choices": [
+      "Yoke",
+      "Gombeen",
+      "Jackeen",
+      "Gurrier"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Culchie",
+    "checked": true
+  },
+  {
+    "id": "slang-082",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In Irish and British slang, what is a 'dosser'?",
+    "choices": [
+      "A bed maker",
+      "A drum player",
+      "A chimney sweep",
+      "Someone known for avoiding work"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/dosser",
+    "checked": true
+  },
+  {
+    "id": "slang-083",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "pub",
+    "question": "Besides Ireland and Scotland, which country also uses the word 'shebeen'?",
+    "choices": [
+      "Canada",
+      "South Africa",
+      "New Zealand",
+      "Australia"
+    ],
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/shebeen",
+    "checked": true
+  },
+  {
+    "id": "slang-084",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "pub",
+    "question": "'Naggin' is an alternative form of which English word for a small measure of drink?",
+    "choices": [
+      "Noggin",
+      "Nobbler",
+      "Nugget",
+      "Nipper"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/naggin",
+    "checked": true
+  },
+  {
+    "id": "slang-085",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "pub",
+    "question": "'Stocious' is slang for very drunk in Ireland and which other country?",
+    "choices": [
+      "Wales",
+      "Canada",
+      "Australia",
+      "Scotland"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/stocious",
+    "checked": true
+  },
+  {
+    "id": "slang-086",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "pub",
+    "question": "Which Irish province is 'scuttered' (very drunk) especially associated with?",
+    "choices": [
+      "Connacht",
+      "Munster",
+      "Ulster",
+      "Leinster"
+    ],
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/scuttered",
+    "checked": true
+  },
+  {
+    "id": "slang-087",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "pub",
+    "question": "Besides a woman or wife, what other person can 'mot' mean in UK and Irish slang?",
+    "choices": [
+      "A teacher",
+      "A landlady",
+      "A priest",
+      "A barman"
+    ],
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/mot",
+    "checked": true
+  },
+  {
+    "id": "slang-088",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "pub",
+    "question": "In UK and Irish slang, a 'jar' can mean a pint of what?",
+    "choices": [
+      "Whiskey",
+      "Milk",
+      "Beer or cider",
+      "Stout only"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/jar",
+    "checked": true
+  },
+  {
+    "id": "slang-089",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which English word meaning 'plenty' comes from the Irish 'go leor'?",
+    "choices": [
+      "gallery",
+      "gallop",
+      "galleon",
+      "galore"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/galore",
+    "checked": true,
+    "note": "From go leor, 'enough'."
+  },
+  {
+    "id": "slang-090",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In Irish slang, what is 'the jacks'?",
+    "choices": [
+      "The pub",
+      "A card game",
+      "A bad hangover",
+      "The toilet"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/jacks",
+    "checked": true
+  },
+  {
+    "id": "slang-091",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "If you spent the night 'on the lash' in Ireland, what were you doing?",
+    "choices": [
+      "Out drinking",
+      "Out fishing",
+      "Working late",
+      "Cleaning the house"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/on_the_lash",
+    "checked": true
+  },
+  {
+    "id": "slang-092",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "If an Irish granny is 'giving out' to you, what is she doing?",
+    "choices": [
+      "Singing to you",
+      "Praising you",
+      "Handing out sweets",
+      "Scolding you"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/give_out",
+    "checked": true
+  },
+  {
+    "id": "slang-093",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Someone living in 'the back of beyond' lives where?",
+    "choices": [
+      "In a seaside town",
+      "In the city centre",
+      "On a mountain top",
+      "A remote, isolated place"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/back_of_beyond",
+    "checked": true
+  },
+  {
+    "id": "slang-094",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Irish word for 'shoe' gave English the word for a sturdy shoe and for a strong accent?",
+    "choices": [
+      "cóta",
+      "bróg",
+      "stoca",
+      "hata"
+    ],
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/brogue",
+    "checked": true
+  },
+  {
+    "id": "slang-095",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "The Irish toast 'sláinte', said as glasses clink, means what?",
+    "choices": [
+      "Welcome",
+      "Goodbye",
+      "Health",
+      "Luck"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/sl%C3%A1inte",
+    "checked": true
+  },
+  {
+    "id": "slang-096",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "'Céad míle fáilte' is a famous Irish greeting meaning a hundred thousand what?",
+    "choices": [
+      "Friends",
+      "Blessings",
+      "Pints",
+      "Welcomes"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/c%C3%A9ad_m%C3%ADle_f%C3%A1ilte",
+    "checked": true
+  },
+  {
+    "id": "slang-097",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In folklore, whose wail is said to warn of a coming death in a family?",
+    "choices": [
+      "The banshee",
+      "The merrow",
+      "The leprechaun",
+      "The púca"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Banshee",
+    "checked": true
+  },
+  {
+    "id": "slang-098",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Halloween traces its roots to which ancient Gaelic festival?",
+    "choices": [
+      "Bealtaine",
+      "Imbolc",
+      "Lughnasadh",
+      "Samhain"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Halloween",
+    "checked": true
+  },
+  {
+    "id": "slang-099",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Kissing the Blarney Stone in County Cork is said to give you what?",
+    "choices": [
+      "The gift of the gab",
+      "A long life",
+      "Eternal youth",
+      "Good luck at cards"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Blarney_Stone",
+    "checked": true
+  },
+  {
+    "id": "slang-100",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What did St Patrick supposedly use a shamrock to explain?",
+    "choices": [
+      "The Gospels",
+      "The Ten Commandments",
+      "The Holy Trinity",
+      "The four seasons"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Shamrock",
+    "checked": true
+  },
+  {
+    "id": "slang-101",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "According to legend, where is a leprechaun's pot of gold hidden?",
+    "choices": [
+      "Inside a hollow oak",
+      "At the end of the rainbow",
+      "Under a hawthorn bush",
+      "At the bottom of a lake"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Leprechaun",
+    "checked": true
+  },
+  {
+    "id": "slang-102",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "A 'shebeen', from the Irish síbín, was originally an illegal what?",
+    "choices": [
+      "School",
+      "Dance hall",
+      "Farm",
+      "Pub"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/shebeen",
+    "checked": true
+  },
+  {
+    "id": "slang-103",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "Dubliners nickname Molly Malone's statue 'the tart with the...' what?",
+    "choices": [
+      "Heart",
+      "Dart",
+      "Harp",
+      "Cart"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Molly_Malone",
+    "checked": true
+  },
+  {
+    "id": "slang-104",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "Dubliners nicknamed the Anna Livia fountain 'the floozie in the...' what?",
+    "choices": [
+      "Jacuzzi",
+      "Library",
+      "Garden",
+      "Laundry"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Anna_Livia_(monument)",
+    "checked": true
+  },
+  {
+    "id": "slang-105",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "St Brigid's Day, now a public holiday, falls in which month?",
+    "choices": [
+      "May",
+      "March",
+      "January",
+      "February"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Saint_Brigid's_Day",
+    "checked": true
+  },
+  {
+    "id": "slang-106",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "A four-leaf clover is traditionally a symbol of what?",
+    "choices": [
+      "A death",
+      "A wedding",
+      "Bad weather",
+      "Good luck"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Four-leaf_clover",
+    "checked": true
+  },
+  {
+    "id": "slang-107",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The Irish farewell 'slán abhaile' wishes you what?",
+    "choices": [
+      "A happy birthday",
+      "A good night's sleep",
+      "A speedy recovery",
+      "A safe journey home"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/sl%C3%A1n_abhaile",
+    "checked": true
+  },
+  {
+    "id": "slang-108",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In Irish English, 'ye' is used as the plural of which word?",
+    "choices": [
+      "Them",
+      "Me",
+      "You",
+      "Us"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Hiberno-English",
+    "checked": true
+  },
+  {
+    "id": "slang-109",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Dublin's Ha'penny Bridge got its name from a toll of how much?",
+    "choices": [
+      "A penny",
+      "A halfpenny",
+      "A farthing",
+      "A shilling"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Ha'penny_Bridge",
+    "checked": true
+  },
+  {
+    "id": "slang-110",
+    "category": "slang",
+    "difficulty": 1,
+    "tone": "pub",
+    "question": "Which English word for a rowdy troublemaker is thought to come from an Irish surname?",
+    "choices": [
+      "Vandal",
+      "Ruffian",
+      "Rascal",
+      "Hooligan"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Hooligan",
+    "checked": true
+  },
+  {
+    "id": "slang-111",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "'Smithereens' comes from the Irish 'smidiríní', meaning what?",
+    "choices": [
+      "Sparks",
+      "Little blacksmiths",
+      "Broken glass",
+      "Little fragments"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/smithereens",
+    "checked": true
+  },
+  {
+    "id": "slang-112",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "'Shamrock' comes from the Irish 'seamróg', a diminutive of the word for which plant?",
+    "choices": [
+      "Clover",
+      "Fern",
+      "Thistle",
+      "Moss"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/shamrock",
+    "checked": true
+  },
+  {
+    "id": "slang-113",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The slang word 'gob' for the mouth comes from an Irish word meaning what?",
+    "choices": [
+      "Tooth",
+      "Nose",
+      "Hat",
+      "Beak"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/gob",
+    "checked": true
+  },
+  {
+    "id": "slang-114",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "'Colleen', a word for an Irish girl, comes from which Irish word?",
+    "choices": [
+      "cara",
+      "cailín",
+      "bean",
+      "páiste"
+    ],
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/colleen",
+    "checked": true
+  },
+  {
+    "id": "slang-115",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The Irish 'bean sídhe', source of 'banshee', literally means what?",
+    "choices": [
+      "Woman of the fairy mound",
+      "Silver lady",
+      "Weeping child",
+      "Night wind"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/banshee",
+    "checked": true
+  },
+  {
+    "id": "slang-116",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Before pumpkins, what were jack-o'-lanterns traditionally carved from in Ireland?",
+    "choices": [
+      "Apples",
+      "Cabbages",
+      "Turnips",
+      "Potatoes"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Jack-o'-lantern",
+    "checked": true
+  },
+  {
+    "id": "slang-117",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Finding a ring in a Halloween barmbrack was said to predict what?",
+    "choices": [
+      "Bad luck",
+      "Marriage",
+      "Wealth",
+      "A journey"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Barmbrack",
+    "checked": true
+  },
+  {
+    "id": "slang-118",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "St Brigid's crosses are traditionally woven from rushes or what?",
+    "choices": [
+      "Willow",
+      "Straw",
+      "Seaweed",
+      "Hazel"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Brigid%27s_cross",
+    "checked": true
+  },
+  {
+    "id": "slang-119",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does the Irish phrase 'Erin go bragh' mean?",
+    "choices": [
+      "Ireland forever",
+      "Green and gold",
+      "God save Ireland",
+      "Home sweet home"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Erin_go_bragh",
+    "checked": true
+  },
+  {
+    "id": "slang-120",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "On St Stephen's Day, wren boys traditionally go out carrying which bird?",
+    "choices": [
+      "The wren",
+      "The crow",
+      "The magpie",
+      "The robin"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Wren_Day",
+    "checked": true
+  },
+  {
+    "id": "slang-121",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which hero gained wisdom by tasting the Salmon of Knowledge?",
+    "choices": [
+      "Oisín",
+      "Fionn mac Cumhaill",
+      "Cú Chulainn",
+      "Brian Boru"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Salmon_of_Knowledge",
+    "checked": true
+  },
+  {
+    "id": "slang-122",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Irish 'fairy forts' are mostly the remains of what?",
+    "choices": [
+      "Viking longships",
+      "Prehistoric circular dwellings",
+      "Famine workhouses",
+      "Norman windmills"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Fairy_fort",
+    "checked": true,
+    "note": "Farmers often avoided levelling them."
+  },
+  {
+    "id": "slang-123",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "'Glen' is borrowed from the Irish 'gleann', meaning what?",
+    "choices": [
+      "Mountain valley",
+      "Wood",
+      "Stream",
+      "Hilltop"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/glen",
+    "checked": true
+  },
+  {
+    "id": "slang-124",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In Irish English, 'I'm after eating' means what?",
+    "choices": [
+      "I have just eaten",
+      "I am about to eat",
+      "I want to eat",
+      "I never eat"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Hiberno-English",
+    "checked": true
+  },
+  {
+    "id": "slang-125",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "An 'Irish goodbye' at a party means what?",
+    "choices": [
+      "A long chat at the door",
+      "Leaving without saying goodbye",
+      "One last drink",
+      "Staying until dawn"
+    ],
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/Irish_goodbye",
+    "checked": true
+  },
+  {
+    "id": "slang-126",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "In Irish slang, someone who is 'scuttered' is what?",
+    "choices": [
+      "Lost",
+      "Hungry",
+      "Drunk",
+      "Furious"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/scuttered",
+    "checked": true
+  },
+  {
+    "id": "slang-127",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "Dubliners nicknamed the Spire 'the stiletto in the...' what?",
+    "choices": [
+      "Garden",
+      "Gale",
+      "Ghost",
+      "Ghetto"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Spire_of_Dublin",
+    "checked": true
+  },
+  {
+    "id": "slang-128",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "St Brigid's Day is linked to Imbolc, the start of which season?",
+    "choices": [
+      "Autumn",
+      "Spring",
+      "Winter",
+      "Summer"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Imbolc",
+    "checked": true
+  },
+  {
+    "id": "slang-129",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Anna Livia, the Dublin monument, represents which river?",
+    "choices": [
+      "The Tolka",
+      "The Dodder",
+      "The Liffey",
+      "The Shannon"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Anna_Livia_(monument)",
+    "checked": true
+  },
+  {
+    "id": "slang-130",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Tanist, the heir to a Gaelic chieftain, comes from the same Irish word as which modern office?",
+    "choices": [
+      "Ceann Comhairle",
+      "Uachtarán",
+      "Taoiseach",
+      "Tánaiste"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/tanist",
+    "checked": true
+  },
+  {
+    "id": "slang-131",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "'Tory' comes from the Irish 'tóraí', which meant what?",
+    "choices": [
+      "Pursuer",
+      "Priest",
+      "Scholar",
+      "Landlord"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/Tory",
+    "checked": true,
+    "note": "Early Tories were bandits on the roads."
+  },
+  {
+    "id": "slang-132",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "'A slew of' something comes from the Irish 'slua', meaning what?",
+    "choices": [
+      "A crowd",
+      "A river",
+      "A shout",
+      "A spade"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/slew",
+    "checked": true
+  },
+  {
+    "id": "slang-133",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "'Clan' comes from the Irish 'clann', which means what?",
+    "choices": [
+      "Banner",
+      "Castle",
+      "Children or family",
+      "Chieftain"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/clan",
+    "checked": true
+  },
+  {
+    "id": "slang-134",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "'Bog' comes from the Irish 'bog', which means what?",
+    "choices": [
+      "Wet",
+      "Empty",
+      "Brown",
+      "Soft"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/bog",
+    "checked": true
+  },
+  {
+    "id": "slang-135",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The shillelagh, the Irish cudgel, is named after a village in which county?",
+    "choices": [
+      "Louth",
+      "Wicklow",
+      "Cork",
+      "Mayo"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Shillelagh",
+    "checked": true
+  },
+  {
+    "id": "slang-136",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "'Poteen' comes from the Irish 'poitín', literally a what?",
+    "choices": [
+      "Little spirit",
+      "Hidden drink",
+      "Little pot",
+      "Small barrel"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/poteen",
+    "checked": true
+  },
+  {
+    "id": "slang-137",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "'Lough', as in Lough Neagh, is the Irish English form of which Scottish word?",
+    "choices": [
+      "Glen",
+      "Firth",
+      "Burn",
+      "Loch"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/lough",
+    "checked": true
+  },
+  {
+    "id": "slang-138",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In Irish English, 'He does be working every day' expresses what kind of action?",
+    "choices": [
+      "A past one",
+      "A question",
+      "A future plan",
+      "A habitual one"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Hiberno-English",
+    "checked": true
+  },
+  {
+    "id": "slang-139",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Irish folklore creature is a shape-shifter often seen as a dark horse?",
+    "choices": [
+      "The dullahan",
+      "The púca",
+      "The selkie",
+      "The merrow"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/P%C3%BAca",
+    "checked": true
+  },
+  {
+    "id": "slang-140",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In folklore, what is a 'changeling'?",
+    "choices": [
+      "A fairy left in place of a stolen child",
+      "A ghost ship",
+      "A shape-shifting horse",
+      "A hare that is a witch"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Changeling",
+    "checked": true
+  },
+  {
+    "id": "slang-141",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In Irish myth, the Cailleach is usually portrayed as what?",
+    "choices": [
+      "A harper",
+      "A warrior queen",
+      "A hag",
+      "A sea goddess"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Cailleach",
+    "checked": true
+  },
+  {
+    "id": "slang-142",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What was the official name of Dublin's Spire?",
+    "choices": [
+      "Millennium Needle",
+      "Monument of Light",
+      "Pillar of Hope",
+      "Tower of Dublin"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Spire_of_Dublin",
+    "checked": true
+  },
+  {
+    "id": "slang-143",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the official name of Dublin's Ha'penny Bridge?",
+    "choices": [
+      "Grafton Bridge",
+      "Liffey Bridge",
+      "Wellington Bridge",
+      "Anna Bridge"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Ha'penny_Bridge",
+    "checked": true
+  },
+  {
+    "id": "slang-144",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "pub",
+    "question": "On St Patrick's Day, what is the tradition of 'drowning the shamrock'?",
+    "choices": [
+      "Dunking a shamrock in a river",
+      "Planting a shamrock",
+      "Swimming in the sea",
+      "Having a drink"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Saint_Patrick's_Day",
+    "checked": true
+  },
+  {
+    "id": "slang-145",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "An Irish 'boreen', from 'bóithrín', is what?",
+    "choices": [
+      "A river crossing",
+      "A small country road",
+      "A pub snug",
+      "A bog cutter"
+    ],
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/boreen",
+    "checked": true
+  },
+  {
+    "id": "slang-146",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In Irish folklore, the dullahan is a headless what?",
+    "choices": [
+      "Horseman",
+      "Piper",
+      "Sailor",
+      "Monk"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Dullahan",
+    "checked": true
+  },
+  {
+    "id": "slang-147",
+    "category": "slang",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In Hiberno-English, 'quare' is used to mean what?",
+    "choices": [
+      "Very",
+      "Odd and small",
+      "Square",
+      "Quiet"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/quare",
+    "checked": true
+  },
+  {
+    "id": "slang-148",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "'Gallowglass' comes from the Irish 'gallóglach', meaning what?",
+    "choices": [
+      "Foreign soldier",
+      "Hanged outlaw",
+      "Glass maker",
+      "Tall piper"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/gallowglass",
+    "checked": true
+  },
+  {
+    "id": "slang-149",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "'Hubbub' may come from an Irish cry; 'abú' was used as a what?",
+    "choices": [
+      "Lullaby",
+      "Toast",
+      "Blessing",
+      "Battle cry"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/hubbub",
+    "checked": true
+  },
+  {
+    "id": "slang-150",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The Old Irish 'luchorpán', source of 'leprechaun', means what?",
+    "choices": [
+      "Shoe maker",
+      "Gold keeper",
+      "Small body",
+      "Green man"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/leprechaun",
+    "checked": true
+  },
+  {
+    "id": "slang-151",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "pub",
+    "question": "A 'gombeen man' in Irish English is a what?",
+    "choices": [
+      "Cattle dealer",
+      "Moneylender",
+      "Fiddler",
+      "Matchmaker"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Gombeen_man",
+    "checked": true
+  },
+  {
+    "id": "slang-152",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "A 'dudeen', from the Irish 'dúidín', is a what?",
+    "choices": [
+      "Small fiddle",
+      "Wool cap",
+      "Short clay pipe",
+      "Drinking vessel"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/dudeen",
+    "checked": true
+  },
+  {
+    "id": "slang-153",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "An 'esker' is named from the Irish 'eiscir', meaning what?",
+    "choices": [
+      "Cave",
+      "Lake",
+      "Ridge",
+      "Stream"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/esker",
+    "checked": true
+  },
+  {
+    "id": "slang-154",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "A 'drumlin', from the Irish 'droimnín', is a little what?",
+    "choices": [
+      "Hill fort",
+      "Ridge",
+      "Drum",
+      "Boat"
+    ],
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/drumlin",
+    "checked": true
+  },
+  {
+    "id": "slang-155",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Dublin's Fusiliers' Arch is nicknamed what?",
+    "choices": [
+      "The Black Arch",
+      "Traitors' Gate",
+      "Soldiers' Gate",
+      "Thieves' Door"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Fusiliers'_Arch",
+    "checked": true
+  },
+  {
+    "id": "slang-156",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "A 'kern', from the Irish 'ceithern', was a light-armed what in old Ireland?",
+    "choices": [
+      "Foot soldier",
+      "Cattle drover",
+      "Cavalry officer",
+      "Harp player"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/kern",
+    "checked": true
+  },
+  {
+    "id": "slang-157",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Meath hill site was linked to a Samhain fire festival?",
+    "choices": [
+      "Newgrange",
+      "Hill of Tara",
+      "Hill of Ward",
+      "Slieve Gullion"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Hill_of_Ward",
+    "checked": true
+  },
+  {
+    "id": "slang-158",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The Irish name Imbolc is said to mean what?",
+    "choices": [
+      "Under the moon",
+      "In the stream",
+      "In the belly",
+      "At the door"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Imbolc",
+    "checked": true
+  },
+  {
+    "id": "slang-159",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "'Brat', as in a cheeky child, may come from the Old Irish 'brat', meaning what?",
+    "choices": [
+      "Whip",
+      "Noise",
+      "Child",
+      "Cloak"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/brat",
+    "checked": true
+  },
+  {
+    "id": "slang-160",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "pub",
+    "question": "The old Irish word 'cratur', used for whiskey, is a slang form of which English word?",
+    "choices": [
+      "Crater",
+      "Craftsman",
+      "Creature",
+      "Crate"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/cratur",
+    "checked": true
+  },
+  {
+    "id": "slang-161",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "pub",
+    "question": "Which slang word means very drunk in Ireland?",
+    "choices": [
+      "Flitted",
+      "Fluthered",
+      "Flinted",
+      "Flounced"
+    ],
+    "answer": 1,
+    "source": "https://en.wiktionary.org/wiki/fluthered",
+    "checked": true
+  },
+  {
+    "id": "slang-162",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "pub",
+    "question": "Belfast's Rise sculpture is nicknamed 'the balls on the...' what?",
+    "choices": [
+      "Falls",
+      "Mall",
+      "Wall",
+      "Hall"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Rise_(sculpture)",
+    "checked": true
+  },
+  {
+    "id": "slang-163",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "'Bonnyclabber', soured milk, is said to be from Irish 'bainne' plus 'clábair', meaning what?",
+    "choices": [
+      "Sour",
+      "Thick",
+      "Frothy",
+      "Muddied"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/bonnyclabber",
+    "checked": true
+  },
+  {
+    "id": "slang-164",
+    "category": "slang",
+    "difficulty": 2,
+    "tone": "pub",
+    "question": "In Irish slang, a person who is 'locked' is what?",
+    "choices": [
+      "Very lost",
+      "Very tired",
+      "Very drunk",
+      "Very angry"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/locked",
+    "checked": true
+  },
+  {
+    "id": "slang-165",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "'Carrageen' moss is named from the Irish 'carraigín', meaning a little what?",
+    "choices": [
+      "Rock",
+      "Sea",
+      "Plant",
+      "Cloud"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/carrageen",
+    "checked": true
+  },
+  {
+    "id": "slang-166",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "'Puss', slang for a sulky face or mouth, comes from the Irish 'pus', meaning what?",
+    "choices": [
+      "Cheek",
+      "Cat",
+      "Frown",
+      "Lip or mouth"
+    ],
+    "answer": 3,
+    "source": "https://en.wiktionary.org/wiki/puss",
+    "checked": true
+  },
+  {
+    "id": "slang-167",
+    "category": "slang",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "'Pet', as in a pet animal, may come from the Irish 'peata', meaning what?",
+    "choices": [
+      "Little friend",
+      "Fur",
+      "Tame animal or pet",
+      "House"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/pet",
+    "checked": true
+  }
+]

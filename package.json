@@ -15,7 +15,10 @@
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit -p . && tsc --noEmit -p worker",
     "test:e2e": "playwright test",
-    "host:build": "python3 scripts/build_host.py"
+    "host:build": "python3 scripts/build_host.py",
+    "questions:validate": "node scripts/questions.ts validate",
+    "questions:readme": "node scripts/questions.ts readme",
+    "questions:sample": "node scripts/questions.ts sample"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261223.1",
