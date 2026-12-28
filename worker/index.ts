@@ -10,6 +10,8 @@ export interface Env {
   ASSETS: Fetcher;
   ROOMS: DurableObjectNamespace;
   TIMING_SCALE?: string;
+  /** Override the 2 h idle expiry (tests only). */
+  ROOM_IDLE_MS?: string;
 }
 
 export function randomRoomCode(): string {

@@ -1,5 +1,5 @@
 // End-to-end over real WebSockets: wrangler dev (local workerd + Durable Objects) on port 5311,
-// timers scaled down 50x, a host screen, a spectator and 3 simulated phones play a full game.
+// timers scaled down 50x, rooms expire after 10 s idle, a host screen, a spectator and 3 simulated phones play a full game.
 import { spawn, execFileSync, type ChildProcess } from 'node:child_process';
 import { mkdirSync, readFileSync } from 'node:fs';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
@@ -119,7 +119,7 @@ beforeAll(async () => {
   mkdirSync('dist', { recursive: true });
   wrangler = spawn(
     'npx',
-    ['wrangler', 'dev', '--local', '--port', String(PORT), '--ip', '127.0.0.1', '--var', 'TIMING_SCALE:0.02', '--persist-to', '.wrangler/test-state', '--show-interactive-dev-session=false'],
+    ['wrangler', 'dev', '--local', '--port', String(PORT), '--ip', '127.0.0.1', '--var', 'TIMING_SCALE:0.02', '--var', 'ROOM_IDLE_MS:10000', '--persist-to', '.wrangler/test-state', '--show-interactive-dev-session=false'],
     { env: { ...process.env, WRANGLER_SEND_METRICS: 'false', CI: '1', NO_COLOR: '1' }, stdio: ['ignore', 'pipe', 'pipe'], detached: true },
   );
   let log = '';
@@ -246,4 +246,19 @@ describe('rooms over WebSockets (wrangler dev)', () => {
     await p.waitFor(() => p.msgs.some((m) => m.type === 'error' && m.code === 'rate_limited'), 5000, 'rate_limited');
     p.close();
   });
+
+  it('expires an idle room: sockets closed, storage gone', async () => {
+    const { code } = await createRoom();
+    const p = new Client(wsPath(code, 'play'));
+    await p.open();
+    p.send({ type: 'join', name: 'Dozy', avatar: 'teapot' });
+    await p.waitFor(() => !!p.playerId, 5000, 'welcome');
+    expect((await fetch(`${BASE}/api/rooms/${code}`)).status).toBe(200);
+    await p.waitFor(() => !!p.closed, 20_000, 'expiry close');
+    expect(p.closed!.code).toBe(4000);
+    expect((await fetch(`${BASE}/api/rooms/${code}`)).status).toBe(404);
+    const again = new Client(wsPath(code, 'play'));
+    await again.waitFor(() => !!again.closed, 10_000, 'refused');
+    expect(again.playerId).toBeNull();
+  }, 40_000);
 });

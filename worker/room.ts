@@ -12,6 +12,7 @@ import questionsJson from './generated/questions.json';
 const QUESTIONS = questionsJson as Question[];
 
 export const IDLE_MS = 2 * 60 * 60 * 1000;
+
 const MAX_SOCKETS = 40;
 /** Per socket: bursts of 15 frames, 8 a second sustained. */
 const RATE = { burst: 15, perSecond: 8 };
@@ -36,6 +37,12 @@ export class Room extends DurableObject<Env> {
   private buckets = new WeakMap<WebSocket, { bucket: TokenBucket; dropped: number; warnedAt: number }>();
   private ticker: ReturnType<typeof setInterval> | null = null;
 
+  /** 2 h, or ROOM_IDLE_MS (tests). */
+  private get idleMs() {
+    const v = Number(this.env.ROOM_IDLE_MS);
+    return Number.isFinite(v) && v > 0 ? v : IDLE_MS;
+  }
+
   constructor(ctx: DurableObjectState, env: Env) {
     super(ctx, env);
     ctx.blockConcurrencyWhile(async () => {
@@ -51,7 +58,7 @@ export class Room extends DurableObject<Env> {
     const url = new URL(request.url);
     const now = Date.now();
     if (url.pathname.endsWith('/init') && request.method === 'POST') {
-      if (this.meta && now - this.meta.lastActive < IDLE_MS) return new Response('taken', { status: 409 });
+      if (this.meta && now - this.meta.lastActive < this.idleMs) return new Response('taken', { status: 409 });
       const code = url.pathname.split('/')[1] ?? '';
       await this.ctx.storage.deleteAll();
       this.meta = { hostToken: crypto.randomUUID().replace(/-/g, ''), createdAt: now, lastActive: now, code };
@@ -63,12 +70,12 @@ export class Room extends DurableObject<Env> {
     }
 
     if (url.pathname.endsWith('/exists')) {
-      const live = !!this.meta && now - this.meta.lastActive < IDLE_MS;
+      const live = !!this.meta && now - this.meta.lastActive < this.idleMs;
       return Response.json({ exists: live }, { status: live ? 200 : 404, headers: { 'cache-control': 'no-store' } });
     }
 
     if (request.headers.get('upgrade')?.toLowerCase() !== 'websocket') return new Response('expected websocket', { status: 426 });
-    if (!this.meta || !this.engine || now - this.meta.lastActive >= IDLE_MS) return Response.json({ error: 'no_room' }, { status: 404 });
+    if (!this.meta || !this.engine || now - this.meta.lastActive >= this.idleMs) return Response.json({ error: 'no_room' }, { status: 404 });
     const role = url.searchParams.get('role') as Role | null;
     if (role !== 'host' && role !== 'play' && role !== 'watch') return Response.json({ error: 'bad role' }, { status: 400 });
     if (role === 'host' && url.searchParams.get('hostToken') !== this.meta.hostToken)
@@ -160,7 +167,7 @@ export class Room extends DurableObject<Env> {
   async alarm() {
     const now = Date.now();
     if (!this.meta) return;
-    if (now - this.meta.lastActive >= IDLE_MS) return this.expire();
+    if (now - this.meta.lastActive >= this.idleMs) return this.expire();
     if (this.engine?.tick(now)) await this.changed(now);
     else await this.schedule();
   }
@@ -183,7 +190,7 @@ export class Room extends DurableObject<Env> {
   private async schedule() {
     if (!this.meta) return;
     const wake = this.engine?.nextWake() ?? null;
-    const expiry = this.meta.lastActive + IDLE_MS;
+    const expiry = this.meta.lastActive + this.idleMs;
     await this.ctx.storage.setAlarm(wake != null ? Math.min(wake, expiry) : expiry);
   }
 
