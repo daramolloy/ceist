@@ -1,0 +1,716 @@
+[
+ {
+  "id": "fx-001",
+  "category": "places",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "Which county is known as the Rebel County?",
+  "choices": [
+   "Cork",
+   "Kerry",
+   "Galway",
+   "Mayo"
+  ],
+  "answer": 0,
+  "source": "https://en.wikipedia.org/wiki/County_Cork",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-002",
+  "category": "places",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "What is the longest river in Ireland?",
+  "choices": [
+   "The Liffey",
+   "The Shannon",
+   "The Boyne",
+   "The Lee"
+  ],
+  "answer": 1,
+  "source": "https://en.wikipedia.org/wiki/River_Shannon",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-003",
+  "category": "places",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "In which county are the Cliffs of Moher?",
+  "choices": [
+   "Donegal",
+   "Kerry",
+   "Clare",
+   "Sligo"
+  ],
+  "answer": 2,
+  "source": "https://en.wikipedia.org/wiki/Cliffs_of_Moher",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-004",
+  "category": "places",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "How many counties are there on the island of Ireland?",
+  "choices": [
+   "26",
+   "30",
+   "32",
+   "34"
+  ],
+  "answer": 2,
+  "source": "https://en.wikipedia.org/wiki/Counties_of_Ireland",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-005",
+  "category": "places",
+  "difficulty": 3,
+  "tone": "family",
+  "question": "What is the highest mountain in Ireland?",
+  "choices": [
+   "Croagh Patrick",
+   "Slieve Donard",
+   "Errigal",
+   "Carrauntoohil"
+  ],
+  "answer": 3,
+  "source": "https://en.wikipedia.org/wiki/Carrauntoohil",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-006",
+  "category": "places",
+  "difficulty": 3,
+  "tone": "family",
+  "question": "Which city stands on the River Corrib?",
+  "choices": [
+   "Galway",
+   "Limerick",
+   "Sligo",
+   "Waterford"
+  ],
+  "answer": 0,
+  "source": "https://en.wikipedia.org/wiki/River_Corrib",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-007",
+  "category": "sport",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "How many players are on a Gaelic football team on the pitch?",
+  "choices": [
+   "11",
+   "13",
+   "15",
+   "18"
+  ],
+  "answer": 2,
+  "source": "https://en.wikipedia.org/wiki/Gaelic_football",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-008",
+  "category": "sport",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "What is the trophy for the All-Ireland senior hurling championship?",
+  "choices": [
+   "Sam Maguire Cup",
+   "Liam MacCarthy Cup",
+   "Brendan Martin Cup",
+   "O'Duffy Cup"
+  ],
+  "answer": 1,
+  "source": "https://en.wikipedia.org/wiki/Liam_MacCarthy_Cup",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-009",
+  "category": "sport",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "What is the trophy for the All-Ireland senior football championship?",
+  "choices": [
+   "Sam Maguire Cup",
+   "Liam MacCarthy Cup",
+   "Delaney Cup",
+   "Nestor Cup"
+  ],
+  "answer": 0,
+  "source": "https://en.wikipedia.org/wiki/Sam_Maguire_Cup",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-010",
+  "category": "sport",
+  "difficulty": 3,
+  "tone": "family",
+  "question": "In which year was the GAA founded?",
+  "choices": [
+   "1798",
+   "1884",
+   "1916",
+   "1922"
+  ],
+  "answer": 1,
+  "source": "https://en.wikipedia.org/wiki/Gaelic_Athletic_Association",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-011",
+  "category": "sport",
+  "difficulty": 4,
+  "tone": "family",
+  "question": "In which Tipperary town was the GAA founded?",
+  "choices": [
+   "Thurles",
+   "Clonmel",
+   "Nenagh",
+   "Cashel"
+  ],
+  "answer": 0,
+  "source": "https://en.wikipedia.org/wiki/Gaelic_Athletic_Association",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-012",
+  "category": "history",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "Which saint is said to have used the shamrock to explain the Trinity?",
+  "choices": [
+   "St Brigid",
+   "St Columba",
+   "St Patrick",
+   "St Kevin"
+  ],
+  "answer": 2,
+  "source": "https://en.wikipedia.org/wiki/Shamrock",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-013",
+  "category": "history",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "In which year did the Easter Rising take place?",
+  "choices": [
+   "1798",
+   "1847",
+   "1916",
+   "1922"
+  ],
+  "answer": 2,
+  "source": "https://en.wikipedia.org/wiki/Easter_Rising",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-014",
+  "category": "history",
+  "difficulty": 3,
+  "tone": "family",
+  "question": "Newgrange, the passage tomb, is in which county?",
+  "choices": [
+   "Meath",
+   "Louth",
+   "Kildare",
+   "Offaly"
+  ],
+  "answer": 0,
+  "source": "https://en.wikipedia.org/wiki/Newgrange",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-015",
+  "category": "history",
+  "difficulty": 3,
+  "tone": "family",
+  "question": "Which famous book of illuminated gospels is kept at Trinity College Dublin?",
+  "choices": [
+   "The Book of Lismore",
+   "The Book of Kells",
+   "The Book of Leinster",
+   "The Book of Durrow"
+  ],
+  "answer": 1,
+  "source": "https://en.wikipedia.org/wiki/Book_of_Kells",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-016",
+  "category": "history",
+  "difficulty": 4,
+  "tone": "family",
+  "question": "Brian Boru died at which battle in 1014?",
+  "choices": [
+   "Kinsale",
+   "The Boyne",
+   "Clontarf",
+   "Aughrim"
+  ],
+  "answer": 2,
+  "source": "https://en.wikipedia.org/wiki/Battle_of_Clontarf",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-017",
+  "category": "cupla-focal",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "What does 'slán' mean?",
+  "choices": [
+   "Hello",
+   "Goodbye",
+   "Thanks",
+   "Sorry"
+  ],
+  "answer": 1,
+  "source": "https://en.wiktionary.org/wiki/sl%C3%A1n",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-018",
+  "category": "cupla-focal",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "What does 'go raibh maith agat' mean?",
+  "choices": [
+   "Thank you",
+   "Good morning",
+   "Excuse me",
+   "Cheers"
+  ],
+  "answer": 0,
+  "source": "https://en.wiktionary.org/wiki/go_raibh_maith_agat",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-019",
+  "category": "cupla-focal",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "What is the Irish word for 'water'?",
+  "choices": [
+   "Bainne",
+   "Uisce",
+   "Arán",
+   "Tine"
+  ],
+  "answer": 1,
+  "source": "https://en.wiktionary.org/wiki/uisce",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-020",
+  "category": "cupla-focal",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "What does 'ceist' mean?",
+  "choices": [
+   "Answer",
+   "Question",
+   "Game",
+   "Prize"
+  ],
+  "answer": 1,
+  "source": "https://en.wiktionary.org/wiki/ceist",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-021",
+  "category": "cupla-focal",
+  "difficulty": 3,
+  "tone": "family",
+  "question": "What is 'Dia duit' usually used for?",
+  "choices": [
+   "Saying goodbye",
+   "Saying hello",
+   "Saying sorry",
+   "Saying grace"
+  ],
+  "answer": 1,
+  "source": "https://en.wiktionary.org/wiki/Dia_duit",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-022",
+  "category": "slang-sayings",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "If something is 'grand', it is...",
+  "choices": [
+   "Fine",
+   "Huge",
+   "Expensive",
+   "Broken"
+  ],
+  "answer": 0,
+  "source": "https://en.wiktionary.org/wiki/grand",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-023",
+  "category": "slang-sayings",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "What is 'the craic'?",
+  "choices": [
+   "A hole in the road",
+   "Fun and chat",
+   "A type of bread",
+   "Bad weather"
+  ],
+  "answer": 1,
+  "source": "https://en.wiktionary.org/wiki/craic",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-024",
+  "category": "slang-sayings",
+  "difficulty": 2,
+  "tone": "pub",
+  "question": "Someone who is 'langers' is...",
+  "choices": [
+   "Very tall",
+   "Very drunk",
+   "Very rich",
+   "Very late"
+  ],
+  "answer": 1,
+  "source": "https://en.wiktionary.org/wiki/langers",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-025",
+  "category": "slang-sayings",
+  "difficulty": 3,
+  "tone": "pub",
+  "question": "A 'naggin' is a small bottle of spirits of roughly what size?",
+  "choices": [
+   "100 ml",
+   "200 ml",
+   "500 ml",
+   "700 ml"
+  ],
+  "answer": 1,
+  "source": "https://en.wiktionary.org/wiki/naggin",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-026",
+  "category": "food-drink",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "Which vegetable is the main ingredient of colcannon besides cabbage or kale?",
+  "choices": [
+   "Carrot",
+   "Potato",
+   "Turnip",
+   "Parsnip"
+  ],
+  "answer": 1,
+  "source": "https://en.wikipedia.org/wiki/Colcannon",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-027",
+  "category": "food-drink",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "What raising agent is used in traditional Irish soda bread?",
+  "choices": [
+   "Yeast",
+   "Baking soda",
+   "Eggs",
+   "Sourdough starter"
+  ],
+  "answer": 1,
+  "source": "https://en.wikipedia.org/wiki/Soda_bread",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-028",
+  "category": "food-drink",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "A 'boxty' is a kind of what?",
+  "choices": [
+   "Potato pancake",
+   "Fruit cake",
+   "Sausage",
+   "Fish stew"
+  ],
+  "answer": 0,
+  "source": "https://en.wikipedia.org/wiki/Boxty",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-029",
+  "category": "food-drink",
+  "difficulty": 3,
+  "tone": "pub",
+  "question": "At which Dublin site has Guinness been brewed since 1759?",
+  "choices": [
+   "Smithfield",
+   "St James's Gate",
+   "Temple Bar",
+   "Ringsend"
+  ],
+  "answer": 1,
+  "source": "https://en.wikipedia.org/wiki/St._James%27s_Gate_Brewery",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-030",
+  "category": "food-drink",
+  "difficulty": 3,
+  "tone": "family",
+  "question": "Which county is famous for its blaa, a soft floury bread roll?",
+  "choices": [
+   "Waterford",
+   "Wexford",
+   "Kilkenny",
+   "Carlow"
+  ],
+  "answer": 0,
+  "source": "https://en.wikipedia.org/wiki/Blaa",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-031",
+  "category": "tv-film-music",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "Which band had a hit with 'Zombie' in 1994?",
+  "choices": [
+   "U2",
+   "The Cranberries",
+   "The Corrs",
+   "Westlife"
+  ],
+  "answer": 1,
+  "source": "https://en.wikipedia.org/wiki/Zombie_(song)",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-032",
+  "category": "tv-film-music",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "Which Irish band released the album 'The Joshua Tree'?",
+  "choices": [
+   "U2",
+   "Thin Lizzy",
+   "The Pogues",
+   "Snow Patrol"
+  ],
+  "answer": 0,
+  "source": "https://en.wikipedia.org/wiki/The_Joshua_Tree",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-033",
+  "category": "tv-film-music",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "How many times has Ireland won the Eurovision Song Contest?",
+  "choices": [
+   "3",
+   "5",
+   "7",
+   "9"
+  ],
+  "answer": 2,
+  "source": "https://en.wikipedia.org/wiki/Ireland_in_the_Eurovision_Song_Contest",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-034",
+  "category": "tv-film-music",
+  "difficulty": 3,
+  "tone": "family",
+  "question": "Which island off Kerry stood in for a Jedi temple planet in Star Wars films?",
+  "choices": [
+   "Valentia",
+   "Skellig Michael",
+   "Inis Mór",
+   "Achill"
+  ],
+  "answer": 1,
+  "source": "https://en.wikipedia.org/wiki/Skellig_Michael",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-035",
+  "category": "irish-abroad",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "In which city is the oldest St Patrick's Day parade in the USA usually said to be?",
+  "choices": [
+   "Boston",
+   "New York",
+   "Chicago",
+   "Savannah"
+  ],
+  "answer": 0,
+  "source": "https://en.wikipedia.org/wiki/Saint_Patrick%27s_Day",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-036",
+  "category": "irish-abroad",
+  "difficulty": 3,
+  "tone": "family",
+  "question": "Which US city dyes its river green for St Patrick's Day?",
+  "choices": [
+   "Chicago",
+   "Boston",
+   "Philadelphia",
+   "Pittsburgh"
+  ],
+  "answer": 0,
+  "source": "https://en.wikipedia.org/wiki/Chicago_River",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-037",
+  "category": "irish-abroad",
+  "difficulty": 4,
+  "tone": "family",
+  "question": "Which US president's ancestral home is in Moneygall, County Offaly?",
+  "choices": [
+   "John F. Kennedy",
+   "Barack Obama",
+   "Ronald Reagan",
+   "Joe Biden"
+  ],
+  "answer": 1,
+  "source": "https://en.wikipedia.org/wiki/Moneygall",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-038",
+  "category": "general",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "How many sides does a hexagon have?",
+  "choices": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "answer": 1,
+  "source": "https://en.wikipedia.org/wiki/Hexagon",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-039",
+  "category": "general",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "What colour do you get by mixing blue and yellow?",
+  "choices": [
+   "Green",
+   "Purple",
+   "Orange",
+   "Brown"
+  ],
+  "answer": 0,
+  "source": "https://en.wikipedia.org/wiki/Green",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-040",
+  "category": "general",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "What is the chemical symbol for gold?",
+  "choices": [
+   "Ag",
+   "Gd",
+   "Au",
+   "Go"
+  ],
+  "answer": 2,
+  "source": "https://en.wikipedia.org/wiki/Gold",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-041",
+  "category": "general",
+  "difficulty": 3,
+  "tone": "family",
+  "question": "Which planet has the most moons confirmed as of 2025?",
+  "choices": [
+   "Jupiter",
+   "Saturn",
+   "Uranus",
+   "Neptune"
+  ],
+  "answer": 1,
+  "source": "https://en.wikipedia.org/wiki/Moons_of_Saturn",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ },
+ {
+  "id": "fx-042",
+  "category": "general",
+  "difficulty": 4,
+  "tone": "family",
+  "question": "What is the smallest prime number greater than 50?",
+  "choices": [
+   "51",
+   "53",
+   "57",
+   "59"
+  ],
+  "answer": 1,
+  "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+  "checked": true,
+  "note": "Ticket B test fixture, not for the real bank."
+ }
+]
