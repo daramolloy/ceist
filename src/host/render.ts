@@ -22,6 +22,8 @@ export interface RenderCtx {
   settings: HostSettings;
   settingsOpen?: boolean;
   offline?: boolean;
+  /** Host pose when he is not talking. */
+  pose?: Pose;
 }
 
 const ESC: Record<string, string> = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
@@ -30,6 +32,7 @@ export const fmt = (n: number) => (n < 0 ? '-' : '') + String(Math.abs(Math.roun
 const signed = (n: number) => (n > 0 ? '+' : '') + fmt(n);
 const secsLeft = (deadline: number | undefined, now: number) => (deadline ? Math.max(0, Math.ceil((deadline - now) / 1000)) : 0);
 
+const ROUND_ICON: Record<string, string> = { fastest: '⚡', steal: '💰', bomb: '💣', countdown: '⏳', final: '🏆' };
 const ROUND_BLURB: Record<string, string> = {
   fastest: 'Right answers score. The faster you are, the more you get.',
   steal: 'Fastest right answer robs points off a rival of their choosing.',
@@ -124,7 +127,7 @@ function main(s: StateMsg, ctx: RenderCtx): string {
     case 'intro': {
       const r = s.round!;
       const [irish, english] = r.name.split('!');
-      return `<div class="round-intro round-${r.kind}"><div class="ri-num">Round ${r.index + 1} of ${r.total}</div><div class="ri-name"><span class="ri-irish">${esc(irish)}!</span><span class="ri-english">${esc((english ?? '').trim())}</span></div><div class="ri-icon">${r.kind === 'bomb' ? bombSvg() : `<span>${['⚡', '💰', '', '⏳', '🏆'][r.index % 5] || '❓'}</span>`}</div><div class="ri-blurb">${esc(ROUND_BLURB[r.kind])}</div></div>`;
+      return `<div class="round-intro round-${r.kind}"><div class="ri-num">Round ${r.index + 1} of ${r.total}</div><div class="ri-name"><span class="ri-irish">${esc(irish)}!</span><span class="ri-english">${esc((english ?? '').trim())}</span></div><div class="ri-icon">${r.kind === 'bomb' ? bombSvg() : `<span>${ROUND_ICON[r.kind]}</span>`}</div><div class="ri-blurb">${esc(ROUND_BLURB[r.kind])}</div></div>`;
     }
     case 'question': {
       const banner = s.round?.kind === 'bomb' && s.bomb ? `<div class="bomb-banner">${bombSvg('pulse')}<span>${name(s, s.bomb.holderId)} has the bomb!</span></div>` : '';
@@ -174,7 +177,7 @@ ${chk('sfx', s.sfx, 'Sound effects')}
 export function renderScreen(s: StateMsg, ctx: RenderCtx): string {
   const r = s.round;
   const top = `<header class="topbar"><div class="logo">Ceist<span>!</span></div><div class="round-label">${r ? `${esc(r.name)} <small>Round ${r.index + 1}/${r.total}</small>` : ''}</div><div class="code-chip">${s.phase === 'lobby' ? '' : `Join: <b>${esc(s.code ?? '')}</b>`}${ctx.settings.pubMode ? ' <span class="pub-tag">After the pub</span>' : ''}</div></header>`;
-  const pose: Pose = ctx.line?.pose ?? (s.phase === 'explode' ? 'bomb' : s.phase === 'over' ? 'outro' : 'idle');
+  const pose: Pose = ctx.line?.pose ?? ctx.pose ?? (s.phase === 'explode' ? 'bomb' : s.phase === 'over' ? 'outro' : 'idle');
   const hostZone = `<div class="host-zone${ctx.line ? ' talking' : ''}"><div class="host-name">${HOST_NAME}</div>${hostSvg(pose)}${ctx.line ? `<div class="bubble">${esc(ctx.line.text)}</div>` : ''}</div>`;
   return `<div class="show phase-${s.phase}${r ? ' round-' + r.kind : ''}" data-phase="${s.phase}">${top}<main class="center">${main(s, ctx)}</main>${hostZone}${podiums(s, ctx)}${ctx.role === 'host' && ctx.settingsOpen ? settingsPanel(ctx) : ''}${ctx.offline ? '<div class="offline-banner">Reconnecting…</div>' : ''}${ctx.role === 'watch' ? '<div class="watch-tag">Spectating</div>' : ''}</div>`;
 }

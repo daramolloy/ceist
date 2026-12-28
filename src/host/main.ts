@@ -1,5 +1,4 @@
-// Placeholder: ticket A builds the host screen here.
-import { wsPath } from '../shared/protocol';
+// /host: the TV or laptop that runs the show.
+import { startShow } from './app';
 
-const app = document.getElementById('app')!;
-app.textContent = 'Ceist! host screen (coming soon). Socket path: ' + wsPath('ABCD', 'host');
+startShow('host', document.getElementById('app')!);
