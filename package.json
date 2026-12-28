@@ -17,7 +17,8 @@
     "dev:mock": "node scripts/mock-room.mjs",
     "e2e": "playwright test -c e2e/playwright.config.ts",
     "test:e2e": "playwright test",
-    "host:build": "python3 scripts/build_host.py"
+    "host:build": "python3 scripts/build_host.py",
+    "e2e:real": "playwright test -c e2e/real.config.ts"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261223.1",
