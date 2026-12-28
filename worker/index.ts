@@ -37,6 +37,11 @@ export default {
       }
       return json({ error: 'no free room code' }, 503);
     }
+    const info = url.pathname.match(/^\/api\/rooms\/([A-Za-z]{4})$/);
+    if (info && request.method === 'GET') {
+      const c = info[1].toUpperCase();
+      return env.ROOMS.get(env.ROOMS.idFromName(c)).fetch(`https://room/${c}/exists`);
+    }
     const m = url.pathname.match(/^\/api\/rooms\/([A-Za-z]{4})\/ws$/);
     if (m) {
       const stub = env.ROOMS.get(env.ROOMS.idFromName(m[1].toUpperCase()));

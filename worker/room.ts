@@ -62,6 +62,11 @@ export class Room extends DurableObject<Env> {
       return Response.json({ hostToken: this.meta.hostToken });
     }
 
+    if (url.pathname.endsWith('/exists')) {
+      const live = !!this.meta && now - this.meta.lastActive < IDLE_MS;
+      return Response.json({ exists: live }, { status: live ? 200 : 404, headers: { 'cache-control': 'no-store' } });
+    }
+
     if (request.headers.get('upgrade')?.toLowerCase() !== 'websocket') return new Response('expected websocket', { status: 426 });
     if (!this.meta || !this.engine || now - this.meta.lastActive >= IDLE_MS) return Response.json({ error: 'no_room' }, { status: 404 });
     const role = url.searchParams.get('role') as Role | null;
