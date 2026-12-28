@@ -1,0 +1,14 @@
+{
+  "name": "ceist",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "questions:validate": "node scripts/questions.ts validate",
+    "questions:readme": "node scripts/questions.ts readme",
+    "questions:sample": "node scripts/questions.ts sample"
+  },
+  "devDependencies": {
+    "vitest": "^3.2.4"
+  }
+}
