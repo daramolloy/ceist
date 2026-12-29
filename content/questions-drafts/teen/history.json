@@ -1,0 +1,1483 @@
+[
+  {
+    "id": "teen-history-001",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which ancient people built the pyramids at Giza?",
+    "choices": [
+      "Romans",
+      "Greeks",
+      "Egyptians",
+      "Persians"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+    "checked": false
+  },
+  {
+    "id": "teen-history-002",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which country did the ancient Olympic Games begin?",
+    "choices": [
+      "Italy",
+      "Egypt",
+      "Turkey",
+      "Greece"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Ancient_Olympic_Games",
+    "checked": false
+  },
+  {
+    "id": "teen-history-003",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which year did the First World War begin?",
+    "choices": [
+      "1914",
+      "1912",
+      "1916",
+      "1918"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/World_War_I",
+    "checked": false
+  },
+  {
+    "id": "teen-history-004",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Who was the Nazi dictator of Germany during the Second World War?",
+    "choices": [
+      "Otto von Bismarck",
+      "Adolf Hitler",
+      "Kaiser Wilhelm II",
+      "Benito Mussolini"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Adolf_Hitler",
+    "checked": false
+  },
+  {
+    "id": "teen-history-005",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Who was the British Prime Minister for most of the Second World War?",
+    "choices": [
+      "Winston Churchill",
+      "Neville Chamberlain",
+      "Clement Attlee",
+      "David Lloyd George"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Winston_Churchill",
+    "checked": false
+  },
+  {
+    "id": "teen-history-006",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What name is given to the Allied landings in Normandy on 6 June 1944?",
+    "choices": [
+      "VE Day",
+      "The Blitz",
+      "D-Day",
+      "Dunkirk"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Normandy_landings",
+    "checked": false
+  },
+  {
+    "id": "teen-history-007",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which young diarist hid from the Nazis in a secret annex in Amsterdam?",
+    "choices": [
+      "Edith Cavell",
+      "Marie Curie",
+      "Helen Keller",
+      "Anne Frank"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Anne_Frank",
+    "checked": false
+  },
+  {
+    "id": "teen-history-008",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Who was the first President of the United States?",
+    "choices": [
+      "Abraham Lincoln",
+      "George Washington",
+      "Thomas Jefferson",
+      "John Adams"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/George_Washington",
+    "checked": false
+  },
+  {
+    "id": "teen-history-009",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Roman town was buried by the eruption of Mount Vesuvius in AD 79?",
+    "choices": [
+      "Rome",
+      "Pompeii",
+      "Florence",
+      "Verona"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Pompeii",
+    "checked": false
+  },
+  {
+    "id": "teen-history-010",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which English king had six wives?",
+    "choices": [
+      "Henry VIII",
+      "Henry VII",
+      "Edward VI",
+      "Richard III"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Henry_VIII",
+    "checked": false
+  },
+  {
+    "id": "teen-history-011",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which American civil rights leader gave the \"I Have a Dream\" speech in 1963?",
+    "choices": [
+      "Malcolm X",
+      "Frederick Douglass",
+      "Jesse Owens",
+      "Martin Luther King Jr."
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/I_Have_a_Dream",
+    "checked": false
+  },
+  {
+    "id": "teen-history-012",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which South African leader spent 27 years in prison before becoming president in 1994?",
+    "choices": [
+      "Desmond Tutu",
+      "F. W. de Klerk",
+      "Nelson Mandela",
+      "Thabo Mbeki"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+    "checked": false
+  },
+  {
+    "id": "teen-history-013",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The Cold War was a rivalry between the United States and which other superpower?",
+    "choices": [
+      "Soviet Union",
+      "China",
+      "Germany",
+      "Japan"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Cold_War",
+    "checked": false
+  },
+  {
+    "id": "teen-history-014",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which machine for executing people became a symbol of the French Revolution?",
+    "choices": [
+      "Gallows",
+      "Catapult",
+      "Battering ram",
+      "Guillotine"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Guillotine",
+    "checked": false
+  },
+  {
+    "id": "teen-history-015",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The Black Death that swept Europe in the 1340s was an outbreak of which disease?",
+    "choices": [
+      "Smallpox",
+      "Plague",
+      "Cholera",
+      "Measles"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Black_Death",
+    "checked": false
+  },
+  {
+    "id": "teen-history-016",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which year did the United States declare independence?",
+    "choices": [
+      "1789",
+      "1812",
+      "1776",
+      "1666"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence",
+    "checked": false
+  },
+  {
+    "id": "teen-history-017",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The Vikings came mainly from which part of Europe?",
+    "choices": [
+      "The Balkans",
+      "Scandinavia",
+      "Iberia",
+      "The Baltic states"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Vikings",
+    "checked": false
+  },
+  {
+    "id": "teen-history-018",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Indian independence leader was known as the Mahatma?",
+    "choices": [
+      "Jawaharlal Nehru",
+      "Muhammad Ali Jinnah",
+      "Subhas Chandra Bose",
+      "Mohandas Gandhi"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+    "checked": false
+  },
+  {
+    "id": "teen-history-019",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which year did the Titanic sink?",
+    "choices": [
+      "1912",
+      "1905",
+      "1915",
+      "1921"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Titanic",
+    "checked": false
+  },
+  {
+    "id": "teen-history-020",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which brothers made the first powered aeroplane flight in 1903?",
+    "choices": [
+      "The Lumière brothers",
+      "The Montgolfier brothers",
+      "The Wright brothers",
+      "The Grimm brothers"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Wright_brothers",
+    "checked": false
+  },
+  {
+    "id": "teen-history-021",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the 1998 Belfast Agreement more commonly called?",
+    "choices": [
+      "The Anglo-Irish Agreement",
+      "The Sunningdale Agreement",
+      "The Good Friday Agreement",
+      "The Downing Street Declaration"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Good_Friday_Agreement",
+    "checked": false
+  },
+  {
+    "id": "teen-history-022",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The Book of Kells is a beautifully decorated copy of what?",
+    "choices": [
+      "The Irish laws",
+      "The four Gospels",
+      "The Táin",
+      "A book of poems"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Book_of_Kells",
+    "checked": false
+  },
+  {
+    "id": "teen-history-023",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Who became the first Roman emperor, in 27 BC?",
+    "choices": [
+      "Augustus",
+      "Julius Caesar",
+      "Nero",
+      "Caligula"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Augustus",
+    "checked": false
+  },
+  {
+    "id": "teen-history-024",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Roman emperor gave his name to a wall across northern England?",
+    "choices": [
+      "Nero",
+      "Augustus",
+      "Constantine",
+      "Hadrian"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Hadrian's_Wall",
+    "checked": false
+  },
+  {
+    "id": "teen-history-025",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In which month of 1918 did the armistice end the fighting of the First World War?",
+    "choices": [
+      "August",
+      "June",
+      "November",
+      "December"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Armistice_of_11_November_1918",
+    "checked": false
+  },
+  {
+    "id": "teen-history-026",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which South American empire built the mountain city of Machu Picchu?",
+    "choices": [
+      "Inca",
+      "Aztec",
+      "Maya",
+      "Olmec"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Machu_Picchu",
+    "checked": false
+  },
+  {
+    "id": "teen-history-027",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which queen was the last of the Tudor monarchs?",
+    "choices": [
+      "Mary I",
+      "Elizabeth I",
+      "Anne",
+      "Victoria"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Elizabeth_I",
+    "checked": false
+  },
+  {
+    "id": "teen-history-028",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which French queen was executed in 1793 during the Revolution?",
+    "choices": [
+      "Catherine de' Medici",
+      "Joséphine",
+      "Eleanor of Aquitaine",
+      "Marie Antoinette"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Marie_Antoinette",
+    "checked": false
+  },
+  {
+    "id": "teen-history-029",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which explorer led the first expedition to sail all the way around the world, setting out in 1519?",
+    "choices": [
+      "Christopher Columbus",
+      "Francis Drake",
+      "Vasco da Gama",
+      "Ferdinand Magellan"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Magellan_expedition",
+    "checked": false,
+    "note": "Magellan himself was killed on the way, in the Philippines."
+  },
+  {
+    "id": "teen-history-030",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Renaissance artist carved the famous marble statue of David in Florence?",
+    "choices": [
+      "Michelangelo",
+      "Donatello",
+      "Raphael",
+      "Botticelli"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/David_(Michelangelo)",
+    "checked": false
+  },
+  {
+    "id": "teen-history-031",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which German monk started the Protestant Reformation in 1517?",
+    "choices": [
+      "John Calvin",
+      "Martin Luther",
+      "Huldrych Zwingli",
+      "John Knox"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Martin_Luther",
+    "checked": false
+  },
+  {
+    "id": "teen-history-032",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Launched by the Soviet Union in 1957, what was the first artificial satellite called?",
+    "choices": [
+      "Vostok 1",
+      "Explorer 1",
+      "Sputnik 1",
+      "Apollo 1"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Sputnik_1",
+    "checked": false
+  },
+  {
+    "id": "teen-history-033",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Who became the first person to travel into space, in 1961?",
+    "choices": [
+      "Neil Armstrong",
+      "Yuri Gagarin",
+      "John Glenn",
+      "Alan Shepard"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Yuri_Gagarin",
+    "checked": false
+  },
+  {
+    "id": "teen-history-034",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Roman leader was assassinated on the Ides of March, 44 BC?",
+    "choices": [
+      "Julius Caesar",
+      "Augustus",
+      "Nero",
+      "Mark Antony"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Assassination_of_Julius_Caesar",
+    "checked": false
+  },
+  {
+    "id": "teen-history-035",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The 1919 Treaty of Versailles followed the end of which war?",
+    "choices": [
+      "Second World War",
+      "Napoleonic Wars",
+      "First World War",
+      "Crimean War"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Treaty_of_Versailles",
+    "checked": false
+  },
+  {
+    "id": "teen-history-036",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which nurse became famous as \"the Lady with the Lamp\" in the Crimean War?",
+    "choices": [
+      "Mary Seacole",
+      "Edith Cavell",
+      "Clara Barton",
+      "Florence Nightingale"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Florence_Nightingale",
+    "checked": false
+  },
+  {
+    "id": "teen-history-037",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In which country is Chernobyl, scene of the 1986 nuclear disaster?",
+    "choices": [
+      "Russia",
+      "Ukraine",
+      "Belarus",
+      "Poland"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Chernobyl_disaster",
+    "checked": false
+  },
+  {
+    "id": "teen-history-038",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In which year did the Irish War of Independence begin?",
+    "choices": [
+      "1919",
+      "1916",
+      "1921",
+      "1922"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Irish_War_of_Independence",
+    "checked": false
+  },
+  {
+    "id": "teen-history-039",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which force, sent to Ireland in 1920, got its nickname from its mixed uniforms?",
+    "choices": [
+      "Redcoats",
+      "Yeomanry",
+      "Black and Tans",
+      "Ironsides"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Black_and_Tans",
+    "checked": false
+  },
+  {
+    "id": "teen-history-040",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which political party did Éamon de Valera found in 1926?",
+    "choices": [
+      "Fine Gael",
+      "Labour",
+      "Sinn Féin",
+      "Fianna Fáil"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Fianna_F%C3%A1il",
+    "checked": false
+  },
+  {
+    "id": "teen-history-041",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Béal na Bláth, where Michael Collins was killed in 1922, is in which county?",
+    "choices": [
+      "Kerry",
+      "Limerick",
+      "Tipperary",
+      "Cork"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/B%C3%A9al_na_Bl%C3%A1th",
+    "checked": false
+  },
+  {
+    "id": "teen-history-042",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In which decade are the Troubles in Northern Ireland usually said to have begun?",
+    "choices": [
+      "1940s",
+      "1950s",
+      "1960s",
+      "1980s"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/The_Troubles",
+    "checked": false
+  },
+  {
+    "id": "teen-history-043",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which nationalist politician shared the 1998 Nobel Peace Prize with David Trimble?",
+    "choices": [
+      "Seamus Mallon",
+      "John Hume",
+      "Gerry Fitt",
+      "Garret FitzGerald"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/John_Hume",
+    "checked": false
+  },
+  {
+    "id": "teen-history-044",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What were Ireland's tall, thin medieval round towers mainly built as?",
+    "choices": [
+      "Bell towers",
+      "Lighthouses",
+      "Windmills",
+      "Prisons"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Irish_round_tower",
+    "checked": false
+  },
+  {
+    "id": "teen-history-045",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In the late Middle Ages, what was the area around Dublin under direct English rule called?",
+    "choices": [
+      "The Pale",
+      "The March",
+      "The Glens",
+      "The Liberties"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/The_Pale",
+    "checked": false
+  },
+  {
+    "id": "teen-history-046",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which family ruled Russia until the revolution of 1917?",
+    "choices": [
+      "Habsburg",
+      "Tudor",
+      "Romanov",
+      "Bourbon"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/House_of_Romanov",
+    "checked": false
+  },
+  {
+    "id": "teen-history-047",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Portuguese explorer was first to sail from Europe to India around Africa, in 1498?",
+    "choices": [
+      "Bartolomeu Dias",
+      "Vasco da Gama",
+      "Pedro Cabral",
+      "Ferdinand Magellan"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Vasco_da_Gama",
+    "checked": false
+  },
+  {
+    "id": "teen-history-048",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Moctezuma ruled which empire when the Spanish arrived in 1519?",
+    "choices": [
+      "Inca",
+      "Maya",
+      "Olmec",
+      "Aztec"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Moctezuma_II",
+    "checked": false
+  },
+  {
+    "id": "teen-history-049",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Scottish engineer greatly improved the steam engine in the 1760s and 1770s?",
+    "choices": [
+      "George Stephenson",
+      "James Watt",
+      "Isambard Kingdom Brunel",
+      "Thomas Newcomen"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/James_Watt",
+    "checked": false
+  },
+  {
+    "id": "teen-history-050",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Carthaginian general crossed the Alps with war elephants to attack Rome?",
+    "choices": [
+      "Scipio",
+      "Spartacus",
+      "Attila",
+      "Hannibal"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Hannibal",
+    "checked": false
+  },
+  {
+    "id": "teen-history-051",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which year did India gain independence from Britain?",
+    "choices": [
+      "1937",
+      "1957",
+      "1947",
+      "1922"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Indian_Independence_Act_1947",
+    "checked": false
+  },
+  {
+    "id": "teen-history-052",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The Battle of Waterloo in 1815 was fought in which modern country?",
+    "choices": [
+      "Belgium",
+      "France",
+      "Netherlands",
+      "Germany"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Waterloo",
+    "checked": false
+  },
+  {
+    "id": "teen-history-053",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The Terracotta Army was buried to guard the tomb of which Chinese emperor?",
+    "choices": [
+      "Kublai Khan",
+      "Puyi",
+      "Wu of Han",
+      "Qin Shi Huang"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Terracotta_Army",
+    "checked": false
+  },
+  {
+    "id": "teen-history-054",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which English king was killed at the Battle of Bosworth in 1485?",
+    "choices": [
+      "Henry VI",
+      "Edward IV",
+      "Richard III",
+      "Richard II"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Richard_III_of_England",
+    "checked": false
+  },
+  {
+    "id": "teen-history-055",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What was the American plan to help rebuild Western Europe after the Second World War called?",
+    "choices": [
+      "New Deal",
+      "Marshall Plan",
+      "Truman Plan",
+      "Monroe Doctrine"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Marshall_Plan",
+    "checked": false
+  },
+  {
+    "id": "teen-history-056",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Who made the first solo non-stop flight across the Atlantic, in 1927?",
+    "choices": [
+      "Charles Lindbergh",
+      "Amelia Earhart",
+      "Orville Wright",
+      "Howard Hughes"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Charles_Lindbergh",
+    "checked": false
+  },
+  {
+    "id": "teen-history-057",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which year was the Berlin Wall built?",
+    "choices": [
+      "1949",
+      "1953",
+      "1968",
+      "1961"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Berlin_Wall",
+    "checked": false
+  },
+  {
+    "id": "teen-history-058",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "How many people signed the 1916 Proclamation of the Irish Republic?",
+    "choices": [
+      "Seven",
+      "Five",
+      "Nine",
+      "Twelve"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Proclamation_of_the_Irish_Republic",
+    "checked": false
+  },
+  {
+    "id": "teen-history-059",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which journalist founded Sinn Féin in 1905?",
+    "choices": [
+      "Patrick Pearse",
+      "Michael Collins",
+      "Arthur Griffith",
+      "John Redmond"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Arthur_Griffith",
+    "checked": false
+  },
+  {
+    "id": "teen-history-060",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which year did the Irish Civil War end?",
+    "choices": [
+      "1922",
+      "1923",
+      "1924",
+      "1921"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Irish_Civil_War",
+    "checked": false
+  },
+  {
+    "id": "teen-history-061",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In January 1919 the First Dáil met in which Dublin building?",
+    "choices": [
+      "GPO",
+      "Leinster House",
+      "Mansion House",
+      "Dublin Castle"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/First_D%C3%A1il",
+    "checked": false
+  },
+  {
+    "id": "teen-history-062",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In 1949 the new Republic of Ireland left which organisation?",
+    "choices": [
+      "The Commonwealth",
+      "The United Nations",
+      "The EEC",
+      "NATO"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Republic_of_Ireland_Act_1948",
+    "checked": false
+  },
+  {
+    "id": "teen-history-063",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which year's general election could some Irish women vote for the first time?",
+    "choices": [
+      "1922",
+      "1918",
+      "1912",
+      "1928"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/1918_Irish_general_election",
+    "checked": false,
+    "note": "Only women over 30 who met a property test could vote."
+  },
+  {
+    "id": "teen-history-064",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which party was formed in 1933 when Cumann na nGaedheal merged with others?",
+    "choices": [
+      "Fianna Fáil",
+      "Labour",
+      "Clann na Poblachta",
+      "Fine Gael"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Fine_Gael",
+    "checked": false
+  },
+  {
+    "id": "teen-history-065",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which British Prime Minister introduced the first Irish Home Rule Bill in 1886?",
+    "choices": [
+      "Benjamin Disraeli",
+      "Robert Peel",
+      "William Gladstone",
+      "H. H. Asquith"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Government_of_Ireland_Bill_1886",
+    "checked": false
+  },
+  {
+    "id": "teen-history-066",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which unionist leader was the first to sign the Ulster Covenant in 1912?",
+    "choices": [
+      "James Craig",
+      "Edward Carson",
+      "Bonar Law",
+      "Basil Brooke"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Ulster_Covenant",
+    "checked": false
+  },
+  {
+    "id": "teen-history-067",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The failed Young Ireland rising of 1848 is nicknamed the Battle of the Widow McCormack's what?",
+    "choices": [
+      "Cottage",
+      "Potato field",
+      "Haystack",
+      "Cabbage patch"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Young_Irelander_Rebellion_of_1848",
+    "checked": false
+  },
+  {
+    "id": "teen-history-068",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The Vietnam War ended in 1975 with the fall of which city?",
+    "choices": [
+      "Saigon",
+      "Hanoi",
+      "Hue",
+      "Da Nang"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Fall_of_Saigon",
+    "checked": false
+  },
+  {
+    "id": "teen-history-069",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Chinese dynasty built most of the Great Wall that still stands today?",
+    "choices": [
+      "Ming",
+      "Qin",
+      "Han",
+      "Tang"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+    "checked": false
+  },
+  {
+    "id": "teen-history-070",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In which year did Ireland join the United Nations?",
+    "choices": [
+      "1945",
+      "1955",
+      "1949",
+      "1973"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Foreign_relations_of_Ireland",
+    "checked": false
+  },
+  {
+    "id": "teen-history-071",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who was Taoiseach when Ireland joined the EEC in January 1973?",
+    "choices": [
+      "Liam Cosgrave",
+      "Seán Lemass",
+      "Jack Lynch",
+      "Garret FitzGerald"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Jack_Lynch",
+    "checked": false
+  },
+  {
+    "id": "teen-history-072",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Minister for Education announced free secondary education in Ireland in 1966?",
+    "choices": [
+      "Patrick Hillery",
+      "Charles Haughey",
+      "Brian Lenihan",
+      "Donogh O'Malley"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Donogh_O%27Malley",
+    "checked": false
+  },
+  {
+    "id": "teen-history-073",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which yacht landed guns for the Irish Volunteers at Howth in 1914?",
+    "choices": [
+      "Aud",
+      "Asgard",
+      "Helga",
+      "Erskine Childers"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Howth_gun-running",
+    "checked": false
+  },
+  {
+    "id": "teen-history-074",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In which month of 1998 did voters North and South approve the Good Friday Agreement in referendums?",
+    "choices": [
+      "May",
+      "April",
+      "June",
+      "March"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Good_Friday_Agreement",
+    "checked": false
+  },
+  {
+    "id": "teen-history-075",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who became the first Prime Minister of Northern Ireland in 1921?",
+    "choices": [
+      "Edward Carson",
+      "Basil Brooke",
+      "Terence O'Neill",
+      "James Craig"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/James_Craig,_1st_Viscount_Craigavon",
+    "checked": false
+  },
+  {
+    "id": "teen-history-076",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The Battle of Hastings in 1066 is shown on which famous embroidered cloth?",
+    "choices": [
+      "Book of Durrow",
+      "Turin Shroud",
+      "Bayeux Tapestry",
+      "Lindisfarne Gospels"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Bayeux_Tapestry",
+    "checked": false
+  },
+  {
+    "id": "teen-history-077",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which empire, with its capital at Constantinople, lasted until 1453?",
+    "choices": [
+      "Ottoman Empire",
+      "Holy Roman Empire",
+      "Byzantine Empire",
+      "Persian Empire"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Byzantine_Empire",
+    "checked": false
+  },
+  {
+    "id": "teen-history-078",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In which year did the American Civil War end?",
+    "choices": [
+      "1861",
+      "1865",
+      "1870",
+      "1848"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/American_Civil_War",
+    "checked": false
+  },
+  {
+    "id": "teen-history-079",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who was the Soviet leader during the Cuban Missile Crisis of 1962?",
+    "choices": [
+      "Joseph Stalin",
+      "Leonid Brezhnev",
+      "Mikhail Gorbachev",
+      "Nikita Khrushchev"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Cuban_Missile_Crisis",
+    "checked": false
+  },
+  {
+    "id": "teen-history-080",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The Reformation's Act of Supremacy of 1534 made which king head of the Church of England?",
+    "choices": [
+      "Henry VIII",
+      "Edward VI",
+      "James I",
+      "Henry VII"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Acts_of_Supremacy",
+    "checked": false
+  },
+  {
+    "id": "teen-history-081",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which French king was executed by guillotine in January 1793?",
+    "choices": [
+      "Louis XVI",
+      "Louis XIV",
+      "Louis XV",
+      "Charles X"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Execution_of_Louis_XVI",
+    "checked": false
+  },
+  {
+    "id": "teen-history-082",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Russian revolutionary led the Bolsheviks to power in October 1917?",
+    "choices": [
+      "Leon Trotsky",
+      "Vladimir Lenin",
+      "Joseph Stalin",
+      "Alexander Kerensky"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Vladimir_Lenin",
+    "checked": false
+  },
+  {
+    "id": "teen-history-083",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In which city was the Treaty of Rome, founding the EEC, signed in 1957?",
+    "choices": [
+      "Paris",
+      "Brussels",
+      "Maastricht",
+      "Rome"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Treaty_of_Rome",
+    "checked": false
+  },
+  {
+    "id": "teen-history-084",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who led the 1916 Rising garrison at the Four Courts?",
+    "choices": [
+      "Thomas MacDonagh",
+      "Éamonn Ceannt",
+      "Ned Daly",
+      "Michael Mallin"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Edward_Daly_(Irish_revolutionary)",
+    "checked": false
+  },
+  {
+    "id": "teen-history-085",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Irish leader, a signatory of the Proclamation, was a teacher at UCD and a poet?",
+    "choices": [
+      "Thomas MacDonagh",
+      "Seán Mac Diarmada",
+      "Tom Clarke",
+      "Éamonn Ceannt"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Thomas_MacDonagh",
+    "checked": false
+  },
+  {
+    "id": "teen-history-086",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which force was founded in Dublin in 1913, partly in response to the Ulster Volunteers?",
+    "choices": [
+      "Irish Citizen Army",
+      "Fianna Éireann",
+      "Irish Volunteers",
+      "Cumann na mBan"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Irish_Volunteers",
+    "checked": false
+  },
+  {
+    "id": "teen-history-087",
+    "level": "teen",
+    "category": "history",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which women's organisation, founded in 1914, supported the Irish Volunteers?",
+    "choices": [
+      "Inghinidhe na hÉireann",
+      "Irish Women's Franchise League",
+      "Conradh na Gaeilge",
+      "Cumann na mBan"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Cumann_na_mBan",
+    "checked": false
+  }
+]

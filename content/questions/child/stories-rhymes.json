@@ -1,0 +1,2578 @@
+[
+  {
+    "id": "child-stories-rhymes-001",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In the Goldilocks story, how many bears are there?",
+    "choices": [
+      "Three",
+      "Two",
+      "Ten",
+      "Five"
+    ],
+    "answer": 0,
+    "emoji": [
+      "3️⃣",
+      "2️⃣",
+      "🔟",
+      "5️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Goldilocks_and_the_Three_Bears",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-002",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What did Goldilocks eat at the bears' house?",
+    "choices": [
+      "Porridge",
+      "Pizza",
+      "Cake",
+      "Chips"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🥣",
+      "🍕",
+      "🍰",
+      "🍟"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Goldilocks_and_the_Three_Bears",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-003",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What did Goldilocks do in Baby Bear's bed?",
+    "choices": [
+      "Ate cake",
+      "Fell asleep",
+      "Danced",
+      "Read a book"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🍰",
+      "😴",
+      "💃",
+      "📖"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Goldilocks_and_the_Three_Bears",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-004",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What did Goldilocks break in the bears' house?",
+    "choices": [
+      "A teapot",
+      "A window",
+      "A door",
+      "A chair"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🫖",
+      "🪟",
+      "🚪",
+      "🪑"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Goldilocks_and_the_Three_Bears",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-005",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What was the strongest little pig's house made of?",
+    "choices": [
+      "Straw",
+      "Paper",
+      "Sticks",
+      "Bricks"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🌾",
+      "📄",
+      "🪵",
+      "🧱"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Three_Little_Pigs",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-006",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Who tried to blow down the little pigs' houses?",
+    "choices": [
+      "Wolf",
+      "Duck",
+      "Cat",
+      "Bear"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🐺",
+      "🦆",
+      "🐱",
+      "🐻"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Three_Little_Pigs",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-007",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What did the first little pig build his house from?",
+    "choices": [
+      "Sticks",
+      "Straw",
+      "Stone",
+      "Bricks"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🪵",
+      "🌾",
+      "🪨",
+      "🧱"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Three_Little_Pigs",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-008",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What colour was Little Red Riding Hood's hood?",
+    "choices": [
+      "Red",
+      "Blue",
+      "Green",
+      "Yellow"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🟥",
+      "🟦",
+      "🟩",
+      "🟨"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Little_Red_Riding_Hood",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-009",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Who was Little Red Riding Hood going to visit?",
+    "choices": [
+      "Teacher",
+      "Doctor",
+      "Granny",
+      "Uncle"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🧑‍🏫",
+      "🧑‍⚕️",
+      "👵",
+      "👨"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Little_Red_Riding_Hood",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-010",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What did Jack swap his cow for?",
+    "choices": [
+      "Gold",
+      "Magic beans",
+      "Apples",
+      "Bread"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🪙",
+      "🫘",
+      "🍎",
+      "🍞"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Jack_and_the_Beanstalk",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-011",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What did Jack climb up to the sky?",
+    "choices": [
+      "Ladder",
+      "Rainbow",
+      "Beanstalk",
+      "Rope"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🪜",
+      "🌈",
+      "🌱",
+      "🪢"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Jack_and_the_Beanstalk",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-012",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Who lived at the top of Jack's beanstalk?",
+    "choices": [
+      "A giant",
+      "A mermaid",
+      "A robot",
+      "A pirate"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🧌",
+      "🧜",
+      "🤖",
+      "🏴‍☠️"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Jack_and_the_Beanstalk",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-013",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What did the giant's magic hen lay?",
+    "choices": [
+      "Apples",
+      "Golden eggs",
+      "Cupcakes",
+      "Pebbles"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🍎",
+      "🥚",
+      "🧁",
+      "🪨"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Jack_and_the_Beanstalk",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-014",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What did Cinderella leave behind at the ball?",
+    "choices": [
+      "Glass slipper",
+      "Umbrella",
+      "Hat",
+      "Teddy"
+    ],
+    "answer": 0,
+    "emoji": [
+      "👠",
+      "☂️",
+      "🎩",
+      "🧸"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cinderella",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-015",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What did the fairy godmother turn into Cinderella's coach?",
+    "choices": [
+      "Pumpkin",
+      "Carrot",
+      "Apple",
+      "Banana"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🎃",
+      "🥕",
+      "🍎",
+      "🍌"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cinderella",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-016",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "When did Cinderella have to leave the ball?",
+    "choices": [
+      "Midnight",
+      "Teatime",
+      "Lunchtime",
+      "Breakfast time"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🌙",
+      "🫖",
+      "🥪",
+      "🥣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cinderella",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-017",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "How many dwarfs did Snow White live with?",
+    "choices": [
+      "Seven",
+      "Two",
+      "Ten",
+      "Three"
+    ],
+    "answer": 0,
+    "emoji": [
+      "7️⃣",
+      "2️⃣",
+      "🔟",
+      "3️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Snow_White",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-018",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What magic thing talked to the queen in Snow White?",
+    "choices": [
+      "A chair",
+      "A mirror",
+      "A teapot",
+      "A shoe"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🪑",
+      "🪞",
+      "🫖",
+      "👞"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Snow_White",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-019",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Snow White's skin was as white as what?",
+    "choices": [
+      "Grass",
+      "Mud",
+      "Fire",
+      "Snow"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🌱",
+      "🟫",
+      "🔥",
+      "❄️"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Snow_White",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-020",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What did Rapunzel let down from her tower?",
+    "choices": [
+      "A ladder",
+      "A basket",
+      "Her hair",
+      "A rope"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🪜",
+      "🧺",
+      "👱‍♀️",
+      "🪢"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rapunzel",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-021",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Where did Rapunzel live?",
+    "choices": [
+      "A tall tower",
+      "A tent",
+      "A boat",
+      "An igloo"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🗼",
+      "⛺",
+      "⛵",
+      "🧊"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rapunzel",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-022",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What was the cottage in Hansel and Gretel made of?",
+    "choices": [
+      "Cake and sweets",
+      "Ice",
+      "Straw",
+      "Bricks"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🍭",
+      "🧊",
+      "🌾",
+      "🧱"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hansel_and_Gretel",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-023",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What did Hansel drop to try to find the way home?",
+    "choices": [
+      "Coins",
+      "Breadcrumbs",
+      "Buttons",
+      "Feathers"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🪙",
+      "🍞",
+      "🔘",
+      "🪶"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hansel_and_Gretel",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-024",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What did the Gingerbread Man do when the oven opened?",
+    "choices": [
+      "Sang",
+      "Ran away",
+      "Slept",
+      "Swam"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🎤",
+      "🏃",
+      "😴",
+      "🏊"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Gingerbread_Man",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-025",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Who tricked the Gingerbread Man at the river?",
+    "choices": [
+      "A horse",
+      "A fox",
+      "A duck",
+      "A cow"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐴",
+      "🦊",
+      "🦆",
+      "🐄"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Gingerbread_Man",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-026",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What did the Ugly Duckling grow up to be?",
+    "choices": [
+      "Owl",
+      "Duck",
+      "Swan",
+      "Chicken"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🦉",
+      "🦆",
+      "🦢",
+      "🐔"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Ugly_Duckling",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-027",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What was hidden under the princess's mattresses?",
+    "choices": [
+      "A shoe",
+      "A pea",
+      "A book",
+      "An apple"
+    ],
+    "answer": 1,
+    "emoji": [
+      "👟",
+      "🫛",
+      "📖",
+      "🍎"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Princess_and_the_Pea",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-028",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Who won the race, the tortoise or the hare?",
+    "choices": [
+      "Dog",
+      "Hare",
+      "Tortoise",
+      "Fox"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🐕",
+      "🐇",
+      "🐢",
+      "🦊"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Tortoise_and_the_Hare",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-029",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What did the hare do in the middle of the race?",
+    "choices": [
+      "Went swimming",
+      "Flew a kite",
+      "Took a nap",
+      "Ate ice cream"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🏊",
+      "🪁",
+      "😴",
+      "🍦"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Tortoise_and_the_Hare",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-030",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What animals was the boy who cried wolf minding?",
+    "choices": [
+      "Pigs",
+      "Sheep",
+      "Cows",
+      "Ducks"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐷",
+      "🐑",
+      "🐄",
+      "🦆"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Boy_Who_Cried_Wolf",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-031",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which fruit could the fox not reach in the fable?",
+    "choices": [
+      "Bananas",
+      "Apples",
+      "Grapes",
+      "Oranges"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🍌",
+      "🍎",
+      "🍇",
+      "🍊"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Fox_and_the_Grapes",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-032",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Who worked hard storing food for winter, in Aesop's fable?",
+    "choices": [
+      "Grasshopper",
+      "Ant",
+      "Ladybird",
+      "Butterfly"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🦗",
+      "🐜",
+      "🐞",
+      "🦋"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Ant_and_the_Grasshopper",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-033",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which little animal helped the lion get out of a net?",
+    "choices": [
+      "Giraffe",
+      "Monkey",
+      "Mouse",
+      "Elephant"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🦒",
+      "🐒",
+      "🐭",
+      "🐘"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Lion_and_the_Mouse",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-034",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Who planted the wheat and baked the bread all alone?",
+    "choices": [
+      "Duck",
+      "Cat",
+      "Little Red Hen",
+      "Dog"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🦆",
+      "🐱",
+      "🐔",
+      "🐶"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Little_Red_Hen",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-035",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Who lived under the bridge in Three Billy Goats Gruff?",
+    "choices": [
+      "A fairy",
+      "A troll",
+      "A dragon",
+      "A wizard"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🧚",
+      "🧌",
+      "🐉",
+      "🧙"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Three_Billy_Goats_Gruff",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-036",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What did the Billy Goats Gruff want to eat?",
+    "choices": [
+      "Fish",
+      "Pizza",
+      "Grass",
+      "Ice cream"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🐟",
+      "🍕",
+      "🌿",
+      "🍦"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Three_Billy_Goats_Gruff",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-037",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What did Henny Penny think was falling down?",
+    "choices": [
+      "The sky",
+      "Rain",
+      "The stars",
+      "Snow"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🌌",
+      "🌧️",
+      "⭐",
+      "❄️"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Henny_Penny",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-038",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What did Puss in Boots wear on his feet?",
+    "choices": [
+      "A crown",
+      "Glasses",
+      "Boots",
+      "A scarf"
+    ],
+    "answer": 2,
+    "emoji": [
+      "👑",
+      "👓",
+      "👢",
+      "🧣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Puss_in_Boots",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-039",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "How long did Sleeping Beauty sleep?",
+    "choices": [
+      "One night",
+      "A hundred years",
+      "One week",
+      "Ten minutes"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🌙",
+      "💯",
+      "📅",
+      "⏱️"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sleeping_Beauty",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-040",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What did Sleeping Beauty prick her finger on?",
+    "choices": [
+      "A fork",
+      "A pencil",
+      "A spindle",
+      "A cactus"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🍴",
+      "✏️",
+      "🧵",
+      "🌵"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sleeping_Beauty",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-041",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What did the princess drop into the well in The Frog Prince?",
+    "choices": [
+      "A shoe",
+      "A cake",
+      "A crown",
+      "A golden ball"
+    ],
+    "answer": 3,
+    "emoji": [
+      "👞",
+      "🍰",
+      "👑",
+      "🟡"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Frog_Prince",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-042",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Who fetched the princess's golden ball from the well?",
+    "choices": [
+      "A duck",
+      "A cat",
+      "A fish",
+      "A frog"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🦆",
+      "🐱",
+      "🐟",
+      "🐸"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Frog_Prince",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-043",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What did the miller's daughter have to spin straw into?",
+    "choices": [
+      "Gold",
+      "Socks",
+      "Chocolate",
+      "Bread"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🪙",
+      "🧦",
+      "🍫",
+      "🍞"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rumpelstiltskin",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-044",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What did the queen have to guess in Rumpelstiltskin?",
+    "choices": [
+      "His favourite colour",
+      "His age",
+      "His name",
+      "His pet"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🎨",
+      "🎂",
+      "🏷️",
+      "🐶"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rumpelstiltskin",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-045",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What did the little elves make for the shoemaker at night?",
+    "choices": [
+      "Hats",
+      "Shoes",
+      "Toys",
+      "Cakes"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🎩",
+      "👞",
+      "🧸",
+      "🎂"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Elves_and_the_Shoemaker",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-046",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What did the shoemaker and his wife make for the elves?",
+    "choices": [
+      "Toys",
+      "Beds",
+      "Little clothes",
+      "Pies"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🧸",
+      "🛏️",
+      "👕",
+      "🥧"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Elves_and_the_Shoemaker",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-047",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Who said the emperor had no clothes on?",
+    "choices": [
+      "A little child",
+      "A queen",
+      "A dog",
+      "A soldier"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🧒",
+      "👸",
+      "🐕",
+      "💂"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Emperor%27s_New_Clothes",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-048",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Thumbelina was as small as what?",
+    "choices": [
+      "A bus",
+      "A house",
+      "A thumb",
+      "A tree"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🚌",
+      "🏠",
+      "👍",
+      "🌳"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Thumbelina",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-049",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Thumbelina was found inside what?",
+    "choices": [
+      "An egg",
+      "A shell",
+      "A cloud",
+      "A flower"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🥚",
+      "🐚",
+      "☁️",
+      "🌷"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Thumbelina",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-050",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Where does Andersen's Little Mermaid live?",
+    "choices": [
+      "In a tree",
+      "In the sky",
+      "In a desert",
+      "Under the sea"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🌳",
+      "☁️",
+      "🏜️",
+      "🌊"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Little_Mermaid",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-051",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which animal was one of the Town Musicians of Bremen?",
+    "choices": [
+      "Pig",
+      "Elephant",
+      "Lion",
+      "Donkey"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🐷",
+      "🐘",
+      "🦁",
+      "🫏"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Town_Musicians_of_Bremen",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-052",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What did the thirsty crow drop into the jug?",
+    "choices": [
+      "Pebbles",
+      "Leaves",
+      "Worms",
+      "Feathers"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🪨",
+      "🍃",
+      "🪱",
+      "🪶"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Crow_and_the_Pitcher",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-053",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Who got the traveller to take off his cloak, the wind or the sun?",
+    "choices": [
+      "The rain",
+      "The snow",
+      "The sun",
+      "The wind"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🌧️",
+      "❄️",
+      "☀️",
+      "🌬️"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_North_Wind_and_the_Sun",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-054",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In the Irish legend, the Children of Lir became what?",
+    "choices": [
+      "Butterflies",
+      "Mice",
+      "Swans",
+      "Frogs"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🦋",
+      "🐭",
+      "🦢",
+      "🐸"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Children_of_Lir",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-055",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "How many children did Lir have in the legend?",
+    "choices": [
+      "Four",
+      "Ten",
+      "Seven",
+      "Two"
+    ],
+    "answer": 0,
+    "emoji": [
+      "4️⃣",
+      "🔟",
+      "7️⃣",
+      "2️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Children_of_Lir",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-056",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Fionn got very wise from eating which magic fish?",
+    "choices": [
+      "Shark",
+      "Crab",
+      "Jellyfish",
+      "Salmon"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🦈",
+      "🦀",
+      "🪼",
+      "🐟"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Salmon_of_Knowledge",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-057",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "After burning it on the salmon, what did Fionn suck?",
+    "choices": [
+      "His nose",
+      "His ear",
+      "His toe",
+      "His thumb"
+    ],
+    "answer": 3,
+    "emoji": [
+      "👃",
+      "👂",
+      "🦶",
+      "👍"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Salmon_of_Knowledge",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-058",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In the Irish story, who built the Giant's Causeway?",
+    "choices": [
+      "A giant",
+      "A dragon",
+      "A fairy",
+      "A mermaid"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🧌",
+      "🐉",
+      "🧚",
+      "🧜"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Giant%27s_Causeway",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-059",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What colour was the horse Oisín rode to Tír na nÓg?",
+    "choices": [
+      "Black",
+      "White",
+      "Purple",
+      "Brown"
+    ],
+    "answer": 1,
+    "emoji": [
+      "⬛",
+      "⬜",
+      "🟪",
+      "🟫"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ois%C3%ADn",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-060",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Tír na nÓg is the land where nobody ever gets what?",
+    "choices": [
+      "Happy",
+      "Wet",
+      "Taller",
+      "Old"
+    ],
+    "answer": 3,
+    "emoji": [
+      "😀",
+      "💧",
+      "📏",
+      "👴"
+    ],
+    "source": "https://en.wikipedia.org/wiki/T%C3%ADr_na_n%C3%93g",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-061",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Where did Humpty Dumpty sit?",
+    "choices": [
+      "On a chair",
+      "On a boat",
+      "On a horse",
+      "On a wall"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🪑",
+      "⛵",
+      "🐴",
+      "🧱"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Humpty_Dumpty",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-062",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Humpty Dumpty is usually drawn as what?",
+    "choices": [
+      "An apple",
+      "A ball",
+      "An egg",
+      "A cat"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🍎",
+      "⚽",
+      "🥚",
+      "🐱"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Humpty_Dumpty",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-063",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What did Jack and Jill go up the hill to fetch?",
+    "choices": [
+      "Sheep",
+      "Water",
+      "Apples",
+      "Ice cream"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐑",
+      "💧",
+      "🍎",
+      "🍦"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Jack_and_Jill",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-064",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In Hey Diddle Diddle, who jumped over the moon?",
+    "choices": [
+      "The pig",
+      "The cow",
+      "The dog",
+      "The cat"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐷",
+      "🐄",
+      "🐶",
+      "🐱"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hey_Diddle_Diddle",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-065",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In Hey Diddle Diddle, who ran away with the spoon?",
+    "choices": [
+      "The dish",
+      "The teapot",
+      "The fork",
+      "The cup"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🍽️",
+      "🫖",
+      "🍴",
+      "☕"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hey_Diddle_Diddle",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-066",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In Hey Diddle Diddle, what did the cat play?",
+    "choices": [
+      "Trumpet",
+      "Drum",
+      "Piano",
+      "Fiddle"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🎺",
+      "🥁",
+      "🎹",
+      "🎻"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hey_Diddle_Diddle",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-067",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What did Little Bo-Peep lose?",
+    "choices": [
+      "Her shoe",
+      "Her hat",
+      "Her sheep",
+      "Her cat"
+    ],
+    "answer": 2,
+    "emoji": [
+      "👞",
+      "👒",
+      "🐑",
+      "🐱"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Little_Bo-Peep",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-068",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What colour is the sheep in Baa, Baa?",
+    "choices": [
+      "Pink",
+      "Black",
+      "Green",
+      "Blue"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🩷",
+      "⬛",
+      "🟩",
+      "🟦"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Baa,_Baa,_Black_Sheep",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-069",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "How many bags of wool did the black sheep have?",
+    "choices": [
+      "Three",
+      "Five",
+      "One",
+      "Ten"
+    ],
+    "answer": 0,
+    "emoji": [
+      "3️⃣",
+      "5️⃣",
+      "1️⃣",
+      "🔟"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Baa,_Baa,_Black_Sheep",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-070",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What followed Mary to school one day?",
+    "choices": [
+      "Her puppy",
+      "Her duck",
+      "Her lamb",
+      "Her pony"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🐶",
+      "🦆",
+      "🐑",
+      "🐴"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mary_Had_a_Little_Lamb",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-071",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In Hickory Dickory Dock, what ran up the clock?",
+    "choices": [
+      "A dog",
+      "A mouse",
+      "A snail",
+      "A cat"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐶",
+      "🐭",
+      "🐌",
+      "🐱"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hickory_Dickory_Dock",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-072",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In Hickory Dickory Dock, what time did the clock strike?",
+    "choices": [
+      "Six",
+      "Three",
+      "One",
+      "Nine"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🕕",
+      "🕒",
+      "🕐",
+      "🕘"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hickory_Dickory_Dock",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-073",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In Twinkle, Twinkle, what is twinkling?",
+    "choices": [
+      "A little star",
+      "A rainbow",
+      "The moon",
+      "The sun"
+    ],
+    "answer": 0,
+    "emoji": [
+      "⭐",
+      "🌈",
+      "🌙",
+      "☀️"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Twinkle,_Twinkle,_Little_Star",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-074",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "How many fiddlers did Old King Cole call for?",
+    "choices": [
+      "One",
+      "Five",
+      "Ten",
+      "Three"
+    ],
+    "answer": 3,
+    "emoji": [
+      "1️⃣",
+      "5️⃣",
+      "🔟",
+      "3️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Old_King_Cole",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-075",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What sat down beside Little Miss Muffet?",
+    "choices": [
+      "A bee",
+      "A spider",
+      "A frog",
+      "A cat"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐝",
+      "🕷️",
+      "🐸",
+      "🐱"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Little_Miss_Muffet",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-076",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What was Little Miss Muffet eating?",
+    "choices": [
+      "Pizza",
+      "Chips",
+      "Jelly",
+      "Curds and whey"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🍕",
+      "🍟",
+      "🍮",
+      "🥣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Little_Miss_Muffet",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-077",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What did Old Mother Hubbard want for her dog?",
+    "choices": [
+      "Sweets",
+      "A hat",
+      "A ball",
+      "A bone"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🍬",
+      "🎩",
+      "⚽",
+      "🦴"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Old_Mother_Hubbard",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-078",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In Pat-a-cake, who bakes the cake?",
+    "choices": [
+      "The farmer",
+      "The pilot",
+      "The doctor",
+      "The baker's man"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🧑‍🌾",
+      "🧑‍✈️",
+      "🧑‍⚕️",
+      "🧑‍🍳"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pat-a-cake,_pat-a-cake,_baker%27s_man",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-079",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In Sing a Song of Sixpence, what was baked in a pie?",
+    "choices": [
+      "Apples",
+      "Frogs",
+      "Fish",
+      "Blackbirds"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🍎",
+      "🐸",
+      "🐟",
+      "🐦‍⬛"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sing_a_Song_of_Sixpence",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-080",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What did Little Boy Blue have to blow?",
+    "choices": [
+      "Bubbles",
+      "A balloon",
+      "A candle",
+      "His horn"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🫧",
+      "🎈",
+      "🕯️",
+      "📯"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Little_Boy_Blue",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-081",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Where was Little Boy Blue fast asleep?",
+    "choices": [
+      "Under a haystack",
+      "In a bed",
+      "Up a tree",
+      "In a boat"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🌾",
+      "🛏️",
+      "🌳",
+      "⛵"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Little_Boy_Blue",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-082",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What did Jack be nimble jump over?",
+    "choices": [
+      "A candlestick",
+      "A puddle",
+      "A wall",
+      "The moon"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🕯️",
+      "💧",
+      "🧱",
+      "🌙"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Jack_Be_Nimble",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-083",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What did Polly put on in the nursery rhyme?",
+    "choices": [
+      "Her shoes",
+      "A hat",
+      "The kettle",
+      "A coat"
+    ],
+    "answer": 2,
+    "emoji": [
+      "👟",
+      "🎩",
+      "🫖",
+      "🧥"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Polly_Put_the_Kettle_On",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-084",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What did Old MacDonald have?",
+    "choices": [
+      "A train",
+      "A farm",
+      "A shop",
+      "A boat"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🚂",
+      "🚜",
+      "🏪",
+      "⛵"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Old_MacDonald_Had_a_Farm",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-085",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The Grand Old Duke of York marched his men up to the top of what?",
+    "choices": [
+      "A tower",
+      "A roof",
+      "A hill",
+      "A tree"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🗼",
+      "🏠",
+      "⛰️",
+      "🌳"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Grand_Old_Duke_of_York",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-086",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Where did the pussycat go to visit the Queen?",
+    "choices": [
+      "New York",
+      "The Moon",
+      "Paris",
+      "London"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🗽",
+      "🌙",
+      "🗼",
+      "💂"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pussy_Cat_Pussy_Cat",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-087",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What did the pussycat frighten under the Queen's chair?",
+    "choices": [
+      "A dog",
+      "A frog",
+      "A little mouse",
+      "A bird"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🐶",
+      "🐸",
+      "🐭",
+      "🐦"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pussy_Cat_Pussy_Cat",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-088",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "One, two, buckle my what?",
+    "choices": [
+      "Bag",
+      "Hat",
+      "Coat",
+      "Shoe"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🎒",
+      "🎩",
+      "🧥",
+      "👞"
+    ],
+    "source": "https://en.wikipedia.org/wiki/One,_Two,_Buckle_My_Shoe",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-089",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In the rhyme, what do we ask to go away?",
+    "choices": [
+      "Rain",
+      "Wind",
+      "Sun",
+      "Snow"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🌧️",
+      "🌬️",
+      "☀️",
+      "❄️"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rain_Rain_Go_Away",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-090",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "At the end of Ring a Ring o' Roses, what do we do?",
+    "choices": [
+      "Go to sleep",
+      "Clap",
+      "All fall down",
+      "Sing"
+    ],
+    "answer": 2,
+    "emoji": [
+      "😴",
+      "👏",
+      "⬇️",
+      "🎤"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ring_a_Ring_o%27_Roses",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-091",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Row, row, row your what?",
+    "choices": [
+      "Train",
+      "Boat",
+      "Bike",
+      "Car"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🚂",
+      "🛶",
+      "🚲",
+      "🚗"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Row,_Row,_Row_Your_Boat",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-092",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What did the Queen of Hearts make?",
+    "choices": [
+      "Pizza",
+      "Tarts",
+      "Sandwiches",
+      "Soup"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🍕",
+      "🥧",
+      "🥪",
+      "🍲"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Queen_of_Hearts_(poem)",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-093",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who stole the Queen of Hearts' tarts?",
+    "choices": [
+      "A dog",
+      "The King",
+      "The Knave",
+      "A cat"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🐶",
+      "🤴",
+      "🃏",
+      "🐱"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Queen_of_Hearts_(poem)",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-094",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In Mary, Mary, Quite Contrary, what grows in Mary's garden?",
+    "choices": [
+      "Cockle shells",
+      "Carrots",
+      "Apples",
+      "Sweets"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🐚",
+      "🥕",
+      "🍎",
+      "🍬"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mary,_Mary,_Quite_Contrary",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-095",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What washed the Itsy Bitsy Spider out of the spout?",
+    "choices": [
+      "The rain",
+      "A cat",
+      "The wind",
+      "The snow"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🌧️",
+      "🐱",
+      "🌬️",
+      "❄️"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Itsy_Bitsy_Spider",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-096",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What did Doctor Foster step in?",
+    "choices": [
+      "A bucket",
+      "A cake",
+      "A puddle",
+      "A flowerbed"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🪣",
+      "🎂",
+      "💧",
+      "🌷"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Doctor_Foster_(nursery_rhyme)",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-097",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who did Simple Simon meet on the way to the fair?",
+    "choices": [
+      "A farmer",
+      "A clown",
+      "A king",
+      "A pieman"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🧑‍🌾",
+      "🤡",
+      "🤴",
+      "🥧"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Simple_Simon_(nursery_rhyme)",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-098",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Little Tommy Tucker sings for his what?",
+    "choices": [
+      "Shoes",
+      "Ball",
+      "Bike",
+      "Supper"
+    ],
+    "answer": 3,
+    "emoji": [
+      "👟",
+      "⚽",
+      "🚲",
+      "🍽️"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Little_Tommy_Tucker",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-099",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What colour was the Owl and the Pussy-cat's boat?",
+    "choices": [
+      "Purple",
+      "Pea-green",
+      "Black",
+      "Pink"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🟣",
+      "🟢",
+      "⚫",
+      "🩷"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Owl_and_the_Pussy-cat",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-100",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In Oranges and Lemons, who is singing?",
+    "choices": [
+      "The bells",
+      "The birds",
+      "The frogs",
+      "The cows"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🔔",
+      "🐦",
+      "🐸",
+      "🐄"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Oranges_and_Lemons",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-101",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In the rhyme, what is falling down?",
+    "choices": [
+      "A tower",
+      "A tree",
+      "London Bridge",
+      "A house"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🗼",
+      "🌳",
+      "🌉",
+      "🏠"
+    ],
+    "source": "https://en.wikipedia.org/wiki/London_Bridge_Is_Falling_Down",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-102",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What does the Muffin Man make?",
+    "choices": [
+      "Shoes",
+      "Muffins",
+      "Hats",
+      "Cars"
+    ],
+    "answer": 1,
+    "emoji": [
+      "👞",
+      "🧁",
+      "🎩",
+      "🚗"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Muffin_Man",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-103",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In This Little Piggy, where did the first piggy go?",
+    "choices": [
+      "To the zoo",
+      "To the moon",
+      "To the beach",
+      "To market"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🦁",
+      "🌙",
+      "🏖️",
+      "🛒"
+    ],
+    "source": "https://en.wikipedia.org/wiki/This_Little_Piggy",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-104",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In This Little Piggy, what did one piggy eat?",
+    "choices": [
+      "Cornflakes",
+      "Spaghetti",
+      "Ice cream",
+      "Roast beef"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🥣",
+      "🍝",
+      "🍦",
+      "🥩"
+    ],
+    "source": "https://en.wikipedia.org/wiki/This_Little_Piggy",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-105",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What did the three little kittens lose?",
+    "choices": [
+      "Their mittens",
+      "Their toys",
+      "Their shoes",
+      "Their hats"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🧤",
+      "🧸",
+      "👟",
+      "🎩"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Three_Little_Kittens",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-106",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What did Peter Piper pick?",
+    "choices": [
+      "Apples",
+      "Peas",
+      "Flowers",
+      "Peppers"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🍎",
+      "🫛",
+      "🌸",
+      "🫑"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Peter_Piper",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-107",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In Diddle Diddle Dumpling, John went to bed with one what on?",
+    "choices": [
+      "Coat",
+      "Shoe",
+      "Hat",
+      "Glove"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🧥",
+      "👞",
+      "🎩",
+      "🧤"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Diddle_Diddle_Dumpling",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-108",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What did the Pied Piper lead out of town with his music?",
+    "choices": [
+      "Ducks",
+      "Fish",
+      "Cows",
+      "Rats"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🦆",
+      "🐟",
+      "🐄",
+      "🐀"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pied_Piper_of_Hamelin",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-109",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In Aesop's fable, what did the crow drop when it sang?",
+    "choices": [
+      "A worm",
+      "A hat",
+      "An apple",
+      "Cheese"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🪱",
+      "🎩",
+      "🍎",
+      "🧀"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Fox_and_the_Crow_(Aesop)",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-110",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The greedy dog in Aesop's fable saw itself in what?",
+    "choices": [
+      "A river",
+      "A mirror",
+      "A spoon",
+      "A window"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🏞️",
+      "🪞",
+      "🥄",
+      "🪟"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Dog_and_Its_Reflection",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-111",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Where does the town mouse live in Aesop's fable?",
+    "choices": [
+      "On the moon",
+      "In a town",
+      "Under the sea",
+      "In the sky"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🌙",
+      "🏙️",
+      "🌊",
+      "☁️"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Town_Mouse_and_the_Country_Mouse",
+    "checked": true
+  },
+  {
+    "id": "child-stories-rhymes-112",
+    "level": "child",
+    "category": "stories-rhymes",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Who finally helps pull up the enormous turnip?",
+    "choices": [
+      "A mouse",
+      "A bear",
+      "An elephant",
+      "A horse"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🐭",
+      "🐻",
+      "🐘",
+      "🐴"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Gigantic_Turnip",
+    "checked": true
+  }
+]

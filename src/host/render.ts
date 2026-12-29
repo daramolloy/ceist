@@ -1,12 +1,16 @@
 // Host and watch screens: one pure function from a room state message to HTML, so
 // every phase is testable without a browser. main.ts puts it on the page and keeps
 // the timers moving between states.
-import type { PlayerResult, PlayerView, Standing, StateMsg } from '../shared/protocol';
+import { LEVELS, type Level, type PlayerResult, type PlayerView, type Standing, type StateMsg } from '../shared/protocol';
 import { avatarSvg } from './avatars';
-import { hostSvg, HOST_NAME, type Pose } from './character';
+import { hostSvg, HOST_NAME_HTML, type Pose } from './character';
+import {
+  boltSvg, burst, chartTags, cloudSvg, coinFlight, coneSvg, crownSvg, flameSvg, podiumX, potSvg, shamrockSvg, sootSvg, splitPunch, spoonSvg, starSvg, tumbleweedSvg,
+} from './fx';
 import { KEY_HELP } from './keys';
 import { qrSvg } from './qr';
-import type { HostSettings } from './settings';
+import { LEVEL_LABELS, pubModeFor, type HostSettings } from './settings';
+import type { ShowStatsView } from './stats';
 import { ANSWER_COLOURS } from './theme';
 
 export interface RenderCtx {
@@ -15,8 +19,10 @@ export interface RenderCtx {
   joinUrl: string;
   /** Current server time (epoch ms). */
   now: number;
-  /** What the host is saying, if anything. */
-  line: { text: string; pose: Pose } | null;
+  /** What the host is saying, if anything; `since` (same clock as `now`) keeps the bubble's timing across redraws. */
+  line: { text: string; pose: Pose; since?: number } | null;
+  /** Streaks, steals and the previous scoreboard (stats.ts), for the podium flames, callouts and the score race. */
+  stats?: Partial<ShowStatsView>;
   /** Players whose buzzer just went (podium flash). */
   buzzing: string[];
   settings: HostSettings;
@@ -58,24 +64,97 @@ function podium(p: PlayerView, s: StateMsg, ctx: RenderCtx, res?: PlayerResult):
   if (s.stealerId === p.id) cls.push('stealer');
   if (s.phase === 'explode' && s.results?.explosion?.playerId === p.id) cls.push('exploded');
   if (res) cls.push(res.correct ? 'correct' : res.choice === null ? 'noanswer' : 'incorrect');
-  const delta = res && res.delta !== 0 ? `<div class="delta ${res.delta > 0 ? 'up' : 'down'}">${signed(res.delta)}</div>` : '';
+  const steal = s.phase === 'reveal' ? s.results?.steal : undefined;
+  if (steal?.targetId === p.id) cls.push('robbed');
+  if (steal?.targetId && steal.stealerId === p.id) cls.push('robber');
+  if (s.phase === 'reveal' && s.results?.pot?.winners.includes(p.id)) cls.push('pot-winner');
+  // a wrong answer's penalty is written on its rain cloud
+  const wrong = !!res && !res.correct && res.choice !== null;
+  const delta = res && res.delta !== 0 && !wrong ? `<div class="delta ${res.delta > 0 ? 'up' : 'down'}">${signed(res.delta)}</div>` : '';
   const pick = res && res.choice !== null ? `<div class="pick a${res.choice}">${ANSWER_COLOURS[res.choice].letter}</div>` : '';
-  return `<div class="podium ${cls.join(' ')}" data-player="${esc(p.id)}"><div class="light"></div>${delta}${pick}<div class="pod-avatar">${avatarSvg(p.avatar)}${s.bomb?.holderId === p.id && (s.phase === 'question' || s.phase === 'pass') ? bombSvg('mini') : ''}</div><div class="pod-name">${esc(p.name)}</div><div class="pod-score">${fmt(p.score)}</div></div>`;
+  // comic reactions: a shamrock burst for a right answer, a rain cloud for a wrong one, snoring for no answer
+  const fx = !res ? '' : res.correct ? burst(levelOf(s, ctx)) : wrong ? `<div class="rain${res.delta ? ' has-n' : ''}">${cloudSvg()}${res.delta ? `<b class="delta down">${signed(res.delta)}</b>` : ''}</div>` : `<div class="zzz"><i>z</i><i>z</i><i>Z</i></div>`;
+  const streak = ctx.stats?.streaks?.[p.id] ?? 0;
+  const flame = streak >= 3 && LIVE.has(s.phase) ? `<div class="streak">${flameSvg()}<b>${streak}</b></div>` : '';
+  return `<div class="podium ${cls.join(' ')}" data-player="${esc(p.id)}"><div class="light"></div>${delta}${pick}${flame}<div class="pod-avatar">${avatarSvg(p.avatar)}${s.bomb?.holderId === p.id && (s.phase === 'question' || s.phase === 'pass') ? bombSvg('mini') : ''}${fx}</div><div class="pod-name">${esc(p.name)}</div><div class="pod-score">${fmt(p.score)}</div></div>`;
 }
+const LIVE = new Set(['question', 'steal', 'pass', 'reveal']);
 
 function podiums(s: StateMsg, ctx: RenderCtx): string {
   const by = new Map((s.results?.perPlayer ?? []).map((r) => [r.playerId, r]));
   const showRes = s.phase === 'reveal';
-  return `<div class="podiums n${s.players.length}">${s.players.map((p) => podium(p, s, ctx, showRes ? by.get(p.id) : undefined)).join('')}</div>`;
+  return `<div class="podiums n${s.players.length}">${s.players.map((p) => podium(p, s, ctx, showRes ? by.get(p.id) : undefined)).join('')}${showRes ? flights(s) : ''}</div>`;
+}
+
+/** Coins flying across the podium row: from the robbed player to the robber, or from the pot to its winners. */
+function flights(s: StateMsg): string {
+  const n = s.players.length;
+  const at = (id: string | null | undefined) => s.players.findIndex((p) => p.id === id);
+  const st = s.results?.steal;
+  if (st?.targetId && at(st.targetId) >= 0 && at(st.stealerId) >= 0)
+    return `<div class="flights">${coinFlight(podiumX(at(st.targetId), n), -80, podiumX(at(st.stealerId), n), -80, 5, 0.6)}</div>`;
+  const pot = s.results?.pot;
+  if (pot?.winners.length) {
+    const coins = pot.winners.length > 4 ? 2 : 3;
+    return `<div class="flights">${pot.winners.map((w) => at(w)).filter((i) => i >= 0).map((i, k) => coinFlight(770, -400, podiumX(i, n), -80, coins, 1.3 + k * 0.15)).join('')}</div>`;
+  }
+  return '';
 }
 
 export function bombSvg(cls = ''): string {
   return `<svg class="bomb ${cls}" viewBox="0 0 100 100" aria-hidden="true"><circle cx="46" cy="58" r="32" fill="#1b1b2f"/><circle cx="36" cy="48" r="8" fill="#fff" opacity=".35"/><rect x="56" y="18" width="16" height="16" rx="3" transform="rotate(35 64 26)" fill="#555"/><path class="fuse-line" d="M70 20q8-14 20-10" stroke="#c9a46a" stroke-width="4" fill="none"/><g class="spark"><circle cx="90" cy="10" r="7" fill="#FFC21A"/><circle cx="90" cy="10" r="3.5" fill="#fff"/></g></svg>`;
 }
 
+/** The level in play: the room's (authoritative) when the state carries it, else the host's own choice. */
+export const levelOf = (s: StateMsg, ctx: Pick<RenderCtx, 'settings'>): Level => s.settings?.level ?? ctx.settings.level;
+
 const name = (s: StateMsg, id?: string | null) => esc(s.players.find((p) => p.id === id)?.name ?? '?');
 
-function answers(s: StateMsg): string {
+/** Reveal with results: the answers become an animated bar chart of who picked what. */
+const isChart = (s: StateMsg) => s.phase === 'reveal' && s.question?.answer !== undefined && (s.results?.perPlayer.length ?? 0) > 0;
+
+function chart(s: StateMsg, ctx: RenderCtx): string {
+  const q = s.question!;
+  const per = s.results!.perPlayer;
+  const counts = [0, 1, 2, 3].map((i) => per.filter((r) => r.choice === i).length);
+  const most = Math.max(1, ...counts);
+  const tags = chartTags(counts, q.answer!, s.players.length, levelOf(s, ctx));
+  const nobody = !per.some((r) => r.correct) && !(s.results?.pot?.winners.length);
+  const cols = q.choices
+    .map((c, i) => {
+      const state = i === q.answer ? ' right' : counts[i] ? ' wrong' : ' dim';
+      const who = per
+        .filter((r) => r.choice === i)
+        .map((r, k) => `<span class="who" style="--k:${k}">${avatarSvg(s.players.find((p) => p.id === r.playerId)?.avatar ?? '')}</span>`)
+        .join('');
+      const emoji = q.emoji?.[i] ? `<span class="emoji" aria-hidden="true">${esc(q.emoji[i])}</span>` : '';
+      const tag = tags[i] ? `<div class="col-tag">${esc(tags[i])}</div>` : '<div class="col-tag empty"></div>';
+      return `<div class="answer a${i}${state}" style="--i:${i}">${tag}<div class="col-bar"><span class="whos">${who}</span><div class="col-fill" style="--f:${(counts[i] / most).toFixed(3)}"><b class="col-count">${counts[i]}</b></div></div><div class="col-label"><span class="shape">${ANSWER_COLOURS[i].letter}</span>${emoji}<span class="text">${esc(c)}</span></div></div>`;
+    })
+    .join('');
+  return `<div class="answers chart">${cols}${nobody ? `<div class="tumble">${tumbleweedSvg()}</div>` : ''}</div>`;
+}
+
+/** Fun stat callouts over the reveal: fastest right answer, a hot streak, or nobody at all. */
+function revealStickers(s: StateMsg, ctx: RenderCtx): string {
+  const per = s.results?.perPlayer ?? [];
+  if (s.phase !== 'reveal' || !per.length) return '';
+  const child = levelOf(s, ctx) === 'child';
+  const out: string[] = [];
+  const fastest = per.filter((r) => r.correct && r.ms !== null).sort((a, b) => a.ms! - b.ms!)[0];
+  if (fastest) out.push(`<div class="sticker fast">${boltSvg()}<span>Fastest finger: <b>${name(s, fastest.playerId)}</b> ${(fastest.ms! / 1000).toFixed(1)}s</span></div>`);
+  else if (per.some((r) => r.choice !== null) && !s.results?.pot?.winners.length) out.push(`<div class="sticker none"><span>${child ? 'Ooh, a tricky one!' : 'Nobody got it!'}</span></div>`);
+  const hot = per
+    .filter((r) => r.correct)
+    .map((r) => ({ id: r.playerId, n: ctx.stats?.streaks?.[r.playerId] ?? 0 }))
+    .filter((x) => x.n >= 3)
+    .sort((a, b) => b.n - a.n)[0];
+  if (hot) out.push(`<div class="sticker hot">${flameSvg()}<span><b>${name(s, hot.id)}</b> ${child ? 'is on a roll' : 'is on fire'}: ${hot.n} in a row!</span></div>`);
+  return out.length ? `<div class="stickers">${out.join('')}</div>` : '';
+}
+
+function answers(s: StateMsg, ctx: RenderCtx): string {
+  if (isChart(s)) return chart(s, ctx);
   const q = s.question!;
   const reveal = q.answer !== undefined;
   const picked = new Set((s.results?.perPlayer ?? []).map((r) => r.choice));
@@ -83,7 +162,8 @@ function answers(s: StateMsg): string {
     .map((c, i) => {
       const state = !reveal ? '' : i === q.answer ? ' right' : picked.has(i as 0) ? ' wrong' : ' dim';
       const who = reveal ? (s.results?.perPlayer ?? []).filter((r) => r.choice === i).map((r) => `<span class="who">${avatarSvg(s.players.find((p) => p.id === r.playerId)?.avatar ?? '')}</span>`).join('') : '';
-      return `<div class="answer a${i}${state}"><span class="shape">${ANSWER_COLOURS[i].letter}</span><span class="text">${esc(c)}</span><span class="whos">${who}</span></div>`;
+      const emoji = q.emoji?.[i] ? `<span class="emoji" aria-hidden="true">${esc(q.emoji[i])}</span>` : '';
+      return `<div class="answer a${i}${state}"><span class="shape">${ANSWER_COLOURS[i].letter}</span>${emoji}<span class="text">${esc(c)}</span><span class="whos">${who}</span></div>`;
     })
     .join('')}</div>`;
 }
@@ -96,12 +176,16 @@ function questionHead(s: StateMsg, ctx: RenderCtx): string {
     const span = Math.max(1, s.deadline - s.value.startedAt);
     const f = Math.min(1, Math.max(0, (ctx.now - s.value.startedAt) / span));
     const v = Math.round(s.value.max - (s.value.max - s.value.min) * f);
-    extra = `<div class="value-box">Worth <span class="value" data-max="${s.value.max}" data-min="${s.value.min}" data-start="${s.value.startedAt}" data-deadline="${s.deadline}">${v}</span></div>`;
+    // the points melt away like a 99 on a sunny day in Bundoran (app.ts keeps --f moving)
+    extra = `<div class="value-box melt" style="--f:${(1 - f).toFixed(3)}">${coneSvg()}<span class="worth">Worth</span> <span class="value" data-max="${s.value.max}" data-min="${s.value.min}" data-start="${s.value.startedAt}" data-deadline="${s.deadline}">${v}</span></div>`;
   }
-  if (s.phase === 'question' && s.pot !== undefined) extra = `<div class="pot-box">Pot <span class="pot">${fmt(s.pot)}</span></div>`;
+  if (s.phase === 'question' && s.pot !== undefined) extra = `<div class="pot-box">${potSvg('pot-gold mini')}Pot <span class="pot">${fmt(s.pot)}</span></div>`;
+  if (s.phase === 'reveal') extra = revealStickers(s, ctx);
+  // while Timmy reads the question aloud the clock has not started: it counts from readUntil
+  const from = s.phase === 'question' ? (s.readUntil ?? 0) : 0;
   const timer =
     s.phase === 'question' && s.deadline
-      ? `<div class="timer-wrap"><svg class="ring" viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="ring-bg"/><circle cx="60" cy="60" r="52" class="ring-fg" data-deadline="${s.deadline}" data-total="${Math.max(1000, s.deadline - (s.value?.startedAt ?? ctx.now))}"/></svg><div class="timer" data-deadline="${s.deadline}">${secsLeft(s.deadline, ctx.now)}</div></div>`
+      ? `<div class="timer-wrap"><svg class="ring" viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="ring-bg"/><circle cx="60" cy="60" r="52" class="ring-fg" data-deadline="${s.deadline}" data-from="${from}" data-total="${Math.max(1000, s.deadline - (s.value?.startedAt ?? Math.max(ctx.now, from)))}"/></svg><div class="timer" data-deadline="${s.deadline}" data-from="${from}">${secsLeft(s.deadline, Math.max(ctx.now, from))}</div></div>`
       : '';
   return `<div class="q-head"><div class="q-label">${label}</div><div class="q-cat cat-${esc(s.question?.category)}">${esc(catName(s.question?.category))}</div>${extra}${timer}</div>`;
 }
@@ -109,12 +193,21 @@ function questionHead(s: StateMsg, ctx: RenderCtx): string {
 const CAT_NAMES: Record<string, string> = {
   sport: 'Sport', history: 'History', places: 'Places', 'tv-film-music': 'TV, Film & Music', 'food-drink': 'Food & Drink',
   'cupla-focal': 'Cúpla Focal', 'slang-sayings': 'Slang & Sayings', 'irish-abroad': 'The Irish Abroad', general: 'General Knowledge',
+  // child and teen banks (docs/levels.md)
+  animals: 'Animals', 'colours-numbers': 'Colours & Numbers', food: 'Food', 'nature-space': 'Nature & Space', ireland: 'Ireland',
+  'stories-rhymes': 'Stories & Rhymes', 'music-film-tv': 'Music, Film & TV', 'games-internet': 'Games & Internet',
+  'science-tech': 'Science & Tech', geography: 'Geography',
 };
 const catName = (c?: string) => (c ? CAT_NAMES[c] ?? c : '');
 
 function questionCard(s: StateMsg, ctx: RenderCtx, banner = ''): string {
   if (!s.question) return `<div class="center-msg">${banner || 'Get ready…'}</div>`;
-  return `${questionHead(s, ctx)}<div class="question-card"><div class="q-text">${esc(s.question.question)}</div></div>${banner}${answers(s)}`;
+  // read-aloud gate: "Listen…" until readUntil (app.ts hides it on time without a redraw)
+  const listen =
+    s.phase === 'question' && s.readUntil
+      ? `<div class="listen${ctx.now >= s.readUntil ? ' done' : ''}" data-until="${s.readUntil}">Listen…</div>`
+      : '';
+  return `${questionHead(s, ctx)}<div class="question-card${isChart(s) ? ' compact' : ''}"><div class="q-text">${esc(s.question.question)}</div>${listen}</div>${banner}${answers(s, ctx)}`;
 }
 
 function standings(s: StateMsg): { p: PlayerView; rank: number; score: number }[] {
@@ -124,56 +217,116 @@ function standings(s: StateMsg): { p: PlayerView; rank: number; score: number }[
     .filter((x): x is { p: PlayerView; rank: number; score: number } => !!x.p);
 }
 
+/** The bomb wobbles faster as the holder's time runs out (app.ts sets .hot1/.hot2 from these). */
+const fuseAttrs = (s: StateMsg) => (s.deadline ? ` data-fuse="${s.deadline}" data-from="${s.phase === 'question' ? (s.readUntil ?? 0) : 0}"` : '');
+const SWAG = ROUND_ICON.steal.replace('ri-svg', 'swag');
+
+/**
+ * The score race between rounds: one lane per player, avatars run from their score at the last
+ * scoreboard to the new one, lanes swap on an overtake, the leader gets a crown and last place
+ * the wooden spoon (children get a "keep going" star instead).
+ */
+function race(s: StateMsg, ctx: RenderCtx): string {
+  const rows = standings(s);
+  const n = rows.length;
+  const child = levelOf(s, ctx) === 'child';
+  const prev = ctx.stats?.racePrev ?? {};
+  const hasPrev = Object.keys(prev).length > 0;
+  const top = Math.max(1, ...rows.map((x) => x.score), ...Object.values(prev));
+  const prevOrder = [...rows].sort((a, b) => (prev[b.p.id] ?? 0) - (prev[a.p.id] ?? 0));
+  const lh = n <= 4 ? 88 : n <= 6 ? 74 : 60;
+  const RUN = 840; // px the runner can travel: the track is 952 px wide (1440 - 56 - 230 - 160 - 3 x 14 gaps)
+  const x = (v: number) => Math.round((RUN * Math.max(0, Math.min(v, top))) / top);
+  const lastRank = rows[n - 1]?.rank;
+  const soloLast = n >= 3 && rows.filter((r) => r.rank === lastRank).length === 1 && lastRank !== 1;
+  const lanes = rows
+    .map((r, i) => {
+      const r0 = hasPrev ? prevOrder.indexOf(r) : i;
+      const lead = r.rank === 1 && r.score > 0;
+      const last = soloLast && i === n - 1;
+      const up = hasPrev && r0 > i;
+      const prop = lead ? crownSvg() : last ? (child ? `<span class="cheer">${starSvg()}</span>` : spoonSvg()) : '';
+      const side = x(r.score) > RUN * 0.55 ? ' left' : '';
+      const tag = up ? `<b class="overtake${side}">Overtake!</b>` : last ? `<b class="spoon-tag${side}">${child ? 'Keep going!' : 'Wooden spoon'}</b>` : '';
+      return `<div class="lane${lead ? ' lead' : ''}${last ? ' last' : ''}${up ? ' up' : ''}" style="--i:${i};--dy:${(r0 - i) * lh}px"><span class="rank">${r.rank}</span><span class="sname">${esc(r.p.name)}</span><div class="track"><div class="runner" style="--x0:${x(hasPrev ? prev[r.p.id] ?? 0 : 0)}px;--x1:${x(r.score)}px"><div class="hop">${avatarSvg(r.p.avatar)}${prop}</div>${tag}</div></div><span class="sscore">${fmt(r.score)}</span></div>`;
+    })
+    .join('');
+  // the commentary line under the title, and a couple of stat callouts
+  let sub = '';
+  if (n >= 2) {
+    const [a, b] = rows;
+    const gap = a.score - b.score;
+    sub = gap <= 0 ? 'Dead heat at the top!' : gap < Math.max(150, top * 0.08) ? `Neck and neck! ${esc(a.p.name)} just ahead by ${fmt(gap)}` : `${esc(a.p.name)} out in front by ${fmt(gap)}`;
+    if (child) sub += gap <= 0 ? ' Brilliant!' : ', and there\'s loads of game left!';
+  }
+  const stickers: string[] = [];
+  const robbed = Object.entries(ctx.stats?.robbed ?? {}).sort((p, q) => q[1] - p[1])[0];
+  if (robbed && robbed[1] > 0 && s.players.some((p) => p.id === robbed[0])) stickers.push(`<div class="sticker robbed">${SWAG}<span>Most robbed: <b>${name(s, robbed[0])}</b> (${robbed[1]}×)</span></div>`);
+  const hot = Object.entries(ctx.stats?.streaks ?? {}).sort((p, q) => q[1] - p[1])[0];
+  if (hot && hot[1] >= 3 && s.players.some((p) => p.id === hot[0])) stickers.push(`<div class="sticker hot">${flameSvg()}<span><b>${name(s, hot[0])}</b>: ${hot[1]} right in a row</span></div>`);
+  return `<div class="scoreboard race" style="--lh:${lh}px"><h2>Scores after round ${(s.round?.index ?? 0) + 1}</h2>${sub ? `<div class="race-sub">${sub}</div>` : ''}<div class="lanes"><div class="finish">${FLAG}</div>${lanes}</div>${stickers.length ? `<div class="stickers">${stickers.join('')}</div>` : ''}</div>`;
+}
+/** Finish post: a tricolour on a pole. */
+const FLAG = `<svg class="flag" viewBox="0 0 60 100" aria-hidden="true"><rect x="4" y="4" width="6" height="94" rx="3" fill="#ddd"/><g class="cloth"><rect x="10" y="6" width="16" height="30" fill="#169b62"/><rect x="26" y="6" width="16" height="30" fill="#fff"/><rect x="42" y="6" width="16" height="30" fill="#ff883e"/></g></svg>`;
+
 function main(s: StateMsg, ctx: RenderCtx): string {
   const host = ctx.role === 'host';
   switch (s.phase) {
     case 'lobby': {
       const qr = qrSvg(ctx.joinUrl);
       const who = s.players.length ? `${s.players.length} player${s.players.length === 1 ? '' : 's'} in. ${s.players.length >= 2 ? 'Ready when you are!' : 'Need at least 2.'}` : 'Waiting for players…';
-      return `<div class="lobby"><div class="join-card"><div class="join-how">Join on your phone</div><div class="join-url">${esc(ctx.joinUrl.replace(/^https?:\/\//, ''))}</div><div class="code-label">Room code</div><div class="room-code">${esc(s.code ?? '----')}</div></div><div class="qr-card">${qr}<div class="qr-cap">Scan to play</div></div></div><div class="lobby-who">${who}</div>${host ? `<button class="big-btn" data-key="start">Start the show <kbd>Space</kbd></button>` : ''}`;
+      return `<div class="lobby"><div class="join-card"><div class="join-how">Join on your phone</div><div class="join-url">${esc(ctx.joinUrl.replace(/^https?:\/\//, ''))}</div><div class="code-label">Room code</div><div class="room-code">${esc(s.code ?? '----')}</div></div><div class="qr-card">${qr}<div class="qr-cap">Scan to play</div></div></div><div class="lobby-who">${who}</div><div class="lobby-level">Level: <b>${esc(LEVEL_LABELS[levelOf(s, ctx)])}</b>${host ? ' <small>(S for settings)</small>' : ''}</div>${host ? `<button class="big-btn" data-key="start">Start the show <kbd>Space</kbd></button>` : ''}`;
     }
     case 'intro': {
       const r = s.round!;
       const [irish, english] = r.name.split('!');
-      return `<div class="round-intro round-${r.kind}"><div class="ri-num">Round ${r.index + 1} of ${r.total}</div><div class="ri-name"><span class="ri-irish">${esc(irish)}!</span><span class="ri-english">${esc((english ?? '').trim())}</span></div><div class="ri-icon">${r.kind === 'bomb' ? bombSvg() : ROUND_ICON[r.kind]}</div><div class="ri-blurb">${esc(ROUND_BLURB[r.kind])}</div></div>`;
+      return `<div class="round-intro round-${r.kind}"><div class="ri-num">Round ${r.index + 1} of ${r.total}</div><div class="ri-name"><span class="ri-irish">${esc(irish)}!</span><span class="ri-english">${esc((english ?? '').trim())}</span></div><div class="ri-icon"><div class="ri-rays"></div>${r.kind === 'bomb' ? bombSvg() : ROUND_ICON[r.kind]}</div><div class="ri-blurb">${esc(ROUND_BLURB[r.kind])}</div></div>`;
     }
     case 'question': {
-      const banner = s.round?.kind === 'bomb' && s.bomb ? `<div class="bomb-banner">${bombSvg('pulse')}<span>${name(s, s.bomb.holderId)} has the bomb!</span></div>` : '';
+      const banner = s.round?.kind === 'bomb' && s.bomb ? `<div class="bomb-banner"${fuseAttrs(s)}>${bombSvg('pulse')}<span>${name(s, s.bomb.holderId)} has the bomb!</span></div>` : '';
       return questionCard(s, ctx, banner);
     }
     case 'steal':
-      return `${questionCard(s, ctx, `<div class="steal-banner"><span class="big">${name(s, s.stealerId)}</span> picks a victim to rob! <span class="small">${secsLeft(s.deadline, ctx.now)}s</span></div>`)}`;
+      return `${questionCard(s, ctx, `<div class="steal-banner">${SWAG}<span class="big">${name(s, s.stealerId)}</span> picks a victim to rob! <span class="small">${secsLeft(s.deadline, ctx.now)}s</span></div>`)}`;
     case 'pass':
-      return questionCard(s, ctx, `<div class="bomb-banner pass">${bombSvg('pulse')}<span>${name(s, s.bomb?.holderId)}: pass the bomb! Quick!</span></div>`);
+      return questionCard(s, ctx, `<div class="bomb-banner pass"${fuseAttrs(s)}>${bombSvg('pulse')}<span>${name(s, s.bomb?.holderId)}: pass the bomb! Quick!</span></div>`);
     case 'reveal': {
       const r = s.results;
       let banner = '';
-      if (r?.steal) banner = r.steal.targetId ? `<div class="steal-banner done"><span class="big">${name(s, r.steal.stealerId)}</span> robbed <span class="big">${name(s, r.steal.targetId)}</span> for ${fmt(r.steal.amount)}!</div>` : `<div class="steal-banner done">No steal this time.</div>`;
-      if (r?.pot) banner = r.pot.winners.length ? `<div class="pot-banner">Pot of ${fmt(r.pot.amount)} shared: ${fmt(r.pot.share)} each to ${r.pot.winners.map((w) => name(s, w)).join(', ')}</div>` : `<div class="pot-banner">Nobody got it! ${fmt(r.pot.rollover)} rolls over.</div>`;
+      if (r?.steal) banner = r.steal.targetId ? `<div class="steal-banner done">${SWAG}<span class="big">${name(s, r.steal.stealerId)}</span> robbed <span class="big">${name(s, r.steal.targetId)}</span> for ${fmt(r.steal.amount)}!</div>` : `<div class="steal-banner done">No steal this time.</div>`;
+      // drumroll: the pot rattles, then the share lands and the coins fly to the winners' podiums
+      if (r?.pot) banner = r.pot.winners.length ? `<div class="pot-banner drum">${potSvg()}<span class="pot-text">Pot of ${fmt(r.pot.amount)} shared: ${fmt(r.pot.share)} each to ${r.pot.winners.map((w) => name(s, w)).join(', ')}</span></div>` : `<div class="pot-banner drum rolls">${potSvg()}<span class="pot-text">Nobody got it! ${fmt(r.pot.rollover)} rolls over.</span></div>`;
       return questionCard(s, ctx, banner);
     }
     case 'explode': {
       const e = s.results?.explosion;
-      return `<div class="explode"><div class="boom-burst"></div><div class="boom-word">BOOM!</div><div class="boom-who">${name(s, e?.playerId)} was left holding it${e ? ` <span class="delta down">${signed(e.delta)}</span>` : ''}</div></div>`;
+      const victim = s.players.find((p) => p.id === e?.playerId);
+      const smoke = `<div class="smoke">${Array.from({ length: 5 }, (_, k) => `<i style="--k:${k}"></i>`).join('')}</div>`;
+      const sooty = victim ? `<div class="sooty">${smoke}${avatarSvg(victim.avatar)}${sootSvg()}</div>` : '';
+      return `<div class="explode"><div class="boom-burst"></div><div class="boom-word">BOOM!</div>${sooty}<div class="boom-who">${name(s, e?.playerId)} was left holding it${e ? ` <span class="delta down">${signed(e.delta)}</span>` : ''}</div></div>`;
     }
-    case 'scores': {
-      const rows = standings(s);
-      const top = Math.max(1, ...rows.map((x) => x.score));
-      return `<div class="scoreboard"><h2>Scores after round ${(s.round?.index ?? 0) + 1}</h2>${rows.map((x, i) => `<div class="score-row" style="--i:${i}"><span class="rank">${x.rank}</span>${avatarSvg(x.p.avatar)}<span class="sname">${esc(x.p.name)}</span><span class="bar" style="--w:${Math.max(4, (100 * Math.max(0, x.score)) / top).toFixed(1)}%"></span><span class="sscore">${fmt(x.score)}</span></div>`).join('')}</div>`;
-    }
+    case 'scores':
+      return race(s, ctx);
     case 'over': {
       const rows = standings(s);
       const winners = rows.filter((x) => x.rank === 1);
-      return `<div class="over"><div class="confetti">${Array.from({ length: 40 }, (_, i) => `<i style="--i:${i}"></i>`).join('')}</div><div class="over-title">${winners.length > 1 ? 'Joint winners!' : 'And the winner is…'}</div><div class="winner">${winners.map((w) => `<div class="win-card">${avatarSvg(w.p.avatar)}<div class="wname">${esc(w.p.name)}</div><div class="wscore">${fmt(w.score)}</div></div>`).join('')}</div><div class="runners">${rows.filter((x) => x.rank !== 1).map((x) => `<span>${x.rank}. ${esc(x.p.name)} ${fmt(x.score)}</span>`).join('')}</div>${host ? `<button class="big-btn" data-key="start">Play again <kbd>Space</kbd></button>` : ''}</div>`;
+      return `<div class="over"><div class="confetti">${Array.from({ length: 40 }, (_, i) => `<i style="--i:${i}"></i>`).join('')}</div><div class="over-title">${winners.length > 1 ? 'Joint winners!' : 'And the winner is…'}</div><div class="winner">${winners.map((w) => `<div class="win-card">${crownSvg()}${avatarSvg(w.p.avatar)}<div class="wname">${esc(w.p.name)}</div><div class="wscore">${fmt(w.score)}</div></div>`).join('')}</div><div class="runners">${rows.filter((x) => x.rank !== 1).map((x) => `<span>${x.rank}. ${esc(x.p.name)} ${fmt(x.score)}</span>`).join('')}</div>${host ? `<button class="big-btn" data-key="start">Play again <kbd>Space</kbd></button>` : ''}</div>`;
     }
   }
 }
 
-function settingsPanel(ctx: RenderCtx): string {
+function settingsPanel(st: StateMsg, ctx: RenderCtx): string {
   const s = ctx.settings;
+  const level = levelOf(st, ctx);
+  // the level is fixed once a game is running (the room refuses the change)
+  const locked = st.phase !== 'lobby' && st.phase !== 'over';
   const chk = (n: string, v: boolean, label: string) => `<label class="opt"><input type="checkbox" name="${n}"${v ? ' checked' : ''}> ${label}</label>`;
+  const picker = `<fieldset class="opt levels"${locked ? ' disabled' : ''}><legend>Level${locked ? ' (set in the lobby)' : ''}</legend>${LEVELS.map(
+    (l) => `<label class="lvl"><input type="radio" name="level" value="${l}"${l === level ? ' checked' : ''}> ${esc(LEVEL_LABELS[l])}</label>`,
+  ).join('')}</fieldset>`;
   return `<div class="settings" role="dialog" aria-label="Settings"><h2>Settings</h2>
-${chk('pubMode', s.pubMode, 'After-the-pub mode (cheekier questions and lines)')}
+${picker}
+${level === 'adult' ? chk('pubMode', s.pubMode, 'After-the-pub mode (cheekier questions and lines)') : ''}
 ${chk('voice', s.voice, 'Host voice (off: speech bubbles only)')}
 ${chk('sfx', s.sfx, 'Sound effects')}
 <label class="opt">Volume <input type="range" name="volume" min="0" max="1" step="0.05" value="${s.volume}"></label>
@@ -182,10 +335,24 @@ ${chk('sfx', s.sfx, 'Sound effects')}
 <button class="big-btn" data-key="settings">Close <kbd>S</kbd></button></div>`;
 }
 
+/** Timmy's speech bubble. `--age` keeps its pop (and a punchline's beat) in step across redraws. */
+function bubble(line: NonNullable<RenderCtx['line']>, now: number): string {
+  const age = line.since ? Math.max(0, Math.round(now - line.since)) : 0;
+  const p = splitPunch(line.text);
+  const body = p ? `<span class="setup">${esc(p.setup)}</span> <span class="punch" style="--beat:${p.beatMs}ms">${esc(p.punch)}</span>` : esc(line.text);
+  // a long line (a chapter of his life story, up to ~35 words) gets a smaller font so the bubble stays clear of the top bar
+  const size = line.text.length > 170 ? ' xlong' : line.text.length > 110 ? ' long' : '';
+  return `<div class="bubble${p ? ' has-punch' : ''}${size}" style="--age:${age}ms${p ? `;--beat:${p.beatMs}ms` : ''}">${body}</div>`;
+}
+
 export function renderScreen(s: StateMsg, ctx: RenderCtx): string {
   const r = s.round;
-  const top = `<header class="topbar"><div class="logo">Ceist<span>!</span></div><div class="round-label">${r ? `${esc(r.name)} <small>Round ${r.index + 1}/${r.total}</small>` : ''}</div><div class="code-chip">${s.phase === 'lobby' ? '' : `Join: <b>${esc(s.code ?? '')}</b>`}${ctx.settings.pubMode ? ' <span class="pub-tag">After the pub</span>' : ''}</div></header>`;
+  const level = levelOf(s, ctx);
+  const pub = pubModeFor(level, s.settings?.pubMode ?? ctx.settings.pubMode);
+  const top = `<header class="topbar"><div class="logo">Ceist<span>!</span></div><div class="round-label">${r ? `${esc(r.name)} <small>Round ${r.index + 1}/${r.total}</small>` : ''}</div><div class="code-chip">${s.phase === 'lobby' ? '' : `Join: <b>${esc(s.code ?? '')}</b>`}${level !== 'adult' ? ` <span class="level-tag">${esc(LEVEL_LABELS[level])}</span>` : ''}${pub ? ' <span class="pub-tag">After the pub</span>' : ''}</div></header>`;
   const pose: Pose = ctx.line?.pose ?? ctx.pose ?? (s.phase === 'explode' ? 'bomb' : s.phase === 'over' ? 'outro' : 'idle');
-  const hostZone = `<div class="host-zone${ctx.line ? ' talking' : ''}"><div class="host-name">${HOST_NAME}</div>${hostSvg(pose)}${ctx.line ? `<div class="bubble">${esc(ctx.line.text)}</div>` : ''}</div>`;
-  return `<div class="show phase-${s.phase}${r ? ' round-' + r.kind : ''}" data-phase="${s.phase}">${top}<main class="center">${main(s, ctx)}</main>${hostZone}${podiums(s, ctx)}${ctx.role === 'host' && ctx.settingsOpen ? settingsPanel(ctx) : ''}${ctx.offline ? '<div class="offline-banner">Reconnecting…</div>' : ''}${ctx.role === 'watch' ? '<div class="watch-tag">Spectating</div>' : ''}</div>`;
+  const hostZone = `<div class="host-zone${ctx.line ? ' talking' : ''}" style="--tw:-${Math.round(ctx.now % 2600)}ms"><div class="host-name">${HOST_NAME_HTML}</div>${hostSvg(pose)}${ctx.line ? bubble(ctx.line, ctx.now) : ''}</div>`;
+  // a tricolour wipe on the big transitions (round intro, scoreboard, winner)
+  const sting = s.phase === 'intro' || s.phase === 'scores' || s.phase === 'over' ? '<div class="sting" aria-hidden="true"><i></i><i></i><i></i></div>' : '';
+  return `<div class="show phase-${s.phase}${r ? ' round-' + r.kind : ''} lvl-${level}" data-phase="${s.phase}" data-level="${level}">${sting}${top}<main class="center">${main(s, ctx)}</main>${hostZone}${podiums(s, ctx)}${ctx.role === 'host' && ctx.settingsOpen ? settingsPanel(s, ctx) : ''}${ctx.offline ? '<div class="offline-banner">Reconnecting…</div>' : ''}${ctx.role === 'watch' ? '<div class="watch-tag">Spectating</div>' : ''}</div>`;
 }

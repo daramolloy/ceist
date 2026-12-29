@@ -1,7 +1,13 @@
-// Paudie Prendergast, the host (character sheet: docs/host.md from ticket D).
+// Timmy "Twinkle" Tierney, the host (character sheet: docs/host.md from ticket D).
 // Original SVG art: silver quiff, powder-blue three-piece with emerald lapels,
-// shamrock pin, orange-and-green paisley tie, white loafers, gold microphone.
-export const HOST_NAME = 'Paudie Prendergast';
+// shamrock pin, orange-and-green paisley tie, white loafers, gold microphone,
+// and the gold tooth that twinkles (hence the name).
+export const HOST_NAME = 'Timmy "Twinkle" Tierney';
+/** HOST_NAME safe inside HTML text and attributes. */
+export const HOST_NAME_HTML = HOST_NAME.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+
+/** The sparkle on the gold tooth (a four-pointed star; animated in show.css, still under reduced motion). */
+const twinkle = `<g class="twinkle" transform="translate(167 130)"><path d="M0-11L2.2-2.2L11 0L2.2 2.2L0 11L-2.2 2.2L-11 0L-2.2-2.2Z" fill="#fff"/><circle r="2.4" fill="#fff8d0"/></g>`;
 
 export const POSES = ['intro', 'correct', 'wrong', 'bomb', 'final', 'outro', 'idle'] as const;
 export type Pose = (typeof POSES)[number];
@@ -29,12 +35,12 @@ const paisley = `<g fill="${C.emerald}"><path d="M146 224q8-6 6 4-4 6-6-4z"/><pa
 export function hostSvg(pose: Pose): string {
   const face =
     pose === 'wrong'
-      ? `<path d="M130 112q20-10 40 0" stroke="#5a3a20" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M134 140q16-8 32 0" stroke="#7a2a20" stroke-width="5" fill="none" stroke-linecap="round"/>`
+      ? `<path d="M130 112q20-10 40 0" stroke="#5a3a20" stroke-width="5" fill="none" stroke-linecap="round"/><g class="mouth"><path d="M134 140q16-8 32 0" stroke="#7a2a20" stroke-width="5" fill="none" stroke-linecap="round"/></g>`
       : pose === 'bomb'
-        ? `<ellipse cx="150" cy="140" rx="12" ry="14" fill="#7a2a20"/><circle cx="135" cy="114" r="7" fill="#fff"/><circle cx="165" cy="114" r="7" fill="#fff"/><circle cx="135" cy="114" r="3" fill="#1b1b2f"/><circle cx="165" cy="114" r="3" fill="#1b1b2f"/>`
-        : `<circle cx="136" cy="114" r="5" fill="#1b1b2f"/><circle cx="164" cy="114" r="5" fill="#1b1b2f"/><path d="M124 132q26 26 52 0z" fill="#7a2a20"/><path d="M127 133q23 8 46 0v6q-23 7-46 0z" fill="#fff"/><rect x="156" y="133" width="7" height="6" fill="${C.gold}" class="glint"/>`;
+        ? `<g class="mouth"><ellipse cx="150" cy="140" rx="12" ry="14" fill="#7a2a20"/></g><circle cx="135" cy="114" r="7" fill="#fff"/><circle cx="165" cy="114" r="7" fill="#fff"/><circle cx="135" cy="114" r="3" fill="#1b1b2f"/><circle cx="165" cy="114" r="3" fill="#1b1b2f"/>`
+        : `<circle cx="136" cy="114" r="5" fill="#1b1b2f"/><circle cx="164" cy="114" r="5" fill="#1b1b2f"/><g class="mouth"><path d="M124 132q26 26 52 0z" fill="#7a2a20"/><path d="M127 133q23 8 46 0v6q-23 7-46 0z" fill="#fff"/><rect x="156" y="133" width="7" height="6" fill="${C.gold}" class="glint"/></g>${twinkle}`;
   const brows = pose === 'wrong' ? '' : `<path class="brows" d="M126 100q10-8 20-2M154 98q10-6 20 2" stroke="#9aa0ab" stroke-width="5" fill="none" stroke-linecap="round"/>`;
-  return `<svg class="host-char pose-${pose}" viewBox="0 0 320 440" role="img" aria-label="${HOST_NAME}, your host">
+  return `<svg class="host-char pose-${pose}" viewBox="0 0 320 440" role="img" aria-label="${HOST_NAME_HTML}, your host">
 <g class="body">
 <path d="M118 380l-6 36h34l2-36zM176 380l2 36h34l-6-36z" fill="${C.blue}" stroke="${C.blueDark}" stroke-width="2"/>
 <ellipse cx="126" cy="420" rx="26" ry="10" fill="#fff" stroke="#bbb" stroke-width="2"/><ellipse cx="196" cy="420" rx="26" ry="10" fill="#fff" stroke="#bbb" stroke-width="2"/>

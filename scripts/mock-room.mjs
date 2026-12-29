@@ -67,7 +67,7 @@ function makeRoom() {
   let code;
   do code = code4(); while (rooms.has(code));
   const room = {
-    code, hostToken: randomBytes(12).toString('hex'), conns: new Set(), players: [], settings: { pubMode: false, voice: true }, rounds: 5,
+    code, hostToken: randomBytes(12).toString('hex'), conns: new Set(), players: [], settings: { pubMode: false, voice: true, level: 'adult' }, rounds: 5,
     phase: 'lobby', round: null, question: null, deadline: undefined, results: undefined, answers: new Map(), extra: {},
     steps: [], step: -1, timer: null, botTimers: [], qi: 0, botsAdded: false,
   };
@@ -246,7 +246,7 @@ function onClient(room, conn, raw) {
   if (['start', 'next', 'settings'].includes(m.type) && !isHost) return conn.send({ type: 'error', code: 'not_host', msg: 'host only' });
   switch (m.type) {
     case 'settings':
-      room.settings = { pubMode: !!m.pubMode, voice: !!m.voice };
+      room.settings = { pubMode: !!m.pubMode, voice: !!m.voice, level: ['child', 'teen', 'adult'].includes(m.level) ? m.level : (room.settings.level ?? 'adult') };
       if (typeof m.rounds === 'number') room.rounds = Math.min(5, Math.max(1, m.rounds));
       return broadcast(room);
     case 'start':

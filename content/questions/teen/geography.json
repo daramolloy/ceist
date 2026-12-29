@@ -1,0 +1,1468 @@
+[
+  {
+    "id": "teen-geography-001",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the capital city of Italy?",
+    "choices": [
+      "Milan",
+      "Naples",
+      "Venice",
+      "Rome"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Rome",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-002",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which is the largest continent by area?",
+    "choices": [
+      "Africa",
+      "Asia",
+      "North America",
+      "Europe"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Asia",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-003",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which is the largest ocean on Earth?",
+    "choices": [
+      "Pacific Ocean",
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Arctic Ocean"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-004",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the capital city of Germany?",
+    "choices": [
+      "Munich",
+      "Frankfurt",
+      "Berlin",
+      "Hamburg"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Berlin",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-005",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the capital city of Scotland?",
+    "choices": [
+      "Edinburgh",
+      "Glasgow",
+      "Aberdeen",
+      "Dundee"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Edinburgh",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-006",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which country has a red maple leaf on its flag?",
+    "choices": [
+      "United States",
+      "Canada",
+      "Australia",
+      "New Zealand"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Canada",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-007",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which European country is shaped like a boot?",
+    "choices": [
+      "Greece",
+      "Spain",
+      "Italy",
+      "Portugal"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Italian_Peninsula",
+    "checked": true,
+    "note": "Italians call their peninsula lo Stivale, the Boot."
+  },
+  {
+    "id": "teen-geography-008",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which ocean lies between Ireland and North America?",
+    "choices": [
+      "Pacific Ocean",
+      "Indian Ocean",
+      "Arctic Ocean",
+      "Atlantic Ocean"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Atlantic_Ocean",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-009",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The Taj Mahal is in which country?",
+    "choices": [
+      "Pakistan",
+      "Iran",
+      "Bangladesh",
+      "India"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Taj_Mahal",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-010",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the capital city of Greece?",
+    "choices": [
+      "Sparta",
+      "Athens",
+      "Thessaloniki",
+      "Corinth"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Athens",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-011",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The city of Rio de Janeiro is in which country?",
+    "choices": [
+      "Argentina",
+      "Mexico",
+      "Brazil",
+      "Portugal"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Rio_de_Janeiro",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-012",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The Great Wall is in which country?",
+    "choices": [
+      "China",
+      "Japan",
+      "India",
+      "Mongolia"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-013",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which colours are on the flag of France?",
+    "choices": [
+      "Green, white and red",
+      "Blue, white and red",
+      "Red, yellow and black",
+      "Black, red and gold"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Flag_of_France",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-014",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which country's flag is a red circle on a white background?",
+    "choices": [
+      "Japan",
+      "China",
+      "South Korea",
+      "Bangladesh"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Japan",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-015",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which is the longest river in South America?",
+    "choices": [
+      "Orinoco",
+      "Paraná",
+      "Amazon",
+      "Rio Grande"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Amazon_River",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-016",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which sea lies between Ireland and Great Britain?",
+    "choices": [
+      "North Sea",
+      "Celtic Sea",
+      "Baltic Sea",
+      "Irish Sea"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Irish_Sea",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-017",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the name of the line of latitude at 0 degrees?",
+    "choices": [
+      "The Tropic of Cancer",
+      "The Prime Meridian",
+      "The Equator",
+      "The Arctic Circle"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Equator",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-018",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What does the flag of England, the St George's Cross, show?",
+    "choices": [
+      "A white cross on red",
+      "A red cross on white",
+      "A blue cross on white",
+      "A white cross on blue"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Flag_of_England",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-019",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "A red dragon appears on the flag of which part of the UK?",
+    "choices": [
+      "Wales",
+      "Scotland",
+      "Northern Ireland",
+      "England"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Wales",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-020",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Niagara Falls lies on the border between the USA and which country?",
+    "choices": [
+      "Mexico",
+      "Cuba",
+      "Greenland",
+      "Canada"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Niagara_Falls",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-021",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Uluru, the giant red rock, is in which country?",
+    "choices": [
+      "South Africa",
+      "United States",
+      "Australia",
+      "Morocco"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Uluru",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-022",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the capital city of Mexico?",
+    "choices": [
+      "Cancún",
+      "Mexico City",
+      "Guadalajara",
+      "Acapulco"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Mexico_City",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-023",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is the capital city of Poland?",
+    "choices": [
+      "Kraków",
+      "Gdańsk",
+      "Prague",
+      "Warsaw"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Warsaw",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-024",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is the capital city of India?",
+    "choices": [
+      "New Delhi",
+      "Mumbai",
+      "Kolkata",
+      "Bangalore"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/New_Delhi",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-025",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which mountain range runs down the west side of South America?",
+    "choices": [
+      "Rockies",
+      "Andes",
+      "Alps",
+      "Himalayas"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Andes",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-026",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which river flows through Rome?",
+    "choices": [
+      "Tiber",
+      "Arno",
+      "Po",
+      "Danube"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Tiber",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-027",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which canal links the Mediterranean Sea and the Red Sea?",
+    "choices": [
+      "Panama Canal",
+      "Kiel Canal",
+      "Suez Canal",
+      "Corinth Canal"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Suez_Canal",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-028",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which desert covers much of Mongolia and northern China?",
+    "choices": [
+      "Kalahari",
+      "Atacama",
+      "Mojave",
+      "Gobi"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Gobi_Desert",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-029",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Nairobi is the capital city of which African country?",
+    "choices": [
+      "Uganda",
+      "Tanzania",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Nairobi",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-030",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which is the largest island in the world?",
+    "choices": [
+      "Greenland",
+      "Borneo",
+      "Madagascar",
+      "New Guinea"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Greenland",
+    "checked": true,
+    "note": "Australia is counted as a continent, not an island."
+  },
+  {
+    "id": "teen-geography-031",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The Prime Meridian, 0 degrees longitude, passes through which part of London?",
+    "choices": [
+      "Westminster",
+      "Camden",
+      "Greenwich",
+      "Kensington"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Prime_meridian_(Greenwich)",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-032",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which country's flag is a white cross on a red square?",
+    "choices": [
+      "Denmark",
+      "Switzerland",
+      "England",
+      "Malta"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Switzerland",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-033",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The Saltire, a white diagonal cross on blue, is the flag of which country?",
+    "choices": [
+      "Scotland",
+      "Finland",
+      "Greece",
+      "Iceland"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Scotland",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-034",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The Grand Canyon was carved by which river?",
+    "choices": [
+      "Mississippi",
+      "Rio Grande",
+      "Colorado",
+      "Snake"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Grand_Canyon",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-035",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is the capital city of South Korea?",
+    "choices": [
+      "Busan",
+      "Pyongyang",
+      "Incheon",
+      "Seoul"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Seoul",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-036",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which mountain range forms the border between France and Spain?",
+    "choices": [
+      "Alps",
+      "Pyrenees",
+      "Apennines",
+      "Carpathians"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Pyrenees",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-037",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Ben Nevis, the highest mountain in the UK, is in which country?",
+    "choices": [
+      "Wales",
+      "England",
+      "Scotland",
+      "Northern Ireland"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Ben_Nevis",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-038",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The Yangtze, the longest river in Asia, flows through which country?",
+    "choices": [
+      "China",
+      "India",
+      "Vietnam",
+      "Thailand"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Yangtze",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-039",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which very salty lake, where you float easily, borders Israel and Jordan?",
+    "choices": [
+      "Red Sea",
+      "Dead Sea",
+      "Caspian Sea",
+      "Black Sea"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Dead_Sea",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-040",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "How many stars are in the circle on the flag of the European Union?",
+    "choices": [
+      "27",
+      "15",
+      "10",
+      "12"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Europe",
+    "checked": true,
+    "note": "The number is fixed and does not change with membership."
+  },
+  {
+    "id": "teen-geography-041",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which is the largest US state by area?",
+    "choices": [
+      "Texas",
+      "Alaska",
+      "California",
+      "Montana"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Alaska",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-042",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is the capital city of Finland?",
+    "choices": [
+      "Tallinn",
+      "Turku",
+      "Helsinki",
+      "Oslo"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Helsinki",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-043",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Tasmania is an island state of which country?",
+    "choices": [
+      "Australia",
+      "New Zealand",
+      "Indonesia",
+      "Papua New Guinea"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Tasmania",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-044",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Greenland is a self-governing territory within which kingdom?",
+    "choices": [
+      "Norway",
+      "Sweden",
+      "Iceland",
+      "Denmark"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Greenland",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-045",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which city is the constitutional capital of the Netherlands?",
+    "choices": [
+      "Amsterdam",
+      "The Hague",
+      "Rotterdam",
+      "Utrecht"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Amsterdam",
+    "checked": true,
+    "note": "The government sits in The Hague, but Amsterdam is the capital."
+  },
+  {
+    "id": "teen-geography-046",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the capital city of Iceland?",
+    "choices": [
+      "Akureyri",
+      "Nuuk",
+      "Reykjavík",
+      "Tórshavn"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-047",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the capital city of New Zealand?",
+    "choices": [
+      "Auckland",
+      "Christchurch",
+      "Queenstown",
+      "Wellington"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Wellington",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-048",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the capital city of Peru?",
+    "choices": [
+      "Quito",
+      "Lima",
+      "Bogotá",
+      "La Paz"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Lima",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-049",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The Matterhorn sits on the border of Switzerland and which country?",
+    "choices": [
+      "Italy",
+      "France",
+      "Austria",
+      "Germany"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Matterhorn",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-050",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Mount Etna, one of Europe's most active volcanoes, is on which island?",
+    "choices": [
+      "Sardinia",
+      "Corsica",
+      "Sicily",
+      "Crete"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Mount_Etna",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-051",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Victoria Falls lies on which African river?",
+    "choices": [
+      "Congo",
+      "Zambezi",
+      "Limpopo",
+      "Niger"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Victoria_Falls",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-052",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which river flows through the German cities of Cologne and Bonn?",
+    "choices": [
+      "Elbe",
+      "Danube",
+      "Oder",
+      "Rhine"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Rhine",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-053",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which is the largest lake in the world by area, even though it is called a sea?",
+    "choices": [
+      "Dead Sea",
+      "Aral Sea",
+      "Sea of Galilee",
+      "Caspian Sea"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Caspian_Sea",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-054",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which is the largest of North America's Great Lakes?",
+    "choices": [
+      "Lake Michigan",
+      "Lake Huron",
+      "Lake Superior",
+      "Lake Erie"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Lake_Superior",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-055",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which line of latitude lies about 23.4 degrees north of the Equator?",
+    "choices": [
+      "Tropic of Capricorn",
+      "Tropic of Cancer",
+      "Arctic Circle",
+      "Antarctic Circle"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Tropic_of_Cancer",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-056",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which two countries share the longest international border in the world?",
+    "choices": [
+      "USA and Canada",
+      "Russia and China",
+      "Chile and Argentina",
+      "Russia and Kazakhstan"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Borders_of_Canada",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-057",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Counting cold deserts too, which is the largest desert in the world?",
+    "choices": [
+      "Sahara",
+      "Gobi",
+      "Antarctica",
+      "Arabian Desert"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Desert",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-058",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The Union Flag of the UK combines the crosses of St George, St Andrew and which other saint?",
+    "choices": [
+      "St David",
+      "St Patrick",
+      "St Brigid",
+      "St Columba"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Union_Jack",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-059",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which is the smallest and shallowest of the world's oceans?",
+    "choices": [
+      "Arctic Ocean",
+      "Indian Ocean",
+      "Southern Ocean",
+      "Atlantic Ocean"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Arctic_Ocean",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-060",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The rock-cut city of Petra is in which country?",
+    "choices": [
+      "Egypt",
+      "Israel",
+      "Syria",
+      "Jordan"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Petra",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-061",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which country's flag has a green cedar tree on it?",
+    "choices": [
+      "Cyprus",
+      "Lebanon",
+      "Canada",
+      "Israel"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Lebanon",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-062",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The Isthmus of Panama joins which two continents?",
+    "choices": [
+      "North and South America",
+      "Africa and Asia",
+      "Europe and Asia",
+      "Asia and Oceania"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Isthmus_of_Panama",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-063",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which sea lies between Italy and the Balkan countries such as Croatia?",
+    "choices": [
+      "Aegean Sea",
+      "Tyrrhenian Sea",
+      "Adriatic Sea",
+      "Black Sea"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Adriatic_Sea",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-064",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which island country lies in the Mediterranean just south of Sicily?",
+    "choices": [
+      "Cyprus",
+      "Crete",
+      "Corsica",
+      "Malta"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Malta",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-065",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the name of the deepest known ocean trench, in the Pacific?",
+    "choices": [
+      "Puerto Rico Trench",
+      "Java Trench",
+      "Peru-Chile Trench",
+      "Mariana Trench"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Mariana_Trench",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-066",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is the capital city of Nigeria?",
+    "choices": [
+      "Lagos",
+      "Abuja",
+      "Accra",
+      "Kano"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Abuja",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-067",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is the capital city of Pakistan?",
+    "choices": [
+      "Islamabad",
+      "Karachi",
+      "Lahore",
+      "Kabul"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Islamabad",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-068",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Lake Victoria is shared by Uganda, Tanzania and which other country?",
+    "choices": [
+      "Ethiopia",
+      "Rwanda",
+      "Kenya",
+      "Malawi"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Lake_Victoria",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-069",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which country's flag is a red disc on a green background?",
+    "choices": [
+      "Japan",
+      "Palau",
+      "Laos",
+      "Bangladesh"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Bangladesh",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-070",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Apart from Russia, which is the largest country in Europe by area?",
+    "choices": [
+      "Ukraine",
+      "France",
+      "Spain",
+      "Germany"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Ukraine",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-071",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Vaduz is the capital of which small European country?",
+    "choices": [
+      "Luxembourg",
+      "Monaco",
+      "Liechtenstein",
+      "San Marino"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Vaduz",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-072",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which country is completely surrounded by South Africa?",
+    "choices": [
+      "Eswatini",
+      "Lesotho",
+      "Botswana",
+      "Namibia"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Lesotho",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-073",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which is the highest mountain in North America?",
+    "choices": [
+      "Mount Whitney",
+      "Mount Logan",
+      "Denali",
+      "Mount Rainier"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Denali",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-074",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which river flows through Prague?",
+    "choices": [
+      "Vltava",
+      "Danube",
+      "Elbe",
+      "Oder"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Vltava",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-075",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which river flows through Warsaw?",
+    "choices": [
+      "Oder",
+      "Elbe",
+      "Danube",
+      "Vistula"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Vistula",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-076",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The Atacama, one of the driest places on Earth, is mainly in which country?",
+    "choices": [
+      "Peru",
+      "Chile",
+      "Argentina",
+      "Mexico"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Atacama_Desert",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-077",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The Blue Nile begins at Lake Tana in which country?",
+    "choices": [
+      "Sudan",
+      "Uganda",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Blue_Nile",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-078",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Greek sea is dotted with islands such as Mykonos and Santorini?",
+    "choices": [
+      "Aegean Sea",
+      "Adriatic Sea",
+      "Ionian Sea",
+      "Black Sea"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Aegean_Sea",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-079",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The Bosporus strait runs through which city?",
+    "choices": [
+      "Athens",
+      "Istanbul",
+      "Cairo",
+      "Venice"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Bosporus",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-080",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which is the longest river in Great Britain?",
+    "choices": [
+      "Thames",
+      "Trent",
+      "Tay",
+      "Severn"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/River_Severn",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-081",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which country has more lakes than any other country in the world?",
+    "choices": [
+      "Finland",
+      "Russia",
+      "Canada",
+      "Sweden"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Lakes_of_Canada",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-082",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The Faroe Islands lie in the North Atlantic between Iceland and which country?",
+    "choices": [
+      "Ireland",
+      "Denmark",
+      "Greenland",
+      "Norway"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Faroe_Islands",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-083",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which river forms much of the border between the USA and Mexico?",
+    "choices": [
+      "Rio Grande",
+      "Colorado",
+      "Mississippi",
+      "Missouri"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Rio_Grande",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-084",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which African country was once known as Abyssinia?",
+    "choices": [
+      "Somalia",
+      "Ethiopia",
+      "Sudan",
+      "Eritrea"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Ethiopian_Empire",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-085",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which country has three capital cities: Pretoria, Cape Town and Bloemfontein?",
+    "choices": [
+      "Namibia",
+      "South Africa",
+      "Botswana",
+      "Zimbabwe"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/South_Africa",
+    "checked": true
+  },
+  {
+    "id": "teen-geography-086",
+    "level": "teen",
+    "category": "geography",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The Kalahari Desert covers much of which country?",
+    "choices": [
+      "Kenya",
+      "Egypt",
+      "Botswana",
+      "Mali"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Kalahari_Desert",
+    "checked": true
+  }
+]

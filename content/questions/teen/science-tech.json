@@ -1,0 +1,1787 @@
+[
+  {
+    "id": "teen-science-tech-002",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the chemical formula for carbon dioxide?",
+    "choices": [
+      "CO",
+      "CO2",
+      "C2O",
+      "O2C2"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Carbon_dioxide",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-004",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which part of the cell is often called its 'powerhouse' because it releases energy?",
+    "choices": [
+      "The nucleus",
+      "The ribosome",
+      "The cell wall",
+      "The mitochondrion"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Mitochondrion",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-005",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the hardest natural substance on Earth?",
+    "choices": [
+      "Quartz",
+      "Diamond",
+      "Granite",
+      "Iron"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Diamond",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-006",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What force keeps the planets in orbit around the Sun?",
+    "choices": [
+      "Gravity",
+      "Magnetism",
+      "Friction",
+      "Static electricity"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Gravity",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-008",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which particle in an atom has a negative charge?",
+    "choices": [
+      "The proton",
+      "The neutron",
+      "The electron",
+      "The photon"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Electron",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-009",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which element has the atomic number 1?",
+    "choices": [
+      "Hydrogen",
+      "Helium",
+      "Carbon",
+      "Oxygen"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Hydrogen",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-010",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How many chambers does the human heart have?",
+    "choices": [
+      "2",
+      "3",
+      "6",
+      "4"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Heart",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-012",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the name of the galaxy that our solar system is part of?",
+    "choices": [
+      "Andromeda",
+      "The Whirlpool",
+      "The Milky Way",
+      "Triangulum"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Milky_Way",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-013",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which former planet was reclassified as a dwarf planet in 2006?",
+    "choices": [
+      "Pluto",
+      "Mercury",
+      "Eris",
+      "Neptune"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Pluto",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-014",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What does AI stand for in computing?",
+    "choices": [
+      "Artificial intelligence",
+      "Automatic internet",
+      "Advanced input",
+      "Animated interface"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-015",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How many bits are there in a byte?",
+    "choices": [
+      "4",
+      "10",
+      "8",
+      "16"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Byte",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-016",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which two digits are used in the binary number system?",
+    "choices": [
+      "1 and 2",
+      "0 and 1",
+      "0 and 9",
+      "1 and 10"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Binary_number",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-017",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which programming language shares its name with a large snake?",
+    "choices": [
+      "Cobra",
+      "Viper",
+      "Python",
+      "Mamba"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-018",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is it called when a liquid turns into a gas at its surface, like a puddle drying?",
+    "choices": [
+      "Evaporation",
+      "Condensation",
+      "Freezing",
+      "Melting"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Evaporation",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-019",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the normal temperature of a healthy human body, roughly?",
+    "choices": [
+      "35 °C",
+      "39 °C",
+      "37 °C",
+      "41 °C"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Human_body_temperature",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-020",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Newton's third law says that every action has an equal and opposite what?",
+    "choices": [
+      "Force field",
+      "Motion",
+      "Reaction",
+      "Balance"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-021",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How do you work out an object's average speed?",
+    "choices": [
+      "Time divided by distance",
+      "Distance times time",
+      "Mass times distance",
+      "Distance divided by time"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Speed",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-022",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Isaac Newton split white light into a rainbow of colours using what?",
+    "choices": [
+      "A mirror",
+      "A magnet",
+      "A telescope",
+      "A prism"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Opticks",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-024",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The pull of the Moon's gravity on the oceans causes what?",
+    "choices": [
+      "Waves",
+      "Currents",
+      "Tsunamis",
+      "Tides"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Tide",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-025",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which element has the chemical symbol Na?",
+    "choices": [
+      "Nitrogen",
+      "Sodium",
+      "Nickel",
+      "Neon"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Sodium",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-026",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is the SI unit of force?",
+    "choices": [
+      "The joule",
+      "The watt",
+      "The newton",
+      "The pascal"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Newton_(unit)",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-027",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is the unit of electrical resistance?",
+    "choices": [
+      "The volt",
+      "The ampere",
+      "The ohm",
+      "The watt"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Ohm",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-028",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In Einstein's equation E = mc², what does the letter c stand for?",
+    "choices": [
+      "The charge",
+      "The speed of light",
+      "The constant of gravity",
+      "Celsius"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Mass%E2%80%93energy_equivalence",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-029",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is the pH of pure water at room temperature?",
+    "choices": [
+      "0",
+      "7",
+      "1",
+      "14"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/PH",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-031",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which element has the chemical symbol Fe?",
+    "choices": [
+      "Iron",
+      "Fluorine",
+      "Lead",
+      "Francium"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Iron",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-033",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is the largest organ of the human body?",
+    "choices": [
+      "The liver",
+      "The skin",
+      "The brain",
+      "The lungs"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Human_skin",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-034",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which blood vessels carry blood away from the heart?",
+    "choices": [
+      "Veins",
+      "Capillaries",
+      "Valves",
+      "Arteries"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Artery",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-035",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The animals of which Pacific islands helped inspire Darwin's ideas on evolution?",
+    "choices": [
+      "The Canary Islands",
+      "The Falkland Islands",
+      "The Galápagos Islands",
+      "Hawaii"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Gal%C3%A1pagos_Islands",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-037",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Who was the first person to travel into space, in 1961?",
+    "choices": [
+      "Yuri Gagarin",
+      "Neil Armstrong",
+      "Alan Shepard",
+      "Buzz Aldrin"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Yuri_Gagarin",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-038",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which NASA programme landed astronauts on the Moon between 1969 and 1972?",
+    "choices": [
+      "Gemini",
+      "Mercury",
+      "Apollo",
+      "Artemis"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Apollo_program",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-039",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which powerful space telescope, launched in 2021, is named after a former NASA leader?",
+    "choices": [
+      "Hubble",
+      "Kepler",
+      "Spitzer",
+      "James Webb"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-040",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In computing, what does RAM stand for?",
+    "choices": [
+      "Read-and-write memory",
+      "Random-access memory",
+      "Rapid action memory",
+      "Run access module"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Random-access_memory",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-041",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which 19th-century mathematician is often called the first computer programmer?",
+    "choices": [
+      "Grace Hopper",
+      "Ada Lovelace",
+      "Marie Curie",
+      "Mary Somerville"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Ada_Lovelace",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-042",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Marie Curie won Nobel Prizes in physics and in which other subject?",
+    "choices": [
+      "Medicine",
+      "Chemistry",
+      "Peace",
+      "Literature"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Marie_Curie",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-043",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Sound cannot travel through which of these?",
+    "choices": [
+      "Water",
+      "Steel",
+      "Air",
+      "A vacuum"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Sound",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-045",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which layer of the atmosphere absorbs most of the Sun's harmful ultraviolet rays?",
+    "choices": [
+      "The ionosphere",
+      "The ozone layer",
+      "The magnetosphere",
+      "The exosphere"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Ozone_layer",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-046",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is molten rock called while it is still underground?",
+    "choices": [
+      "Magma",
+      "Lava",
+      "Basalt",
+      "Granite"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Magma",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-048",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which famous comet can be seen from Earth about every 76 years?",
+    "choices": [
+      "Comet Hale-Bopp",
+      "Halley's Comet",
+      "Comet Encke",
+      "Comet Shoemaker-Levy 9"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Halley%27s_Comet",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-049",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "A light year is a unit used to measure what?",
+    "choices": [
+      "Time",
+      "Brightness",
+      "Speed",
+      "Distance"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Light-year",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-050",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which part of a plant cell does photosynthesis take place?",
+    "choices": [
+      "The mitochondrion",
+      "The chloroplast",
+      "The nucleus",
+      "The vacuole"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Chloroplast",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-051",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What does DNA stand for?",
+    "choices": [
+      "Dinitrogen acid",
+      "Deoxyribose nuclear amine",
+      "Deoxyribonucleic acid",
+      "Dual nucleic acid"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/DNA",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-052",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Roughly how fast does light travel in a vacuum?",
+    "choices": [
+      "30,000 km per second",
+      "300,000 km per second",
+      "3,000 km per second",
+      "3 million km per second"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Speed_of_light",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-053",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What colour does blue litmus paper turn in an acid?",
+    "choices": [
+      "Red",
+      "Green",
+      "Yellow",
+      "Purple"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Litmus",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-054",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Russian chemist published the first widely recognised periodic table in 1869?",
+    "choices": [
+      "Antoine Lavoisier",
+      "John Dalton",
+      "Dmitri Mendeleev",
+      "Niels Bohr"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-055",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which noble gas glows orange-red in classic advertising signs?",
+    "choices": [
+      "Argon",
+      "Helium",
+      "Neon",
+      "Xenon"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Neon_sign",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-057",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "On which ship did Charles Darwin sail around the world in the 1830s?",
+    "choices": [
+      "HMS Endeavour",
+      "HMS Victory",
+      "HMS Beagle",
+      "HMS Bounty"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Second_voyage_of_HMS_Beagle",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-058",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In 1796, which English doctor developed the first vaccine, against smallpox?",
+    "choices": [
+      "Edward Jenner",
+      "Louis Pasteur",
+      "Joseph Lister",
+      "Robert Koch"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Edward_Jenner",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-059",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "About how long does light from the Sun take to reach the Earth?",
+    "choices": [
+      "8 seconds",
+      "8 hours",
+      "8 minutes",
+      "80 minutes"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Sunlight",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-060",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What was the name of the first artificial satellite, launched by the Soviet Union in 1957?",
+    "choices": [
+      "Sputnik 1",
+      "Explorer 1",
+      "Vostok 1",
+      "Apollo 1"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Sputnik_1",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-061",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the name for a scientist who studies earthquakes?",
+    "choices": [
+      "A volcanologist",
+      "A meteorologist",
+      "A palaeontologist",
+      "A seismologist"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Seismology",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-062",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Robert Boyle, born at Lismore Castle in County Waterford, is famous for a law about which state of matter?",
+    "choices": [
+      "Liquids",
+      "Solids",
+      "Plasma",
+      "Gases"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Boyle%27s_law",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-063",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Bluetooth technology is named after a 10th-century king of which country?",
+    "choices": [
+      "Denmark",
+      "Norway",
+      "Sweden",
+      "Iceland"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Bluetooth",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-064",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the binary number 1010 in ordinary decimal numbers?",
+    "choices": [
+      "5",
+      "12",
+      "10",
+      "20"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Binary_number",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-065",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What does USB stand for?",
+    "choices": [
+      "United System Bridge",
+      "Universal Signal Box",
+      "User Storage Base",
+      "Universal Serial Bus"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/USB",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-066",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Alan Turing helped crack German codes during World War II at which secret site?",
+    "choices": [
+      "Porton Down",
+      "Jodrell Bank",
+      "Bletchley Park",
+      "Greenwich"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Bletchley_Park",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-067",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What does LED stand for?",
+    "choices": [
+      "Light-emitting diode",
+      "Low-energy device",
+      "Laser electric display",
+      "Light electric diode"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Light-emitting_diode",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-068",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is it called when a solid turns straight into a gas without melting first?",
+    "choices": [
+      "Condensation",
+      "Sublimation",
+      "Evaporation",
+      "Deposition"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Sublimation_(phase_transition)",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-069",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which coloured part of the eye controls how much light enters it?",
+    "choices": [
+      "The retina",
+      "The cornea",
+      "The lens",
+      "The iris"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Iris_(anatomy)",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-070",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which organ makes insulin to control the level of sugar in the blood?",
+    "choices": [
+      "The liver",
+      "The kidney",
+      "The pancreas",
+      "The stomach"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Insulin",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-071",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In 1953, Francis Crick and which other scientist published the double-helix structure of DNA?",
+    "choices": [
+      "Louis Pasteur",
+      "Gregor Mendel",
+      "Charles Darwin",
+      "James Watson"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Molecular_Structure_of_Nucleic_Acids",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-072",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which monk is known as the father of genetics for his experiments on pea plants?",
+    "choices": [
+      "Charles Darwin",
+      "Louis Pasteur",
+      "Carl Linnaeus",
+      "Gregor Mendel"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Gregor_Mendel",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-073",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the chemical symbol for potassium?",
+    "choices": [
+      "P",
+      "Po",
+      "Pt",
+      "K"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Potassium",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-074",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The Large Hadron Collider, a giant particle accelerator run by CERN, is near which city?",
+    "choices": [
+      "Paris",
+      "Berlin",
+      "Brussels",
+      "Geneva"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Large_Hadron_Collider",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-075",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the main gas in the natural gas used for cooking and heating?",
+    "choices": [
+      "Propane",
+      "Methane",
+      "Butane",
+      "Ethane"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Natural_gas",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-076",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What are the three primary colours of light?",
+    "choices": [
+      "Red, yellow and blue",
+      "Cyan, magenta and yellow",
+      "Red, green and yellow",
+      "Red, green and blue"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Primary_color",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-077",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Valentina Tereshkova, the first woman in space in 1963, came from which country?",
+    "choices": [
+      "The USA",
+      "China",
+      "France",
+      "The Soviet Union"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Valentina_Tereshkova",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-078",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "How many chromosomes are there in a normal human body cell?",
+    "choices": [
+      "23",
+      "46",
+      "44",
+      "48"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Chromosome",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-079",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which planet rotates on its side, with its axis tilted almost 98 degrees?",
+    "choices": [
+      "Neptune",
+      "Saturn",
+      "Uranus",
+      "Venus"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Uranus",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-080",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The Mohs scale is used to measure what?",
+    "choices": [
+      "The hardness of minerals",
+      "The strength of earthquakes",
+      "The speed of wind",
+      "The acidity of soil"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Mohs_scale",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-081",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Along with polonium, which radioactive element did Marie and Pierre Curie discover in 1898?",
+    "choices": [
+      "Uranium",
+      "Radon",
+      "Radium",
+      "Plutonium"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Radium",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-082",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Roughly how fast does sound travel through air at room temperature?",
+    "choices": [
+      "343 metres per second",
+      "34 metres per second",
+      "3,430 metres per second",
+      "30,000 metres per second"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Speed_of_sound",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-083",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which blood type is known as the universal donor for red blood cells?",
+    "choices": [
+      "AB positive",
+      "O negative",
+      "A negative",
+      "B positive"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Blood_type",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-084",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Bronze is an alloy made mainly of copper and which other metal?",
+    "choices": [
+      "Tin",
+      "Zinc",
+      "Iron",
+      "Lead"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Bronze",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-085",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which kind of lens is used in glasses to correct short-sightedness?",
+    "choices": [
+      "Convex",
+      "Bifocal",
+      "Cylindrical",
+      "Concave"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Near-sightedness",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-086",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "According to Ohm's law, voltage equals current multiplied by what?",
+    "choices": [
+      "Resistance",
+      "Power",
+      "Charge",
+      "Time"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Ohm%27s_law",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-087",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which NASA rover landed on Mars in February 2021, carrying a small helicopter?",
+    "choices": [
+      "Curiosity",
+      "Opportunity",
+      "Spirit",
+      "Perseverance"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Perseverance_(rover)",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-088",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What does NASA stand for?",
+    "choices": [
+      "North American Space Agency",
+      "National Astronomy and Science Association",
+      "National Aeronautics and Space Administration",
+      "National Aerospace Systems Authority"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/NASA",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-089",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the name of the force that pushes upwards on an object in water, making it float?",
+    "choices": [
+      "Drag",
+      "Tension",
+      "Friction",
+      "Upthrust"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Buoyancy",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-090",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Greek scientist is said to have shouted 'Eureka!' in his bath?",
+    "choices": [
+      "Pythagoras",
+      "Archimedes",
+      "Euclid",
+      "Aristotle"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Eureka_(word)",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-091",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the name of the process by which cells divide to make two identical copies?",
+    "choices": [
+      "Mitosis",
+      "Meiosis",
+      "Osmosis",
+      "Diffusion"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Mitosis",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-092",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What name is given to the movement of water across a partially permeable membrane?",
+    "choices": [
+      "Diffusion",
+      "Mitosis",
+      "Osmosis",
+      "Respiration"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Osmosis",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-093",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is the chemical formula for table salt?",
+    "choices": [
+      "KCl",
+      "NaOH",
+      "NaCl",
+      "CaCO3"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Sodium_chloride",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-094",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In the periodic table, what are the vertical columns called?",
+    "choices": [
+      "Groups",
+      "Periods",
+      "Blocks",
+      "Series"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Group_(periodic_table)",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-095",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which element, atomic number 6, is found in all known living things?",
+    "choices": [
+      "Carbon",
+      "Nitrogen",
+      "Oxygen",
+      "Calcium"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Carbon",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-096",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What do we call a substance that speeds up a chemical reaction without being used up?",
+    "choices": [
+      "An enzyme inhibitor",
+      "A reactant",
+      "A solvent",
+      "A catalyst"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Catalysis",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-097",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is the chemical symbol for tungsten?",
+    "choices": [
+      "W",
+      "Tu",
+      "Tn",
+      "Ts"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Tungsten",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-098",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Roughly what is the value of the Avogadro constant, the number of particles in one mole?",
+    "choices": [
+      "3.00 × 10⁸",
+      "6.02 × 10²³",
+      "1.60 × 10⁻¹⁹",
+      "6.67 × 10⁻¹¹"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Avogadro_constant",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-099",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is the SI unit of electric charge?",
+    "choices": [
+      "The ampere",
+      "The volt",
+      "The coulomb",
+      "The farad"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Coulomb",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-100",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Gold-foil experiments by Geiger and Marsden led which scientist to propose that atoms have a tiny, dense nucleus?",
+    "choices": [
+      "J. J. Thomson",
+      "Niels Bohr",
+      "James Chadwick",
+      "Ernest Rutherford"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Geiger%E2%80%93Marsden_experiments",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-101",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In a cell, which tiny structures make proteins?",
+    "choices": [
+      "Ribosomes",
+      "Vacuoles",
+      "Lysosomes",
+      "Chloroplasts"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Ribosome",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-102",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In DNA, which base pairs with adenine?",
+    "choices": [
+      "Guanine",
+      "Thymine",
+      "Cytosine",
+      "Uracil"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Base_pair",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-103",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Triton is the largest moon of which planet?",
+    "choices": [
+      "Uranus",
+      "Saturn",
+      "Neptune",
+      "Jupiter"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Triton_(moon)",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-104",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the boundary around a black hole called, beyond which nothing, not even light, can escape?",
+    "choices": [
+      "The photon sphere",
+      "The singularity",
+      "The accretion disc",
+      "The event horizon"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Black_hole",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-105",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "EIRSAT-1, launched in December 2023, became Ireland's first satellite. Which university built it?",
+    "choices": [
+      "University College Dublin",
+      "Trinity College Dublin",
+      "University of Galway",
+      "University College Cork"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/EIRSAT-1",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-106",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which supercontinent, whose name comes from Greek words for 'all' and 'Earth', began breaking up about 175 million years ago?",
+    "choices": [
+      "Rodinia",
+      "Pangaea",
+      "Avalonia",
+      "Columbia"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Pangaea",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-107",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which company made the 4004, launched in 1971 and often called the first commercially available microprocessor?",
+    "choices": [
+      "IBM",
+      "Texas Instruments",
+      "Intel",
+      "Motorola"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Intel_4004",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-108",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is the hexadecimal number FF in ordinary decimal numbers?",
+    "choices": [
+      "99",
+      "256",
+      "150",
+      "255"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Hexadecimal",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-109",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which part of the brain plays a key role in balance and coordinating movement?",
+    "choices": [
+      "The cerebellum",
+      "The hypothalamus",
+      "The frontal lobe",
+      "The pituitary gland"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Cerebellum",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-110",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In which year was the Hubble Space Telescope launched?",
+    "choices": [
+      "1985",
+      "1990",
+      "1995",
+      "2000"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-111",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which astronomer's first law of planetary motion says every planet's orbit is an ellipse, with the Sun at one focus?",
+    "choices": [
+      "Galileo Galilei",
+      "Nicolaus Copernicus",
+      "Johannes Kepler",
+      "Tycho Brahe"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-112",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which acid is the acidic part of the gastric juice in your stomach?",
+    "choices": [
+      "Sulfuric acid",
+      "Citric acid",
+      "Nitric acid",
+      "Hydrochloric acid"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Gastric_acid",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-113",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which enzyme in saliva begins breaking down starch in the mouth?",
+    "choices": [
+      "Amylase",
+      "Pepsin",
+      "Lipase",
+      "Trypsin"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Amylase",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-114",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which scientist discovered the neutron in 1932?",
+    "choices": [
+      "Ernest Rutherford",
+      "James Chadwick",
+      "Niels Bohr",
+      "J. J. Thomson"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/James_Chadwick",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-115",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Whose polio vaccine, made from killed virus, was announced as safe in April 1955?",
+    "choices": [
+      "Louis Pasteur",
+      "Edward Jenner",
+      "Jonas Salk",
+      "Albert Sabin"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Jonas_Salk",
+    "checked": true
+  },
+  {
+    "id": "teen-science-tech-116",
+    "level": "teen",
+    "category": "science-tech",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In 1897, which physicist showed that cathode rays are made of tiny negatively charged particles, now called electrons?",
+    "choices": [
+      "Ernest Rutherford",
+      "Max Planck",
+      "Michael Faraday",
+      "J. J. Thomson"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/J._J._Thomson",
+    "checked": true
+  }
+]

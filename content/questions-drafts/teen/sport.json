@@ -1,0 +1,1566 @@
+[
+  {
+    "id": "teen-sport-001",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which sport would a player perform a slam dunk?",
+    "choices": [
+      "Basketball",
+      "Volleyball",
+      "Netball",
+      "Handball"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Slam_dunk",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-002",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How many players does each team have on the pitch in a soccer match?",
+    "choices": [
+      "10",
+      "12",
+      "11",
+      "9"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Association_football",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-003",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In tennis, what word is used for a score of zero?",
+    "choices": [
+      "Nil",
+      "Duck",
+      "Zip",
+      "Love"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Tennis_scoring_system",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-004",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In snooker, which coloured ball is worth the most points?",
+    "choices": [
+      "Black",
+      "Pink",
+      "Blue",
+      "Green"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Snooker",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-005",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The Webb Ellis Cup is the trophy for the World Cup in which sport?",
+    "choices": [
+      "Cricket",
+      "Rugby union",
+      "Hockey",
+      "Soccer"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Webb_Ellis_Cup",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-006",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which sport would you use a shuttlecock?",
+    "choices": [
+      "Badminton",
+      "Squash",
+      "Table tennis",
+      "Lacrosse"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Shuttlecock",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-007",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How many players from each team are on a basketball court at one time?",
+    "choices": [
+      "6",
+      "5",
+      "7",
+      "4"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Basketball",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-008",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which sport do the forwards pack down together in a scrum?",
+    "choices": [
+      "Hockey",
+      "Hurling",
+      "Water polo",
+      "Rugby"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Scrum_(rugby)",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-009",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is it called when one player scores three goals in a single match?",
+    "choices": [
+      "A treble",
+      "A hat-trick",
+      "A full house",
+      "A triple crown"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Hat-trick",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-010",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The Super Bowl is the championship game of which sport?",
+    "choices": [
+      "Baseball",
+      "American football",
+      "Basketball",
+      "Ice hockey"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Super_Bowl",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-011",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Wimbledon tennis championships are played on which surface?",
+    "choices": [
+      "Grass",
+      "Clay",
+      "Hard court",
+      "Carpet"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Wimbledon_Championships",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-012",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which city hosted the 2012 Summer Olympics?",
+    "choices": [
+      "Beijing",
+      "Paris",
+      "London",
+      "Sydney"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/2012_Summer_Olympics",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-013",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which city hosted the 2024 Summer Olympics?",
+    "choices": [
+      "Los Angeles",
+      "Paris",
+      "Tokyo",
+      "Madrid"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/2024_Summer_Olympics",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-014",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which winter sport do players slide stones across ice while teammates sweep with brooms?",
+    "choices": [
+      "Bobsleigh",
+      "Luge",
+      "Curling",
+      "Biathlon"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Curling",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-015",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How many holes are played in a standard round of golf?",
+    "choices": [
+      "9",
+      "12",
+      "18",
+      "21"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Golf",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-016",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How many players does each team have on the pitch in rugby union?",
+    "choices": [
+      "13",
+      "11",
+      "15",
+      "12"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Rugby_union",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-017",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which country won the 2022 FIFA World Cup in Qatar?",
+    "choices": [
+      "Argentina",
+      "France",
+      "Brazil",
+      "Croatia"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-018",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Anfield is the home ground of which Premier League club?",
+    "choices": [
+      "Everton",
+      "Liverpool",
+      "Manchester United",
+      "Arsenal"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Anfield",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-019",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which English football club is nicknamed the Red Devils?",
+    "choices": [
+      "Liverpool",
+      "Arsenal",
+      "Manchester United",
+      "Nottingham Forest"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-020",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which London football club is nicknamed the Gunners?",
+    "choices": [
+      "Chelsea",
+      "Tottenham Hotspur",
+      "West Ham United",
+      "Arsenal"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Arsenal_F.C.",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-021",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Ulster Rugby play their home matches in which city?",
+    "choices": [
+      "Derry",
+      "Armagh",
+      "Newry",
+      "Belfast"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Ulster_Rugby",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-022",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Formula One team is famous for red cars and a prancing horse badge?",
+    "choices": [
+      "McLaren",
+      "Red Bull",
+      "Williams",
+      "Ferrari"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-023",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In basketball, how many points is a shot from beyond the arc worth?",
+    "choices": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Three-point_field_goal",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-024",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which athletics event do competitors push a heavy metal ball from the shoulder?",
+    "choices": [
+      "Discus",
+      "Shot put",
+      "Hammer throw",
+      "Javelin"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Shot_put",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-025",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The martial sport of sumo wrestling comes from which country?",
+    "choices": [
+      "Japan",
+      "China",
+      "South Korea",
+      "Mongolia"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Sumo",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-026",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In which sport might fielders shout 'Howzat?' to appeal to the umpire?",
+    "choices": [
+      "Cricket",
+      "Baseball",
+      "Rounders",
+      "Tennis"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Appeal_(cricket)",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-027",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The Stanley Cup is the famous trophy in which sport?",
+    "choices": [
+      "Baseball",
+      "American football",
+      "Basketball",
+      "Ice hockey"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Stanley_Cup",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-028",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Grand Slam tennis tournament is played on red clay courts?",
+    "choices": [
+      "Wimbledon",
+      "The US Open",
+      "The French Open",
+      "The Australian Open"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/French_Open",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-029",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In darts, what is the highest score possible with three darts?",
+    "choices": [
+      "180",
+      "150",
+      "160",
+      "200"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Darts",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-030",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "How long is an Olympic-size swimming pool?",
+    "choices": [
+      "25 metres",
+      "50 metres",
+      "100 metres",
+      "40 metres"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-031",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which country hosted the 2023 Rugby World Cup?",
+    "choices": [
+      "England",
+      "Japan",
+      "France",
+      "New Zealand"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/2023_Rugby_World_Cup",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-032",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which country won the 2023 Rugby World Cup final?",
+    "choices": [
+      "New Zealand",
+      "France",
+      "England",
+      "South Africa"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/2023_Rugby_World_Cup",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-033",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The Wallabies is the nickname of which country's rugby union team?",
+    "choices": [
+      "Australia",
+      "South Africa",
+      "Fiji",
+      "Argentina"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Australia_national_rugby_union_team",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-034",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is the nickname of South Africa's rugby union team?",
+    "choices": [
+      "The Pumas",
+      "The Springboks",
+      "The Lions",
+      "The Wallabies"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/South_Africa_national_rugby_union_team",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-035",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In football, what does VAR stand for?",
+    "choices": [
+      "Video action review",
+      "Virtual assisted referee",
+      "Video assistant referee",
+      "Video analysis replay"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Video_assistant_referee",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-036",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Thomond Park is the home ground of which Irish rugby province?",
+    "choices": [
+      "Leinster",
+      "Connacht",
+      "Munster",
+      "Ulster"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Thomond_Park",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-037",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Connacht Rugby play their home matches in which city?",
+    "choices": [
+      "Sligo",
+      "Galway",
+      "Limerick",
+      "Castlebar"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Connacht_Rugby",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-038",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In the Six Nations, what is it called when a team wins all five of its matches?",
+    "choices": [
+      "A Triple Crown",
+      "A Clean Sweep",
+      "A Golden Treble",
+      "A Grand Slam"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Grand_Slam_(rugby_union)",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-039",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which jokey 'prize' goes to the team that finishes last in the Six Nations?",
+    "choices": [
+      "The Wooden Spoon",
+      "The Tin Cup",
+      "The Paper Plate",
+      "The Golden Boot"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Wooden_spoon_(award)",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-040",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In cricket, England and Australia compete for which famous trophy?",
+    "choices": [
+      "The Ashes",
+      "The Calcutta Cup",
+      "The Wisden Shield",
+      "The Bledisloe Cup"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/The_Ashes",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-041",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "How many events make up an Olympic decathlon?",
+    "choices": [
+      "7",
+      "8",
+      "12",
+      "10"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Decathlon",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-042",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In 2025, which Northern Irish golfer won the Masters to complete golf's career Grand Slam?",
+    "choices": [
+      "Shane Lowry",
+      "Rory McIlroy",
+      "Graeme McDowell",
+      "Darren Clarke"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/2025_Masters_Tournament",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-043",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does the winner of the Masters golf tournament famously receive to wear?",
+    "choices": [
+      "A red blazer",
+      "A gold cap",
+      "A white sweater",
+      "A green jacket"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Green_jacket",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-044",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In 1954, Roger Bannister became the first person to run a mile in under how many minutes?",
+    "choices": [
+      "Three",
+      "Four",
+      "Five",
+      "Six"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Roger_Bannister",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-045",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In baseball, how many strikes does it take for a batter to be struck out?",
+    "choices": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Strikeout",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-046",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "At Croke Park, what is Hawk-Eye technology used to check?",
+    "choices": [
+      "How fast players run",
+      "Whether a point went over between the posts",
+      "Whether a tackle was a foul",
+      "How loud the crowd is"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Hawk-Eye",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-047",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In tennis, what is the score called when both players reach 40?",
+    "choices": [
+      "Advantage",
+      "Love-all",
+      "Deuce",
+      "Tie"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Tennis_scoring_system",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-048",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In rugby union, how many points is a try worth once it has been converted?",
+    "choices": [
+      "5",
+      "7",
+      "6",
+      "8"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Rugby_union",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-049",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In rugby, what is the set piece where players lift a teammate to catch a throw from the touchline?",
+    "choices": [
+      "A scrum",
+      "A ruck",
+      "A maul",
+      "A line-out"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Line-out_(rugby_union)",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-050",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "How many players does each team have on the field in rugby league?",
+    "choices": [
+      "15",
+      "11",
+      "12",
+      "13"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Rugby_league",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-051",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In rugby union, how many points is a drop goal worth?",
+    "choices": [
+      "2",
+      "3",
+      "5",
+      "1"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Drop_kick",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-052",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which year was the first Premier League season played?",
+    "choices": [
+      "1988",
+      "1996",
+      "2000",
+      "1992"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Premier_League",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-053",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Leicester City shocked the world by winning the Premier League as 5000-1 outsiders in which season?",
+    "choices": [
+      "2013-14",
+      "2015-16",
+      "2017-18",
+      "2011-12"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Premier_League",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-054",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Arsenal went the whole 2003-04 league season unbeaten. What nickname did that team earn?",
+    "choices": [
+      "The Untouchables",
+      "The Immortals",
+      "The Invincibles",
+      "The Galácticos"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Arsenal_F.C._season",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-055",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "When rugby's Five Nations became the Six Nations in 2000, which country joined?",
+    "choices": [
+      "Argentina",
+      "Georgia",
+      "Italy",
+      "Romania"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Six_Nations_Championship",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-056",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The Triple Crown is contested by Ireland, Scotland, Wales and which other team?",
+    "choices": [
+      "England",
+      "France",
+      "Italy",
+      "Argentina"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Triple_Crown_(rugby_union)",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-057",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "England and Scotland play each other in rugby for which trophy?",
+    "choices": [
+      "The Calcutta Cup",
+      "The Ashes",
+      "The Bledisloe Cup",
+      "The Millennium Trophy"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Calcutta_Cup",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-058",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Semple Stadium, one of the GAA's best-known grounds, is in which town?",
+    "choices": [
+      "Ennis",
+      "Kilkenny",
+      "Thurles",
+      "Portlaoise"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Semple_Stadium",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-059",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Winter Olympic sport combines cross-country skiing with rifle shooting?",
+    "choices": [
+      "Triathlon",
+      "Modern pentathlon",
+      "Nordic combined",
+      "Biathlon"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Biathlon",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-060",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Breaking, also called breakdancing, made its Olympic debut at which Games?",
+    "choices": [
+      "Tokyo 2020",
+      "Paris 2024",
+      "Rio 2016",
+      "London 2012"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Breaking_at_the_2024_Summer_Olympics",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-061",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Daniel Wiffen from Magheralin won Olympic gold for Ireland in 2024 in which sport?",
+    "choices": [
+      "Rowing",
+      "Athletics",
+      "Swimming",
+      "Boxing"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Daniel_Wiffen",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-062",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which year did the Republic of Ireland women's team play at their first FIFA World Cup?",
+    "choices": [
+      "2019",
+      "2015",
+      "2011",
+      "2023"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Republic_of_Ireland_women%27s_national_football_team",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-063",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which two countries co-hosted the 2023 FIFA Women's World Cup?",
+    "choices": [
+      "Japan and South Korea",
+      "USA and Canada",
+      "Australia and New Zealand",
+      "England and Wales"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/2023_FIFA_Women%27s_World_Cup",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-064",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In indoor volleyball, how many players from each team are on court?",
+    "choices": [
+      "5",
+      "7",
+      "6",
+      "4"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Volleyball",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-065",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which sport did James Naismith invent in 1891, using peach baskets as goals?",
+    "choices": [
+      "Basketball",
+      "Volleyball",
+      "Netball",
+      "Handball"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/James_Naismith",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-066",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Taekwondo, an Olympic martial art, comes from which country?",
+    "choices": [
+      "Japan",
+      "Korea",
+      "China",
+      "Thailand"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Taekwondo",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-067",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which position did Johnny Sexton play for Leinster and Ireland?",
+    "choices": [
+      "Scrum-half",
+      "Hooker",
+      "Out-half",
+      "Full-back"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Johnny_Sexton",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-068",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In a 2009 World Cup play-off, a handball by which French player set up the goal that knocked Ireland out?",
+    "choices": [
+      "Zinedine Zidane",
+      "Thierry Henry",
+      "Nicolas Anelka",
+      "Franck Ribéry"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Thierry_Henry",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-069",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The 2018 Winter Olympics were held in PyeongChang, in which country?",
+    "choices": [
+      "Japan",
+      "China",
+      "South Korea",
+      "North Korea"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/2018_Winter_Olympics",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-070",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "How many red balls are on the table at the start of a frame of snooker?",
+    "choices": [
+      "10",
+      "12",
+      "21",
+      "15"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Snooker",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-071",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The 'Fosbury Flop' is a technique used in which athletics event?",
+    "choices": [
+      "Pole vault",
+      "Long jump",
+      "High jump",
+      "Triple jump"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Fosbury_flop",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-072",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In cricket, what does LBW stand for?",
+    "choices": [
+      "Long ball wide",
+      "Last batter waiting",
+      "Leg behind wicket",
+      "Leg before wicket"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Leg_before_wicket",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-073",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Brazilian footballer, known by one name, won the World Cup in 1958, 1962 and 1970?",
+    "choices": [
+      "Garrincha",
+      "Zico",
+      "Pelé",
+      "Ronaldo"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-074",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In golf, what is a score of two under par on a hole called?",
+    "choices": [
+      "An eagle",
+      "An albatross",
+      "A birdie",
+      "A condor"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Eagle_(golf)",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-075",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In snooker, how many points is the pink ball worth?",
+    "choices": [
+      "5",
+      "6",
+      "7",
+      "4"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Snooker",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-076",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which German driver became the first person to win seven Formula One world titles?",
+    "choices": [
+      "Michael Schumacher",
+      "Sebastian Vettel",
+      "Nico Rosberg",
+      "Niki Lauda"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Michael_Schumacher",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-077",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Under the rules of golf, what is the maximum number of clubs a player may carry in a round?",
+    "choices": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Golf_club",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-078",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which country won the first FIFA World Cup, in 1930?",
+    "choices": [
+      "Brazil",
+      "Argentina",
+      "Italy",
+      "Uruguay"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-079",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which club won the first Premier League title, in the 1992-93 season?",
+    "choices": [
+      "Blackburn Rovers",
+      "Arsenal",
+      "Leeds United",
+      "Manchester United"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/1992%E2%80%9393_Premier_League",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-080",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In soccer, how far is the penalty spot from the goal line?",
+    "choices": [
+      "10 yards",
+      "12 yards",
+      "15 yards",
+      "18 yards"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-081",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The Brendan Martin Cup is presented to the All-Ireland senior champions in which sport?",
+    "choices": [
+      "Ladies' Gaelic football",
+      "Camogie",
+      "Handball",
+      "Hurling"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Brendan_Martin_Cup",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-082",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Under modern rules, a game of table tennis is won by the first player to reach how many points?",
+    "choices": [
+      "11",
+      "21",
+      "15",
+      "10"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Table_tennis",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-083",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The Larry O'Brien Trophy is awarded to the champions of which league?",
+    "choices": [
+      "The NFL",
+      "Major League Baseball",
+      "The NHL",
+      "The NBA"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Larry_O%27Brien_Championship_Trophy",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-084",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Irish road bowling is most popular in County Cork and which other county?",
+    "choices": [
+      "Kerry",
+      "Galway",
+      "Armagh",
+      "Wexford"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Road_bowling",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-085",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "At Euro 2016, Robbie Brady's late header gave Ireland a 1-0 win over which country?",
+    "choices": [
+      "Italy",
+      "Sweden",
+      "Belgium",
+      "France"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Robbie_Brady",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-086",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Ireland's men won their first ever Test cricket match in 2024, against which country?",
+    "choices": [
+      "Afghanistan",
+      "Zimbabwe",
+      "Bangladesh",
+      "Pakistan"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Ireland_national_cricket_team",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-087",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which American athlete won four gold medals at the 1936 Olympics in Berlin?",
+    "choices": [
+      "Jesse Owens",
+      "Carl Lewis",
+      "Paavo Nurmi",
+      "Emil Zátopek"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Jesse_Owens",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-088",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In which year did Ireland win their first Grand Slam of the Six Nations era, ending a 61-year wait?",
+    "choices": [
+      "2018",
+      "2009",
+      "2003",
+      "2023"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/2009_Six_Nations_Championship",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-089",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The 1500 metres race is often given which nickname?",
+    "choices": [
+      "The metric mile",
+      "The long sprint",
+      "The half marathon",
+      "The Olympic lap"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/1500_metres",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-090",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "How many players from each team are on court in a game of netball?",
+    "choices": [
+      "5",
+      "6",
+      "7",
+      "9"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Netball",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-091",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "At which Olympic Games did women compete for the first time?",
+    "choices": [
+      "Athens 1896",
+      "Stockholm 1912",
+      "Antwerp 1920",
+      "Paris 1900"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/1900_Summer_Olympics",
+    "checked": false
+  },
+  {
+    "id": "teen-sport-092",
+    "level": "teen",
+    "category": "sport",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Ireland rugby player won the first World Rugby (then IRB) Player of the Year award, in 2001?",
+    "choices": [
+      "Brian O'Driscoll",
+      "Paul O'Connell",
+      "Ronan O'Gara",
+      "Keith Wood"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/World_Rugby_Awards",
+    "checked": false
+  }
+]

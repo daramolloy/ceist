@@ -1,13 +1,16 @@
 # Host voice credits
 
-The host voice (Paudie Prendergast) is synthetic speech generated locally with Piper
-(piper-tts 1.9.3) using the voice model `en_GB-vctk-medium` (speaker p298) from
-https://huggingface.co/rhasspy/piper-voices.
+## VoxCPM2 (the voice of Timmy from the levels/voice update on)
 
-- Voice model trained on the CSTR VCTK Corpus (version 0.92), Centre for Speech Technology
-  Research, University of Edinburgh, licensed under CC BY 4.0
-  (https://creativecommons.org/licenses/by/4.0/). https://doi.org/10.7488/ds/2645
-- Fine-tuned (per the model card) from a Hi-Fi TTS based Piper model (reader 92), CC BY 4.0.
+The host voice (Timmy "Twinkle" Tierney) is synthetic speech generated locally with VoxCPM2 by OpenBMB
+(https://huggingface.co/openbmb/VoxCPM2, code at https://github.com/OpenBMB/VoxCPM), whose code and weights are
+licensed under the Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0). The same voice reads the
+questions (public/audio/q/).
 
-The script and the character are original to Ceist!. No recording of a real person reading
-these lines exists; the speaker in the corpus did not say them and does not endorse this game.
+How the voice was made: VoxCPM2 designed the voice from a written description only (an Irish television
+presenter in his fifties; the description is in scripts/build_host.py, `HOST_DESCRIPTIONS["dublin"]`, design
+seed 3). That synthetic clip (content/host/voice/voxcpm-dublin-s3.wav) is then the reference that every line is
+cloned from, so the voice stays the same. No recording of any real person was used, and the voice does not
+imitate any real person.
+
+The script and the character are original to Ceist!.

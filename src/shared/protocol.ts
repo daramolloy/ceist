@@ -45,6 +45,14 @@ export type Avatar = (typeof AVATARS)[number];
 
 export type Role = 'host' | 'play' | 'watch';
 
+/** Age level of a game (docs/levels.md): one per game, picked in the lobby. */
+export const LEVELS = ['child', 'teen', 'adult'] as const;
+export type Level = (typeof LEVELS)[number];
+export const DEFAULT_LEVEL: Level = 'adult';
+export const isLevel = (v: unknown): v is Level => typeof v === 'string' && (LEVELS as readonly string[]).includes(v);
+/** Multiplier on the answering-phase timers (fastest, steal, stealPick, bomb, pass, countdown, final). */
+export const LEVEL_TIME_SCALE: Record<Level, number> = { child: 2, teen: 1.25, adult: 1 };
+
 export type RoundKind = 'fastest' | 'steal' | 'bomb' | 'countdown' | 'final';
 
 /** Round order of a standard game. */
@@ -101,6 +109,10 @@ export interface QuestionView {
   difficulty: 1 | 2 | 3 | 4;
   question: string;
   choices: [string, string, string, string];
+  /** Child level: one emoji per choice, in choice order. */
+  emoji?: [string, string, string, string];
+  /** Length of the read-aloud audio in ms (only while the question is live; absent when not read aloud). */
+  readMs?: number;
   /** Only present once the answer is revealed (steal, pass, reveal phases). */
   answer?: ChoiceIndex;
 }
@@ -146,8 +158,10 @@ export interface Results {
 }
 
 export interface Settings {
+  /** Cheeky pub-tone questions and lines. Only applies at the adult level. */
   pubMode: boolean;
   voice: boolean;
+  level: Level;
 }
 
 // ---------------------------------------------------------------- client -> server
@@ -158,7 +172,8 @@ export interface AnswerMsg { type: 'answer'; questionId: string; choice: ChoiceI
 export interface BuzzMsg { type: 'buzz' }
 export interface StartMsg { type: 'start' }
 export interface NextMsg { type: 'next' }
-export interface SettingsMsg { type: 'settings'; pubMode: boolean; voice: boolean }
+/** `level` is optional (omitted = keep the current one); it only takes effect in the lobby. */
+export interface SettingsMsg { type: 'settings'; pubMode: boolean; voice: boolean; level?: Level }
 /** Addition: point steal, the stealer names the target. */
 export interface StealMsg { type: 'steal'; targetId: string }
 /** Addition: pass the bomb, the holder names the next holder. */
@@ -189,6 +204,11 @@ export interface StateMsg {
   question?: QuestionView;
   deadline?: number;
   results?: Results;
+  /**
+   * Read-aloud gate (question phase, only when the question is read aloud): server time until which
+   * Timmy is reading. Answers and buzzes are refused before it; every timer and points drain starts here.
+   */
+  readUntil?: number;
   // ---- optional extras (additions)
   /** Server clock when this state was sent (epoch ms). */
   now?: number;
@@ -221,6 +241,7 @@ export type ErrorCode =
   | 'bad_token'
   | 'wrong_phase'
   | 'stale_question'
+  | 'too_early'
   | 'already_answered'
   | 'not_your_turn'
   | 'bad_target'
@@ -276,9 +297,9 @@ export function parseClientMessage(raw: string): ClientMessage | null {
     case 'next':
       return { type: v.type };
     case 'settings':
-      return typeof v.pubMode === 'boolean' && typeof v.voice === 'boolean'
-        ? { type: 'settings', pubMode: v.pubMode, voice: v.voice }
-        : null;
+      if (typeof v.pubMode !== 'boolean' || typeof v.voice !== 'boolean') return null;
+      if (v.level === undefined) return { type: 'settings', pubMode: v.pubMode, voice: v.voice };
+      return isLevel(v.level) ? { type: 'settings', pubMode: v.pubMode, voice: v.voice, level: v.level } : null;
     case 'steal':
     case 'pass':
       return isStr(v.targetId, 32) ? { type: v.type, targetId: v.targetId } : null;

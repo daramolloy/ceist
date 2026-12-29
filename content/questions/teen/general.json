@@ -1,0 +1,1532 @@
+[
+  {
+    "id": "teen-general-001",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How many minutes are there in two and a half hours?",
+    "choices": [
+      "120",
+      "130",
+      "150",
+      "250"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Hour",
+    "checked": true
+  },
+  {
+    "id": "teen-general-002",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How many sides does an octagon have?",
+    "choices": [
+      "Eight",
+      "Six",
+      "Seven",
+      "Ten"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Octagon",
+    "checked": true
+  },
+  {
+    "id": "teen-general-003",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "At sea level, at what temperature in Celsius does water boil?",
+    "choices": [
+      "90 degrees",
+      "50 degrees",
+      "212 degrees",
+      "100 degrees"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Boiling_point",
+    "checked": true
+  },
+  {
+    "id": "teen-general-004",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How many years are there in a millennium?",
+    "choices": [
+      "100",
+      "1,000",
+      "10,000",
+      "500"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Millennium",
+    "checked": true
+  },
+  {
+    "id": "teen-general-005",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which colour do you get by mixing blue and yellow paint?",
+    "choices": [
+      "Purple",
+      "Orange",
+      "Brown",
+      "Green"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Green",
+    "checked": true
+  },
+  {
+    "id": "teen-general-006",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How many strings does a standard guitar have?",
+    "choices": [
+      "Four",
+      "Six",
+      "Five",
+      "Eight"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Guitar",
+    "checked": true
+  },
+  {
+    "id": "teen-general-007",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How many degrees are there in a full circle?",
+    "choices": [
+      "360",
+      "180",
+      "90",
+      "100"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Turn_(angle)",
+    "checked": true
+  },
+  {
+    "id": "teen-general-008",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How many zeros are there in one million?",
+    "choices": [
+      "Five",
+      "Seven",
+      "Six",
+      "Nine"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Million",
+    "checked": true
+  },
+  {
+    "id": "teen-general-009",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is a baby kangaroo called?",
+    "choices": [
+      "A cub",
+      "A kit",
+      "A joey",
+      "A calf"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Kangaroo",
+    "checked": true
+  },
+  {
+    "id": "teen-general-010",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is a group of lions called?",
+    "choices": [
+      "A pride",
+      "A pack",
+      "A herd",
+      "A flock"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Lion",
+    "checked": true
+  },
+  {
+    "id": "teen-general-011",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which is the fastest land animal?",
+    "choices": [
+      "Lion",
+      "Cheetah",
+      "Horse",
+      "Greyhound"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Cheetah",
+    "checked": true
+  },
+  {
+    "id": "teen-general-012",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How many legs does an insect have?",
+    "choices": [
+      "Eight",
+      "Four",
+      "Ten",
+      "Six"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Insect",
+    "checked": true
+  },
+  {
+    "id": "teen-general-013",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which is the only mammal that can truly fly?",
+    "choices": [
+      "Flying squirrel",
+      "Bat",
+      "Sugar glider",
+      "Flying fish"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Bat",
+    "checked": true
+  },
+  {
+    "id": "teen-general-014",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is an animal that eats only plants called?",
+    "choices": [
+      "A carnivore",
+      "An omnivore",
+      "A herbivore",
+      "A predator"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Herbivore",
+    "checked": true
+  },
+  {
+    "id": "teen-general-015",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Norse god carries a hammer called Mjölnir?",
+    "choices": [
+      "Thor",
+      "Odin",
+      "Loki",
+      "Freyr"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Mj%C3%B6llnir",
+    "checked": true
+  },
+  {
+    "id": "teen-general-016",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What does \"www\" stand for at the start of a web address?",
+    "choices": [
+      "Wide World Web",
+      "World Web Wire",
+      "Web Wide World",
+      "World Wide Web"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/World_Wide_Web",
+    "checked": true
+  },
+  {
+    "id": "teen-general-017",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The yen is the currency of which country?",
+    "choices": [
+      "Japan",
+      "China",
+      "South Korea",
+      "Thailand"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Japanese_yen",
+    "checked": true
+  },
+  {
+    "id": "teen-general-018",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which famous detective lived at 221B Baker Street?",
+    "choices": [
+      "Hercule Poirot",
+      "Miss Marple",
+      "Sherlock Holmes",
+      "Inspector Morse"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/221B_Baker_Street",
+    "checked": true
+  },
+  {
+    "id": "teen-general-019",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which language did the ancient Romans speak?",
+    "choices": [
+      "Greek",
+      "Italian",
+      "Hebrew",
+      "Latin"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Latin",
+    "checked": true
+  },
+  {
+    "id": "teen-general-020",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What do the angles inside a triangle add up to?",
+    "choices": [
+      "360 degrees",
+      "180 degrees",
+      "90 degrees",
+      "270 degrees"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Sum_of_angles_of_a_triangle",
+    "checked": true
+  },
+  {
+    "id": "teen-general-021",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How long is a fortnight?",
+    "choices": [
+      "Four weeks",
+      "Two weeks",
+      "Ten days",
+      "Two months"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Fortnight",
+    "checked": true
+  },
+  {
+    "id": "teen-general-022",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Guacamole is made mainly from which fruit?",
+    "choices": [
+      "Lime",
+      "Tomato",
+      "Avocado",
+      "Pepper"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Guacamole",
+    "checked": true
+  },
+  {
+    "id": "teen-general-023",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is the square root of 144?",
+    "choices": [
+      "12",
+      "14",
+      "11",
+      "16"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Square_number",
+    "checked": true
+  },
+  {
+    "id": "teen-general-024",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is 15 per cent of 200?",
+    "choices": [
+      "15",
+      "20",
+      "45",
+      "30"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Percentage",
+    "checked": true
+  },
+  {
+    "id": "teen-general-025",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which number does the Roman numeral L stand for?",
+    "choices": [
+      "100",
+      "500",
+      "50",
+      "1,000"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Roman_numerals",
+    "checked": true
+  },
+  {
+    "id": "teen-general-026",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "How many teeth does an adult usually have, including wisdom teeth?",
+    "choices": [
+      "28",
+      "30",
+      "36",
+      "32"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Human_tooth",
+    "checked": true
+  },
+  {
+    "id": "teen-general-027",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which is the hardest natural substance?",
+    "choices": [
+      "Diamond",
+      "Gold",
+      "Granite",
+      "Iron"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Diamond",
+    "checked": true
+  },
+  {
+    "id": "teen-general-028",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is a baby swan called?",
+    "choices": [
+      "A gosling",
+      "A cygnet",
+      "A duckling",
+      "A fledgling"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Swan",
+    "checked": true
+  },
+  {
+    "id": "teen-general-029",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is a word that reads the same backwards as forwards, like \"level\", called?",
+    "choices": [
+      "A palindrome",
+      "An anagram",
+      "A synonym",
+      "An acronym"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Palindrome",
+    "checked": true
+  },
+  {
+    "id": "teen-general-030",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Shakespeare play is about a prince of Denmark?",
+    "choices": [
+      "Macbeth",
+      "Othello",
+      "King Lear",
+      "Hamlet"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Hamlet",
+    "checked": true
+  },
+  {
+    "id": "teen-general-031",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Shakespeare play features three witches and a Scottish nobleman who becomes king?",
+    "choices": [
+      "Hamlet",
+      "The Tempest",
+      "Macbeth",
+      "Julius Caesar"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Macbeth",
+    "checked": true
+  },
+  {
+    "id": "teen-general-032",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Who wrote Oliver Twist?",
+    "choices": [
+      "Jane Austen",
+      "Charles Dickens",
+      "Mark Twain",
+      "Thomas Hardy"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Oliver_Twist",
+    "checked": true
+  },
+  {
+    "id": "teen-general-033",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Who wrote the novel Animal Farm?",
+    "choices": [
+      "Aldous Huxley",
+      "George Orwell",
+      "William Golding",
+      "H. G. Wells"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Animal_Farm",
+    "checked": true
+  },
+  {
+    "id": "teen-general-034",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In Greek myth, who flew too close to the sun on wings of wax and feathers?",
+    "choices": [
+      "Icarus",
+      "Perseus",
+      "Hercules",
+      "Jason"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Icarus",
+    "checked": true
+  },
+  {
+    "id": "teen-general-035",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Greek goddess of wisdom was the patron goddess of the city of Athens?",
+    "choices": [
+      "Aphrodite",
+      "Hera",
+      "Athena",
+      "Artemis"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Athena",
+    "checked": true
+  },
+  {
+    "id": "teen-general-036",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which day of the week is named after the Norse god Thor?",
+    "choices": [
+      "Tuesday",
+      "Wednesday",
+      "Saturday",
+      "Thursday"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Thursday",
+    "checked": true
+  },
+  {
+    "id": "teen-general-037",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which month is named after Janus, the two-faced Roman god of doorways?",
+    "choices": [
+      "June",
+      "January",
+      "March",
+      "May"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/January",
+    "checked": true
+  },
+  {
+    "id": "teen-general-038",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Apart from 999, which emergency number works in Ireland and across the EU?",
+    "choices": [
+      "112",
+      "911",
+      "101",
+      "000"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/112_(emergency_telephone_number)",
+    "checked": true
+  },
+  {
+    "id": "teen-general-039",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which currency is used in Switzerland?",
+    "choices": [
+      "Euro",
+      "Krone",
+      "Pound",
+      "Swiss franc"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Swiss_franc",
+    "checked": true
+  },
+  {
+    "id": "teen-general-040",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which family of instruments does the trumpet belong to?",
+    "choices": [
+      "Woodwind",
+      "Strings",
+      "Brass",
+      "Percussion"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Trumpet",
+    "checked": true
+  },
+  {
+    "id": "teen-general-041",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which is the largest organ of the human body?",
+    "choices": [
+      "Skin",
+      "Liver",
+      "Brain",
+      "Lungs"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Human_skin",
+    "checked": true
+  },
+  {
+    "id": "teen-general-042",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which bone is commonly called the kneecap?",
+    "choices": [
+      "Tibia",
+      "Fibula",
+      "Patella",
+      "Clavicle"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Patella",
+    "checked": true
+  },
+  {
+    "id": "teen-general-043",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which nut is ground up to make marzipan?",
+    "choices": [
+      "Hazelnut",
+      "Almond",
+      "Peanut",
+      "Walnut"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Marzipan",
+    "checked": true
+  },
+  {
+    "id": "teen-general-044",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is hummus mainly made from?",
+    "choices": [
+      "Lentils",
+      "Kidney beans",
+      "Peas",
+      "Chickpeas"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Hummus",
+    "checked": true
+  },
+  {
+    "id": "teen-general-045",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The toy company LEGO comes from which country?",
+    "choices": [
+      "Sweden",
+      "Germany",
+      "Netherlands",
+      "Denmark"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/The_Lego_Group",
+    "checked": true
+  },
+  {
+    "id": "teen-general-046",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "How many is a baker's dozen?",
+    "choices": [
+      "12",
+      "13",
+      "14",
+      "24"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Baker's_dozen",
+    "checked": true
+  },
+  {
+    "id": "teen-general-047",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "How many keys does a standard modern piano have?",
+    "choices": [
+      "88",
+      "76",
+      "96",
+      "64"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Piano",
+    "checked": true
+  },
+  {
+    "id": "teen-general-048",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is a group of crows traditionally called?",
+    "choices": [
+      "A parliament",
+      "A gaggle",
+      "A murder",
+      "A pride"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/murder",
+    "checked": true
+  },
+  {
+    "id": "teen-general-049",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is a female fox called?",
+    "choices": [
+      "A sow",
+      "A doe",
+      "A jill",
+      "A vixen"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Red_fox",
+    "checked": true
+  },
+  {
+    "id": "teen-general-050",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Who wrote the novel Of Mice and Men?",
+    "choices": [
+      "Ernest Hemingway",
+      "John Steinbeck",
+      "F. Scott Fitzgerald",
+      "Harper Lee"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Of_Mice_and_Men",
+    "checked": true
+  },
+  {
+    "id": "teen-general-051",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In To Kill a Mockingbird, what is the name of the lawyer father?",
+    "choices": [
+      "Atticus Finch",
+      "Boo Radley",
+      "Tom Robinson",
+      "Bob Ewell"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Atticus_Finch",
+    "checked": true
+  },
+  {
+    "id": "teen-general-052",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Greek hero killed the Minotaur in the labyrinth?",
+    "choices": [
+      "Perseus",
+      "Achilles",
+      "Theseus",
+      "Odysseus"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Theseus",
+    "checked": true
+  },
+  {
+    "id": "teen-general-053",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Who created the detective Sherlock Holmes?",
+    "choices": [
+      "Arthur Conan Doyle",
+      "Agatha Christie",
+      "Charles Dickens",
+      "Edgar Allan Poe"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Arthur_Conan_Doyle",
+    "checked": true
+  },
+  {
+    "id": "teen-general-054",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Who wrote Alice's Adventures in Wonderland?",
+    "choices": [
+      "Roald Dahl",
+      "J. M. Barrie",
+      "Kenneth Grahame",
+      "Lewis Carroll"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Alice's_Adventures_in_Wonderland",
+    "checked": true
+  },
+  {
+    "id": "teen-general-055",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Claude Monet was a leading painter of which art movement?",
+    "choices": [
+      "Cubism",
+      "Surrealism",
+      "Impressionism",
+      "Pop Art"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Claude_Monet",
+    "checked": true
+  },
+  {
+    "id": "teen-general-056",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Pablo Picasso and Georges Braque founded which art movement?",
+    "choices": [
+      "Impressionism",
+      "Cubism",
+      "Baroque",
+      "Romanticism"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Cubism",
+    "checked": true
+  },
+  {
+    "id": "teen-general-057",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "How many lines are there on a musical stave?",
+    "choices": [
+      "Five",
+      "Four",
+      "Six",
+      "Seven"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Staff_(music)",
+    "checked": true
+  },
+  {
+    "id": "teen-general-058",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which blood group is known as the universal donor for red cells?",
+    "choices": [
+      "AB positive",
+      "A positive",
+      "O negative",
+      "B negative"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Blood_type",
+    "checked": true
+  },
+  {
+    "id": "teen-general-059",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which spice, the most expensive by weight, comes from crocus flowers?",
+    "choices": [
+      "Turmeric",
+      "Saffron",
+      "Paprika",
+      "Cinnamon"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Saffron",
+    "checked": true
+  },
+  {
+    "id": "teen-general-060",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "One inch is equal to how many centimetres?",
+    "choices": [
+      "1.5",
+      "3.12",
+      "4",
+      "2.54"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Inch",
+    "checked": true
+  },
+  {
+    "id": "teen-general-061",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What does RSVP on an invitation ask you to do?",
+    "choices": [
+      "Bring a gift",
+      "Reply",
+      "Dress formally",
+      "Arrive early"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/RSVP",
+    "checked": true
+  },
+  {
+    "id": "teen-general-062",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The Rubik's Cube was invented in which country?",
+    "choices": [
+      "Japan",
+      "Germany",
+      "Hungary",
+      "Russia"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Rubik's_Cube",
+    "checked": true
+  },
+  {
+    "id": "teen-general-063",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the scientific study of fossils called?",
+    "choices": [
+      "Archaeology",
+      "Geology",
+      "Anthropology",
+      "Palaeontology"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Paleontology",
+    "checked": true
+  },
+  {
+    "id": "teen-general-064",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is a word that imitates a sound, such as \"buzz\" or \"sizzle\", called?",
+    "choices": [
+      "Onomatopoeia",
+      "Alliteration",
+      "Metaphor",
+      "Hyperbole"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Onomatopoeia",
+    "checked": true
+  },
+  {
+    "id": "teen-general-065",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which instrument is used to measure air pressure?",
+    "choices": [
+      "Hygrometer",
+      "Barometer",
+      "Anemometer",
+      "Thermometer"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Barometer",
+    "checked": true
+  },
+  {
+    "id": "teen-general-066",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "How many is a score?",
+    "choices": [
+      "20",
+      "12",
+      "50",
+      "100"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/20_(number)",
+    "checked": true
+  },
+  {
+    "id": "teen-general-067",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is a word made by rearranging the letters of another, like \"listen\" and \"silent\"?",
+    "choices": [
+      "A palindrome",
+      "A homophone",
+      "An anagram",
+      "An acronym"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Anagram",
+    "checked": true
+  },
+  {
+    "id": "teen-general-068",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In Greek myth, who opened a jar that released evils into the world?",
+    "choices": [
+      "Medusa",
+      "Persephone",
+      "Helen",
+      "Pandora"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Pandora",
+    "checked": true
+  },
+  {
+    "id": "teen-general-069",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What does p.m. stand for in times such as 3 p.m.?",
+    "choices": [
+      "Post meridiem",
+      "Per meridiem",
+      "Per minute",
+      "Post mane"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/12-hour_clock",
+    "checked": true
+  },
+  {
+    "id": "teen-general-070",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What comes next in the sequence 1, 1, 2, 3, 5, 8...?",
+    "choices": [
+      "11",
+      "12",
+      "16",
+      "13"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Fibonacci_sequence",
+    "checked": true
+  },
+  {
+    "id": "teen-general-071",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is 2 to the power of 10?",
+    "choices": [
+      "1,000",
+      "512",
+      "1,024",
+      "2,048"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Power_of_two",
+    "checked": true
+  },
+  {
+    "id": "teen-general-072",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "How many items are in a gross?",
+    "choices": [
+      "100",
+      "144",
+      "120",
+      "1,000"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Gross_(unit)",
+    "checked": true
+  },
+  {
+    "id": "teen-general-073",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "How many feet are there in a mile?",
+    "choices": [
+      "3,280",
+      "5,280",
+      "1,760",
+      "6,000"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Mile",
+    "checked": true
+  },
+  {
+    "id": "teen-general-074",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What does the abbreviation e.g. stand for?",
+    "choices": [
+      "Exempli gratia",
+      "Ergo genus",
+      "Et gratia",
+      "Exempli generis"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/List_of_Latin_abbreviations",
+    "checked": true
+  },
+  {
+    "id": "teen-general-075",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which chemical makes chilli peppers taste hot?",
+    "choices": [
+      "Caffeine",
+      "Menthol",
+      "Tannin",
+      "Capsaicin"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Capsaicin",
+    "checked": true
+  },
+  {
+    "id": "teen-general-076",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "A nonagenarian is a person in which age range?",
+    "choices": [
+      "Their 70s",
+      "Their 80s",
+      "Their 90s",
+      "Their 100s"
+    ],
+    "answer": 2,
+    "source": "https://en.wiktionary.org/wiki/nonagenarian",
+    "checked": true
+  },
+  {
+    "id": "teen-general-077",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is the name of the mark on a ship's hull that shows how deep it can safely sit in the water?",
+    "choices": [
+      "Plimsoll line",
+      "Nelson line",
+      "Keel line",
+      "Davy line"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Plimsoll_line",
+    "checked": true
+  },
+  {
+    "id": "teen-general-078",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which wedding anniversary is the diamond anniversary?",
+    "choices": [
+      "40th",
+      "60th",
+      "50th",
+      "25th"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Wedding_anniversary",
+    "checked": true
+  },
+  {
+    "id": "teen-general-079",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In The Odyssey, what was the name of Odysseus's home island?",
+    "choices": [
+      "Crete",
+      "Rhodes",
+      "Ithaca",
+      "Delos"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Odysseus",
+    "checked": true
+  },
+  {
+    "id": "teen-general-080",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is the name of the three-headed dog that guards the underworld in Greek myth?",
+    "choices": [
+      "Hydra",
+      "Chimera",
+      "Orthrus",
+      "Cerberus"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Cerberus",
+    "checked": true
+  },
+  {
+    "id": "teen-general-081",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who wrote Frankenstein, first published in 1818?",
+    "choices": [
+      "Jane Austen",
+      "Mary Shelley",
+      "Emily Brontë",
+      "Bram Stoker"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Frankenstein",
+    "checked": true
+  },
+  {
+    "id": "teen-general-082",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Roman goddess of love gave her name to the second planet from the Sun?",
+    "choices": [
+      "Juno",
+      "Minerva",
+      "Venus",
+      "Diana"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Venus_(mythology)",
+    "checked": true
+  },
+  {
+    "id": "teen-general-083",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In music, what does the term \"forte\" tell a player to do?",
+    "choices": [
+      "Play softly",
+      "Play quickly",
+      "Play slowly",
+      "Play loudly"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Dynamics_(music)",
+    "checked": true
+  },
+  {
+    "id": "teen-general-084",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In which language was the word \"robot\" first used, in a 1920 play?",
+    "choices": [
+      "Czech",
+      "Russian",
+      "German",
+      "Polish"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Robot",
+    "checked": true
+  },
+  {
+    "id": "teen-general-085",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is the collective noun for a group of owls?",
+    "choices": [
+      "A murder",
+      "A colony",
+      "A parliament",
+      "A school"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Collective_noun",
+    "checked": true
+  },
+  {
+    "id": "teen-general-086",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Greek letter is used as the symbol for the sum of a series?",
+    "choices": [
+      "Pi",
+      "Delta",
+      "Omega",
+      "Sigma"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Summation",
+    "checked": true
+  },
+  {
+    "id": "teen-general-087",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In Roman numerals, what is MCM?",
+    "choices": [
+      "1100",
+      "1900",
+      "2100",
+      "1400"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Roman_numerals",
+    "checked": true
+  },
+  {
+    "id": "teen-general-088",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Greek philosopher was a teacher of Alexander the Great?",
+    "choices": [
+      "Aristotle",
+      "Plato",
+      "Socrates",
+      "Pythagoras"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Aristotle",
+    "checked": true
+  },
+  {
+    "id": "teen-general-089",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Dutch artist painted Girl with a Pearl Earring?",
+    "choices": [
+      "Rembrandt",
+      "Vincent van Gogh",
+      "Frans Hals",
+      "Johannes Vermeer"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring",
+    "checked": true
+  },
+  {
+    "id": "teen-general-090",
+    "level": "teen",
+    "category": "general",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Russian composer wrote the music for the ballet Swan Lake?",
+    "choices": [
+      "Rachmaninoff",
+      "Stravinsky",
+      "Tchaikovsky",
+      "Prokofiev"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Swan_Lake",
+    "checked": true
+  }
+]

@@ -1,0 +1,2655 @@
+[
+  {
+    "id": "child-animals-001",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which animal says \"moo\"?",
+    "choices": [
+      "Sheep",
+      "Pig",
+      "Duck",
+      "Cow"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🐑",
+      "🐖",
+      "🦆",
+      "🐄"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cattle",
+    "checked": false
+  },
+  {
+    "id": "child-animals-002",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which animal says \"baa\"?",
+    "choices": [
+      "Cow",
+      "Dog",
+      "Cat",
+      "Sheep"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🐄",
+      "🐕",
+      "🐈",
+      "🐑"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sheep",
+    "checked": false
+  },
+  {
+    "id": "child-animals-003",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which animal says \"woof\"?",
+    "choices": [
+      "Cat",
+      "Horse",
+      "Hen",
+      "Dog"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🐈",
+      "🐎",
+      "🐔",
+      "🐕"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bark_(sound)",
+    "checked": false
+  },
+  {
+    "id": "child-animals-004",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which animal says \"meow\"?",
+    "choices": [
+      "Dog",
+      "Cow",
+      "Cat",
+      "Frog"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🐕",
+      "🐄",
+      "🐈",
+      "🐸"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Meow",
+    "checked": false
+  },
+  {
+    "id": "child-animals-005",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which animal says \"oink\"?",
+    "choices": [
+      "Cow",
+      "Sheep",
+      "Pig",
+      "Duck"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🐄",
+      "🐑",
+      "🐖",
+      "🦆"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pig",
+    "checked": false
+  },
+  {
+    "id": "child-animals-006",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which animal says \"quack\"?",
+    "choices": [
+      "Owl",
+      "Cat",
+      "Duck",
+      "Pig"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🦉",
+      "🐈",
+      "🦆",
+      "🐖"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Duck",
+    "checked": false
+  },
+  {
+    "id": "child-animals-007",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which animal says \"neigh\"?",
+    "choices": [
+      "Pig",
+      "Sheep",
+      "Frog",
+      "Horse"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🐖",
+      "🐑",
+      "🐸",
+      "🐎"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Neigh",
+    "checked": false
+  },
+  {
+    "id": "child-animals-008",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which animal says \"ribbit\"?",
+    "choices": [
+      "Dog",
+      "Frog",
+      "Cow",
+      "Owl"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐕",
+      "🐸",
+      "🐄",
+      "🦉"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Frog",
+    "checked": false
+  },
+  {
+    "id": "child-animals-009",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which bird says \"hoot hoot\" at night?",
+    "choices": [
+      "Duck",
+      "Hen",
+      "Owl",
+      "Penguin"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🦆",
+      "🐔",
+      "🦉",
+      "🐧"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Owl",
+    "checked": false
+  },
+  {
+    "id": "child-animals-010",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which animal goes \"ROAR\"?",
+    "choices": [
+      "Lion",
+      "Mouse",
+      "Sheep",
+      "Duck"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🦁",
+      "🐭",
+      "🐑",
+      "🦆"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Lion",
+    "checked": false
+  },
+  {
+    "id": "child-animals-011",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which bird goes \"cock-a-doodle-doo\"?",
+    "choices": [
+      "Duck",
+      "Owl",
+      "Swan",
+      "Rooster"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🦆",
+      "🦉",
+      "🦢",
+      "🐓"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rooster",
+    "checked": false
+  },
+  {
+    "id": "child-animals-012",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which animal goes \"tweet tweet\"?",
+    "choices": [
+      "Cow",
+      "Bird",
+      "Dog",
+      "Pig"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐄",
+      "🐦",
+      "🐕",
+      "🐖"
+    ],
+    "source": "https://en.wiktionary.org/wiki/tweet",
+    "checked": false
+  },
+  {
+    "id": "child-animals-013",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which animal makes a long \"hiss\" sound?",
+    "choices": [
+      "Cow",
+      "Sheep",
+      "Horse",
+      "Snake"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🐄",
+      "🐑",
+      "🐎",
+      "🐍"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Snake",
+    "checked": false
+  },
+  {
+    "id": "child-animals-014",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which animal purrs when it is happy?",
+    "choices": [
+      "Dog",
+      "Fish",
+      "Owl",
+      "Cat"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🐕",
+      "🐟",
+      "🦉",
+      "🐈"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Purr",
+    "checked": false
+  },
+  {
+    "id": "child-animals-015",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which animal lays the eggs we eat for breakfast?",
+    "choices": [
+      "Cow",
+      "Hen",
+      "Pig",
+      "Dog"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐄",
+      "🐔",
+      "🐖",
+      "🐕"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Chicken",
+    "checked": false
+  },
+  {
+    "id": "child-animals-016",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which farm animal gives us milk to drink?",
+    "choices": [
+      "Hen",
+      "Cow",
+      "Pig",
+      "Duck"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐔",
+      "🐄",
+      "🐖",
+      "🦆"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dairy_cattle",
+    "checked": false
+  },
+  {
+    "id": "child-animals-017",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which animal gives us wool?",
+    "choices": [
+      "Sheep",
+      "Cow",
+      "Pig",
+      "Horse"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🐑",
+      "🐄",
+      "🐖",
+      "🐎"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Wool",
+    "checked": false
+  },
+  {
+    "id": "child-animals-018",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which animal has a very long neck?",
+    "choices": [
+      "Pig",
+      "Mouse",
+      "Giraffe",
+      "Frog"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🐖",
+      "🐭",
+      "🦒",
+      "🐸"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Giraffe",
+    "checked": false
+  },
+  {
+    "id": "child-animals-019",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which animal has a long trunk?",
+    "choices": [
+      "Lion",
+      "Bear",
+      "Elephant",
+      "Zebra"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🦁",
+      "🐻",
+      "🐘",
+      "🦓"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Elephant",
+    "checked": false
+  },
+  {
+    "id": "child-animals-020",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which animal has black and white stripes?",
+    "choices": [
+      "Lion",
+      "Elephant",
+      "Giraffe",
+      "Zebra"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🦁",
+      "🐘",
+      "🦒",
+      "🦓"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Zebra",
+    "checked": false
+  },
+  {
+    "id": "child-animals-021",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which animal has long ears and hops?",
+    "choices": [
+      "Snake",
+      "Fish",
+      "Rabbit",
+      "Cow"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🐍",
+      "🐟",
+      "🐇",
+      "🐄"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rabbit",
+    "checked": false
+  },
+  {
+    "id": "child-animals-022",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which animal lives in water and has fins?",
+    "choices": [
+      "Dog",
+      "Fish",
+      "Cat",
+      "Horse"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐕",
+      "🐟",
+      "🐈",
+      "🐎"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fish",
+    "checked": false
+  },
+  {
+    "id": "child-animals-023",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which animal has feathers?",
+    "choices": [
+      "Dog",
+      "Fish",
+      "Bird",
+      "Frog"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🐕",
+      "🐟",
+      "🐦",
+      "🐸"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Feather",
+    "checked": false,
+    "note": "Birds are the only animals alive today with feathers."
+  },
+  {
+    "id": "child-animals-024",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which little animal leaves a shiny, slimy trail?",
+    "choices": [
+      "Ant",
+      "Bee",
+      "Ladybird",
+      "Snail"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🐜",
+      "🐝",
+      "🐞",
+      "🐌"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Snail",
+    "checked": false
+  },
+  {
+    "id": "child-animals-025",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What do bees make?",
+    "choices": [
+      "Honey",
+      "Milk",
+      "Eggs",
+      "Bread"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🍯",
+      "🥛",
+      "🥚",
+      "🍞"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Honey_bee",
+    "checked": false
+  },
+  {
+    "id": "child-animals-026",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which animal swings from tree to tree?",
+    "choices": [
+      "Cow",
+      "Monkey",
+      "Fish",
+      "Pig"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐄",
+      "🐒",
+      "🐟",
+      "🐖"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Monkey",
+    "checked": false
+  },
+  {
+    "id": "child-animals-027",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is a baby cat called?",
+    "choices": [
+      "Puppy",
+      "Kitten",
+      "Calf",
+      "Chick"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐶",
+      "🐱",
+      "🐮",
+      "🐤"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Kitten",
+    "checked": false
+  },
+  {
+    "id": "child-animals-028",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is a baby dog called?",
+    "choices": [
+      "Kitten",
+      "Lamb",
+      "Foal",
+      "Puppy"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🐱",
+      "🐑",
+      "🐴",
+      "🐶"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Puppy",
+    "checked": false
+  },
+  {
+    "id": "child-animals-029",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is a baby sheep called?",
+    "choices": [
+      "Calf",
+      "Kitten",
+      "Lamb",
+      "Chick"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🐮",
+      "🐱",
+      "🐑",
+      "🐤"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sheep",
+    "checked": false
+  },
+  {
+    "id": "child-animals-030",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is a baby cow called?",
+    "choices": [
+      "Lamb",
+      "Puppy",
+      "Calf",
+      "Piglet"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🐑",
+      "🐶",
+      "🐮",
+      "🐷"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Calf",
+    "checked": false
+  },
+  {
+    "id": "child-animals-031",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is a baby chicken called?",
+    "choices": [
+      "Kitten",
+      "Puppy",
+      "Chick",
+      "Lamb"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🐱",
+      "🐶",
+      "🐤",
+      "🐑"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Chicken",
+    "checked": false
+  },
+  {
+    "id": "child-animals-032",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is a baby horse called?",
+    "choices": [
+      "Foal",
+      "Calf",
+      "Lamb",
+      "Kitten"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🐴",
+      "🐮",
+      "🐑",
+      "🐱"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Foal",
+    "checked": false
+  },
+  {
+    "id": "child-animals-033",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is a baby pig called?",
+    "choices": [
+      "Piglet",
+      "Puppy",
+      "Calf",
+      "Chick"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🐷",
+      "🐶",
+      "🐮",
+      "🐤"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pig",
+    "checked": false
+  },
+  {
+    "id": "child-animals-034",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is a baby bear called?",
+    "choices": [
+      "Kitten",
+      "Cub",
+      "Lamb",
+      "Foal"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐱",
+      "🐻",
+      "🐑",
+      "🐴"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bear",
+    "checked": false
+  },
+  {
+    "id": "child-animals-035",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is a baby duck called?",
+    "choices": [
+      "Kitten",
+      "Puppy",
+      "Duckling",
+      "Calf"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🐱",
+      "🐶",
+      "🦆",
+      "🐮"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Duck",
+    "checked": false
+  },
+  {
+    "id": "child-animals-036",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is a baby kangaroo called?",
+    "choices": [
+      "Cub",
+      "Joey",
+      "Calf",
+      "Chick"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐻",
+      "🦘",
+      "🐮",
+      "🐤"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Kangaroo",
+    "checked": false
+  },
+  {
+    "id": "child-animals-037",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is a baby goat called?",
+    "choices": [
+      "Kid",
+      "Calf",
+      "Lamb",
+      "Foal"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🐐",
+      "🐮",
+      "🐑",
+      "🐴"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Goat",
+    "checked": false
+  },
+  {
+    "id": "child-animals-038",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is a baby swan called?",
+    "choices": [
+      "Kitten",
+      "Cygnet",
+      "Puppy",
+      "Calf"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐱",
+      "🦢",
+      "🐶",
+      "🐮"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Swan",
+    "checked": false
+  },
+  {
+    "id": "child-animals-039",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "How many legs does a dog have?",
+    "choices": [
+      "Four",
+      "Two",
+      "Six",
+      "Eight"
+    ],
+    "answer": 0,
+    "emoji": [
+      "4️⃣",
+      "2️⃣",
+      "6️⃣",
+      "8️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dog",
+    "checked": false
+  },
+  {
+    "id": "child-animals-040",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "How many legs does a bird have?",
+    "choices": [
+      "Two",
+      "Four",
+      "Six",
+      "Eight"
+    ],
+    "answer": 0,
+    "emoji": [
+      "2️⃣",
+      "4️⃣",
+      "6️⃣",
+      "8️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bird",
+    "checked": false
+  },
+  {
+    "id": "child-animals-041",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "How many legs does a spider have?",
+    "choices": [
+      "Six",
+      "Four",
+      "Ten",
+      "Eight"
+    ],
+    "answer": 3,
+    "emoji": [
+      "6️⃣",
+      "4️⃣",
+      "🔟",
+      "8️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Spider",
+    "checked": false
+  },
+  {
+    "id": "child-animals-042",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "How many legs does an ant have?",
+    "choices": [
+      "Eight",
+      "Four",
+      "Six",
+      "Two"
+    ],
+    "answer": 2,
+    "emoji": [
+      "8️⃣",
+      "4️⃣",
+      "6️⃣",
+      "2️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ant",
+    "checked": false,
+    "note": "All insects have six legs."
+  },
+  {
+    "id": "child-animals-043",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "How many legs does a crab have, counting its claws?",
+    "choices": [
+      "Eight",
+      "Ten",
+      "Six",
+      "Four"
+    ],
+    "answer": 1,
+    "emoji": [
+      "8️⃣",
+      "🔟",
+      "6️⃣",
+      "4️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Decapoda",
+    "checked": false
+  },
+  {
+    "id": "child-animals-044",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which animal has no legs at all?",
+    "choices": [
+      "Dog",
+      "Frog",
+      "Horse",
+      "Snake"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🐕",
+      "🐸",
+      "🐎",
+      "🐍"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Snake",
+    "checked": false
+  },
+  {
+    "id": "child-animals-045",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which of these animals is the biggest?",
+    "choices": [
+      "Mouse",
+      "Elephant",
+      "Cat",
+      "Dog"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐭",
+      "🐘",
+      "🐈",
+      "🐕"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Elephant",
+    "checked": false
+  },
+  {
+    "id": "child-animals-046",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which of these animals is the smallest?",
+    "choices": [
+      "Dog",
+      "Horse",
+      "Ant",
+      "Elephant"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🐕",
+      "🐎",
+      "🐜",
+      "🐘"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ant",
+    "checked": false
+  },
+  {
+    "id": "child-animals-047",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which black and white bear eats bamboo?",
+    "choices": [
+      "Panda",
+      "Polar bear",
+      "Brown bear",
+      "Zebra"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🐼",
+      "🐻‍❄️",
+      "🐻",
+      "🦓"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Giant_panda",
+    "checked": false
+  },
+  {
+    "id": "child-animals-048",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which bird cannot fly but swims very well?",
+    "choices": [
+      "Eagle",
+      "Owl",
+      "Parrot",
+      "Penguin"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🦅",
+      "🦉",
+      "🦜",
+      "🐧"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Penguin",
+    "checked": false
+  },
+  {
+    "id": "child-animals-049",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which animal carries its baby in a pouch?",
+    "choices": [
+      "Kangaroo",
+      "Lion",
+      "Dog",
+      "Elephant"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🦘",
+      "🦁",
+      "🐕",
+      "🐘"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Kangaroo",
+    "checked": false
+  },
+  {
+    "id": "child-animals-050",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which animal can change the colour of its skin?",
+    "choices": [
+      "Dog",
+      "Horse",
+      "Chameleon",
+      "Cow"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🐕",
+      "🐎",
+      "🦎",
+      "🐄"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Chameleon",
+    "checked": false
+  },
+  {
+    "id": "child-animals-051",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which animal spins a web?",
+    "choices": [
+      "Spider",
+      "Bee",
+      "Ant",
+      "Butterfly"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🕷️",
+      "🐝",
+      "🐜",
+      "🦋"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Spider_web",
+    "checked": false
+  },
+  {
+    "id": "child-animals-052",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does a caterpillar turn into?",
+    "choices": [
+      "Bee",
+      "Bird",
+      "Butterfly",
+      "Frog"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🐝",
+      "🐦",
+      "🦋",
+      "🐸"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Caterpillar",
+    "checked": false
+  },
+  {
+    "id": "child-animals-053",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What does a tadpole grow into?",
+    "choices": [
+      "Frog",
+      "Fish",
+      "Duck",
+      "Turtle"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🐸",
+      "🐟",
+      "🦆",
+      "🐢"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tadpole",
+    "checked": false
+  },
+  {
+    "id": "child-animals-054",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which animal carries a shell and walks very slowly?",
+    "choices": [
+      "Rabbit",
+      "Cheetah",
+      "Tortoise",
+      "Horse"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🐇",
+      "🐆",
+      "🐢",
+      "🐎"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tortoise",
+    "checked": false
+  },
+  {
+    "id": "child-animals-055",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which animal has a horn on its nose?",
+    "choices": [
+      "Rhino",
+      "Hippo",
+      "Elephant",
+      "Giraffe"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🦏",
+      "🦛",
+      "🐘",
+      "🦒"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rhinoceros",
+    "checked": false
+  },
+  {
+    "id": "child-animals-056",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which animal is the fastest runner?",
+    "choices": [
+      "Elephant",
+      "Cheetah",
+      "Cow",
+      "Pig"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐘",
+      "🐆",
+      "🐄",
+      "🐖"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cheetah",
+    "checked": false,
+    "note": "Cheetahs are the fastest land animals."
+  },
+  {
+    "id": "child-animals-057",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which animal sleeps hanging upside down?",
+    "choices": [
+      "Dog",
+      "Bat",
+      "Cow",
+      "Fish"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐕",
+      "🦇",
+      "🐄",
+      "🐟"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bat",
+    "checked": false
+  },
+  {
+    "id": "child-animals-058",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which animal has a long winter sleep in a den?",
+    "choices": [
+      "Horse",
+      "Bear",
+      "Cow",
+      "Sheep"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐎",
+      "🐻",
+      "🐄",
+      "🐑"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hibernation",
+    "checked": false
+  },
+  {
+    "id": "child-animals-059",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which animal builds dams in rivers?",
+    "choices": [
+      "Cat",
+      "Pig",
+      "Sheep",
+      "Beaver"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🐈",
+      "🐖",
+      "🐑",
+      "🦫"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Beaver",
+    "checked": false
+  },
+  {
+    "id": "child-animals-060",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What colour is a polar bear's fur?",
+    "choices": [
+      "Black",
+      "Pink",
+      "White",
+      "Green"
+    ],
+    "answer": 2,
+    "emoji": [
+      "⬛",
+      "🩷",
+      "⬜",
+      "🟩"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Polar_bear",
+    "checked": false
+  },
+  {
+    "id": "child-animals-061",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which bird has a red breast and visits gardens in winter?",
+    "choices": [
+      "Owl",
+      "Robin",
+      "Duck",
+      "Swan"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🦉",
+      "🐦",
+      "🦆",
+      "🦢"
+    ],
+    "source": "https://en.wikipedia.org/wiki/European_robin",
+    "checked": false
+  },
+  {
+    "id": "child-animals-062",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which insect goes \"buzz\" and lives in a hive?",
+    "choices": [
+      "Bee",
+      "Ladybird",
+      "Ant",
+      "Butterfly"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🐝",
+      "🐞",
+      "🐜",
+      "🦋"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Beehive",
+    "checked": false
+  },
+  {
+    "id": "child-animals-063",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Where do fish live?",
+    "choices": [
+      "Trees",
+      "Sky",
+      "Water",
+      "Desert"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🌳",
+      "☁️",
+      "🌊",
+      "🏜️"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fish",
+    "checked": false
+  },
+  {
+    "id": "child-animals-064",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which animal lives in a nest up in a tree?",
+    "choices": [
+      "Fish",
+      "Pig",
+      "Bird",
+      "Cow"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🐟",
+      "🐖",
+      "🐦",
+      "🐄"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bird_nest",
+    "checked": false
+  },
+  {
+    "id": "child-animals-065",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which animal catches flies with a long sticky tongue?",
+    "choices": [
+      "Frog",
+      "Dog",
+      "Cow",
+      "Horse"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🐸",
+      "🐕",
+      "🐄",
+      "🐎"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Frog",
+    "checked": false
+  },
+  {
+    "id": "child-animals-066",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is the biggest animal in the whole world?",
+    "choices": [
+      "Elephant",
+      "Giraffe",
+      "Hippo",
+      "Blue whale"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🐘",
+      "🦒",
+      "🦛",
+      "🐋"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Blue_whale",
+    "checked": false,
+    "note": "A blue whale is longer than a bus."
+  },
+  {
+    "id": "child-animals-067",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which sea animal has eight arms?",
+    "choices": [
+      "Crab",
+      "Octopus",
+      "Fish",
+      "Seal"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🦀",
+      "🐙",
+      "🐟",
+      "🦭"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Octopus",
+    "checked": false
+  },
+  {
+    "id": "child-animals-068",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "How many arms does a starfish usually have?",
+    "choices": [
+      "Eight",
+      "Five",
+      "Two",
+      "Ten"
+    ],
+    "answer": 1,
+    "emoji": [
+      "8️⃣",
+      "5️⃣",
+      "2️⃣",
+      "🔟"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Starfish",
+    "checked": false
+  },
+  {
+    "id": "child-animals-069",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which sea animal has claws and walks sideways?",
+    "choices": [
+      "Fish",
+      "Whale",
+      "Crab",
+      "Octopus"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🐟",
+      "🐋",
+      "🦀",
+      "🐙"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Crab",
+    "checked": false
+  },
+  {
+    "id": "child-animals-070",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which animal is spiky and rolls into a ball?",
+    "choices": [
+      "Rabbit",
+      "Hedgehog",
+      "Mouse",
+      "Squirrel"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐇",
+      "🦔",
+      "🐭",
+      "🐿️"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hedgehog",
+    "checked": false
+  },
+  {
+    "id": "child-animals-071",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which animal has a bushy tail and hides nuts?",
+    "choices": [
+      "Squirrel",
+      "Cat",
+      "Pig",
+      "Hedgehog"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🐿️",
+      "🐈",
+      "🐖",
+      "🦔"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Squirrel",
+    "checked": false
+  },
+  {
+    "id": "child-animals-072",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which wild animal has orange fur, a bushy tail and pointy ears?",
+    "choices": [
+      "Cow",
+      "Fox",
+      "Penguin",
+      "Frog"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐄",
+      "🦊",
+      "🐧",
+      "🐸"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Red_fox",
+    "checked": false
+  },
+  {
+    "id": "child-animals-073",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What do cows eat?",
+    "choices": [
+      "Meat",
+      "Fish",
+      "Sweets",
+      "Grass"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🥩",
+      "🐟",
+      "🍬",
+      "🌿"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cattle",
+    "checked": false
+  },
+  {
+    "id": "child-animals-074",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What do koalas eat?",
+    "choices": [
+      "Fish",
+      "Meat",
+      "Bread",
+      "Leaves"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🐟",
+      "🥩",
+      "🍞",
+      "🍃"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Koala",
+    "checked": false,
+    "note": "Koalas eat the leaves of gum trees."
+  },
+  {
+    "id": "child-animals-075",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which animal has a hump on its back?",
+    "choices": [
+      "Horse",
+      "Cow",
+      "Camel",
+      "Dog"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🐎",
+      "🐄",
+      "🐪",
+      "🐕"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Camel",
+    "checked": false
+  },
+  {
+    "id": "child-animals-076",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which animal has orange fur with black stripes?",
+    "choices": [
+      "Zebra",
+      "Tiger",
+      "Lion",
+      "Cheetah"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🦓",
+      "🐯",
+      "🦁",
+      "🐆"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tiger",
+    "checked": false
+  },
+  {
+    "id": "child-animals-077",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which of these animals has a beak?",
+    "choices": [
+      "Duck",
+      "Cat",
+      "Dog",
+      "Pig"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🦆",
+      "🐈",
+      "🐕",
+      "🐖"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Beak",
+    "checked": false
+  },
+  {
+    "id": "child-animals-078",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which bird can learn to copy words?",
+    "choices": [
+      "Owl",
+      "Duck",
+      "Penguin",
+      "Parrot"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🦉",
+      "🦆",
+      "🐧",
+      "🦜"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Talking_bird",
+    "checked": false
+  },
+  {
+    "id": "child-animals-079",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which sea animal breathes air through a blowhole?",
+    "choices": [
+      "Dolphin",
+      "Fish",
+      "Crab",
+      "Octopus"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🐬",
+      "🐟",
+      "🦀",
+      "🐙"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Blowhole_(anatomy)",
+    "checked": false
+  },
+  {
+    "id": "child-animals-080",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which animal has a hard shell and swims in the sea?",
+    "choices": [
+      "Shark",
+      "Dolphin",
+      "Seal",
+      "Turtle"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🦈",
+      "🐬",
+      "🦭",
+      "🐢"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sea_turtle",
+    "checked": false
+  },
+  {
+    "id": "child-animals-081",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which insect is red with black spots?",
+    "choices": [
+      "Bee",
+      "Ladybird",
+      "Ant",
+      "Butterfly"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐝",
+      "🐞",
+      "🐜",
+      "🦋"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Coccinellidae",
+    "checked": false
+  },
+  {
+    "id": "child-animals-082",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which animal lives in the icy Arctic?",
+    "choices": [
+      "Lion",
+      "Camel",
+      "Monkey",
+      "Polar bear"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🦁",
+      "🐪",
+      "🐒",
+      "🐻‍❄️"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Polar_bear",
+    "checked": false
+  },
+  {
+    "id": "child-animals-083",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which pink bird often stands on one leg?",
+    "choices": [
+      "Flamingo",
+      "Swan",
+      "Duck",
+      "Owl"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🦩",
+      "🦢",
+      "🦆",
+      "🦉"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Flamingo",
+    "checked": false
+  },
+  {
+    "id": "child-animals-084",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which bird spreads its big colourful tail like a fan?",
+    "choices": [
+      "Hen",
+      "Peacock",
+      "Owl",
+      "Penguin"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐔",
+      "🦚",
+      "🦉",
+      "🐧"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Peafowl",
+    "checked": false
+  },
+  {
+    "id": "child-animals-085",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which farm animal rolls in mud to keep cool?",
+    "choices": [
+      "Sheep",
+      "Pig",
+      "Hen",
+      "Duck"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐑",
+      "🐖",
+      "🐔",
+      "🦆"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pig",
+    "checked": false
+  },
+  {
+    "id": "child-animals-086",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which animal do people ride with a saddle?",
+    "choices": [
+      "Pig",
+      "Cat",
+      "Hen",
+      "Horse"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🐖",
+      "🐈",
+      "🐔",
+      "🐎"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Saddle",
+    "checked": false
+  },
+  {
+    "id": "child-animals-087",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which pet lives in a bowl or tank of water?",
+    "choices": [
+      "Goldfish",
+      "Hamster",
+      "Rabbit",
+      "Cat"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🐠",
+      "🐹",
+      "🐇",
+      "🐈"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Goldfish",
+    "checked": false
+  },
+  {
+    "id": "child-animals-088",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which small pet stuffs food into its cheeks?",
+    "choices": [
+      "Goldfish",
+      "Dog",
+      "Hamster",
+      "Parrot"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🐠",
+      "🐕",
+      "🐹",
+      "🦜"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hamster",
+    "checked": false
+  },
+  {
+    "id": "child-animals-089",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which animal helps a farmer round up sheep?",
+    "choices": [
+      "Dog",
+      "Cat",
+      "Pig",
+      "Cow"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🐕",
+      "🐈",
+      "🐖",
+      "🐄"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Herding_dog",
+    "checked": false
+  },
+  {
+    "id": "child-animals-090",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which animal grows antlers?",
+    "choices": [
+      "Cow",
+      "Deer",
+      "Goat",
+      "Sheep"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐄",
+      "🦌",
+      "🐐",
+      "🐑"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Antler",
+    "checked": false
+  },
+  {
+    "id": "child-animals-091",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which animal has three hearts?",
+    "choices": [
+      "Dog",
+      "Octopus",
+      "Fish",
+      "Frog"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐕",
+      "🐙",
+      "🐟",
+      "🐸"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Octopus",
+    "checked": false
+  },
+  {
+    "id": "child-animals-092",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which of these animals is a reptile?",
+    "choices": [
+      "Crocodile",
+      "Dog",
+      "Duck",
+      "Fish"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🐊",
+      "🐕",
+      "🦆",
+      "🐟"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Reptile",
+    "checked": false
+  },
+  {
+    "id": "child-animals-093",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which of these animals is an insect?",
+    "choices": [
+      "Butterfly",
+      "Spider",
+      "Snail",
+      "Worm"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🦋",
+      "🕷️",
+      "🐌",
+      "🪱"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Insect",
+    "checked": false,
+    "note": "Spiders have eight legs, so they are not insects."
+  },
+  {
+    "id": "child-animals-094",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which of these animals feeds its babies milk?",
+    "choices": [
+      "Shark",
+      "Penguin",
+      "Crocodile",
+      "Whale"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🦈",
+      "🐧",
+      "🐊",
+      "🐋"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mammal",
+    "checked": false,
+    "note": "Whales are mammals, not fish."
+  },
+  {
+    "id": "child-animals-095",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which of these animals hatches out of an egg?",
+    "choices": [
+      "Dog",
+      "Cow",
+      "Duck",
+      "Horse"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🐕",
+      "🐄",
+      "🦆",
+      "🐎"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Egg",
+    "checked": false
+  },
+  {
+    "id": "child-animals-096",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which animal has long orange hair and lives in trees?",
+    "choices": [
+      "Gorilla",
+      "Panda",
+      "Orangutan",
+      "Zebra"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🦍",
+      "🐼",
+      "🦧",
+      "🦓"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Orangutan",
+    "checked": false
+  },
+  {
+    "id": "child-animals-097",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which is the biggest kind of ape?",
+    "choices": [
+      "Gorilla",
+      "Orangutan",
+      "Monkey",
+      "Sloth"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🦍",
+      "🦧",
+      "🐒",
+      "🦥"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Gorilla",
+    "checked": false
+  },
+  {
+    "id": "child-animals-098",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which animal hangs in trees and moves very, very slowly?",
+    "choices": [
+      "Sloth",
+      "Cheetah",
+      "Rabbit",
+      "Horse"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🦥",
+      "🐆",
+      "🐇",
+      "🐎"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sloth",
+    "checked": false
+  },
+  {
+    "id": "child-animals-099",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which farm animal has a beard and horns?",
+    "choices": [
+      "Goat",
+      "Pig",
+      "Hen",
+      "Duck"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🐐",
+      "🐖",
+      "🐔",
+      "🦆"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Goat",
+    "checked": false
+  },
+  {
+    "id": "child-animals-100",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What do caterpillars eat?",
+    "choices": [
+      "Meat",
+      "Fish",
+      "Leaves",
+      "Cheese"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🥩",
+      "🐟",
+      "🍃",
+      "🧀"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Caterpillar",
+    "checked": false
+  },
+  {
+    "id": "child-animals-101",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which animal is covered in scales?",
+    "choices": [
+      "Fish",
+      "Dog",
+      "Sheep",
+      "Rabbit"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🐟",
+      "🐕",
+      "🐑",
+      "🐇"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fish_scale",
+    "checked": false
+  },
+  {
+    "id": "child-animals-102",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which of these animals has fur?",
+    "choices": [
+      "Cat",
+      "Fish",
+      "Frog",
+      "Snake"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🐈",
+      "🐟",
+      "🐸",
+      "🐍"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fur",
+    "checked": false
+  },
+  {
+    "id": "child-animals-103",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which long, wiggly animal lives in the soil?",
+    "choices": [
+      "Fish",
+      "Bird",
+      "Cat",
+      "Worm"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🐟",
+      "🐦",
+      "🐈",
+      "🪱"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Earthworm",
+    "checked": false
+  },
+  {
+    "id": "child-animals-104",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which small grey animal has a long thin tail?",
+    "choices": [
+      "Elephant",
+      "Pig",
+      "Mouse",
+      "Cow"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🐘",
+      "🐖",
+      "🐭",
+      "🐄"
+    ],
+    "source": "https://en.wikipedia.org/wiki/House_mouse",
+    "checked": false
+  },
+  {
+    "id": "child-animals-105",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which big white bird with a long neck swims on lakes?",
+    "choices": [
+      "Hen",
+      "Owl",
+      "Parrot",
+      "Swan"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🐔",
+      "🦉",
+      "🦜",
+      "🦢"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mute_swan",
+    "checked": false
+  },
+  {
+    "id": "child-animals-106",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which woolly animal with a long neck comes from South America?",
+    "choices": [
+      "Llama",
+      "Giraffe",
+      "Sheep",
+      "Camel"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🦙",
+      "🦒",
+      "🐑",
+      "🐪"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Llama",
+    "checked": false
+  },
+  {
+    "id": "child-animals-107",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which animal's name means \"river horse\"?",
+    "choices": [
+      "Horse",
+      "Crocodile",
+      "Rhino",
+      "Hippo"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🐎",
+      "🐊",
+      "🦏",
+      "🦛"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hippopotamus",
+    "checked": false
+  },
+  {
+    "id": "child-animals-108",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which is the biggest kind of cat in the world?",
+    "choices": [
+      "Lion",
+      "Tiger",
+      "Cheetah",
+      "Pet cat"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🦁",
+      "🐯",
+      "🐆",
+      "🐈"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tiger",
+    "checked": false
+  },
+  {
+    "id": "child-animals-109",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which animal lives in an anthill?",
+    "choices": [
+      "Bee",
+      "Spider",
+      "Ant",
+      "Snail"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🐝",
+      "🕷️",
+      "🐜",
+      "🐌"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Anthill",
+    "checked": false
+  },
+  {
+    "id": "child-animals-110",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which sea animal has flippers and whiskers and lies on rocks?",
+    "choices": [
+      "Shark",
+      "Crab",
+      "Octopus",
+      "Seal"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🦈",
+      "🦀",
+      "🐙",
+      "🦭"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pinniped",
+    "checked": false
+  },
+  {
+    "id": "child-animals-111",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which animal can sleep standing up?",
+    "choices": [
+      "Snake",
+      "Fish",
+      "Frog",
+      "Horse"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🐍",
+      "🐟",
+      "🐸",
+      "🐎"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Horse",
+    "checked": false
+  },
+  {
+    "id": "child-animals-112",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which black and white animal can squirt a smelly spray?",
+    "choices": [
+      "Panda",
+      "Skunk",
+      "Zebra",
+      "Cow"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐼",
+      "🦨",
+      "🦓",
+      "🐄"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Skunk",
+    "checked": false
+  },
+  {
+    "id": "child-animals-113",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which of these animals is a bird?",
+    "choices": [
+      "Bat",
+      "Butterfly",
+      "Fish",
+      "Penguin"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🦇",
+      "🦋",
+      "🐟",
+      "🐧"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Penguin",
+    "checked": false,
+    "note": "Penguins can't fly, but they are birds."
+  },
+  {
+    "id": "child-animals-114",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which of these animals is a fish?",
+    "choices": [
+      "Dolphin",
+      "Whale",
+      "Shark",
+      "Seal"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🐬",
+      "🐋",
+      "🦈",
+      "🦭"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Shark",
+    "checked": false
+  },
+  {
+    "id": "child-animals-115",
+    "level": "child",
+    "category": "animals",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which of these animals can live for over 100 years?",
+    "choices": [
+      "Dog",
+      "Tortoise",
+      "Cat",
+      "Hamster"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🐕",
+      "🐢",
+      "🐈",
+      "🐹"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Galápagos_tortoise",
+    "checked": false
+  }
+]

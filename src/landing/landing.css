@@ -1,0 +1,123 @@
+/* Ceist! landing page: the same loud Saturday-night TV look as the host screen (src/host/show.css),
+   but a normal scrolling page that works on a phone, a laptop and a TV. */
+:root {
+  --red: #ff2e4d; --blue: #1e7bff; --yellow: #ffc21a; --green: #14c76a;
+  --gold: #ffc83d; --pink: #ff3ea5; --violet: #7a2cff; --ink: #14082e;
+  --font: 'Arial Black', 'Arial Rounded MT Bold', 'Helvetica Neue', system-ui, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: #fff;
+  background:
+    radial-gradient(ellipse at 50% 115%, rgba(255, 62, 165, .55) 0%, transparent 55%),
+    radial-gradient(ellipse at 50% -15%, rgba(42, 123, 255, .6) 0%, transparent 60%),
+    linear-gradient(160deg, #2b0a6e 0%, #14082e 55%, #3a0b4f 100%) fixed;
+  overflow-x: hidden;
+}
+/* studio light beams, slowly turning */
+body::before {
+  content: ''; position: fixed; inset: -50%; z-index: -1; pointer-events: none;
+  background: repeating-conic-gradient(from 0deg at 50% 40%, rgba(255,255,255,.06) 0deg 6deg, transparent 6deg 22deg);
+  animation: spin 120s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.landing { max-width: 1100px; margin: 0 auto; padding: clamp(16px, 4vw, 48px); }
+
+/* ------------------------------------------------------------ hero */
+.hero { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.hero-text { flex: 1; min-width: 0; }
+.logo {
+  font-family: var(--font); font-weight: 900; margin: 0;
+  font-size: clamp(72px, 14vw, 168px); line-height: .95; letter-spacing: -.03em;
+  text-shadow: 0 .07em 0 var(--pink), 0 .12em .3em rgba(0,0,0,.5);
+  transform: rotate(-3deg); transform-origin: left center;
+  animation: zoom .8s cubic-bezier(.2,1.6,.4,1) both;
+}
+.logo span { color: var(--gold); }
+.tagline { font-family: var(--font); font-size: clamp(22px, 3.2vw, 36px); line-height: 1.15; margin: .9em 0 .3em; text-shadow: 0 3px 0 rgba(0,0,0,.4); }
+.sub { font-size: clamp(16px, 2vw, 21px); font-weight: 600; opacity: .85; margin: 0; max-width: 34em; }
+.paudie { width: clamp(150px, 26vw, 300px); flex: none; animation: rise .8s .2s both; }
+.paudie svg { width: 100%; height: auto; display: block; filter: drop-shadow(0 12px 18px rgba(0,0,0,.45)); }
+
+/* ------------------------------------------------------------ action cards */
+.actions { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(16px, 3vw, 32px); margin-top: clamp(24px, 5vw, 48px); }
+.card {
+  display: flex; flex-direction: column; gap: 8px; text-decoration: none;
+  background: #fff; color: var(--ink); border-radius: 28px; padding: 26px 28px 28px;
+  box-shadow: 0 12px 0 var(--shadow, var(--pink)), 0 24px 44px rgba(0,0,0,.45);
+  transition: transform .15s ease, box-shadow .15s ease;
+  animation: rise .6s .35s both;
+}
+.card-host { --shadow: var(--gold); transform: rotate(-1.2deg); }
+.card-join { --shadow: var(--blue); transform: rotate(1.2deg); animation-delay: .45s; }
+.card-host:hover, .card-host:focus-visible { transform: rotate(-1.2deg) translateY(-4px); box-shadow: 0 16px 0 var(--shadow), 0 30px 50px rgba(0,0,0,.5); }
+.card-host:active { transform: rotate(-1.2deg) translateY(8px); box-shadow: 0 4px 0 var(--shadow), 0 10px 20px rgba(0,0,0,.4); }
+.card-icon { font-size: 40px; line-height: 1; }
+.card-title { font-family: var(--font); font-size: clamp(26px, 3.2vw, 36px); line-height: 1.05; }
+.card-text { font-size: 18px; font-weight: 600; color: #4a3d66; }
+.card-go {
+  align-self: flex-start; margin-top: auto; padding: 14px 34px; border-radius: 999px;
+  font-family: var(--font); font-size: 22px; color: var(--ink);
+  background: linear-gradient(#ffe27a, var(--gold)); box-shadow: 0 6px 0 #b8860b;
+}
+.card-host .card-text { margin-bottom: 14px; }
+
+.code-row { display: flex; gap: 10px; margin-top: auto; padding-top: 6px; }
+.code-row input {
+  flex: 1; min-width: 0; width: 100%;
+  font-family: var(--font); font-size: 34px; letter-spacing: .3em; text-align: center; text-transform: uppercase;
+  color: var(--ink); background: #f1ecfb; border: 3px solid #d9cdf5; border-radius: 18px; padding: 8px 6px 8px 16px;
+}
+.code-row input::placeholder { color: #b8aad8; }
+.code-row input:focus { outline: none; border-color: var(--blue); background: #fff; }
+.code-row button {
+  font-family: var(--font); font-size: 22px; color: #fff; cursor: pointer;
+  background: linear-gradient(#4b97ff, var(--blue)); border: 0; border-radius: 18px; padding: 0 26px;
+  box-shadow: 0 6px 0 #0d4fb3;
+}
+.code-row button:active { transform: translateY(4px); box-shadow: 0 2px 0 #0d4fb3; }
+.join-msg { min-height: 1.3em; font-size: 15px; font-weight: 700; color: #c4122f; }
+
+a:focus-visible, button:focus-visible { outline: 4px solid var(--gold); outline-offset: 4px; }
+
+/* ------------------------------------------------------------ how it works */
+.how ol { list-style: none; padding: 0; margin: clamp(36px, 6vw, 64px) 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.how li { display: flex; gap: 14px; align-items: flex-start; background: rgba(0,0,0,.3); border-radius: 22px; padding: 18px 20px; font-weight: 600; font-size: 17px; line-height: 1.35; }
+.how b {
+  flex: none; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center;
+  font-family: var(--font); font-size: 22px; color: var(--ink);
+}
+.how li:nth-child(1) b { background: var(--red); color: #fff; }
+.how li:nth-child(2) b { background: var(--yellow); }
+.how li:nth-child(3) b { background: var(--green); }
+.how em { font-style: normal; color: var(--gold); }
+
+/* ------------------------------------------------------------ footer */
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; margin-top: 40px; font-size: 15px; opacity: .8; }
+.foot a { color: #fff; font-weight: 700; }
+
+@keyframes zoom { from { transform: scale(0) rotate(-12deg); opacity: 0; } }
+@keyframes rise { from { transform: translateY(40px); opacity: 0; } }
+
+/* ------------------------------------------------------------ phones */
+@media (max-width: 720px) {
+  .hero { flex-direction: column-reverse; text-align: center; gap: 4px; }
+  .logo { transform-origin: center; }
+  .sub { margin: 0 auto; }
+  .paudie { width: 150px; }
+  .actions, .how ol { grid-template-columns: 1fr; }
+  /* on a phone, joining is the likely job: put it first */
+  .card-join { order: -1; }
+  .card-host, .card-join { transform: none; }
+  .card-host:hover, .card-host:focus-visible { transform: translateY(-4px); }
+  .card-host:active { transform: translateY(8px); }
+  .foot { flex-direction: column; text-align: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before { animation: none !important; transition: none !important; }
+}

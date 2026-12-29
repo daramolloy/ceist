@@ -24,3 +24,5 @@ They are dedicated to the public domain under CC0 1.0
 | timeup.ogg | time-up horn |
 
 Regenerate: `node scripts/make-sfx.mjs` (needs ffmpeg with libvorbis; output is deterministic up to the encoder).
+
+Each .ogg has an .mp3 copy (same sound, mono 64 kbps) for browsers without Ogg (Safari before 18.4): `npm run audio:mp3` (`scripts/make-mp3.mjs`).

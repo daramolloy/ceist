@@ -3,7 +3,7 @@
 //   node scripts/questions.ts validate            exit 1 on any schema problem
 //   node scripts/questions.ts readme              rewrite content/questions/README.md
 //   node scripts/questions.ts sample <n> <out>    write n random questions as markdown
-import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -19,6 +19,9 @@ export interface Question {
   source: string;
   checked: true;
   note?: string;
+  /** Child and teen banks only (docs/levels.md). */
+  level?: 'child' | 'teen';
+  emoji?: [string, string, string, string];
 }
 
 // File name (without .json) = category value. Order is the display order.
@@ -70,10 +73,43 @@ export function validateQuestion(q: any): string[] {
 
 export function loadQuestions(dir = QUESTIONS_DIR): { files: Record<string, Question[]>; questions: Question[] } {
   const files: Record<string, Question[]> = {};
-  for (const f of readdirSync(dir).filter((f) => f.endsWith('.json')).sort()) {
+  // audio.json (read-aloud manifest) and audio-cache.json (TTS resume cache) are not banks.
+  for (const f of readdirSync(dir).filter((f) => f.endsWith('.json') && f !== 'audio.json' && f !== 'audio-cache.json').sort()) {
     files[f.replace(/\.json$/, '')] = JSON.parse(readFileSync(join(dir, f), 'utf8'));
   }
   return { files, questions: Object.values(files).flat() };
+}
+
+// ---------------------------------------------------------------- child and teen banks (docs/levels.md)
+
+export type BankLevel = 'child' | 'teen';
+/** Categories of the child and teen banks: content/questions/<level>/<category>.json. */
+export const LEVEL_CATEGORIES: Record<BankLevel, string[]> = {
+  child: ['animals', 'colours-numbers', 'food', 'nature-space', 'ireland', 'stories-rhymes'],
+  teen: ['sport', 'music-film-tv', 'games-internet', 'science-tech', 'geography', 'history', 'ireland', 'general'],
+};
+const LEVEL_KEYS = new Set([...KEYS, 'level', 'emoji']);
+
+/** Schema check for a child or teen question (the adult schema plus level, family tone, id format, emoji for child). */
+export function validateLevelQuestion(q: any, level: BankLevel): string[] {
+  if (typeof q !== 'object' || q === null) return ['not an object'];
+  const p = validateQuestion(q).filter((x) => !/^unknown key (level|emoji)$/.test(x) && !x.startsWith('id must') && !x.startsWith('unknown category'));
+  for (const k of Object.keys(q)) if (!LEVEL_KEYS.has(k) && !p.includes(`unknown key ${k}`)) p.push(`unknown key ${k}`);
+  if (q.level !== level) p.push(`level must be ${level}`);
+  if (q.tone !== 'family') p.push('tone must be family');
+  if (!LEVEL_CATEGORIES[level].includes(q.category)) p.push(`unknown category ${q.category}`);
+  if (typeof q.id !== 'string' || q.id !== `${level}-${q.category}-${q.id.slice(-3)}` || !/-\d{3}$/.test(q.id)) p.push(`id must look like ${level}-<category>-001`);
+  if (level === 'child') {
+    if (!Array.isArray(q.emoji) || q.emoji.length !== 4 || q.emoji.some((e: unknown) => typeof e !== 'string' || !e.trim())) p.push('emoji must have 4 entries');
+  } else if (q.emoji !== undefined) p.push('emoji is for child questions only');
+  return p;
+}
+
+/** The bank of one level, or null when content/questions/<level>/ does not exist yet. */
+export function loadLevelQuestions(level: BankLevel, dir = QUESTIONS_DIR): { files: Record<string, Question[]>; questions: Question[] } | null {
+  const d = join(dir, level);
+  if (!existsSync(d)) return null;
+  return loadQuestions(d);
 }
 
 function pct(n: number, d: number): string {

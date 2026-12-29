@@ -7,8 +7,8 @@ export const KEY_HELP: [string, string][] = [
   ['Space / Enter / →', 'start the game, then skip to the next step'],
   ['S', 'settings'],
   ['V', 'host voice on/off'],
-  ['M', 'sound effects on/off'],
-  ['P', 'after-the-pub mode on/off'],
+  ['M', 'mute / unmute all sound (also the speaker button, top left)'],
+  ['P', 'after-the-pub mode on/off (adult level only)'],
   ['+ / -', 'volume'],
   ['F', 'full screen'],
 ];

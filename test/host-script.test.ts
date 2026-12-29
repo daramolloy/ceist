@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const script = JSON.parse(readFileSync(join(root, "content/host/script.json"), "utf8"));
 
-const KINDS = ["intro", "round-intro", "correct", "wrong", "steal", "bomb", "final", "outro", "idle", "slag"] as const;
+const KINDS = ["intro", "round-intro", "correct", "wrong", "steal", "bomb", "bomb-pass", "final", "outro", "idle", "slag", "story"] as const;
 const TONES = ["family", "pub"] as const;
 const ROUNDS = ["fastest-finger", "point-steal", "pass-the-bomb", "countdown", "final"] as const;
 const MAX_TOTAL_BYTES = 15 * 1024 * 1024;
@@ -34,7 +34,8 @@ describe("host script: top level", () => {
   it("names the host, the voice and the placeholders", () => {
     expect(typeof script.host?.name).toBe("string");
     expect(script.host.name.length).toBeGreaterThan(2);
-    expect(["piper", "kokoro"]).toContain(script.voice?.engine);
+    expect(["voxcpm", "qwen", "piper", "kokoro"]).toContain(script.voice?.engine);
+    expect(script.host.name).toBe("Timmy Twinkle Tierney");
     expect(typeof script.voice?.model).toBe("string");
     expect(typeof script.voice?.voice).toBe("string");
     expect(typeof script.voice?.licence).toBe("string");
@@ -43,9 +44,9 @@ describe("host script: top level", () => {
     expect(script.placeholders).toContain("points");
   });
 
-  it("has about 400 lines", () => {
+  it("has about 400 to 600 lines", () => {
     expect(lines.length).toBeGreaterThanOrEqual(360);
-    expect(lines.length).toBeLessThanOrEqual(450);
+    expect(lines.length).toBeLessThanOrEqual(600);
   });
 });
 

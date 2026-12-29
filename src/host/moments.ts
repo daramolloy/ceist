@@ -13,7 +13,18 @@ export interface Moment {
 }
 
 const nameOf = (s: StateMsg, id: string | undefined | null) => s.players.find((p) => p.id === id)?.name;
-const leader = (players: PlayerView[]) => [...players].sort((a, b) => b.score - a.score)[0];
+
+/** The clear leader: top score above zero and strictly ahead of everyone else (no tie), else none. */
+export function leader(players: PlayerView[]): PlayerView | undefined {
+  const [top, second] = [...players].sort((a, b) => b.score - a.score);
+  return top && top.score > 0 && (!second || top.score > second.score) ? top : undefined;
+}
+
+/** Pass-the-bomb lines: at most one every this many ms, and never over a line still being said. */
+export const BOMB_PASS_GAP_MS = 4000;
+export function bombPassAllowed(now: number, lastPassLineAt: number | null, voiceUntil: number): boolean {
+  return now >= voiceUntil && (lastPassLineAt === null || now - lastPassLineAt >= BOMB_PASS_GAP_MS);
+}
 
 export function momentsFor(prev: StateMsg | null, next: StateMsg): Moment[] {
   const out: Moment[] = [];
@@ -37,6 +48,12 @@ export function momentsFor(prev: StateMsg | null, next: StateMsg): Moment[] {
     case 'question': {
       if (changed || prev?.question?.id !== next.question?.id) {
         out.push({ sfx: next.round?.kind === 'bomb' ? 'fuse' : 'question', pose: 'idle' });
+        // the bomb was just passed (same bomb, new holder): a hot-potato line about the new holder
+        const holder = next.bomb?.holderId;
+        if (prev?.phase === 'pass' && holder && prev.bomb?.bombNumber === next.bomb?.bombNumber && prev.bomb?.holderId !== holder) {
+          const n = nameOf(next, holder);
+          out.push({ line: { kind: 'bomb-pass', vars: n ? { name: n } : {} }, pose: 'bomb' });
+        }
       } else {
         const had = new Set(prev?.answered ?? []);
         if ((next.answered ?? []).some((id) => !had.has(id))) out.push({ sfx: 'lock' });
@@ -62,6 +79,12 @@ export function momentsFor(prev: StateMsg | null, next: StateMsg): Moment[] {
       const best = nameOf(next, bestId);
       const vars: Vars = { ...leadVars };
       if (best) vars.name = best;
+      else if (!final && !anyRight) {
+        // nobody right: name the first player who answered (wrongly), for the personal wrong lines
+        const firstWrong = (r?.perPlayer ?? []).filter((p) => p.choice !== null).sort((a, b) => (a.ms ?? Infinity) - (b.ms ?? Infinity))[0];
+        const n = nameOf(next, firstWrong?.playerId);
+        if (n) vars.name = n;
+      }
       const q = next.question;
       if (q && q.answer !== undefined) vars.answer = q.choices[q.answer];
       if (right[0]) vars.points = right[0].delta;

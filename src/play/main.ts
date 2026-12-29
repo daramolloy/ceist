@@ -33,6 +33,7 @@ let wantOpen = false;
 let pendingJoin: ClientMessage | null = null;
 let lastScreenKey = '';
 let flash = '';
+let listenTimer: ReturnType<typeof setTimeout> | undefined;
 
 function load<T>(k: string): T | null {
   try {
@@ -257,10 +258,12 @@ function timerBar(s: StateMsg) {
   const fill = el('div', { class: 'fill' });
   const bar = el('div', { class: 'timer' }, fill);
   if (s.deadline && s.now) {
-    const total = Math.max(1, s.deadline - s.now);
+    // the clock starts at readUntil, after Timmy has read the question
+    const from = Math.max(s.now, s.readUntil ?? 0);
+    const total = Math.max(1, s.deadline - from);
     const step = () => {
       if (!bar.isConnected) return;
-      const left = s.deadline! - (Date.now() + clockOffset);
+      const left = s.deadline! - Math.max(Date.now() + clockOffset, s.readUntil ?? 0);
       fill.style.transform = `scaleX(${Math.max(0, Math.min(1, left / total))})`;
       if (left > 0) requestAnimationFrame(step);
     };
@@ -302,22 +305,24 @@ function body(sc: Screen, s: StateMsg): HTMLElement {
             {
               type: 'button',
               class: `answer ${COLOURS[i]}`,
+              disabled: sc.listening,
               onclick: () => {
                 send({ type: 'answer', questionId: sc.questionId, choice: i as ChoiceIndex });
                 haptic(25);
                 grid.querySelectorAll('button').forEach((b) => ((b as HTMLButtonElement).disabled = true));
               },
             },
-            el('span', { class: 'letter' }, LETTERS[i]),
+            sc.emoji?.[i] ? el('span', { class: 'emoji', ariaHidden: true }, sc.emoji[i]) : el('span', { class: 'letter' }, LETTERS[i]),
             el('span', { class: 'text' }, c),
           ),
         ),
       );
       return el(
         'main',
-        { class: 'play' + (sc.bomb ? ' bomb' : '') },
+        { class: 'play' + (sc.bomb ? ' bomb' : '') + (sc.big ? ' big' : '') + (sc.listening ? ' listening' : '') },
         sc.bomb ? el('p', { class: 'hot' }, '💣 You have the bomb! Get it right to pass it on.') : '',
         el('p', { class: 'q' }, sc.question),
+        sc.listening ? el('p', { class: 'listen', role: 'status' }, 'Listen…') : '',
         valueLabel(s),
         timerBar(s),
         grid,
@@ -381,7 +386,11 @@ function ordinal(n: number) {
 
 function render() {
   if (!state || !session) return;
-  const sc = screenFor(state, session.playerId);
+  const now = Date.now() + clockOffset;
+  const sc = screenFor(state, session.playerId, now);
+  // while Timmy reads the question the buttons are off; draw again the moment the read-aloud ends
+  clearTimeout(listenTimer);
+  if (sc.screen === 'answer' && sc.listening && sc.readUntil) listenTimer = setTimeout(render, Math.max(0, sc.readUntil - now) + 30);
   const key = JSON.stringify([sc, state.deadline, state.players, flash]);
   if (key === lastScreenKey) return;
   // haptics on the moments that matter

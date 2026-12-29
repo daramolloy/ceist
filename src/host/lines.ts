@@ -84,3 +84,11 @@ export class LinePicker {
     return { ...l, text: fillText(l.text, opts.vars) };
   }
 }
+
+/**
+ * How long the speech bubble stays up: the clip plus 1.5 s, and at least long enough to
+ * read the text (about 4 words a second, for the long story lines and for a host with
+ * the voice off), never under 2.5 s.
+ */
+export const bubbleMs = (text: string, durationMs: number) =>
+  Math.max(2500, durationMs + 1500, 1000 + 250 * text.split(/\s+/).filter(Boolean).length);

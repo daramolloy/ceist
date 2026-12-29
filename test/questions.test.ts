@@ -3,9 +3,13 @@
 import { describe, expect, it } from 'vitest';
 import {
   CATEGORIES,
+  LEVEL_CATEGORIES,
+  loadLevelQuestions,
   loadQuestions,
   normalise,
+  validateLevelQuestion,
   validateQuestion,
+  type BankLevel,
   type Question,
 } from '../scripts/questions.ts';
 
@@ -96,3 +100,61 @@ describe('counts', () => {
     expect(share).toBeLessThanOrEqual(MAX_PUB_SHARE);
   });
 });
+
+// Child and teen banks (docs/levels.md): content/questions/<level>/<category>.json. Run only once a bank exists.
+const MIN_PER_LEVEL_CATEGORY: Record<BankLevel, number> = { child: 90, teen: 65 };
+// Looser than the adult bank: every difficulty is used, none dominates a category.
+const MIN_LEVEL_DIFF_SHARE = 0.1;
+const MAX_LEVEL_DIFF_SHARE = 0.45;
+
+for (const level of ['child', 'teen'] as const) {
+  const bank = loadLevelQuestions(level);
+  describe.runIf(bank)(`${level} question bank`, () => {
+    // (the body is still collected when skipped)
+    const { files: lf, questions: lq } = bank ?? { files: {}, questions: [] };
+
+    it('has one file per level category and nothing else', () => {
+      expect(Object.keys(lf).sort()).toEqual([...LEVEL_CATEGORIES[level]].sort());
+    });
+
+    it('puts each question in the file of its own category', () => {
+      for (const [cat, qs] of Object.entries(lf)) for (const q of qs as Question[]) expect(q.category, q.id).toBe(cat);
+    });
+
+    it('every question passes the level schema (level, family tone, id format, emoji for child)', () => {
+      const problems = lq.flatMap((q) => validateLevelQuestion(q, level).map((p) => `${q.id ?? '?'}: ${p}`));
+      expect(problems).toEqual([]);
+    });
+
+    it('every question is checked and has an http(s) source', () => {
+      const bad = lq.filter((q) => q.checked !== true || !/^https?:\/\/\S+$/.test(q.source ?? ''));
+      expect(bad.map((q) => q.id)).toEqual([]);
+    });
+
+    it('ids, questions and choices are unique, also against the other banks', () => {
+      const others = [...questions, ...(level === 'child' ? (loadLevelQuestions('teen')?.questions ?? []) : [])];
+      const ids = new Set(others.map((q) => q.id));
+      const dupIds = lq.filter((q) => (ids.has(q.id) ? true : (ids.add(q.id), false)));
+      expect(dupIds.map((q) => q.id)).toEqual([]);
+      const seen = new Map<string, string>();
+      const dups: string[] = [];
+      for (const q of lq) {
+        const k = normalise(q.question);
+        if (seen.has(k)) dups.push(`${seen.get(k)} = ${q.id}`);
+        else seen.set(k, q.id);
+      }
+      expect(dups).toEqual([]);
+      expect(lq.filter((q) => new Set(q.choices.map(normalise)).size !== 4).map((q) => q.id)).toEqual([]);
+    });
+
+    it.each(LEVEL_CATEGORIES[level])(`category %s has enough questions and a reasonable difficulty spread`, (cat) => {
+      const qs = lq.filter((q) => q.category === cat);
+      expect(qs.length).toBeGreaterThanOrEqual(MIN_PER_LEVEL_CATEGORY[level]);
+      for (const d of [1, 2, 3, 4]) {
+        const share = qs.filter((q) => q.difficulty === d).length / qs.length;
+        expect(share, `${cat} difficulty ${d}`).toBeGreaterThanOrEqual(MIN_LEVEL_DIFF_SHARE);
+        expect(share, `${cat} difficulty ${d}`).toBeLessThanOrEqual(MAX_LEVEL_DIFF_SHARE);
+      }
+    });
+  });
+}

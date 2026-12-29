@@ -19,6 +19,12 @@ export interface Question {
   source: string;
   checked: true;
   note?: string;
+  /** Age level; absent = adult (the original bank). Child and teen live in content/questions/<level>/. */
+  level?: 'child' | 'teen' | 'adult';
+  /** Child level: one emoji per choice, in choice order (a picture of the choice, never a hint). */
+  emoji?: [string, string, string, string];
+  /** Read-aloud time in ms (audio length + 300), bundled from content/questions/audio.json; absent = not read aloud. */
+  readMs?: number;
 }
 
 export const CATEGORIES = [
@@ -40,10 +46,13 @@ export type HostLineKind =
   | 'wrong'
   | 'steal'
   | 'bomb'
+  | 'bomb-pass'
   | 'final'
   | 'outro'
   | 'idle'
-  | 'slag';
+  | 'slag'
+  /** A chapter of the host's life story, told in id order across games (src/host/story.ts). */
+  | 'story';
 
 /** One entry of content/host/script.json. */
 export interface HostLine {
@@ -75,5 +84,9 @@ export function validateQuestion(q: unknown): string[] {
   if (![0, 1, 2, 3].includes(o.answer as number)) errs.push('answer');
   if (typeof o.source !== 'string' || !/^https?:\/\//.test(o.source)) errs.push('source');
   if (o.checked !== true) errs.push('checked');
+  if (o.level !== undefined && o.level !== 'child' && o.level !== 'teen' && o.level !== 'adult') errs.push('level');
+  if (o.emoji !== undefined && (!Array.isArray(o.emoji) || o.emoji.length !== 4 || !o.emoji.every((e) => typeof e === 'string' && e)))
+    errs.push('emoji');
+  if (o.readMs !== undefined && (typeof o.readMs !== 'number' || !(o.readMs >= 0))) errs.push('readMs');
   return errs;
 }

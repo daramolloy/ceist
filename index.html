@@ -3,15 +3,54 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Ceist!</title>
+    <meta name="theme-color" content="#14082e" />
+    <meta name="description" content="Ceist! A loud, bright Irish TV-style buzzer quiz for the living room. The game runs on your TV or laptop; everyone plays on their phone." />
+    <title>Ceist! The living-room buzzer quiz</title>
   </head>
   <body>
-    <h1>Ceist!</h1>
-    <p>An Irish TV-style buzzer quiz.</p>
-    <ul>
-      <li><a href="/host/">Host a game (TV or laptop)</a></li>
-      <li><a href="/play/">Join on your phone</a></li>
-      <li><a href="/watch/">Watch</a></li>
-    </ul>
+    <main class="landing">
+      <header class="hero">
+        <div class="hero-text">
+          <h1 class="logo">Ceist<span>!</span></h1>
+          <p class="tagline">The Saturday-night buzzer quiz for your living room.</p>
+          <p class="sub">The game goes on the TV. Everyone plays on their phone. No app, no sign-up.</p>
+        </div>
+        <div class="paudie" id="paudie" aria-hidden="true"></div>
+      </header>
+
+      <section class="actions" aria-label="Start">
+        <a class="card card-host" href="/host/">
+          <span class="card-icon" aria-hidden="true">📺</span>
+          <span class="card-title">Host a game</span>
+          <span class="card-text">Open this on the TV or laptop everyone can see.</span>
+          <span class="card-go">Start a room</span>
+        </a>
+
+        <form class="card card-join" id="join" action="/play/" method="get">
+          <span class="card-icon" aria-hidden="true">📱</span>
+          <label class="card-title" for="code">Join on your phone</label>
+          <span class="card-text">Type the 4-letter code on the TV.</span>
+          <div class="code-row">
+            <input id="code" name="code" maxlength="4" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ABCD" aria-describedby="join-msg" />
+            <button type="submit">Play</button>
+          </div>
+          <span class="join-msg" id="join-msg" role="status"></span>
+        </form>
+      </section>
+
+      <section class="how" aria-label="How it works">
+        <ol>
+          <li><b>1</b><span>Open Ceist! on the big screen and press <em>Host a game</em>.</span></li>
+          <li><b>2</b><span>Everyone scans the QR code or types the room code on their phone.</span></li>
+          <li><b>3</b><span>Buzz in, answer fast, and survive the bomb round.</span></li>
+        </ol>
+      </section>
+
+      <footer class="foot">
+        <a href="/watch/">Just watching? Open the spectator screen</a>
+        <span>An original quiz, made for fun. Not affiliated with any TV show.</span>
+      </footer>
+    </main>
+    <script type="module" src="/src/landing/main.ts"></script>
   </body>
 </html>

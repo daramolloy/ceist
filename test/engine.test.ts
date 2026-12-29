@@ -1,12 +1,13 @@
 import { beforeEach, describe, expect, it } from 'vitest';
-import { Engine, DEFAULT_TIMING, SCORING, type CreateOptions } from '../worker/engine';
+import { Engine, BOMB_PASS_HOLD_MS, DEFAULT_TIMING, SCORING, VOICE_TIMING, type CreateOptions } from '../worker/engine';
 import type { Question } from '../src/shared/content';
 import type { ChoiceIndex, RoundKind, StateMsg } from '../src/shared/protocol';
 import fixture from './fixtures/questions.json';
 
 const QUESTIONS = fixture as Question[];
 const byId = new Map(QUESTIONS.map((q) => [q.id, q]));
-const T = DEFAULT_TIMING;
+/** Phase lengths with the voice on (the default): the talked-over phases are longer. */
+const T = { ...DEFAULT_TIMING, ...VOICE_TIMING };
 const HOST = { role: 'host' } as const;
 const as = (playerId: string) => ({ role: 'play', playerId }) as const;
 
@@ -124,7 +125,7 @@ describe('host control', () => {
 
   it('settings are stored and shown', () => {
     e.apply(HOST, { type: 'settings', pubMode: true, voice: false }, t);
-    expect(view().settings).toEqual({ pubMode: true, voice: false });
+    expect(view().settings).toEqual({ pubMode: true, voice: false, level: 'adult' });
   });
 });
 
@@ -460,5 +461,352 @@ describe('persistence', () => {
     expect(e.nextWake()).toBeNull();
     startRound('fastest', ['A']);
     expect(e.nextWake()).toBe(t + T.fastest);
+  });
+});
+
+// ------------------------------------------------------------------ levels and read-aloud (docs/levels.md)
+
+const levelQ = (level: 'child' | 'teen', i: number): Question => ({
+  id: `${level}-animals-${String(i + 1).padStart(3, '0')}`,
+  category: 'animals',
+  difficulty: ((i % 4) + 1) as Question['difficulty'],
+  tone: 'family',
+  question: `${level} question ${i}?`,
+  choices: ['Cow', 'Dog', 'Duck', 'Sheep'],
+  answer: (i % 4) as Question['answer'],
+  source: 'https://example.org/',
+  checked: true,
+  level,
+  ...(level === 'child' ? { emoji: ['🐄', '🐕', '🦆', '🐑'] as [string, string, string, string] } : {}),
+});
+const LEVEL_QS = (['child', 'teen'] as const).flatMap((l) => Array.from({ length: 40 }, (_, i) => levelQ(l, i)));
+for (const q of LEVEL_QS) byId.set(q.id, q);
+const BANK = [...QUESTIONS, ...LEVEL_QS];
+const READ_MS = 2_000;
+const READ_BANK = BANK.map((q) => ({ ...q, readMs: READ_MS }));
+const levelOf = (id: string) => byId.get(id)!.level ?? 'adult';
+
+/** Like startRound, on the bank with level questions, with the level (and voice) set in the lobby. */
+function startLevel(kind: RoundKind, players: string[], level: 'child' | 'teen' | 'adult', cfg: CreateOptions = {}, bank: Question[] = BANK) {
+  e = Engine.create(bank, { seed: 7, now: t, rounds: [kind], ...cfg });
+  const ids = players.map((n) => join(n));
+  expect(e.apply(HOST, { type: 'settings', pubMode: false, voice: true, level, ...cfg.settings }, t).ok).toBe(true);
+  expect(e.apply(HOST, { type: 'start' }, t).ok).toBe(true);
+  const intro = cfg.settings?.voice === false ? DEFAULT_TIMING.intro : T.intro;
+  expect(view().deadline).toBe(t + intro); // the intro is never stretched for the level
+  wait(intro);
+  return ids;
+}
+
+describe('voice timing', () => {
+  /** Lengths of intro, reveal, explode and scores in a one-player game, fastest + bomb rounds. */
+  const phases = (cfg: CreateOptions) => {
+    e = make({ rounds: ['fastest', 'bomb'], questionsPerRound: { fastest: 1, bomb: 1 }, fuseMs: 60_000, ...cfg });
+    join('A');
+    const out: Record<string, number> = {};
+    e.apply(HOST, { type: 'start' }, t);
+    for (let guard = 0; guard < 200 && view().phase !== 'over'; guard++) {
+      const { phase, deadline } = view();
+      if (['intro', 'reveal', 'explode', 'scores'].includes(phase) && !(phase in out)) out[phase] = deadline! - t;
+      wait(deadline! - t); // questions and passes time out; the fuse goes off in the end
+    }
+    return out;
+  };
+
+  it('with the voice on the talked-over phases run VOICE_TIMING; with it off, DEFAULT_TIMING', () => {
+    expect(phases({})).toEqual(VOICE_TIMING);
+    expect(phases({ settings: { voice: false } })).toEqual({ intro: DEFAULT_TIMING.intro, reveal: DEFAULT_TIMING.reveal, explode: DEFAULT_TIMING.explode, scores: DEFAULT_TIMING.scores });
+    for (const k of Object.keys(VOICE_TIMING) as (keyof typeof VOICE_TIMING)[]) expect(VOICE_TIMING[k]).toBeGreaterThanOrEqual(DEFAULT_TIMING[k]);
+  });
+
+  it('timingScale scales them; a phase set in timing is not stretched', () => {
+    expect(phases({ timingScale: 0.1 })).toEqual({ intro: 800, reveal: 550, explode: 450, scores: 1000 });
+    expect(phases({ timing: { intro: 1234 } }).intro).toBe(1234);
+  });
+
+  it('older rooms without voiceTiming keep the plain timing', () => {
+    e = make({ rounds: ['fastest'] });
+    join('A');
+    const data = JSON.parse(JSON.stringify(e.data));
+    delete data.config.voiceTiming;
+    e = Engine.restore(data, QUESTIONS);
+    e.apply(HOST, { type: 'start' }, t);
+    expect(view().deadline).toBe(t + DEFAULT_TIMING.intro);
+  });
+});
+
+describe('levels', () => {
+  it('the level defaults to adult, is set by the host and only changes between games', () => {
+    e = Engine.create(BANK, { seed: 7, now: t });
+    expect(view().settings).toEqual({ pubMode: false, voice: true, level: 'adult' });
+    e.apply(HOST, { type: 'settings', pubMode: false, voice: true, level: 'child' }, t);
+    expect(view().settings!.level).toBe('child');
+    // a settings message without a level keeps it
+    e.apply(HOST, { type: 'settings', pubMode: true, voice: false }, t);
+    expect(view().settings).toEqual({ pubMode: true, voice: false, level: 'child' });
+    const a = join('A');
+    e.apply(HOST, { type: 'start' }, t);
+    // mid-game the other settings change but the level stays
+    expect(e.apply(HOST, { type: 'settings', pubMode: false, voice: true, level: 'teen' }, t).ok).toBe(true);
+    expect(view().settings).toEqual({ pubMode: false, voice: true, level: 'child' });
+    expect(e.apply(as(a), { type: 'settings', pubMode: false, voice: true, level: 'adult' }, t)).toMatchObject({ ok: false, error: { code: 'not_host' } });
+  });
+
+  it('each level plays only its own bank; pub mode only applies at the adult level', () => {
+    const seen = (level: 'child' | 'teen' | 'adult', pubMode: boolean) => {
+      e = Engine.create(BANK, { seed: 3, now: t, rounds: ['fastest'], questionsPerRound: { fastest: 30 } });
+      join('A');
+      e.apply(HOST, { type: 'settings', pubMode, voice: true, level }, t);
+      e.apply(HOST, { type: 'start' }, t);
+      const out = { levels: new Set<string>(), tones: new Set<string>() };
+      for (let guard = 0; guard < 300 && view().phase !== 'over'; guard++) {
+        const v = view();
+        if (v.phase === 'question') {
+          out.levels.add(levelOf(v.question!.id));
+          out.tones.add(byId.get(v.question!.id)!.tone);
+        }
+        e.apply(HOST, { type: 'next' }, t);
+      }
+      return out;
+    };
+    expect(seen('child', true)).toEqual({ levels: new Set(['child']), tones: new Set(['family']) });
+    expect(seen('teen', true)).toEqual({ levels: new Set(['teen']), tones: new Set(['family']) });
+    expect(seen('adult', false)).toEqual({ levels: new Set(['adult']), tones: new Set(['family']) });
+    const pub = seen('adult', true);
+    expect(pub.levels).toEqual(new Set(['adult']));
+    expect(pub.tones.has('pub')).toBe(true);
+  });
+
+  it('round difficulty preferences hold within the level pool', () => {
+    // fastest finger prefers difficulty 1-2; the child pool has 20 of those
+    startLevel('fastest', ['A'], 'child', { questionsPerRound: { fastest: 8 } });
+    const diffs = new Set<number>();
+    for (let guard = 0; guard < 100 && view().phase !== 'scores'; guard++) {
+      if (view().phase === 'question') diffs.add(byId.get(view().question!.id)!.difficulty);
+      e.apply(HOST, { type: 'next' }, t);
+    }
+    expect([...diffs].every((d) => d <= 2)).toBe(true);
+  });
+
+  it('a level with no questions yet falls back to the adult family bank', () => {
+    startLevel('fastest', ['A'], 'teen', {}, QUESTIONS);
+    const q = byId.get(view().question!.id)!;
+    expect([q.level ?? 'adult', q.tone]).toEqual(['adult', 'family']);
+  });
+
+  it('answering timers stretch: child x2, teen x1.25; reveal is unchanged', () => {
+    for (const [level, k] of [['child', 2], ['teen', 1.25], ['adult', 1]] as const) {
+      const [a] = startLevel('fastest', ['A'], level);
+      expect(view().deadline).toBe(t + T.fastest * k);
+      answer(a, right());
+      expect(view()).toMatchObject({ phase: 'reveal', deadline: t + T.reveal });
+    }
+    startLevel('countdown', ['A'], 'child');
+    expect(view().deadline).toBe(t + T.countdown * 2);
+    startLevel('final', ['A'], 'teen');
+    expect(view().deadline).toBe(t + T.final * 1.25);
+    startLevel('steal', ['A'], 'child');
+    expect(view().deadline).toBe(t + T.steal * 2);
+  });
+
+  it('steal pick, bomb answer and pass times stretch too', () => {
+    const [a, b] = startLevel('steal', ['A', 'B'], 'child', { questionsPerRound: { steal: 2 } });
+    answer(a, right());
+    answer(b, right());
+    expect(view()).toMatchObject({ phase: 'steal', deadline: t + T.stealPick * 2 });
+
+    startLevel('bomb', ['A', 'B'], 'teen', { fuseMs: 120_000 });
+    expect(view().deadline).toBe(t + T.bomb * 1.25);
+    answer(view().bomb!.holderId, right());
+    expect(view()).toMatchObject({ phase: 'pass', deadline: t + T.pass * 1.25 });
+  });
+
+  it('sends the emoji with child questions', () => {
+    startLevel('fastest', ['A'], 'child');
+    expect(view().question!.emoji).toEqual(['🐄', '🐕', '🦆', '🐑']);
+    startLevel('fastest', ['A'], 'adult');
+    expect(view().question!.emoji).toBeUndefined();
+  });
+
+  it('restoring a game saved before levels existed plays at adult level', () => {
+    startRound('fastest', ['A']);
+    const old = JSON.parse(JSON.stringify(e.data));
+    delete old.settings.level;
+    expect(Engine.restore(old, QUESTIONS).view(t).settings!.level).toBe('adult');
+  });
+});
+
+describe('read-aloud gate', () => {
+  it('opens answers at readUntil; every clock runs from there', () => {
+    const [a, b] = startLevel('fastest', ['A', 'B'], 'adult', {}, READ_BANK);
+    const v = view(a);
+    expect(v.readUntil).toBe(t + READ_MS);
+    expect(v.question!.readMs).toBe(READ_MS);
+    expect(v.deadline).toBe(t + READ_MS + T.fastest);
+    expect(v.question!.answer).toBeUndefined();
+    expect(answer(a, right())).toMatchObject({ ok: false, error: { code: 'too_early' } });
+    expect(e.apply(as(b), { type: 'buzz' }, t)).toMatchObject({ ok: false, error: { code: 'too_early' } });
+    t += READ_MS - 1;
+    expect(answer(a, right())).toMatchObject({ ok: false, error: { code: 'too_early' } });
+    t += 1;
+    // the speed bonus is measured from readUntil: answering on the dot gets all of it
+    expect(answer(a, right()).ok).toBe(true);
+    t += T.fastest / 2;
+    answer(b, right());
+    expect(score(a)).toBe(SCORING.fastest.base + SCORING.fastest.bonus);
+    expect(score(b)).toBe(SCORING.fastest.base + SCORING.fastest.bonus / 2);
+    expect(view().results!.perPlayer.find((p) => p.playerId === b)).toMatchObject({ ms: T.fastest / 2 });
+    expect(view().readUntil).toBeUndefined(); // reveal
+  });
+
+  it('a timeout comes readMs later; the reading time never counts against the player', () => {
+    startLevel('fastest', ['A'], 'child', {}, READ_BANK);
+    wait(READ_MS + T.fastest * 2 - 1);
+    expect(view().phase).toBe('question');
+    wait(1);
+    expect(view().phase).toBe('reveal');
+  });
+
+  it('countdown value drains from readUntil', () => {
+    const [a] = startLevel('countdown', ['A'], 'adult', {}, READ_BANK);
+    expect(view().value!.startedAt).toBe(t + READ_MS);
+    t += READ_MS;
+    answer(a, right());
+    expect(score(a)).toBe(SCORING.countdown.max);
+  });
+
+  it('the bomb fuse does not burn while the question is read', () => {
+    startLevel('bomb', ['A', 'B'], 'adult', { fuseMs: 5_000 }, READ_BANK);
+    expect(view().readUntil).toBe(t + READ_MS);
+    expect(e.nextWake()).toBe(t + READ_MS + 5_000);
+    wait(READ_MS + 4_999);
+    expect(view().phase).toBe('question');
+    wait(1);
+    expect(view().phase).toBe('explode');
+  });
+
+  it('a host skip mid-read only credits the fuse with the reading actually spent', () => {
+    startLevel('bomb', ['A', 'B'], 'adult', { fuseMs: 5_000 }, READ_BANK);
+    const first = view().question!.id;
+    t += 500;
+    expect(e.apply(HOST, { type: 'next' }, t).ok).toBe(true);
+    // a fresh question, read in full; 500 ms of reading was spent and none of the fuse burned
+    expect(view()).toMatchObject({ phase: 'question', readUntil: t + READ_MS });
+    expect(view().question!.id).not.toBe(first);
+    expect(e.nextWake()).toBe(t + READ_MS + 5_000);
+    wait(READ_MS + 4_999);
+    expect(view().phase).toBe('question');
+    wait(1);
+    expect(view().phase).toBe('explode');
+  });
+
+  it('timingScale scales the read-aloud time too', () => {
+    e = Engine.create(READ_BANK, { seed: 7, now: t, rounds: ['fastest'], timingScale: 0.1 });
+    join('A');
+    e.apply(HOST, { type: 'start' }, t);
+    wait(Math.round(T.intro * 0.1));
+    expect(view()).toMatchObject({ phase: 'question', readUntil: t + READ_MS * 0.1, deadline: t + (READ_MS + T.fastest) * 0.1 });
+    expect(view().question!.readMs).toBe(READ_MS * 0.1);
+  });
+
+  it('no read-aloud gate with the voice off or without audio', () => {
+    const [a] = startLevel('fastest', ['A'], 'adult', { settings: { voice: false } }, READ_BANK);
+    expect(view().readUntil).toBeUndefined();
+    expect(view().question!.readMs).toBeUndefined();
+    expect(view().deadline).toBe(t + T.fastest);
+    expect(answer(a, right()).ok).toBe(true);
+    startLevel('fastest', ['A'], 'adult');
+    expect(view().readUntil).toBeUndefined();
+  });
+});
+
+describe('bomb pass hold (voice on)', () => {
+  const HOLD = BOMB_PASS_HOLD_MS;
+  /** Bomb round with read-aloud on; the holder answers right on readUntil and the room is in the pass phase. */
+  function toPass(cfg: CreateOptions = {}) {
+    const ids = startLevel('bomb', ['A', 'B'], 'adult', { fuseMs: 5_000, ...cfg }, READ_BANK);
+    t = view().readUntil ?? t;
+    const holder = view().bomb!.holderId;
+    expect(answer(holder, right()).ok).toBe(true);
+    expect(view().phase).toBe('pass');
+    return { holder, other: ids.find((p) => p !== holder)! };
+  }
+
+  it('after a pass the read starts after the hold: readUntil, the gate and the deadline all move back', () => {
+    const { holder, other } = toPass();
+    expect(e.apply(as(holder), { type: 'pass', targetId: other }, t).ok).toBe(true);
+    const v = view(other);
+    expect(v).toMatchObject({ phase: 'question', bomb: { holderId: other }, readUntil: t + HOLD + READ_MS, deadline: t + HOLD + READ_MS + T.bomb });
+    // readMs is the read itself: the host starts the clip at readUntil - readMs, after the hold
+    expect(v.question!.readMs).toBe(READ_MS);
+    t += HOLD + READ_MS - 1;
+    expect(answer(other, right())).toMatchObject({ ok: false, error: { code: 'too_early' } });
+    t += 1 + 300;
+    expect(answer(other, right()).ok).toBe(true);
+    // answer time is measured from readUntil
+    expect(view().results!.perPlayer).toEqual([expect.objectContaining({ playerId: other, correct: true, ms: 300 })]);
+  });
+
+  it('the fuse does not burn during the hold or the read', () => {
+    const { holder, other } = toPass();
+    // the first question was answered on readUntil, so the whole 5 s fuse is left
+    e.apply(as(holder), { type: 'pass', targetId: other }, t);
+    expect(e.nextWake()).toBe(t + HOLD + READ_MS + 5_000);
+    wait(HOLD + READ_MS + 4_999);
+    expect(view().phase).toBe('question');
+    wait(1);
+    expect(view()).toMatchObject({ phase: 'explode', results: { explosion: { playerId: other } } });
+  });
+
+  it('a pass timeout holds too', () => {
+    const { holder } = toPass({ fuseMs: 60_000 });
+    wait(T.pass);
+    expect(view()).toMatchObject({ phase: 'question', readUntil: t + HOLD + READ_MS });
+    expect(view().bomb!.holderId).not.toBe(holder);
+  });
+
+  it('a host skip during the hold gives the fuse back all the unspent hold and read', () => {
+    const { holder, other } = toPass();
+    e.apply(as(holder), { type: 'pass', targetId: other }, t);
+    t += 500; // in the hold
+    expect(e.apply(HOST, { type: 'next' }, t).ok).toBe(true);
+    // the skipped question counts as a miss: same holder, a fresh read with no hold, and the fuse still whole
+    expect(view()).toMatchObject({ phase: 'question', bomb: { holderId: other }, readUntil: t + READ_MS });
+    expect(e.nextWake()).toBe(t + READ_MS + 5_000);
+  });
+
+  it('no hold on a retry after a wrong answer, on a new bomb, or with the voice off', () => {
+    startLevel('bomb', ['A', 'B'], 'adult', { fuseMs: 60_000 }, READ_BANK);
+    expect(view().readUntil).toBe(t + READ_MS); // a new bomb
+    t = view().readUntil!;
+    answer(view().bomb!.holderId, wrong());
+    expect(view().readUntil).toBe(t + READ_MS);
+
+    startLevel('bomb', ['A', 'B'], 'adult', { fuseMs: 60_000, settings: { voice: false } }, READ_BANK);
+    const holder = view().bomb!.holderId;
+    answer(holder, right());
+    e.apply(as(holder), { type: 'pass', targetId: view().players.find((p) => p.id !== holder)!.id }, t);
+    expect(view().phase).toBe('question');
+    expect(view().readUntil).toBeUndefined();
+    expect(view().deadline).toBe(t + T.bomb);
+    // no audio for the question: nothing to hold for either
+    startLevel('bomb', ['A', 'B'], 'adult', { fuseMs: 60_000 });
+    const h2 = view().bomb!.holderId;
+    answer(h2, right());
+    e.apply(as(h2), { type: 'pass', targetId: view().players.find((p) => p.id !== h2)!.id }, t);
+    expect(view().readUntil).toBeUndefined();
+    expect(view().deadline).toBe(t + T.bomb);
+  });
+
+  it('timingScale scales the hold', () => {
+    e = Engine.create(READ_BANK, { seed: 7, now: t, rounds: ['bomb'], timingScale: 0.1, fuseMs: 60_000 });
+    const ids = ['A', 'B'].map((n) => join(n));
+    e.apply(HOST, { type: 'start' }, t);
+    wait(Math.round(T.intro * 0.1));
+    t = view().readUntil!;
+    const holder = view().bomb!.holderId;
+    answer(holder, right());
+    e.apply(as(holder), { type: 'pass', targetId: ids.find((p) => p !== holder)! }, t);
+    expect(view().readUntil).toBe(t + (HOLD + READ_MS) * 0.1);
   });
 });

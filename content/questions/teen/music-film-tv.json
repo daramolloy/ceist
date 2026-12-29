@@ -1,0 +1,1872 @@
+[
+  {
+    "id": "teen-music-film-tv-001",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In the Harry Potter films, what is the name of Harry's snowy owl?",
+    "choices": [
+      "Errol",
+      "Fawkes",
+      "Pigwidgeon",
+      "Hedwig"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Hedwig_(Harry_Potter)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-002",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Hogwarts house is Harry Potter sorted into?",
+    "choices": [
+      "Slytherin",
+      "Hufflepuff",
+      "Gryffindor",
+      "Ravenclaw"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Harry_Potter_(character)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-003",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In Disney's Frozen, what is the name of the talking snowman?",
+    "choices": [
+      "Sven",
+      "Olaf",
+      "Kristoff",
+      "Hans"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Frozen_(2013_film)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-004",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In The Lion King, what is the name of Simba's father?",
+    "choices": [
+      "Mufasa",
+      "Scar",
+      "Rafiki",
+      "Zazu"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/The_Lion_King",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-006",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In Stranger Things, which girl with psychokinetic powers is known by a number?",
+    "choices": [
+      "Seven",
+      "Eleven",
+      "Twelve",
+      "Nine"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Eleven_(Stranger_Things)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-007",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In the Shrek films, what kind of creature is Shrek?",
+    "choices": [
+      "A troll",
+      "A giant",
+      "A goblin",
+      "An ogre"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Shrek_(character)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-008",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Pixar film takes place inside the head of a girl called Riley?",
+    "choices": [
+      "Soul",
+      "Inside Out",
+      "Coco",
+      "Up"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Inside_Out_(2015_film)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-009",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In Star Wars, who is revealed to be Luke Skywalker's father?",
+    "choices": [
+      "Obi-Wan Kenobi",
+      "Han Solo",
+      "Darth Vader",
+      "Emperor Palpatine"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Darth_Vader",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-011",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In the Avengers films, which villain collects the Infinity Stones?",
+    "choices": [
+      "Ultron",
+      "Loki",
+      "Thanos",
+      "Red Skull"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Infinity_Stones",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-013",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which instrument has 88 keys on a standard full-size model?",
+    "choices": [
+      "Organ",
+      "Piano",
+      "Accordion",
+      "Harpsichord"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Piano",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-014",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which singer released the 2019 hit 'Bad Guy'?",
+    "choices": [
+      "Billie Eilish",
+      "Olivia Rodrigo",
+      "Dua Lipa",
+      "Lorde"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Bad_Guy_(Billie_Eilish_song)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-015",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which singer released the 2017 hit 'Shape of You'?",
+    "choices": [
+      "Ed Sheeran",
+      "Sam Smith",
+      "Lewis Capaldi",
+      "Shawn Mendes"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Shape_of_You",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-016",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Singer Lewis Capaldi comes from which country?",
+    "choices": [
+      "Scotland",
+      "Wales",
+      "Ireland",
+      "England"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Lewis_Capaldi",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-017",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the name of the backwards-gliding dance move made famous by Michael Jackson?",
+    "choices": [
+      "The moonwalk",
+      "The robot",
+      "The floss",
+      "The running man"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Moonwalk_(dance)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-018",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which band was nicknamed the Fab Four?",
+    "choices": [
+      "The Rolling Stones",
+      "The Beatles",
+      "Queen",
+      "The Kinks"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/The_Beatles",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-019",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In music, what does DJ stand for?",
+    "choices": [
+      "Digital jukebox",
+      "Dance judge",
+      "Disc jockey",
+      "Disc juggler"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Disc_jockey",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-020",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The trumpet belongs to which family of instruments?",
+    "choices": [
+      "Brass",
+      "Woodwind",
+      "Strings",
+      "Percussion"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Trumpet",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-022",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In The Lord of the Rings, which hobbit sets out to destroy the One Ring?",
+    "choices": [
+      "Frodo Baggins",
+      "Bilbo Baggins",
+      "Merry Brandybuck",
+      "Pippin Took"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Frodo_Baggins",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-023",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In SpongeBob SquarePants, what kind of house does SpongeBob live in?",
+    "choices": [
+      "A coconut",
+      "A seashell",
+      "A rock",
+      "A pineapple"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/SpongeBob_SquarePants_(character)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-024",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The cartoon dog Bluey comes from which country?",
+    "choices": [
+      "Australia",
+      "New Zealand",
+      "England",
+      "Canada"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Bluey_(TV_series)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-025",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "The animation company Studio Ghibli is based in which country?",
+    "choices": [
+      "South Korea",
+      "China",
+      "Japan",
+      "France"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Studio_Ghibli",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-026",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "From which platform at King's Cross does the Hogwarts Express leave?",
+    "choices": [
+      "Nine and three-quarters",
+      "Seven and a half",
+      "Ten and a quarter",
+      "Three and three-quarters"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Hogwarts_Express",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-027",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which Marvel superhero is the king of Wakanda?",
+    "choices": [
+      "Falcon",
+      "Black Widow",
+      "Storm",
+      "Black Panther"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Black_Panther_(film)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-028",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which city does Batman protect?",
+    "choices": [
+      "Metropolis",
+      "Gotham City",
+      "Star City",
+      "Central City"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Gotham_City",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-029",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In which fictional town is Stranger Things set?",
+    "choices": [
+      "Derry",
+      "Hawkins",
+      "Riverdale",
+      "Springfield"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Stranger_Things",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-030",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In Pixar's Coco, young Miguel dreams of becoming what?",
+    "choices": [
+      "A chef",
+      "A musician",
+      "A footballer",
+      "A painter"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Coco_(2017_film)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-031",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In The Hunger Games, which district does Katniss come from?",
+    "choices": [
+      "District 1",
+      "District 12",
+      "District 7",
+      "District 13"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Katniss_Everdeen",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-032",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is the name of the country in which The Hunger Games is set?",
+    "choices": [
+      "Westeros",
+      "Gilead",
+      "Narnia",
+      "Panem"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/The_Hunger_Games",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-033",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In the Marvel films, how many Infinity Stones are there?",
+    "choices": [
+      "Five",
+      "Seven",
+      "Four",
+      "Six"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Infinity_Stones",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-035",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "One Direction's Niall Horan comes from which Westmeath town?",
+    "choices": [
+      "Athlone",
+      "Tullamore",
+      "Longford",
+      "Mullingar"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Niall_Horan",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-036",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "One Direction were put together on which TV talent show?",
+    "choices": [
+      "Britain's Got Talent",
+      "The X Factor",
+      "The Voice",
+      "Pop Idol"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/One_Direction",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-037",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which band released the single 'Yellow' in 2000?",
+    "choices": [
+      "Keane",
+      "Coldplay",
+      "Snow Patrol",
+      "Muse"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Yellow_(Coldplay_song)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-038",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Danny O'Donoghue is the lead singer of which Dublin band?",
+    "choices": [
+      "Kodaline",
+      "The Coronas",
+      "The Script",
+      "Picture This"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/The_Script",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-039",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Taylor Swift's 2014 album shares its name with the year she was born. What is it called?",
+    "choices": [
+      "1991",
+      "1987",
+      "1993",
+      "1989"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/1989_(album)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-040",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which singer released the 2021 debut album Sour?",
+    "choices": [
+      "Olivia Rodrigo",
+      "Billie Eilish",
+      "Sabrina Carpenter",
+      "Gracie Abrams"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Sour_(album)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-041",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The K-pop group whose fans call themselves the ARMY is called what?",
+    "choices": [
+      "Blackpink",
+      "EXO",
+      "BTS",
+      "Twice"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/BTS",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-042",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which rapper starred in the 2002 film 8 Mile?",
+    "choices": [
+      "Eminem",
+      "50 Cent",
+      "Dr. Dre",
+      "Snoop Dogg"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/8_Mile_(film)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-043",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In music, what does the instruction 'forte' mean?",
+    "choices": [
+      "Play loudly",
+      "Play softly",
+      "Play quickly",
+      "Play slowly"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Dynamics_(music)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-044",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which director made both Titanic and Avatar?",
+    "choices": [
+      "Steven Spielberg",
+      "Christopher Nolan",
+      "James Cameron",
+      "Ridley Scott"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/James_Cameron",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-045",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Christopher Nolan film is about thieves who steal secrets from people's dreams?",
+    "choices": [
+      "Interstellar",
+      "Tenet",
+      "Memento",
+      "Inception"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Inception",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-046",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "The Lord of the Rings film trilogy was mostly filmed in which country?",
+    "choices": [
+      "New Zealand",
+      "Australia",
+      "Ireland",
+      "Canada"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings_(film_series)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-047",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In Quidditch, which position does Harry Potter play?",
+    "choices": [
+      "Keeper",
+      "Beater",
+      "Seeker",
+      "Chaser"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Quidditch",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-048",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In the Netflix series Wednesday, which school does Wednesday Addams attend?",
+    "choices": [
+      "Hogwarts",
+      "Ravenswood School",
+      "Hawkins High",
+      "Nevermore Academy"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Wednesday_(TV_series)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-049",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In Star Wars, what species is Chewbacca?",
+    "choices": [
+      "Ewok",
+      "Jawa",
+      "Hutt",
+      "Wookiee"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Chewbacca",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-050",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What was Pixar's first full-length feature film, released in 1995?",
+    "choices": [
+      "A Bug's Life",
+      "Monsters, Inc.",
+      "Toy Story",
+      "Cars"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Pixar",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-051",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which cartoon mouse made his big debut in Steamboat Willie in 1928?",
+    "choices": [
+      "Jerry",
+      "Mighty Mouse",
+      "Mickey Mouse",
+      "Speedy Gonzales"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Steamboat_Willie",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-052",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Spider-Man's alter ego Peter Parker takes photos for which newspaper?",
+    "choices": [
+      "The Daily Planet",
+      "The Daily Bugle",
+      "The Gotham Gazette",
+      "The New York Herald"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Daily_Bugle",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-053",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The DeLorean car, made famous by Back to the Future, was built in a factory near which city?",
+    "choices": [
+      "Dublin",
+      "Cork",
+      "Belfast",
+      "Glasgow"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/DMC_DeLorean",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-054",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "How many lines make up a standard musical stave?",
+    "choices": [
+      "Four",
+      "Six",
+      "Five",
+      "Seven"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Staff_(music)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-055",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "A metronome helps a musician to keep what steady?",
+    "choices": [
+      "The tuning",
+      "The volume",
+      "The key",
+      "The tempo"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Metronome",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-056",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The pop band Picture This come from which County Kildare town?",
+    "choices": [
+      "Naas",
+      "Athy",
+      "Newbridge",
+      "Maynooth"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Picture_This_(band)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-057",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Billie Eilish writes and produces her music with her brother. What is his name?",
+    "choices": [
+      "Phineas",
+      "Fraser",
+      "Finneas",
+      "Felix"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Finneas_O%27Connell",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-058",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which singer performed as the alien rock star Ziggy Stardust?",
+    "choices": [
+      "Elton John",
+      "David Bowie",
+      "Freddie Mercury",
+      "Prince"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Ziggy_Stardust",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-059",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Although it is made of metal, the saxophone belongs to which family of instruments?",
+    "choices": [
+      "Woodwind",
+      "Brass",
+      "Percussion",
+      "Strings"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Saxophone",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-060",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In music, what does the tempo marking 'allegro' mean?",
+    "choices": [
+      "Fast and lively",
+      "Slow and calm",
+      "Very quiet",
+      "Getting louder"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Tempo",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-061",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Who directed the 2023 film Barbie?",
+    "choices": [
+      "Greta Gerwig",
+      "Sofia Coppola",
+      "Kathryn Bigelow",
+      "Olivia Wilde"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Barbie_(film)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-062",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In Friends, what is Ross Geller's job?",
+    "choices": [
+      "Chef",
+      "Lawyer",
+      "Actor",
+      "Palaeontologist"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Ross_Geller",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-063",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In the American version of The Office, what is the name of the paper company?",
+    "choices": [
+      "Dunder Mifflin",
+      "Wernham Hogg",
+      "Vance Refrigeration",
+      "Sterling Cooper"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Dunder_Mifflin",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-064",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In the cartoon Bluey, what breed of dog is Bluey?",
+    "choices": [
+      "Kelpie",
+      "Border Collie",
+      "Blue Heeler",
+      "Dingo"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Bluey_(TV_series)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-065",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In Doctor Who, what is the name of the Doctor's home planet?",
+    "choices": [
+      "Skaro",
+      "Mondas",
+      "Trenzalore",
+      "Gallifrey"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Gallifrey",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-066",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which animation studio uses a hopping desk lamp in its logo?",
+    "choices": [
+      "DreamWorks",
+      "Illumination",
+      "Pixar",
+      "Studio Ghibli"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Luxo_Jr.",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-067",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Bollywood, the Hindi-language film industry, is centred on which Indian city?",
+    "choices": [
+      "Delhi",
+      "Mumbai",
+      "Kolkata",
+      "Chennai"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Hindi_cinema",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-068",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In film-making, what does CGI stand for?",
+    "choices": [
+      "Computer graphic interface",
+      "Camera-generated illusion",
+      "Colour graded image",
+      "Computer-generated imagery"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Computer-generated_imagery",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-069",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In music, what is a chord made of three notes called?",
+    "choices": [
+      "A trio",
+      "A triad",
+      "A tritone",
+      "An octave"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Triad_(music)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-070",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In the Harry Potter books, what is the name of the Weasley family's home?",
+    "choices": [
+      "Grimmauld Place",
+      "The Burrow",
+      "Shell Cottage",
+      "The Leaky Cauldron"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Places_in_Harry_Potter",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-071",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In Disney's Encanto, which member of the Madrigal family has the gift of super strength?",
+    "choices": [
+      "Isabela",
+      "Dolores",
+      "Mirabel",
+      "Luisa"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Encanto_(film)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-072",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Who wrote the music and words of the hit musical Hamilton?",
+    "choices": [
+      "Andrew Lloyd Webber",
+      "Stephen Sondheim",
+      "Tim Rice",
+      "Lin-Manuel Miranda"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Hamilton_(musical)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-073",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Disney's The Lion King was partly inspired by which Shakespeare play?",
+    "choices": [
+      "Hamlet",
+      "Macbeth",
+      "King Lear",
+      "Othello"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/The_Lion_King",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-074",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The musical West Side Story is a modern retelling of which Shakespeare play?",
+    "choices": [
+      "A Midsummer Night's Dream",
+      "Romeo and Juliet",
+      "The Tempest",
+      "Twelfth Night"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/West_Side_Story",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-075",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Irish singer-songwriter released the 2019 debut album Without Fear?",
+    "choices": [
+      "Dermot Kennedy",
+      "Hozier",
+      "Gavin James",
+      "Hudson Taylor"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Without_Fear_(album)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-076",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Antonio Vivaldi's most famous work is a set of four violin concertos called what?",
+    "choices": [
+      "The Four Elements",
+      "The Four Seasons",
+      "The Four Winds",
+      "The Four Corners"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-077",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What was the first Star Wars film to be released, in 1977, later titled Episode IV?",
+    "choices": [
+      "A New Hope",
+      "The Empire Strikes Back",
+      "Return of the Jedi",
+      "The Phantom Menace"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-078",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Irish actor voiced the lion Aslan in the Narnia films?",
+    "choices": [
+      "Liam Neeson",
+      "Gabriel Byrne",
+      "Pierce Brosnan",
+      "Brendan Gleeson"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Aslan",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-079",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which instrument did the jazz legend Louis Armstrong famously play?",
+    "choices": [
+      "Saxophone",
+      "Trumpet",
+      "Clarinet",
+      "Trombone"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Louis_Armstrong",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-080",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which composer wrote the music for Star Wars, Jaws and the first Harry Potter films?",
+    "choices": [
+      "Hans Zimmer",
+      "John Williams",
+      "Howard Shore",
+      "Danny Elfman"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/John_Williams",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-081",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Studio Ghibli film won the Oscar for Best Animated Feature in 2003?",
+    "choices": [
+      "Spirited Away",
+      "My Neighbour Totoro",
+      "Princess Mononoke",
+      "Howl's Moving Castle"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Spirited_Away",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-082",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "How many semitones are there in one octave?",
+    "choices": [
+      "8",
+      "10",
+      "12",
+      "7"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Octave",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-083",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Uilleann pipes are filled with air using what?",
+    "choices": [
+      "The player's breath",
+      "Bellows strapped to the arm",
+      "A foot pump",
+      "A hand crank"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Uilleann_pipes",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-084",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which company bought Marvel Entertainment in 2009?",
+    "choices": [
+      "Warner Bros.",
+      "Sony",
+      "Universal",
+      "Disney"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Marvel_Entertainment",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-085",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Who composed the music for the musical The Phantom of the Opera?",
+    "choices": [
+      "Tim Rice",
+      "Stephen Sondheim",
+      "Andrew Lloyd Webber",
+      "Claude-Michel Schönberg"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(1986_musical)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-086",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The musical Les Misérables is based on a novel by which writer?",
+    "choices": [
+      "Alexandre Dumas",
+      "Victor Hugo",
+      "Émile Zola",
+      "Charles Dickens"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables_(musical)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-087",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The teen film 10 Things I Hate About You is based on which Shakespeare play?",
+    "choices": [
+      "Much Ado About Nothing",
+      "Twelfth Night",
+      "As You Like It",
+      "The Taming of the Shrew"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/10_Things_I_Hate_About_You",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-088",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which 1927 film is often called the first feature-length 'talkie', with synchronised dialogue?",
+    "choices": [
+      "The Jazz Singer",
+      "Metropolis",
+      "Wings",
+      "Steamboat Willie"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/The_Jazz_Singer",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-089",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which 1939 film, starring Judy Garland, switches from sepia to Technicolor when its heroine lands in a magical land?",
+    "choices": [
+      "Gone with the Wind",
+      "Snow White",
+      "Fantasia",
+      "The Wizard of Oz"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/The_Wizard_of_Oz",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-090",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Irish singer-songwriter released the 2023 album Unreal Unearth?",
+    "choices": [
+      "Dermot Kennedy",
+      "Niall Horan",
+      "Hozier",
+      "Glen Hansard"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Unreal_Unearth",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-091",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In Back to the Future, what speed must the DeLorean reach to travel through time?",
+    "choices": [
+      "100 mph",
+      "77 mph",
+      "121 mph",
+      "88 mph"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/DeLorean_time_machine",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-092",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The TV music channel MTV launched in which year, with 'Video Killed the Radio Star' as its first video?",
+    "choices": [
+      "1976",
+      "1985",
+      "1990",
+      "1981"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/MTV",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-093",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Italian composer wrote the operas Madama Butterfly and La Bohème?",
+    "choices": [
+      "Giuseppe Verdi",
+      "Gioachino Rossini",
+      "Antonio Vivaldi",
+      "Giacomo Puccini"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Giacomo_Puccini",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-094",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which film won the first ever Oscar for Best Animated Feature, in 2002?",
+    "choices": [
+      "Monsters, Inc.",
+      "Ice Age",
+      "Shrek",
+      "Lilo & Stitch"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Animated_Feature",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-095",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which Irish actor played the villain Scarecrow in the 2005 film Batman Begins?",
+    "choices": [
+      "Liam Neeson",
+      "Cillian Murphy",
+      "Colin Farrell",
+      "Brendan Gleeson"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Batman_Begins",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-096",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Roughly how many strings does a modern concert pedal harp have?",
+    "choices": [
+      "21",
+      "34",
+      "47",
+      "60"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Pedal_harp",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-097",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which composer wrote the 'From the New World' Symphony in 1893?",
+    "choices": [
+      "Antonín Dvořák",
+      "Bedřich Smetana",
+      "Gustav Mahler",
+      "Johannes Brahms"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Symphony_No._9_(Dvo%C5%99%C3%A1k)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-098",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which composer's ballet The Rite of Spring caused uproar at its Paris premiere in 1913?",
+    "choices": [
+      "Claude Debussy",
+      "Igor Stravinsky",
+      "Maurice Ravel",
+      "Sergei Prokofiev"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/The_Rite_of_Spring",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-099",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In music, what does the Italian marking 'rallentando' tell a player to do?",
+    "choices": [
+      "Get gradually louder",
+      "Speed up gradually",
+      "Slow down gradually",
+      "Play short and detached"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Tempo",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-100",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which 1927 silent film won the award now counted as the first Best Picture Oscar, in 1929?",
+    "choices": [
+      "Metropolis",
+      "The Kid",
+      "All Quiet on the Western Front",
+      "Wings"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Wings_(1927_film)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-101",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who composed the opera Carmen, set in Seville?",
+    "choices": [
+      "Georges Bizet",
+      "Giuseppe Verdi",
+      "Wolfgang Amadeus Mozart",
+      "Gioachino Rossini"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Carmen",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-102",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In 1959, Berry Gordy founded the record label that became Motown in which US city?",
+    "choices": [
+      "Chicago",
+      "Detroit",
+      "Memphis",
+      "New York"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Motown",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-103",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "How many violins are there in a classical string quartet?",
+    "choices": [
+      "One",
+      "Three",
+      "Two",
+      "Four"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/String_quartet",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-104",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which clef is also known as the G clef?",
+    "choices": [
+      "The bass clef",
+      "The alto clef",
+      "The percussion clef",
+      "The treble clef"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Clef",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-105",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Orson Welles directed and starred in which 1941 film about a wealthy newspaper publisher?",
+    "choices": [
+      "Citizen Kane",
+      "Casablanca",
+      "The Maltese Falcon",
+      "Sunset Boulevard"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Citizen_Kane",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-106",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which cartoonist created The Simpsons?",
+    "choices": [
+      "Seth MacFarlane",
+      "Matt Groening",
+      "Mike Judge",
+      "Trey Parker"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Matt_Groening",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-107",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Graceland, a mansion in Memphis, Tennessee, was the home of which singer?",
+    "choices": [
+      "Johnny Cash",
+      "Frank Sinatra",
+      "Elvis Presley",
+      "Buddy Holly"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Graceland",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-108",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The Golden Lion is the highest prize at which film festival?",
+    "choices": [
+      "Cannes",
+      "Berlin",
+      "Toronto",
+      "Venice"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Golden_Lion",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-109",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which English composer wrote The Planets, a seven-movement orchestral suite?",
+    "choices": [
+      "Gustav Holst",
+      "Edward Elgar",
+      "Ralph Vaughan Williams",
+      "Benjamin Britten"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/The_Planets",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-110",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Andrew Lloyd Webber musical is based on a book of poems by T. S. Eliot?",
+    "choices": [
+      "Evita",
+      "Cats",
+      "Starlight Express",
+      "Joseph and the Amazing Technicolor Dreamcoat"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Cats_(musical)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-111",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Bristol animation studio created Wallace and Gromit?",
+    "choices": [
+      "Pixar",
+      "Laika",
+      "Aardman Animations",
+      "Cartoon Saloon"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Aardman_Animations",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-112",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Who directed the 'Dollars' westerns starring Clint Eastwood, including The Good, the Bad and the Ugly?",
+    "choices": [
+      "John Ford",
+      "Federico Fellini",
+      "Sam Peckinpah",
+      "Sergio Leone"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Dollars_Trilogy",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-113",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Saoirse Ronan was nominated for Best Actress for which 2017 film, Greta Gerwig's solo directing debut?",
+    "choices": [
+      "Lady Bird",
+      "Little Women",
+      "Brooklyn",
+      "Atonement"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Lady_Bird_(film)",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-114",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The famous musician Yo-Yo Ma is best known for playing which instrument?",
+    "choices": [
+      "Violin",
+      "Cello",
+      "Piano",
+      "Viola"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Yo-Yo_Ma",
+    "checked": true
+  },
+  {
+    "id": "teen-music-film-tv-117",
+    "level": "teen",
+    "category": "music-film-tv",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which short film from Northern Ireland, about two estranged brothers after their mother dies, won the 2023 Oscar for Best Live Action Short?",
+    "choices": [
+      "An Irish Goodbye",
+      "Late Afternoon",
+      "Head over Heels",
+      "The Quiet Girl"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/An_Irish_Goodbye",
+    "checked": true
+  }
+]

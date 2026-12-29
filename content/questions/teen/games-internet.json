@@ -1,0 +1,1651 @@
+[
+  {
+    "id": "teen-games-internet-001",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In Minecraft, what is the name of the green mob that sneaks up and explodes?",
+    "choices": [
+      "Zombie",
+      "Creeper",
+      "Enderman",
+      "Slime"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Creeper_(Minecraft)",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-002",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the name of the hero of The Legend of Zelda games?",
+    "choices": [
+      "Zelda",
+      "Ganon",
+      "Navi",
+      "Link"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Link_(The_Legend_of_Zelda)",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-003",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which company created Super Mario?",
+    "choices": [
+      "Sega",
+      "Sony",
+      "Nintendo",
+      "Atari"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Mario",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-004",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the name of Mario's taller brother, who wears green?",
+    "choices": [
+      "Luigi",
+      "Wario",
+      "Toad",
+      "Yoshi"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Luigi_(character)",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-005",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which yellow electric Pokémon is Ash Ketchum's partner in the TV series?",
+    "choices": [
+      "Raichu",
+      "Jolteon",
+      "Pikachu",
+      "Pichu"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Pikachu",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-006",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Sonic the Hedgehog is the mascot of which games company?",
+    "choices": [
+      "Sega",
+      "Nintendo",
+      "Sony",
+      "Atari"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(character)",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-007",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In Pac-Man, what chases Pac-Man around the maze?",
+    "choices": [
+      "Zombies",
+      "Robots",
+      "Aliens",
+      "Ghosts"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Pac-Man",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-008",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the name of the princess Mario often has to rescue?",
+    "choices": [
+      "Princess Peach",
+      "Princess Daisy",
+      "Princess Zelda",
+      "Princess Rosalina"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Princess_Peach",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-009",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In which game do players jump out of a Battle Bus onto an island?",
+    "choices": [
+      "PUBG",
+      "Apex Legends",
+      "Rocket League",
+      "Fortnite"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Fortnite_Battle_Royale",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-010",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which company makes the PlayStation consoles?",
+    "choices": [
+      "Sony",
+      "Microsoft",
+      "Nintendo",
+      "Sega"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/PlayStation",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-011",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the name of the virtual currency used in Roblox?",
+    "choices": [
+      "Robux",
+      "V-Bucks",
+      "Rubles",
+      "Gems"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Roblox",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-012",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In Among Us, what are the secret saboteurs called?",
+    "choices": [
+      "Traitors",
+      "Spies",
+      "Mafia",
+      "Impostors"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Among_Us",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-013",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which of these first-generation starter Pokémon is a Fire type?",
+    "choices": [
+      "Squirtle",
+      "Bulbasaur",
+      "Charmander",
+      "Pikachu"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Charmander",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-014",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In gaming, what does RPG stand for?",
+    "choices": [
+      "Role-playing game",
+      "Rapid play game",
+      "Real player gaming",
+      "Random play generator"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Role-playing_video_game",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-015",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In Angry Birds, what animals are the birds trying to defeat?",
+    "choices": [
+      "Cats",
+      "Rats",
+      "Wolves",
+      "Pigs"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Angry_Birds",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-016",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How many guesses do you get to find the word in Wordle?",
+    "choices": [
+      "5",
+      "7",
+      "6",
+      "8"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Wordle",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-017",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which company was started by Larry Page and Sergey Brin?",
+    "choices": [
+      "Google",
+      "Apple",
+      "Amazon",
+      "Yahoo"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Google",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-018",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which app, famous for disappearing messages, has a ghost as its logo?",
+    "choices": [
+      "Instagram",
+      "TikTok",
+      "Snapchat",
+      "WhatsApp"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Snapchat",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-019",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In 2023, the social network Twitter was renamed what?",
+    "choices": [
+      "Threads",
+      "X",
+      "Bluesky",
+      "Meta"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Twitter",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-020",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which country's websites use the internet domain .ie?",
+    "choices": [
+      "Iceland",
+      "India",
+      "Israel",
+      "Ireland"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/.ie",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-021",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the common name for unwanted junk email?",
+    "choices": [
+      "Bugs",
+      "Cookies",
+      "Spam",
+      "Pings"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Email_spam",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-022",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In chess, which piece moves in an L shape?",
+    "choices": [
+      "The knight",
+      "The bishop",
+      "The rook",
+      "The king"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Knight_(chess)",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-023",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which tech company makes the Android operating system?",
+    "choices": [
+      "Apple",
+      "Samsung",
+      "Google",
+      "Microsoft"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Android_(operating_system)",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-024",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "In text speak, what does LOL stand for?",
+    "choices": [
+      "Lots of love",
+      "Laughing out loud",
+      "Lost our luck",
+      "Look out, listen"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/LOL",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-025",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the name of Nintendo's round pink hero who can swallow enemies to copy their powers?",
+    "choices": [
+      "Jigglypuff",
+      "Yoshi",
+      "Kirby",
+      "Toad"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Kirby_(character)",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-026",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is the internet name for someone who posts nasty comments just to upset people?",
+    "choices": [
+      "A troll",
+      "A lurker",
+      "A noob",
+      "A bot"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Internet_troll",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-027",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "How many squares make up each falling piece in Tetris?",
+    "choices": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Tetromino",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-028",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which company makes Fortnite?",
+    "choices": [
+      "Epic Games",
+      "Activision",
+      "Electronic Arts",
+      "Riot Games"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Epic_Games",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-029",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In Minecraft, which block do you need to build a Nether portal frame?",
+    "choices": [
+      "Bedrock",
+      "Netherrack",
+      "Diamond",
+      "Obsidian"
+    ],
+    "answer": 3,
+    "source": "https://minecraft.wiki/w/Nether_portal",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-030",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In Minecraft, which tall, dark mob teleports and gets angry if you look at it?",
+    "choices": [
+      "Enderman",
+      "Creeper",
+      "Wither",
+      "Ghast"
+    ],
+    "answer": 0,
+    "source": "https://minecraft.wiki/w/Enderman",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-031",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which video game series stars the armoured soldier Master Chief?",
+    "choices": [
+      "Gears of War",
+      "Destiny",
+      "Doom",
+      "Halo"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Master_Chief_(Halo)",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-032",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which video game series is set in the kingdom of Hyrule?",
+    "choices": [
+      "Final Fantasy",
+      "The Legend of Zelda",
+      "Pokémon",
+      "Kingdom Hearts"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Hyrule",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-033",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Pokémon Go places Pokémon in the real world on your phone camera using which technology?",
+    "choices": [
+      "Augmented reality",
+      "Virtual reality",
+      "Holograms",
+      "3D printing"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Go",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-034",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In Pokémon, which type of attack is super effective against Water-type Pokémon?",
+    "choices": [
+      "Fire",
+      "Electric",
+      "Ground",
+      "Rock"
+    ],
+    "answer": 1,
+    "source": "https://bulbapedia.bulbagarden.net/wiki/Water_(type)",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-035",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In video games, what does NPC stand for?",
+    "choices": [
+      "New player challenge",
+      "Network player client",
+      "Non-player character",
+      "Non-playable creature"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Non-player_character",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-036",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "As a video game genre, what does FPS stand for?",
+    "choices": [
+      "First-person shooter",
+      "Fast-paced strategy",
+      "Full player simulation",
+      "Free play sport"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/First-person_shooter",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-037",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does HTML, the language of web pages, stand for?",
+    "choices": [
+      "HyperText Markup Language",
+      "High Tech Modern Language",
+      "Hyperlink Text Machine Language",
+      "Home Tool Markup Language"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/HTML",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-038",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does PDF stand for?",
+    "choices": [
+      "Printable Data File",
+      "Public Document Form",
+      "Portable Document Format",
+      "Personal Digital File"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/PDF",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-039",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Facebook was started in 2004 by students at which university?",
+    "choices": [
+      "Stanford",
+      "Harvard",
+      "MIT",
+      "Yale"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Facebook",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-040",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which company bought YouTube in 2006?",
+    "choices": [
+      "Microsoft",
+      "Google",
+      "Yahoo",
+      "Facebook"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/YouTube",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-041",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is the name for a fake email that tries to trick you into giving away your password?",
+    "choices": [
+      "Trolling",
+      "Spoofing",
+      "Pinging",
+      "Phishing"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Phishing",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-042",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "When Amazon started out in the 1990s, what did it sell?",
+    "choices": [
+      "CDs",
+      "Shoes",
+      "Books",
+      "Toys"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Amazon_(company)",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-043",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Steve Jobs founded Apple in 1976 with which other Steve?",
+    "choices": [
+      "Steve Ballmer",
+      "Steve Case",
+      "Steve Chen",
+      "Steve Wozniak"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Apple_Inc.",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-044",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In which year was the first iPhone released?",
+    "choices": [
+      "2005",
+      "2009",
+      "2007",
+      "2010"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-045",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Emoji were first created in which country?",
+    "choices": [
+      "The USA",
+      "South Korea",
+      "Japan",
+      "China"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Emoji",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-046",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In chess, which piece can only ever move diagonally?",
+    "choices": [
+      "The rook",
+      "The knight",
+      "The bishop",
+      "The queen"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Bishop_(chess)",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-047",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "On the classic London Monopoly board, which is the most expensive property?",
+    "choices": [
+      "Mayfair",
+      "Park Lane",
+      "Bond Street",
+      "Oxford Street"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Monopoly_(game)",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-048",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In Scrabble, how many letter tiles does each player hold on their rack?",
+    "choices": [
+      "6",
+      "8",
+      "7",
+      "9"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Scrabble",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-049",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "In internet slang, what does IRL mean?",
+    "choices": [
+      "In real life",
+      "I really laughed",
+      "In rare luck",
+      "Instant reply later"
+    ],
+    "answer": 0,
+    "source": "https://en.wiktionary.org/wiki/IRL",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-050",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What does the slang term FOMO stand for?",
+    "choices": [
+      "Friends of my own",
+      "Fun only, more online",
+      "Fear of missing out",
+      "Find out more online"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Fear_of_missing_out",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-051",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "'Rickrolling' tricks people into watching a 1987 music video by which singer?",
+    "choices": [
+      "Rick James",
+      "Rick Springfield",
+      "Rick Astley",
+      "Ricky Martin"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Rickrolling",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-052",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which Nintendo console, released in 2006, was famous for its motion-sensing remote?",
+    "choices": [
+      "GameCube",
+      "Switch",
+      "Wii",
+      "DS"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Wii",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-053",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "A CAPTCHA test on a website checks that you are what?",
+    "choices": [
+      "Over 18",
+      "Logged in",
+      "Living in Europe",
+      "A human, not a bot"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/CAPTCHA",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-054",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The game Tetris was first created in 1984 in which country?",
+    "choices": [
+      "Japan",
+      "The USA",
+      "Hungary",
+      "The Soviet Union"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Tetris",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-055",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which year was the original Nintendo Switch released?",
+    "choices": [
+      "2015",
+      "2019",
+      "2017",
+      "2013"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-056",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Minecraft was first created by Markus Persson, a programmer from which country?",
+    "choices": [
+      "Denmark",
+      "Norway",
+      "Sweden",
+      "Finland"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Markus_Persson",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-057",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which company bought Mojang, the makers of Minecraft, in 2014?",
+    "choices": [
+      "Google",
+      "Microsoft",
+      "Sony",
+      "Amazon"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Mojang_Studios",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-058",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which video game series follows the Spartan warrior Kratos?",
+    "choices": [
+      "Assassin's Creed",
+      "Devil May Cry",
+      "Dark Souls",
+      "God of War"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Kratos_(God_of_War)",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-059",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The first Pokémon games, Red and Green, came out in 1996 for which console?",
+    "choices": [
+      "NES",
+      "Nintendo 64",
+      "Nintendo DS",
+      "Game Boy"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red_and_Blue",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-060",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which 1972 arcade game was a simple electronic version of table tennis?",
+    "choices": [
+      "Breakout",
+      "Pong",
+      "Asteroids",
+      "Space Invaders"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Pong",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-061",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In 2023, EA's FIFA football game series was renamed what?",
+    "choices": [
+      "EA Sports FC",
+      "EA Football",
+      "FIFA Ultimate",
+      "Pro Evolution Soccer"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/EA_Sports_FC",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-062",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Angry Birds was created by Rovio, a games company from which country?",
+    "choices": [
+      "Sweden",
+      "Norway",
+      "Finland",
+      "Denmark"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Rovio_Entertainment",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-063",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which newspaper bought the word game Wordle in 2022?",
+    "choices": [
+      "The Guardian",
+      "The Washington Post",
+      "The New York Times",
+      "The Irish Times"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Wordle",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-064",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Tim Berners-Lee invented the World Wide Web while working at which research centre?",
+    "choices": [
+      "NASA",
+      "MIT",
+      "IBM",
+      "CERN"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Tim_Berners-Lee",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-065",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which year was Google founded?",
+    "choices": [
+      "1994",
+      "1998",
+      "2001",
+      "2004"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Google",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-066",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The first video ever uploaded to YouTube, in 2005, was filmed where?",
+    "choices": [
+      "At a zoo",
+      "On a beach",
+      "In a kitchen",
+      "In a classroom"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Me_at_the_zoo",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-067",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which company bought Instagram in 2012?",
+    "choices": [
+      "Facebook",
+      "Google",
+      "Twitter",
+      "Microsoft"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Instagram",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-068",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "TikTok was developed by ByteDance, a company founded in which country?",
+    "choices": [
+      "China",
+      "Japan",
+      "South Korea",
+      "Singapore"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/ByteDance",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-069",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "When Twitter launched, what was the maximum number of characters in a tweet?",
+    "choices": [
+      "160",
+      "100",
+      "280",
+      "140"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Twitter",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-070",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In which year was Wikipedia launched?",
+    "choices": [
+      "1997",
+      "2001",
+      "2004",
+      "2008"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Wikipedia",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-071",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What does GIF, the animated image format, stand for?",
+    "choices": [
+      "Graphic Image File",
+      "Graphics Interchange Format",
+      "General Image Format",
+      "Global Interactive Frame"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/GIF",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-072",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which company published the first Call of Duty game in 2003?",
+    "choices": [
+      "Electronic Arts",
+      "Activision",
+      "Ubisoft",
+      "Bungie"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Call_of_Duty",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-073",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In chess, what is the move called where the king and a rook move at the same time?",
+    "choices": [
+      "En passant",
+      "Promotion",
+      "Checkmate",
+      "Castling"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Castling",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-074",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The Rubik's Cube was invented in 1974 in which country?",
+    "choices": [
+      "Czechoslovakia",
+      "Hungary",
+      "Poland",
+      "Austria"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Rubik%27s_Cube",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-075",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which online game platform, where players build and share their own games, launched in 2006?",
+    "choices": [
+      "Minecraft",
+      "Steam",
+      "Fortnite",
+      "Roblox"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Roblox",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-076",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Which online payments company was founded by Irish brothers Patrick and John Collison?",
+    "choices": [
+      "PayPal",
+      "Revolut",
+      "Square",
+      "Stripe"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Stripe,_Inc.",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-077",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What breed of dog appears in the famous 'Doge' meme?",
+    "choices": [
+      "Shiba Inu",
+      "Akita",
+      "Corgi",
+      "Husky"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Doge_(meme)",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-078",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What does VPN stand for?",
+    "choices": [
+      "Verified public node",
+      "Virtual private network",
+      "Visual protocol network",
+      "Virtual personal navigator"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Virtual_private_network",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-079",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "The 1978 arcade hit Space Invaders came from which country?",
+    "choices": [
+      "The USA",
+      "Japan",
+      "The UK",
+      "South Korea"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Space_Invaders",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-080",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "On the internet, what does URL stand for?",
+    "choices": [
+      "Uniform Resource Locator",
+      "Universal Reference Link",
+      "Unified Routing Line",
+      "User Resource Location"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/URL",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-081",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In 1971, which engineer sent the first networked email and chose the @ sign for addresses?",
+    "choices": [
+      "Vint Cerf",
+      "Ray Tomlinson",
+      "Bill Gates",
+      "Tim Berners-Lee"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Ray_Tomlinson",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-082",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which 1993 web browser helped make the web popular by showing pictures alongside text?",
+    "choices": [
+      "Netscape Navigator",
+      "Firefox",
+      "Opera",
+      "Mosaic"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Mosaic_(web_browser)",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-083",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The word 'wiki', as in Wikipedia, means 'quick' in which language?",
+    "choices": [
+      "Māori",
+      "Hawaiian",
+      "Samoan",
+      "Fijian"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Wiki",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-084",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The Steam online games store is run by which company?",
+    "choices": [
+      "Valve",
+      "Epic Games",
+      "Ubisoft",
+      "Electronic Arts"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Steam_(service)",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-085",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "The word 'meme' was first coined by Richard Dawkins in which 1976 book?",
+    "choices": [
+      "The Blind Watchmaker",
+      "The God Delusion",
+      "On the Origin of Species",
+      "The Selfish Gene"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Meme",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-086",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "In 1997, which IBM computer beat world chess champion Garry Kasparov in a match?",
+    "choices": [
+      "Watson",
+      "Deep Blue",
+      "Big Blue",
+      "AlphaZero"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-087",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which DeepMind program beat top Go player Lee Sedol in 2016?",
+    "choices": [
+      "Deep Blue",
+      "AlphaGo",
+      "Watson",
+      "Stockfish"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-088",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Mario first appeared, as a character called Jumpman, in which 1981 arcade game?",
+    "choices": [
+      "Mario Bros.",
+      "Pac-Man",
+      "Galaga",
+      "Donkey Kong"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-089",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Ralph Baer's 1972 Magnavox Odyssey is famous for being the first what?",
+    "choices": [
+      "Handheld console",
+      "Home video game console",
+      "Arcade machine",
+      "Online game"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Magnavox_Odyssey",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-090",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "ARPANET, the 1969 network that grew into the internet, was funded by which organisation?",
+    "choices": [
+      "NASA",
+      "IBM",
+      "The US Department of Defense",
+      "The University of Oxford"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/ARPANET",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-091",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "In which year was Nintendo's original Game Boy released?",
+    "choices": [
+      "1985",
+      "1989",
+      "1993",
+      "1996"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Game_Boy",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-092",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What does the 'http' at the start of a web address stand for?",
+    "choices": [
+      "High Tech Text Process",
+      "HyperText Transfer Protocol",
+      "Home Transfer Tool Protocol",
+      "Hyperlink Text Path"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/HTTP",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-093",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Before it was called Google, what was Larry Page and Sergey Brin's search engine called?",
+    "choices": [
+      "Googol",
+      "PageRank",
+      "SearchBot",
+      "BackRub"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/History_of_Google",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-094",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which Twitter co-founder sent the very first tweet, in 2006?",
+    "choices": [
+      "Evan Williams",
+      "Biz Stone",
+      "Jack Dorsey",
+      "Elon Musk"
+    ],
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/History_of_Twitter",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-095",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which games company makes Candy Crush Saga?",
+    "choices": [
+      "King",
+      "Rovio",
+      "Supercell",
+      "Zynga"
+    ],
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Candy_Crush_Saga",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-096",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What number is Pikachu in the National Pokédex?",
+    "choices": [
+      "1",
+      "25",
+      "151",
+      "100"
+    ],
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Pikachu",
+    "checked": true
+  },
+  {
+    "id": "teen-games-internet-097",
+    "level": "teen",
+    "category": "games-internet",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Nolan Bushnell co-founded which pioneering games company in 1972?",
+    "choices": [
+      "Nintendo",
+      "Sega",
+      "Activision",
+      "Atari"
+    ],
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Atari,_Inc.",
+    "checked": true
+  }
+]

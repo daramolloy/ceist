@@ -7,6 +7,8 @@ import {
   NAME_MAX_LENGTH,
   ROUND_NAMES,
   ROUND_ORDER,
+  DEFAULT_LEVEL,
+  LEVEL_TIME_SCALE,
   type BuzzEventMsg,
   type ChoiceIndex,
   type ClientMessage,
@@ -40,6 +42,20 @@ export const DEFAULT_TIMING = {
 };
 export type Timing = typeof DEFAULT_TIMING;
 
+/**
+ * With the voice on, the phases Timmy talks over run this long instead (times `timingScale`), so most of
+ * his recorded lines fit before the next phase cuts in (the host screen only picks a line that fits the
+ * time left: src/host/audio.ts pickToFit). Measured from content/host/script.json (docs/host.md,
+ * "Timing"). Voice off keeps DEFAULT_TIMING. A phase given in CreateOptions.timing is not stretched.
+ */
+export const VOICE_TIMING: Pick<Timing, VoicePhase> = {
+  intro: 8000,
+  reveal: 5500,
+  scores: 10000,
+  explode: 4500,
+};
+export type VoicePhase = 'intro' | 'reveal' | 'scores' | 'explode';
+
 export const SCORING = {
   /** Right answer: base + bonus * (time left / time allowed). */
   fastest: { base: 500, bonus: 500 },
@@ -63,6 +79,13 @@ export const DEFAULT_QUESTIONS_PER_ROUND: Record<RoundKind, number> = {
   final: 6,
 };
 
+/**
+ * After a bomb pass (by the holder or on the pass timeout), with the voice on, the next question's
+ * read-aloud starts this long after it appears (times `timingScale`), so Timmy's pass quip is heard
+ * before the read. readUntil, the answer gate, the deadline and the fuse all move back by the hold.
+ */
+export const BOMB_PASS_HOLD_MS = 3200;
+
 /** Preferred difficulties per round; widened when the pool runs dry. */
 const DIFFICULTY: Record<RoundKind, number[]> = {
   fastest: [1, 2],
@@ -80,6 +103,10 @@ export interface GameConfig {
   /** Fixed fuse length for every bomb (tests); otherwise random in [fuseMin, fuseMax]. */
   fuseMs: number | null;
   seed: number;
+  /** `timingScale` applied to each question's read-aloud time (tests/e2e speed rooms up). Missing in older rooms = 1. */
+  readScale?: number;
+  /** VOICE_TIMING, scaled: the talked-over phases with the voice on. Missing in older rooms = `timing`. */
+  voiceTiming?: Pick<Timing, VoicePhase>;
 }
 
 export interface CreateOptions {
@@ -107,7 +134,10 @@ interface PlayerData {
 
 interface Live {
   questionId: string;
+  /** When the clock starts: the end of the read-aloud time (readUntil). Timers, drains and speed bonuses run from here. */
   startedAt: number;
+  /** Read-aloud time in ms, ending at startedAt (0 or absent = not read aloud). After a bomb pass a hold comes before it. */
+  readMs?: number;
   limit: number;
   answers: Record<string, { choice: ChoiceIndex; at: number }>;
 }
@@ -173,6 +203,9 @@ export class Engine {
     const scale = o.timingScale ?? 1;
     const timing = { ...DEFAULT_TIMING, ...o.timing };
     for (const k of Object.keys(timing) as (keyof Timing)[]) timing[k] = Math.max(1, Math.round(timing[k] * scale));
+    const voiceTiming = { ...VOICE_TIMING };
+    for (const k of Object.keys(voiceTiming) as VoicePhase[])
+      voiceTiming[k] = o.timing?.[k] != null ? timing[k] : Math.max(timing[k], Math.max(1, Math.round(VOICE_TIMING[k] * scale)));
     const scoring = structuredClone(SCORING);
     for (const k of Object.keys(o.scoring ?? {}) as (keyof Scoring)[]) Object.assign(scoring[k], o.scoring![k]);
     const config: GameConfig = {
@@ -182,13 +215,15 @@ export class Engine {
       scoring,
       fuseMs: o.fuseMs != null ? Math.round(o.fuseMs * scale) : null,
       seed: o.seed ?? Math.floor(Math.random() * 2 ** 31),
+      readScale: scale,
+      voiceTiming,
     };
     return new Engine(
       {
         v: 1,
         config,
         rng: config.seed,
-        settings: { pubMode: false, voice: true, ...o.settings },
+        settings: { pubMode: false, voice: true, level: DEFAULT_LEVEL, ...o.settings },
         phase: 'lobby',
         roundIndex: -1,
         questionNumber: 0,
@@ -207,14 +242,26 @@ export class Engine {
   }
 
   static restore(data: EngineData, questions: Question[]): Engine {
+    data.settings.level ??= DEFAULT_LEVEL;
     return new Engine(data, questions);
   }
 
   private get t() {
     return this.data.config.timing;
   }
+  /** A talked-over phase's length: longer with the voice on (VOICE_TIMING). */
+  private talk(k: VoicePhase): number {
+    return (this.data.settings.voice && this.data.config.voiceTiming?.[k]) || this.t[k];
+  }
   private get s() {
     return this.data.config.scoring;
+  }
+  private get level() {
+    return this.data.settings.level ?? DEFAULT_LEVEL;
+  }
+  /** An answering-phase time, stretched for the level (child x2, teen x1.25). */
+  private ans(k: 'fastest' | 'steal' | 'stealPick' | 'bomb' | 'pass' | 'countdown' | 'final'): number {
+    return Math.max(1, Math.round(this.t[k] * LEVEL_TIME_SCALE[this.level]));
   }
   private get kind(): RoundKind | null {
     return this.data.roundIndex >= 0 ? this.data.config.rounds[this.data.roundIndex] : null;
@@ -270,7 +317,9 @@ export class Engine {
     if (msg.type === 'start' || msg.type === 'next' || msg.type === 'settings') {
       if (actor.role !== 'host') return fail('not_host', 'Only the host screen can do that.');
       if (msg.type === 'settings') {
-        d.settings = { pubMode: msg.pubMode, voice: msg.voice };
+        // the level can only change between games (lobby, or the end screen before "play again")
+        const level = msg.level && (d.phase === 'lobby' || d.phase === 'over') ? msg.level : this.level;
+        d.settings = { pubMode: msg.pubMode, voice: msg.voice, level };
         return { ok: true };
       }
       if (msg.type === 'start') {
@@ -286,6 +335,7 @@ export class Engine {
     if (!p) return fail('not_joined', 'Join the game first.');
     switch (msg.type) {
       case 'buzz':
+        if (d.phase === 'question' && d.live && now < d.live.startedAt) return fail('too_early', 'Listen to the question first!');
         return { ok: true, events: [{ type: 'buzz', playerId: p.id }] };
       case 'answer':
         return this.answer(p, msg.questionId, msg.choice, now);
@@ -320,6 +370,7 @@ export class Engine {
     if (d.phase !== 'question' || !d.live) return fail('wrong_phase', 'No question is open.');
     if (questionId !== d.live.questionId) return fail('stale_question', 'That question is gone.');
     if (this.kind === 'bomb' && d.bomb!.holderId !== p.id) return fail('not_your_turn', 'Only the bomb holder answers.');
+    if (now < d.live.startedAt) return fail('too_early', 'Listen to the question first!');
     if (d.live.answers[p.id]) return fail('already_answered', 'Answer locked in.');
     d.live.answers[p.id] = { choice, at: Math.min(now, d.deadline ?? now) };
     if (this.allAnswered()) this.closeQuestion(now);
@@ -343,7 +394,7 @@ export class Engine {
     const target = this.player(targetId);
     if (!target || target.id === p.id) return fail('bad_target', 'Pass it to someone else.');
     d.bomb!.holderId = target.id;
-    this.askQuestion(now);
+    this.askQuestion(now, false, true);
     return { ok: true };
   }
 
@@ -389,7 +440,7 @@ export class Engine {
         const others = d.players.filter((p) => p.id !== holder);
         const pool = others.filter((p) => p.connected).length ? others.filter((p) => p.connected) : others;
         d.bomb!.holderId = pool[Math.floor(nextRandom(d) * pool.length)].id;
-        this.askQuestion(now);
+        this.askQuestion(now, false, true);
         break;
       }
       case 'reveal':
@@ -424,7 +475,7 @@ export class Engine {
   private intro(index: number, now: number) {
     const d = this.data;
     Object.assign(d, { phase: 'intro', roundIndex: index, questionNumber: 0, live: null, results: null, stealerId: null, bomb: null, rollover: 0 });
-    d.deadline = now + this.t.intro;
+    d.deadline = now + this.talk('intro');
   }
 
   private beginRound(now: number) {
@@ -443,23 +494,38 @@ export class Engine {
       const i = order.findIndex((p) => p.id === prev.holderId);
       holder = order[(i + 1) % order.length];
     }
-    const fuse = d.config.fuseMs ?? Math.round(this.t.fuseMin + nextRandom(d) * (this.t.fuseMax - this.t.fuseMin));
+    // the fuse stretches with the level like the answer timers; reading time never burns it (see askQuestion)
+    const fuse = Math.round(
+      (d.config.fuseMs ?? this.t.fuseMin + nextRandom(d) * (this.t.fuseMax - this.t.fuseMin)) * LEVEL_TIME_SCALE[this.level],
+    );
     d.bomb = { holderId: holder.id, bombNumber: (prev?.bombNumber ?? 0) + 1, fuseAt: now + fuse };
     d.questionNumber = d.bomb.bombNumber;
     d.results = null;
     this.askQuestion(now);
   }
 
-  /** Open a new question. `count` = it is the next numbered question of the round (not a bomb retry). */
-  private askQuestion(now: number, count = false) {
+  /**
+   * Open a new question. `count` = it is the next numbered question of the round (not a bomb retry).
+   * `passed` = the bomb was just passed: hold the read for BOMB_PASS_HOLD_MS so the pass quip is heard.
+   */
+  private askQuestion(now: number, count = false, passed = false) {
     const d = this.data;
     const kind = this.kind!;
     const q = this.pickQuestion(kind);
     if (count) d.questionNumber++;
-    const limit = this.t[kind];
+    const limit = this.ans(kind);
+    // read aloud: Timmy reads first; answers open, and every clock starts, at readUntil
+    const scale = d.config.readScale ?? 1;
+    const readMs = d.settings.voice && q.readMs && q.readMs > 0 ? Math.max(1, Math.round(q.readMs * scale)) : 0;
+    // the hold only matters when there is a read to cut the quip off (readMs > 0 implies voice on)
+    const holdMs = passed && readMs > 0 ? Math.max(1, Math.round(BOMB_PASS_HOLD_MS * scale)) : 0;
+    // live.readMs stays the read itself: the host starts the clip at readUntil - readMs
+    const startedAt = now + holdMs + readMs;
     d.phase = 'question';
-    d.live = { questionId: q.id, startedAt: now, limit, answers: {} };
-    d.deadline = now + limit;
+    d.live = { questionId: q.id, startedAt, readMs, limit, answers: {} };
+    d.deadline = startedAt + limit;
+    // neither the hold nor the read burns the fuse (closeQuestion takes back whatever a skip cuts short)
+    if (kind === 'bomb' && d.bomb) d.bomb.fuseAt += holdMs + readMs;
     d.stealerId = null;
     if (kind !== 'bomb') d.results = null;
   }
@@ -467,8 +533,13 @@ export class Engine {
   private pickQuestion(kind: RoundKind): Question {
     const d = this.data;
     const used = new Set(d.used);
-    const tones = d.settings.pubMode ? ['family', 'pub'] : ['family'];
-    const toned = this.questions.filter((q) => tones.includes(q.tone));
+    const level = this.level;
+    // pub mode only exists at the adult level; child and teen games are family tone from their own bank
+    const tones = level === 'adult' && d.settings.pubMode ? ['family', 'pub'] : ['family'];
+    const pick = (lv: string) => this.questions.filter((q) => tones.includes(q.tone) && (q.level ?? 'adult') === lv);
+    let toned = pick(level);
+    // no questions at this level yet (bank not written): play the adult family bank rather than nothing
+    if (!toned.length) toned = this.questions.filter((q) => q.tone === 'family' && (q.level ?? 'adult') === 'adult');
     const pools = [
       toned.filter((q) => !used.has(q.id) && DIFFICULTY[kind].includes(q.difficulty)),
       toned.filter((q) => !used.has(q.id)),
@@ -526,14 +597,16 @@ export class Engine {
     }
     d.results = res;
     d.live = null;
+    // closed before Timmy finished reading (a host skip): the fuse only keeps credit for reading actually spent
+    if (kind === 'bomb' && d.bomb) d.bomb.fuseAt -= Math.max(0, live.startedAt - now);
 
     if (kind === 'bomb') {
       const holder = d.bomb!.holderId;
       const right = results[0]?.correct;
       if (right && d.players.length > 1) {
         d.phase = 'pass';
-        d.deadline = now + this.t.pass;
-        d.live = { questionId: q.id, startedAt: now, limit: this.t.pass, answers: {} };
+        d.deadline = now + this.ans('pass');
+        d.live = { questionId: q.id, startedAt: now, readMs: 0, limit: this.ans('pass'), answers: {} };
       } else {
         d.bomb!.holderId = holder;
         this.askQuestion(now);
@@ -550,12 +623,12 @@ export class Engine {
       if (fastest) {
         d.phase = 'steal';
         d.stealerId = fastest.id;
-        d.deadline = now + this.t.stealPick;
+        d.deadline = now + this.ans('stealPick');
         return;
       }
     }
     d.phase = 'reveal';
-    d.deadline = now + this.t.reveal;
+    d.deadline = now + this.talk('reveal');
   }
 
   private doSteal(stealer: PlayerData, target: PlayerData, now: number) {
@@ -569,7 +642,7 @@ export class Engine {
     d.results = { ...d.results!, steal };
     d.stealerId = null;
     d.phase = 'reveal';
-    d.deadline = now + this.t.reveal;
+    d.deadline = now + this.talk('reveal');
   }
 
   private explode(at: number) {
@@ -579,7 +652,7 @@ export class Engine {
     d.results = { perPlayer: [], explosion: { playerId: p.id, delta } };
     d.live = null;
     d.phase = 'explode';
-    d.deadline = at + this.t.explode;
+    d.deadline = at + this.talk('explode');
   }
 
   private endRound(now: number) {
@@ -587,7 +660,7 @@ export class Engine {
     d.phase = 'scores';
     d.results = { perPlayer: [], standings: this.standings() };
     d.live = null;
-    d.deadline = now + this.t.scores;
+    d.deadline = now + this.talk('scores');
   }
 
   private gameOver() {
@@ -634,7 +707,12 @@ export class Engine {
     const q = qid && (d.phase === 'question' || d.phase === 'steal' || d.phase === 'pass' || d.phase === 'reveal') ? this.qById.get(qid) : undefined;
     if (q) {
       msg.question = { id: q.id, category: q.category, difficulty: q.difficulty, question: q.question, choices: [...q.choices] };
+      if (q.emoji) msg.question.emoji = [...q.emoji];
       if (d.phase !== 'question') msg.question.answer = q.answer;
+      else if (d.live?.readMs) {
+        msg.question.readMs = d.live.readMs;
+        msg.readUntil = d.live.startedAt;
+      }
     }
     if (d.deadline != null) msg.deadline = d.deadline;
     if (d.results) msg.results = structuredClone(d.results);

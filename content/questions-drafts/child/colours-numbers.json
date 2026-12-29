@@ -1,0 +1,2536 @@
+[
+  {
+    "id": "child-colours-numbers-001",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What colour is a ripe banana?",
+    "choices": [
+      "Blue",
+      "Red",
+      "Yellow",
+      "Purple"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🟦",
+      "🟥",
+      "🟨",
+      "🟪"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Banana",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-002",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What colour is grass?",
+    "choices": [
+      "Red",
+      "Green",
+      "Blue",
+      "Orange"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🟥",
+      "🟩",
+      "🟦",
+      "🟧"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Green",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-003",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What colour is the sky on a sunny day?",
+    "choices": [
+      "Green",
+      "Red",
+      "Blue",
+      "Brown"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🟩",
+      "🟥",
+      "🟦",
+      "🟫"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Diffuse_sky_radiation",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-004",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What colour is snow?",
+    "choices": [
+      "Black",
+      "White",
+      "Green",
+      "Red"
+    ],
+    "answer": 1,
+    "emoji": [
+      "⬛",
+      "⬜",
+      "🟩",
+      "🟥"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Snow",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-005",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What colour is a ripe strawberry?",
+    "choices": [
+      "Red",
+      "Blue",
+      "Yellow",
+      "Black"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🟥",
+      "🟦",
+      "🟨",
+      "⬛"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Strawberry",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-006",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What colour is coal?",
+    "choices": [
+      "Black",
+      "White",
+      "Yellow",
+      "Pink"
+    ],
+    "answer": 0,
+    "emoji": [
+      "⬛",
+      "⬜",
+      "🟨",
+      "🩷"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Coal",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-007",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Mix red and yellow paint. What colour do you get?",
+    "choices": [
+      "Green",
+      "Purple",
+      "Orange",
+      "Blue"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🟩",
+      "🟪",
+      "🟧",
+      "🟦"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Secondary_color",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-008",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Mix blue and yellow paint. What colour do you get?",
+    "choices": [
+      "Green",
+      "Orange",
+      "Purple",
+      "Pink"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🟩",
+      "🟧",
+      "🟪",
+      "🩷"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Secondary_color",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-009",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Mix red and blue paint. What colour do you get?",
+    "choices": [
+      "Green",
+      "Orange",
+      "Yellow",
+      "Purple"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🟩",
+      "🟧",
+      "🟨",
+      "🟪"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Secondary_color",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-010",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Mix red and white paint. What colour do you get?",
+    "choices": [
+      "Purple",
+      "Orange",
+      "Pink",
+      "Green"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🟪",
+      "🟧",
+      "🩷",
+      "🟩"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tints_and_shades",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-011",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Mix black and white paint. What colour do you get?",
+    "choices": [
+      "Pink",
+      "Grey",
+      "Brown",
+      "Yellow"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🩷",
+      "🩶",
+      "🟫",
+      "🟨"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Grey",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-012",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What colour is the middle of a daisy?",
+    "choices": [
+      "Blue",
+      "Black",
+      "Yellow",
+      "Pink"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🟦",
+      "⬛",
+      "🟨",
+      "🩷"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bellis_perennis",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-013",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What colour are most leaves in summer?",
+    "choices": [
+      "Blue",
+      "Pink",
+      "Green",
+      "Black"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🟦",
+      "🩷",
+      "🟩",
+      "⬛"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Chlorophyll",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-014",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What colour is milk chocolate?",
+    "choices": [
+      "Green",
+      "Brown",
+      "Blue",
+      "Orange"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🟩",
+      "🟫",
+      "🟦",
+      "🟧"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Chocolate",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-015",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What colour is milk?",
+    "choices": [
+      "White",
+      "Green",
+      "Blue",
+      "Red"
+    ],
+    "answer": 0,
+    "emoji": [
+      "⬜",
+      "🟩",
+      "🟦",
+      "🟥"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Milk",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-016",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What colour is an orange?",
+    "choices": [
+      "Orange",
+      "Blue",
+      "Purple",
+      "Pink"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🟧",
+      "🟦",
+      "🟪",
+      "🩷"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Orange_(colour)",
+    "checked": false,
+    "note": "The colour orange is named after the fruit."
+  },
+  {
+    "id": "child-colours-numbers-017",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "How many colours are in a rainbow?",
+    "choices": [
+      "Three",
+      "Five",
+      "Ten",
+      "Seven"
+    ],
+    "answer": 3,
+    "emoji": [
+      "3️⃣",
+      "5️⃣",
+      "🔟",
+      "7️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rainbow",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-018",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which colour is at the top of a rainbow?",
+    "choices": [
+      "Green",
+      "Red",
+      "Blue",
+      "Purple"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🟩",
+      "🟥",
+      "🟦",
+      "🟪"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rainbow",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-019",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which of these colours is not in a rainbow?",
+    "choices": [
+      "Red",
+      "Yellow",
+      "Green",
+      "Brown"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🟥",
+      "🟨",
+      "🟩",
+      "🟫"
+    ],
+    "source": "https://en.wikipedia.org/wiki/ROYGBIV",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-020",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which colour is in the very middle of a rainbow?",
+    "choices": [
+      "Red",
+      "Green",
+      "Purple",
+      "Pink"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🟥",
+      "🟩",
+      "🟪",
+      "🩷"
+    ],
+    "source": "https://en.wikipedia.org/wiki/ROYGBIV",
+    "checked": false,
+    "note": "Red, orange, yellow, green, blue, indigo, violet: green is in the middle."
+  },
+  {
+    "id": "child-colours-numbers-021",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which traffic light colour means stop?",
+    "choices": [
+      "Red",
+      "Green",
+      "Blue",
+      "Purple"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🔴",
+      "🟢",
+      "🔵",
+      "🟣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Traffic_light",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-022",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What colour are fluffy clouds on a sunny day?",
+    "choices": [
+      "White",
+      "Green",
+      "Red",
+      "Orange"
+    ],
+    "answer": 0,
+    "emoji": [
+      "⬜",
+      "🟩",
+      "🟥",
+      "🟧"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cloud",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-023",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What colour is a crow?",
+    "choices": [
+      "White",
+      "Black",
+      "Yellow",
+      "Pink"
+    ],
+    "answer": 1,
+    "emoji": [
+      "⬜",
+      "⬛",
+      "🟨",
+      "🩷"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Carrion_crow",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-024",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What colour is an elephant?",
+    "choices": [
+      "Grey",
+      "Pink",
+      "Green",
+      "Blue"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🩶",
+      "🩷",
+      "🟩",
+      "🟦"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Elephant",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-025",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What colour is a penguin's tummy?",
+    "choices": [
+      "White",
+      "Green",
+      "Red",
+      "Blue"
+    ],
+    "answer": 0,
+    "emoji": [
+      "⬜",
+      "🟩",
+      "🟥",
+      "🟦"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Penguin",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-026",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What colour is a lime?",
+    "choices": [
+      "Red",
+      "Blue",
+      "Purple",
+      "Green"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🟥",
+      "🟦",
+      "🟪",
+      "🟩"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Lime_(fruit)",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-027",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What colour is a pumpkin?",
+    "choices": [
+      "Orange",
+      "Blue",
+      "Pink",
+      "Black"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🟧",
+      "🟦",
+      "🩷",
+      "⬛"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pumpkin",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-028",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What colour is an emerald?",
+    "choices": [
+      "Red",
+      "Green",
+      "Blue",
+      "Yellow"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🟥",
+      "🟩",
+      "🟦",
+      "🟨"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Emerald",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-029",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What colour is a ruby?",
+    "choices": [
+      "Green",
+      "Red",
+      "Blue",
+      "Yellow"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🟩",
+      "🟥",
+      "🟦",
+      "🟨"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ruby",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-030",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What colour is a ripe blackberry?",
+    "choices": [
+      "Yellow",
+      "White",
+      "Black",
+      "Orange"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🟨",
+      "⬜",
+      "⬛",
+      "🟧"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Blackberry",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-031",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What colour is an egg yolk?",
+    "choices": [
+      "Blue",
+      "Yellow",
+      "Green",
+      "Black"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🟦",
+      "🟨",
+      "🟩",
+      "⬛"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Yolk",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-032",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What colour is broccoli?",
+    "choices": [
+      "Green",
+      "Red",
+      "Blue",
+      "Pink"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🟩",
+      "🟥",
+      "🟦",
+      "🩷"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Broccoli",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-033",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What colour is a dandelion flower?",
+    "choices": [
+      "Blue",
+      "Yellow",
+      "Purple",
+      "Black"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🟦",
+      "🟨",
+      "🟪",
+      "⬛"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Taraxacum",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-034",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What colour are lavender flowers?",
+    "choices": [
+      "Red",
+      "Purple",
+      "Orange",
+      "Green"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🟥",
+      "🟪",
+      "🟧",
+      "🟩"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Lavandula",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-035",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What colour are the stars on the European flag?",
+    "choices": [
+      "Red",
+      "White",
+      "Yellow",
+      "Green"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🟥",
+      "⬜",
+      "🟨",
+      "🟩"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Europe",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-036",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What colour are most bananas before they are ripe?",
+    "choices": [
+      "Purple",
+      "Pink",
+      "Blue",
+      "Green"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🟪",
+      "🩷",
+      "🟦",
+      "🟩"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Banana",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-037",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What colour is a lemon?",
+    "choices": [
+      "Purple",
+      "Blue",
+      "Pink",
+      "Yellow"
+    ],
+    "answer": 3,
+    "emoji": [
+      "🟪",
+      "🟦",
+      "🩷",
+      "🟨"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Lemon",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-038",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What colour is a sheep's wool, most of the time?",
+    "choices": [
+      "Green",
+      "Blue",
+      "White",
+      "Orange"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🟩",
+      "🟦",
+      "⬜",
+      "🟧"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sheep",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-039",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What colour is the sky at night?",
+    "choices": [
+      "Black",
+      "Yellow",
+      "Pink",
+      "Green"
+    ],
+    "answer": 0,
+    "emoji": [
+      "⬛",
+      "🟨",
+      "🩷",
+      "🟩"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Night_sky",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-040",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What colour is a ripe raspberry?",
+    "choices": [
+      "Blue",
+      "Green",
+      "Red",
+      "White"
+    ],
+    "answer": 2,
+    "emoji": [
+      "🟦",
+      "🟩",
+      "🟥",
+      "⬜"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Raspberry",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-041",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "How many primary colours are there in paint?",
+    "choices": [
+      "Two",
+      "Four",
+      "Three",
+      "Six"
+    ],
+    "answer": 2,
+    "emoji": [
+      "2️⃣",
+      "4️⃣",
+      "3️⃣",
+      "6️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Primary_color",
+    "checked": false,
+    "note": "Red, yellow and blue."
+  },
+  {
+    "id": "child-colours-numbers-042",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which shape is round with no corners?",
+    "choices": [
+      "Square",
+      "Triangle",
+      "Star",
+      "Circle"
+    ],
+    "answer": 3,
+    "emoji": [
+      "⬜",
+      "🔺",
+      "⭐",
+      "⚪"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Circle",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-043",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which shape has three sides?",
+    "choices": [
+      "Triangle",
+      "Square",
+      "Circle",
+      "Star"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🔺",
+      "⬜",
+      "⚪",
+      "⭐"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Triangle",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-044",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which shape has four sides all the same length?",
+    "choices": [
+      "Triangle",
+      "Square",
+      "Circle",
+      "Heart"
+    ],
+    "answer": 1,
+    "emoji": [
+      "🔺",
+      "⬜",
+      "⚪",
+      "❤️"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Square",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-045",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "How many corners does a square have?",
+    "choices": [
+      "Three",
+      "Four",
+      "Five",
+      "Six"
+    ],
+    "answer": 1,
+    "emoji": [
+      "3️⃣",
+      "4️⃣",
+      "5️⃣",
+      "6️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Square",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-046",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "How many sides does a hexagon have?",
+    "choices": [
+      "Five",
+      "Eight",
+      "Four",
+      "Six"
+    ],
+    "answer": 3,
+    "emoji": [
+      "5️⃣",
+      "8️⃣",
+      "4️⃣",
+      "6️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hexagon",
+    "checked": false,
+    "note": "Honeycomb cells are hexagons."
+  },
+  {
+    "id": "child-colours-numbers-047",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What shape is a stop sign?",
+    "choices": [
+      "Octagon",
+      "Circle",
+      "Triangle",
+      "Heart"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🛑",
+      "⚪",
+      "🔺",
+      "❤️"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Stop_sign",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-048",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "How many sides does an octagon have?",
+    "choices": [
+      "Eight",
+      "Six",
+      "Five",
+      "Ten"
+    ],
+    "answer": 0,
+    "emoji": [
+      "8️⃣",
+      "6️⃣",
+      "5️⃣",
+      "🔟"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Octagon",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-049",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What shape is a wheel?",
+    "choices": [
+      "Square",
+      "Triangle",
+      "Star",
+      "Circle"
+    ],
+    "answer": 3,
+    "emoji": [
+      "⬜",
+      "🔺",
+      "⭐",
+      "⚪"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Wheel",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-050",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "How many sides does a rectangle have?",
+    "choices": [
+      "Three",
+      "Five",
+      "Six",
+      "Four"
+    ],
+    "answer": 3,
+    "emoji": [
+      "3️⃣",
+      "5️⃣",
+      "6️⃣",
+      "4️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rectangle",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-051",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "Which shape do people draw to show love?",
+    "choices": [
+      "Square",
+      "Triangle",
+      "Heart",
+      "Circle"
+    ],
+    "answer": 2,
+    "emoji": [
+      "⬜",
+      "🔺",
+      "❤️",
+      "⚪"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Heart_symbol",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-052",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which shape has five points?",
+    "choices": [
+      "Circle",
+      "Star",
+      "Square",
+      "Heart"
+    ],
+    "answer": 1,
+    "emoji": [
+      "⚪",
+      "⭐",
+      "⬜",
+      "❤️"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Five-pointed_star",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-053",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which shape looks like a square standing on one corner?",
+    "choices": [
+      "Circle",
+      "Heart",
+      "Star",
+      "Diamond"
+    ],
+    "answer": 3,
+    "emoji": [
+      "⚪",
+      "❤️",
+      "⭐",
+      "🔷"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rhombus",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-054",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "How many sides do a triangle and a square have altogether?",
+    "choices": [
+      "Six",
+      "Seven",
+      "Eight",
+      "Five"
+    ],
+    "answer": 1,
+    "emoji": [
+      "6️⃣",
+      "7️⃣",
+      "8️⃣",
+      "5️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Polygon",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-055",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "How many sides does a dice have?",
+    "choices": [
+      "Four",
+      "Six",
+      "Eight",
+      "Ten"
+    ],
+    "answer": 1,
+    "emoji": [
+      "4️⃣",
+      "6️⃣",
+      "8️⃣",
+      "🔟"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dice",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-056",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "How many sides does a pentagon have?",
+    "choices": [
+      "Five",
+      "Four",
+      "Six",
+      "Eight"
+    ],
+    "answer": 0,
+    "emoji": [
+      "5️⃣",
+      "4️⃣",
+      "6️⃣",
+      "8️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pentagon",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-057",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "How many sides does a diamond shape have?",
+    "choices": [
+      "Four",
+      "Three",
+      "Five",
+      "Six"
+    ],
+    "answer": 0,
+    "emoji": [
+      "4️⃣",
+      "3️⃣",
+      "5️⃣",
+      "6️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rhombus",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-058",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How many eyes do you have?",
+    "choices": [
+      "One",
+      "Three",
+      "Two",
+      "Four"
+    ],
+    "answer": 2,
+    "emoji": [
+      "1️⃣",
+      "3️⃣",
+      "2️⃣",
+      "4️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Human_eye",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-059",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How many fingers and thumbs are on one hand?",
+    "choices": [
+      "Four",
+      "Six",
+      "Five",
+      "Ten"
+    ],
+    "answer": 2,
+    "emoji": [
+      "4️⃣",
+      "6️⃣",
+      "5️⃣",
+      "🔟"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hand",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-060",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "How many fingers and thumbs are on two hands?",
+    "choices": [
+      "Five",
+      "Ten",
+      "Eight",
+      "Nine"
+    ],
+    "answer": 1,
+    "emoji": [
+      "5️⃣",
+      "🔟",
+      "8️⃣",
+      "9️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hand",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-061",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "How many toes are on one foot?",
+    "choices": [
+      "Five",
+      "Four",
+      "Six",
+      "Three"
+    ],
+    "answer": 0,
+    "emoji": [
+      "5️⃣",
+      "4️⃣",
+      "6️⃣",
+      "3️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Toe",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-062",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How many wheels does a bicycle have?",
+    "choices": [
+      "Three",
+      "Two",
+      "Four",
+      "One"
+    ],
+    "answer": 1,
+    "emoji": [
+      "3️⃣",
+      "2️⃣",
+      "4️⃣",
+      "1️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bicycle",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-063",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "How many wheels does a car usually have?",
+    "choices": [
+      "Two",
+      "Three",
+      "Six",
+      "Four"
+    ],
+    "answer": 3,
+    "emoji": [
+      "2️⃣",
+      "3️⃣",
+      "6️⃣",
+      "4️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Car",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-064",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "How many wheels does a tricycle have?",
+    "choices": [
+      "Two",
+      "Four",
+      "Five",
+      "Three"
+    ],
+    "answer": 3,
+    "emoji": [
+      "2️⃣",
+      "4️⃣",
+      "5️⃣",
+      "3️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tricycle",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-065",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "How many days are in a week?",
+    "choices": [
+      "Five",
+      "Six",
+      "Ten",
+      "Seven"
+    ],
+    "answer": 3,
+    "emoji": [
+      "5️⃣",
+      "6️⃣",
+      "🔟",
+      "7️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Week",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-066",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What number comes after three?",
+    "choices": [
+      "Four",
+      "Two",
+      "Five",
+      "Six"
+    ],
+    "answer": 0,
+    "emoji": [
+      "4️⃣",
+      "2️⃣",
+      "5️⃣",
+      "6️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/4",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-067",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What number comes after nine?",
+    "choices": [
+      "Eight",
+      "Six",
+      "Seven",
+      "Ten"
+    ],
+    "answer": 3,
+    "emoji": [
+      "8️⃣",
+      "6️⃣",
+      "7️⃣",
+      "🔟"
+    ],
+    "source": "https://en.wikipedia.org/wiki/10",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-068",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What number comes just before seven?",
+    "choices": [
+      "Eight",
+      "Five",
+      "Six",
+      "Nine"
+    ],
+    "answer": 2,
+    "emoji": [
+      "8️⃣",
+      "5️⃣",
+      "6️⃣",
+      "9️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/6",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-069",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What number comes between six and eight?",
+    "choices": [
+      "Five",
+      "Seven",
+      "Nine",
+      "Four"
+    ],
+    "answer": 1,
+    "emoji": [
+      "5️⃣",
+      "7️⃣",
+      "9️⃣",
+      "4️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/7",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-070",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "One, two, three, four... what comes next?",
+    "choices": [
+      "Five",
+      "Six",
+      "Three",
+      "Nine"
+    ],
+    "answer": 0,
+    "emoji": [
+      "5️⃣",
+      "6️⃣",
+      "3️⃣",
+      "9️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/5",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-071",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Five, six, seven... what comes next?",
+    "choices": [
+      "Nine",
+      "Four",
+      "Eight",
+      "Six"
+    ],
+    "answer": 2,
+    "emoji": [
+      "9️⃣",
+      "4️⃣",
+      "8️⃣",
+      "6️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/8",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-072",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Counting down: three, two, one... what comes next?",
+    "choices": [
+      "Zero",
+      "Four",
+      "Five",
+      "Ten"
+    ],
+    "answer": 0,
+    "emoji": [
+      "0️⃣",
+      "4️⃣",
+      "5️⃣",
+      "🔟"
+    ],
+    "source": "https://en.wikipedia.org/wiki/0",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-073",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Counting down: ten, nine, eight... what comes next?",
+    "choices": [
+      "Seven",
+      "Six",
+      "Five",
+      "Ten"
+    ],
+    "answer": 0,
+    "emoji": [
+      "7️⃣",
+      "6️⃣",
+      "5️⃣",
+      "🔟"
+    ],
+    "source": "https://en.wikipedia.org/wiki/7",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-074",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Two, four, six... what comes next?",
+    "choices": [
+      "Seven",
+      "Nine",
+      "Eight",
+      "Ten"
+    ],
+    "answer": 2,
+    "emoji": [
+      "7️⃣",
+      "9️⃣",
+      "8️⃣",
+      "🔟"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Parity_(mathematics)",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-075",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is one plus one?",
+    "choices": [
+      "Three",
+      "Two",
+      "Four",
+      "One"
+    ],
+    "answer": 1,
+    "emoji": [
+      "3️⃣",
+      "2️⃣",
+      "4️⃣",
+      "1️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Addition",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-076",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "What is two plus one?",
+    "choices": [
+      "Two",
+      "Four",
+      "Five",
+      "Three"
+    ],
+    "answer": 3,
+    "emoji": [
+      "2️⃣",
+      "4️⃣",
+      "5️⃣",
+      "3️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Addition",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-077",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is two plus two?",
+    "choices": [
+      "Four",
+      "Three",
+      "Five",
+      "Six"
+    ],
+    "answer": 0,
+    "emoji": [
+      "4️⃣",
+      "3️⃣",
+      "5️⃣",
+      "6️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Addition",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-078",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is three plus two?",
+    "choices": [
+      "Four",
+      "Six",
+      "Seven",
+      "Five"
+    ],
+    "answer": 3,
+    "emoji": [
+      "4️⃣",
+      "6️⃣",
+      "7️⃣",
+      "5️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Addition",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-079",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is five plus one?",
+    "choices": [
+      "Five",
+      "Seven",
+      "Six",
+      "Four"
+    ],
+    "answer": 2,
+    "emoji": [
+      "5️⃣",
+      "7️⃣",
+      "6️⃣",
+      "4️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Addition",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-080",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "What is one plus three?",
+    "choices": [
+      "Three",
+      "Five",
+      "Four",
+      "Two"
+    ],
+    "answer": 2,
+    "emoji": [
+      "3️⃣",
+      "5️⃣",
+      "4️⃣",
+      "2️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Addition",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-081",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is four plus four?",
+    "choices": [
+      "Eight",
+      "Six",
+      "Seven",
+      "Nine"
+    ],
+    "answer": 0,
+    "emoji": [
+      "8️⃣",
+      "6️⃣",
+      "7️⃣",
+      "9️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Addition",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-082",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is five plus five?",
+    "choices": [
+      "Ten",
+      "Eight",
+      "Nine",
+      "Seven"
+    ],
+    "answer": 0,
+    "emoji": [
+      "🔟",
+      "8️⃣",
+      "9️⃣",
+      "7️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Addition",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-083",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is three plus three?",
+    "choices": [
+      "Five",
+      "Six",
+      "Seven",
+      "Nine"
+    ],
+    "answer": 1,
+    "emoji": [
+      "5️⃣",
+      "6️⃣",
+      "7️⃣",
+      "9️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Addition",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-084",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is seven plus one?",
+    "choices": [
+      "Six",
+      "Seven",
+      "Nine",
+      "Eight"
+    ],
+    "answer": 3,
+    "emoji": [
+      "6️⃣",
+      "7️⃣",
+      "9️⃣",
+      "8️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Addition",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-085",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is eight plus one?",
+    "choices": [
+      "Eight",
+      "Nine",
+      "Ten",
+      "Seven"
+    ],
+    "answer": 1,
+    "emoji": [
+      "8️⃣",
+      "9️⃣",
+      "🔟",
+      "7️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Addition",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-086",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is zero plus three?",
+    "choices": [
+      "Zero",
+      "Two",
+      "Four",
+      "Three"
+    ],
+    "answer": 3,
+    "emoji": [
+      "0️⃣",
+      "2️⃣",
+      "4️⃣",
+      "3️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Addition",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-087",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is six plus three?",
+    "choices": [
+      "Eight",
+      "Seven",
+      "Nine",
+      "Ten"
+    ],
+    "answer": 2,
+    "emoji": [
+      "8️⃣",
+      "7️⃣",
+      "9️⃣",
+      "🔟"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Addition",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-088",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is four plus three?",
+    "choices": [
+      "Six",
+      "Seven",
+      "Eight",
+      "Five"
+    ],
+    "answer": 1,
+    "emoji": [
+      "6️⃣",
+      "7️⃣",
+      "8️⃣",
+      "5️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Addition",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-089",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is six plus four?",
+    "choices": [
+      "Nine",
+      "Eight",
+      "Seven",
+      "Ten"
+    ],
+    "answer": 3,
+    "emoji": [
+      "9️⃣",
+      "8️⃣",
+      "7️⃣",
+      "🔟"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Addition",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-090",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is two plus three plus one?",
+    "choices": [
+      "Five",
+      "Seven",
+      "Four",
+      "Six"
+    ],
+    "answer": 3,
+    "emoji": [
+      "5️⃣",
+      "7️⃣",
+      "4️⃣",
+      "6️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Addition",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-091",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is three take away one?",
+    "choices": [
+      "One",
+      "Three",
+      "Four",
+      "Two"
+    ],
+    "answer": 3,
+    "emoji": [
+      "1️⃣",
+      "3️⃣",
+      "4️⃣",
+      "2️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Subtraction",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-092",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is five take away two?",
+    "choices": [
+      "Two",
+      "Four",
+      "Three",
+      "Seven"
+    ],
+    "answer": 2,
+    "emoji": [
+      "2️⃣",
+      "4️⃣",
+      "3️⃣",
+      "7️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Subtraction",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-093",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "What is six take away one?",
+    "choices": [
+      "Four",
+      "Six",
+      "Five",
+      "Seven"
+    ],
+    "answer": 2,
+    "emoji": [
+      "4️⃣",
+      "6️⃣",
+      "5️⃣",
+      "7️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Subtraction",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-094",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is ten take away five?",
+    "choices": [
+      "Five",
+      "Four",
+      "Six",
+      "Three"
+    ],
+    "answer": 0,
+    "emoji": [
+      "5️⃣",
+      "4️⃣",
+      "6️⃣",
+      "3️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Subtraction",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-095",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is four take away four?",
+    "choices": [
+      "Zero",
+      "One",
+      "Four",
+      "Eight"
+    ],
+    "answer": 0,
+    "emoji": [
+      "0️⃣",
+      "1️⃣",
+      "4️⃣",
+      "8️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Subtraction",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-096",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is nine take away two?",
+    "choices": [
+      "Six",
+      "Eight",
+      "Seven",
+      "Five"
+    ],
+    "answer": 2,
+    "emoji": [
+      "6️⃣",
+      "8️⃣",
+      "7️⃣",
+      "5️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Subtraction",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-097",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "What is seven take away four?",
+    "choices": [
+      "Two",
+      "Four",
+      "Three",
+      "Five"
+    ],
+    "answer": 2,
+    "emoji": [
+      "2️⃣",
+      "4️⃣",
+      "3️⃣",
+      "5️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Subtraction",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-098",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "You have four apples and get one more. How many now?",
+    "choices": [
+      "Four",
+      "Five",
+      "Six",
+      "Three"
+    ],
+    "answer": 1,
+    "emoji": [
+      "4️⃣",
+      "5️⃣",
+      "6️⃣",
+      "3️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Addition",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-099",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Four birds sit on a branch. One flies away. How many are left?",
+    "choices": [
+      "Two",
+      "Four",
+      "Three",
+      "Five"
+    ],
+    "answer": 2,
+    "emoji": [
+      "2️⃣",
+      "4️⃣",
+      "3️⃣",
+      "5️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Subtraction",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-100",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "A dog has four legs. How many legs do two dogs have?",
+    "choices": [
+      "Eight",
+      "Six",
+      "Four",
+      "Ten"
+    ],
+    "answer": 0,
+    "emoji": [
+      "8️⃣",
+      "6️⃣",
+      "4️⃣",
+      "🔟"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Addition",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-101",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "Two cats each have two ears. How many ears altogether?",
+    "choices": [
+      "Two",
+      "Three",
+      "Six",
+      "Four"
+    ],
+    "answer": 3,
+    "emoji": [
+      "2️⃣",
+      "3️⃣",
+      "6️⃣",
+      "4️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Addition",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-102",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "How many eyes do three people have altogether?",
+    "choices": [
+      "Three",
+      "Five",
+      "Six",
+      "Nine"
+    ],
+    "answer": 2,
+    "emoji": [
+      "3️⃣",
+      "5️⃣",
+      "6️⃣",
+      "9️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Multiplication",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-103",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "You have three sweets and eat them all. How many are left?",
+    "choices": [
+      "Three",
+      "One",
+      "Two",
+      "Zero"
+    ],
+    "answer": 3,
+    "emoji": [
+      "3️⃣",
+      "1️⃣",
+      "2️⃣",
+      "0️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Subtraction",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-104",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which of these numbers is the biggest?",
+    "choices": [
+      "Three",
+      "Ten",
+      "Seven",
+      "One"
+    ],
+    "answer": 1,
+    "emoji": [
+      "3️⃣",
+      "🔟",
+      "7️⃣",
+      "1️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/10",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-105",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 2,
+    "tone": "family",
+    "question": "Which of these numbers is the smallest?",
+    "choices": [
+      "Nine",
+      "Six",
+      "Five",
+      "Two"
+    ],
+    "answer": 3,
+    "emoji": [
+      "9️⃣",
+      "6️⃣",
+      "5️⃣",
+      "2️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-106",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "Which of these is an even number?",
+    "choices": [
+      "Three",
+      "Four",
+      "Five",
+      "Seven"
+    ],
+    "answer": 1,
+    "emoji": [
+      "3️⃣",
+      "4️⃣",
+      "5️⃣",
+      "7️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Parity_(mathematics)",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-107",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "How many socks are in a pair?",
+    "choices": [
+      "One",
+      "Three",
+      "Two",
+      "Four"
+    ],
+    "answer": 2,
+    "emoji": [
+      "1️⃣",
+      "3️⃣",
+      "2️⃣",
+      "4️⃣"
+    ],
+    "source": "https://en.wiktionary.org/wiki/pair",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-108",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 4,
+    "tone": "family",
+    "question": "How many eggs are in half a dozen?",
+    "choices": [
+      "Four",
+      "Five",
+      "Eight",
+      "Six"
+    ],
+    "answer": 3,
+    "emoji": [
+      "4️⃣",
+      "5️⃣",
+      "8️⃣",
+      "6️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dozen",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-109",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 1,
+    "tone": "family",
+    "question": "How many thumbs do you have?",
+    "choices": [
+      "One",
+      "Three",
+      "Four",
+      "Two"
+    ],
+    "answer": 3,
+    "emoji": [
+      "1️⃣",
+      "3️⃣",
+      "4️⃣",
+      "2️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Thumb",
+    "checked": false
+  },
+  {
+    "id": "child-colours-numbers-110",
+    "level": "child",
+    "category": "colours-numbers",
+    "difficulty": 3,
+    "tone": "family",
+    "question": "How many wheels do two bicycles have altogether?",
+    "choices": [
+      "Two",
+      "Four",
+      "Three",
+      "Six"
+    ],
+    "answer": 1,
+    "emoji": [
+      "2️⃣",
+      "4️⃣",
+      "3️⃣",
+      "6️⃣"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bicycle",
+    "checked": false
+  }
+]

@@ -28,6 +28,23 @@ describe('phone screen model', () => {
     expect(screenFor({ ...s, you: { id: 'p1', choice: 2 } }, 'p1')).toMatchObject({ screen: 'locked', choice: 2 });
   });
 
+  it('"Listen…" with the buttons off until readUntil', () => {
+    const s = st({ phase: 'question', round: round('fastest'), question: q, readUntil: 5_000, you: { id: 'p1', choice: null } });
+    expect(screenFor(s, 'p1', 4_999)).toMatchObject({ screen: 'answer', listening: true, readUntil: 5_000 });
+    expect(screenFor(s, 'p1', 5_000)).toMatchObject({ screen: 'answer', listening: false });
+    expect(screenFor({ ...s, readUntil: undefined }, 'p1', 0)).toMatchObject({ screen: 'answer', listening: false });
+  });
+
+  it('child games: big text and an emoji per choice', () => {
+    const emoji: [string, string, string, string] = ['🐄', '🐕', '🦆', '🐑'];
+    const s = st({ phase: 'question', round: round('fastest'), question: { ...q, emoji }, settings: { pubMode: false, voice: true, level: 'child' }, you: { id: 'p1', choice: null } });
+    expect(screenFor(s, 'p1')).toMatchObject({ screen: 'answer', big: true, emoji });
+    const adult = st({ phase: 'question', round: round('fastest'), question: q, settings: { pubMode: false, voice: true, level: 'adult' } });
+    const sc = screenFor(adult, 'p1');
+    expect(sc).toMatchObject({ screen: 'answer', big: false });
+    expect(sc).not.toHaveProperty('emoji');
+  });
+
   it('bomb: only the holder gets buttons; the holder picks who to pass to', () => {
     const s = st({ phase: 'question', round: round('bomb'), question: q, bomb: { holderId: 'p2', bombNumber: 1 }, you: { id: 'p1', choice: null } });
     expect(screenFor(s, 'p1')).toMatchObject({ screen: 'wait', text: expect.stringContaining('Bríd') });

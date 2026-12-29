@@ -100,3 +100,11 @@ main h2 { font-size: 2rem; margin: 0; line-height: 1.15; }
 @keyframes pulse { to { opacity: 0.75; } }
 .flash { position: fixed; bottom: 18px; left: 18px; right: 18px; padding: 12px; border-radius: 14px; background: rgba(0, 0, 0, 0.75); text-align: center; font-weight: 700; }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+/* read-aloud and the child level (docs/levels.md) */
+.listen { margin: 0; text-align: center; font-size: 1.5rem; font-weight: 900; color: #2b0a3d; background: var(--gold); border-radius: 99px; padding: 6px 16px; animation: throb 0.7s infinite alternate; }
+.answer:disabled { opacity: 0.55; filter: saturate(0.5); }
+.answer .emoji { font-size: 3rem; line-height: 1; text-shadow: none; }
+.play.big .q { font-size: 1.7rem; }
+.play.big .answer { font-size: 1.7rem; }
+.play.big .answer .emoji { font-size: 4.5rem; }

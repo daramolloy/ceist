@@ -18,6 +18,7 @@
     "e2e": "playwright test -c e2e/playwright.config.ts",
     "test:e2e": "playwright test",
     "host:build": "python3 scripts/build_host.py",
+    "audio:mp3": "node scripts/make-mp3.mjs",
     "questions:validate": "node scripts/questions.ts validate",
     "questions:readme": "node scripts/questions.ts readme",
     "questions:sample": "node scripts/questions.ts sample",

@@ -19,6 +19,22 @@ describe('protocol', () => {
       expect(parseClientMessage(raw)).toBeNull();
   });
 
+  it('settings carry an optional, validated level', () => {
+    for (const level of ['child', 'teen', 'adult'])
+      expect(parseClientMessage(`{"type":"settings","pubMode":false,"voice":true,"level":"${level}"}`)).toEqual({ type: 'settings', pubMode: false, voice: true, level });
+    expect(parseClientMessage('{"type":"settings","pubMode":false,"voice":true,"rounds":5}')).toEqual({ type: 'settings', pubMode: false, voice: true });
+    for (const level of ['"baby"', '"Child"', '1', 'null', '""'])
+      expect(parseClientMessage(`{"type":"settings","pubMode":false,"voice":true,"level":${level}}`)).toBeNull();
+  });
+
+  it('the content schema accepts level, emoji and readMs', () => {
+    const q = { ...fixture[0], level: 'child', emoji: ['🐄', '🐕', '🦆', '🐑'], readMs: 2300 };
+    expect(validateQuestion(q)).toEqual([]);
+    expect(validateQuestion({ ...q, level: 'toddler' })).toEqual(['level']);
+    expect(validateQuestion({ ...q, emoji: ['🐄'] })).toEqual(['emoji']);
+    expect(validateQuestion({ ...q, readMs: -1 })).toEqual(['readMs']);
+  });
+
   it('builds socket paths', () => {
     expect(wsPath('ABCD', 'host', 'tok')).toBe('/api/rooms/ABCD/ws?role=host&hostToken=tok');
     expect(wsPath('ABCD', 'play')).toBe('/api/rooms/ABCD/ws?role=play');

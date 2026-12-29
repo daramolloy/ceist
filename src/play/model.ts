@@ -4,7 +4,21 @@ import type { ChoiceIndex, PlayerView, StateMsg } from '../shared/protocol';
 export type Screen =
   | { screen: 'lobby'; count: number }
   | { screen: 'intro'; title: string; number: number; total: number }
-  | { screen: 'answer'; question: string; choices: string[]; questionId: string; bomb: boolean }
+  | {
+      screen: 'answer';
+      question: string;
+      choices: string[];
+      questionId: string;
+      bomb: boolean;
+      /** Child games: a picture of each choice, shown big above the word. */
+      emoji?: string[];
+      /** Child games: larger text. */
+      big: boolean;
+      /** Timmy is still reading the question: buttons stay disabled and say "Listen…" until readUntil. */
+      listening: boolean;
+      /** Server time the read-aloud ends (when listening). */
+      readUntil?: number;
+    }
   | { screen: 'locked'; choice: ChoiceIndex }
   | { screen: 'wait'; text: string }
   | { screen: 'pick'; action: 'steal' | 'pass'; targets: PlayerView[] }
@@ -12,7 +26,8 @@ export type Screen =
   | { screen: 'boom'; mine: boolean; name: string; delta: number }
   | { screen: 'scores'; rank: number; score: number; over: boolean };
 
-export function screenFor(s: StateMsg, me: string): Screen {
+/** `now` is the server-corrected time (the phone passes it); it only matters while a question is being read aloud. */
+export function screenFor(s: StateMsg, me: string, now: number = s.now ?? Date.now()): Screen {
   const name = (id?: string | null) => s.players.find((p) => p.id === id)?.name ?? 'Someone';
   const others = s.players.filter((p) => p.id !== me);
   const kind = s.round?.kind;
@@ -25,7 +40,18 @@ export function screenFor(s: StateMsg, me: string): Screen {
       if (!s.question) return { screen: 'wait', text: 'Get ready…' };
       if (kind === 'bomb' && s.bomb?.holderId !== me) return { screen: 'wait', text: `${name(s.bomb?.holderId)} has the bomb!` };
       if (s.you?.choice != null) return { screen: 'locked', choice: s.you.choice };
-      return { screen: 'answer', question: s.question.question, choices: s.question.choices, questionId: s.question.id, bomb: kind === 'bomb' };
+      const listening = s.readUntil != null && now < s.readUntil;
+      return {
+        screen: 'answer',
+        question: s.question.question,
+        choices: s.question.choices,
+        questionId: s.question.id,
+        bomb: kind === 'bomb',
+        ...(s.question.emoji ? { emoji: s.question.emoji } : {}),
+        big: s.settings?.level === 'child',
+        listening,
+        ...(listening ? { readUntil: s.readUntil } : {}),
+      };
     }
     case 'steal':
       if (s.stealerId === me) return { screen: 'pick', action: 'steal', targets: others.filter((p) => p.score > 0) };

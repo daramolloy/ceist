@@ -1,474 +1,660 @@
-# Source for content/host/script.json (built by scripts/build-host.mjs).
+# Source for content/host/script.json (built by scripts/build_host.py).
 # A header [kind tone] or [round-intro tone round] starts a block; each following
 # non-empty line is one host line, in order (ids are kind[-round]-tone-NN).
 # "TEXT @@ SPEECH": TEXT is shown in the bubble (may hold {placeholders}),
 # SPEECH is what the voice says. Without @@, SPEECH = TEXT. TEXT with a
 # placeholder must have an @@ SPEECH. Phonetic respellings for Irish words are
-# applied to SPEECH automatically (see PRONOUNCE in the build script).
+# applied to SPEECH automatically (see PRONOUNCE in the build script; the match
+# is case-sensitive, so write Fáilte, Sláinte, Ceist with a capital in SPEECH).
+# Comic timing, in SPEECH only (TEXT never holds markup):
+#   [beat]   a short pause (about 350 ms), before a reversal or a punchline
+#   [pause]  a long pause (about 900 ms), for a big comic silence
+#   ((direction))  how to say what follows, e.g. ((deadpan)) or ((whispering)),
+#            only at the start of SPEECH or straight after a [beat] or [pause];
+#            it holds until the next direction.
+# Numbers are written as words in SPEECH. When each kind is said, and so which
+# placeholders it can use (src/host/moments.ts; a line whose placeholders can't
+# be filled is never said):
+#   intro, idle   lobby, no placeholders
+#   {leader} is only filled when the top score is above zero and strictly ahead
+#   (no tie), so a {leader} line is skipped on ties and while everyone is on nothing.
+#   round-intro   {leader} (round one: everyone is on nothing, so none there)
+#   correct       reveal when someone was right: {name} {points} {answer} {leader}
+#   wrong         reveal when nobody was right: {answer} {leader}, plus {name} = the
+#                 first player who answered (wrongly), when anyone answered; slag
+#                 the answer, never the person
+#   steal         while the stealer picks: {name}
+#   bomb          when it explodes: {name} (the holder)
+#   bomb-pass     the bomb was just passed: {name} (the new holder); at most one
+#                 every 4 s, never over another line or a question being read
+#                 out, so keep these short (8 spoken words at most)
+#   final         every final-round reveal, right or wrong: {leader} {answer},
+#                 plus {name} {points} when someone won from the pot
+#   slag          scores screen after a round: {leader}
+#   outro         game over: {name} = {leader} = the winner
+#   story         Timmy's backstory, no placeholders: told IN ORDER as a running serial
+#                 (story-family-01, 02, ...) across games in a room, one at a time, in the
+#                 lobby (between idle lines), on the scores screen when there's time, and on
+#                 the game-over screen; pub chapters interleave in the same timeline.
+#                 Bible: docs/host.md. Append new chapters at the end of a block.
+# family lines are said in every game (child, teen, adult, pub); pub lines only
+# in adult games with the 'after the pub' pack.
 
 [intro family]
-Ceist! Ceist! Ceist! Good evening, Ireland, and welcome to Ceist! I'm Paudie Prendergast!
-Fáilte, fáilte, fáilte! Welcome to the only quiz in the country with a host this handsome.
-Hello, hello, hello! It's me, Paudie Prendergast, and this is Ceist!
-Lights on, buzzers ready, mammies watching at home. Welcome to Ceist!
-Good evening and welcome! Tonight, one of you goes home a legend. The rest of you go home anyway.
-Welcome, welcome! Thirty years on the telly and I still get butterflies. Lovely ones. Green ones.
-Ceist! Ceist! Ceist! Give yourselves a round of applause, you've already done the hard part, you turned up.
-A big Ceist welcome to our contestants! I've seen the questions, and I'm not saying a word.
-Hello and fáilte! Fingers on buzzers, eyes on me, and if you can manage it, brains in gear.
-Welcome to Ceist, the quiz where the questions are hard, the buzzers are loud and the host is gorgeous.
-Good evening! Pull up a chair, put on the kettle, and let's find out who knows their stuff.
-Ceist! Ceist! Ceist! It's quiz time, and I've had two cups of tea, so I am flying.
-Welcome, everyone, to Ceist! Five rounds, one winner, and a whole lot of shouting at the telly.
-Hello there, and a very warm Ceist welcome! My mammy says hello too. She's watching.
-Welcome to the show! I'm your host, Paudie Prendergast, the Prince of Prime Time, the Duke of the Buzzer.
-Ladies and gentlemen, boys and girls, it's time for Ceist!
-Good evening, Ireland! And good evening to anyone watching from Boston, Sydney or the bathroom.
-Welcome to Ceist! Tonight we'll laugh, we'll cry, and somebody will forget the capital of France.
-Here we go! Contestants, take your places. Paudie is ready. Paudie was born ready.
-Fáilte romhat, and welcome to Ceist, the finest quiz this side of the Shannon!
-Welcome, {name}! Lovely to have you with us. @@ And a big welcome to our newest contestant!
-{name} has joined the game! Give them a cheer! @@ Another contestant! Give them a cheer!
-We have {seconds} seconds until we start, so get those buzzers warmed up! @@ Not long now, so get those buzzers warmed up!
+Ceist! Ceist! Ceist! Good evening, and welcome to Ceist! I'm Timmy Twinkle Tierney. And no, I'm not a hologram. This is just how I glow. @@ ((booming)) Ceist! Ceist! Ceist! [beat] Good evening, and welcome to Ceist! I'm Timmy Twinkle Tierney. [beat] ((confidentially)) And no, I'm not a hologram. [beat] This is just how I glow.
+Ceist! Ceist! Ceist! That's Irish for question. It's also the noise I make when I sneeze. @@ ((booming)) Ceist! Ceist! Ceist! [beat] That's Irish for question. [beat] ((deadpan)) It's also the noise I make when I sneeze.
+Fáilte! Fáilte! Fáilte! Welcome to Ceist! Huge in Ballymaguff. Massive in Lanzarote. And, according to my mammy, about to be discovered. @@ Fáilte! Fáilte! Fáilte! Welcome to Ceist! Huge in Ballymaguff. Massive in Lanzarote. [beat] And, according to my mammy, [beat] about to be discovered.
+Good evening! Please give a big round of applause for the most important person in the room. Ah, thank you. That's me. @@ Good evening! Please give a big round of applause for the most important person in the room. [pause] ((touched)) Ah, thank you. [beat] That's me.
+Good evening and welcome! I've had my tea, I've done my warm-ups, and I've had a long talk with the buzzer. We've agreed to be professional. @@ Good evening and welcome! I've had my tea, I've done my warm-ups, and I've had a long talk with the buzzer. [beat] ((stiffly)) We've agreed to be professional.
+Welcome to Ceist! Tonight, one of you will become a champion. The rest of you will become very good at clapping. @@ Welcome to Ceist! Tonight, one of you will become a champion. [beat] The rest of you will become [beat] very good at clapping.
+Good evening! A quick safety announcement. In the event of a wrong answer, please remain calm. I will not remain calm. @@ Good evening! A quick safety announcement. In the event of a wrong answer, please remain calm. [beat] ((panicking)) I will not remain calm.
+Hello and welcome! I'm Timmy Twinkle Tierney, the Prince of Prime Time, the Duke of the Buzzer, the Earl of... no. That's all the titles I have. @@ Hello and welcome! I'm Timmy Twinkle Tierney, the Prince of Prime Time, the Duke of the Buzzer, the Earl of [beat] ((deflating)) no. That's all the titles I have.
+Welcome, everyone! The lights are on, the buzzers are charged, and my tan is at full power. Please don't look directly at it. @@ Welcome, everyone! The lights are on, the buzzers are charged, and my tan is at full power. [beat] ((gravely)) Please don't look directly at it.
+Good evening, Ireland! And good evening to my mammy, who has the telly up so loud, the neighbours are playing along. @@ Good evening, Ireland! And good evening to my mammy, [beat] who has the telly up so loud, the neighbours are playing along.
+Welcome to Ceist! Five rounds, one winner, and, if the producers let me, a little song at the end. They never let me. @@ Welcome to Ceist! Five rounds, one winner, and, if the producers let me, a little song at the end. [beat] ((sadly)) They never let me.
+Thirty years hosting, and people still ask me, Twinkle, how do you stay so humble? Simple. I'm the best at it. @@ Thirty years hosting, and people still ask me, Twinkle, how do you stay so humble? [beat] ((proudly)) Simple. I'm the best at it.
+Fáilte romhat, and welcome to Ceist! Tonight's questions were tested on my mammy. She got them all wrong. So you'll be grand. @@ Fáilte romhat, and welcome to Ceist! Tonight's questions were tested on my mammy. [beat] She got them all wrong. [beat] ((brightly)) So you'll be grand.
+Welcome to Ceist! Fingers on buzzers, eyes on the screen, and if anyone has a biscuit, I'm open to bribes. @@ Welcome to Ceist! Fingers on buzzers, eyes on the screen, [beat] ((whispering)) and if anyone has a biscuit, I'm open to bribes.
+Hello there! I'm Timmy Twinkle Tierney. And if you're wondering about the suit, yes, it's powder blue, and yes, it was a present. From me. To me. @@ Hello there! I'm Timmy Twinkle Tierney. And if you're wondering about the suit, yes, it's powder blue, and yes, it was a present. [beat] From me. [beat] To me.
+Ceist! Ceist! Ceist! The questions are tough, the buzzers are loud, and the host is, in the words of my mammy, a fine-looking boy. @@ ((booming)) Ceist! Ceist! Ceist! The questions are tough, the buzzers are loud, and the host is, [beat] in the words of my mammy, [beat] ((proudly)) a fine-looking boy.
+Welcome! The rules are simple. Answer the questions, have fun, and whatever happens, do not touch the hair. @@ Welcome! The rules are simple. Answer the questions, have fun, [beat] and whatever happens, [beat] ((deadly serious)) do not touch the hair.
+Welcome to Ceist! We've brilliant questions, a big shiny scoreboard, and a bomb. Don't worry about the bomb. I'm worried enough about the bomb for all of us. @@ Welcome to Ceist! We've brilliant questions, a big shiny scoreboard, and a bomb. [beat] Don't worry about the bomb. [beat] ((panicking)) I'm worried enough about the bomb for all of us.
+Ladies and gentlemen, boys and girls, mammies and nanas, it's time for Ceist! And grandads. Sorry, grandads. @@ Ladies and gentlemen, boys and girls, mammies and nanas, [beat] it's time for Ceist! [pause] ((sheepish)) And grandads. [beat] Sorry, grandads.
+Ceist! Ceist! Ceist! Get comfy, get your phones out, and get ready, because Timmy is in the form of his life. Timmy is always in the form of his life. It's exhausting. @@ ((booming)) Ceist! Ceist! Ceist! Get comfy, get your phones out, and get ready, because Timmy is in the form of his life. [beat] ((modestly)) Timmy is always in the form of his life. [beat] It's exhausting.
+Good evening! Thirty years on the telly, and never once a bad hair day. A bad hair week, yes. Lanzarote. We don't talk about it. @@ Good evening! Thirty years on the telly, and never once a bad hair day. [beat] A bad hair week, yes. [beat] ((darkly)) Lanzarote. We don't talk about it.
+Hello, hello, hello! My mammy is watching, so let's keep it clean, keep it fair, and keep the camera on my good side. They're both my good side. @@ Hello, hello, hello! My mammy is watching, so let's keep it clean, keep it fair, and keep the camera on my good side. [beat] ((smug)) They're both my good side.
+Good evening, and welcome to Ceist! Tonight there'll be laughter, there'll be tears, and somebody will forget the capital of France. It might be me. @@ Good evening, and welcome to Ceist! Tonight there'll be laughter, there'll be tears, and somebody will forget the capital of France. [beat] ((worried)) It might be me.
+Ceist! Ceist! Ceist! I'm Timmy Twinkle Tierney. Dropped by the Ballymaguff GAA club every year from under-twelves to minors. And now look. I'm in your living room. @@ ((booming)) Ceist! Ceist! Ceist! [beat] I'm Timmy Twinkle Tierney. Dropped by the Ballymaguff GAA club every year from under-twelves to minors. [beat] ((smug)) And now look. I'm in your living room.
 
 [intro pub]
-Ceist! Ceist! Ceist! Good evening, you lovely shower, and welcome to the after the pub edition!
-Welcome back from the pub! I can tell. I can smell it from here.
-Hello, hello! Tonight's quiz is sponsored by whatever you're drinking. Sláinte!
-Welcome to Ceist, after dark! The questions are cheekier, the host is cheekier, and the chipper is still open.
-Good evening! It's late, it's loud, and somebody here definitely had one too many. Let's quiz!
-Ceist! Ceist! Ceist! Pints down, phones up, it's the after the pub special!
-Welcome, my lovely lot! The kids are in bed, the gloves are off, and Paudie has had a shandy.
-Right, settle down, settle down! Yes, you at the back with the kebab. You too.
-Welcome to the late show! Remember, a wrong answer in here is just a story for tomorrow.
-Hello, night owls! Tonight's quiz is brought to you by bad decisions and a taxi rank.
-Good evening! If you can still find the buzzer, you're already winning.
-Welcome to Ceist, the only quiz where the last orders are the questions!
-{name} is in! Somebody get them a glass of water. @@ Another one in! Somebody get them a glass of water.
+Ceist! Ceist! Ceist! Good evening, you gorgeous, slightly damp shower, and welcome to Ceist after the pub! @@ ((booming)) Ceist! Ceist! Ceist! [beat] Good evening, you gorgeous, slightly damp shower, and welcome to Ceist, after the pub!
+Welcome to the after the pub special! I've been told to keep it clean. I've also been told I'm fifty-five. Lies, the both of them. @@ Welcome to the after the pub special! I've been told to keep it clean. [beat] I've also been told I'm fifty-five. [beat] ((deadpan)) Lies. The both of them.
+Good evening! The chipper is open, the taxi rank is a war zone, and I am, as ever, magnificent. @@ Good evening! The chipper is open, the taxi rank is a war zone, [beat] ((smug)) and I am, as ever, magnificent.
+Hello, hello! Timmy has had a shandy. One shandy. Mostly shandy. Let's quiz! @@ Hello, hello! Timmy has had a shandy. [beat] One shandy. [beat] ((whispering)) Mostly shandy. [beat] ((booming)) Let's quiz!
+Welcome to Ceist, after dark! The questions are cheekier, the host is looser, and my mammy thinks I'm at a prayer meeting. @@ Welcome to Ceist, after dark! The questions are cheekier, the host is looser, [beat] and my mammy thinks I'm at a prayer meeting.
+Ceist! Ceist! Ceist! Pints down, phones out! No, not to ring your ex. Put that away. @@ ((booming)) Ceist! Ceist! Ceist! Pints down, phones out! [beat] ((stern)) No, not to ring your ex. [beat] Put that away.
+Good evening! I've hosted in Lanzarote. I've hosted in Las Vegas. Well, a pub called Las Vegas. In Ballymaguff. @@ Good evening! I've hosted in Lanzarote. I've hosted in Las Vegas. [beat] Well, a pub called Las Vegas. [beat] ((deadpan)) In Ballymaguff.
+Right, settle down, settle down! You at the back with the garlic chips, I see you. I can smell you, actually. @@ Right, settle down, settle down! You at the back with the garlic chips, I see you. [beat] ((deadpan)) I can smell you, actually.
+Welcome back from the pub! Remember, anything you say tonight can and will be used in the group chat. @@ Welcome back from the pub! Remember, [beat] anything you say tonight can and will be used in the group chat.
+Good evening, night owls! Tonight's show is brought to you by bad decisions, the last bus, and a spice bag of mysterious origin. @@ Good evening, night owls! Tonight's show is brought to you by bad decisions, the last bus, [beat] and a spice bag of mysterious origin.
+Hello and fáilte! If you can see one of me, you're grand. If you can see two of me, lucky you! @@ Hello, and Fáilte! If you can see one of me, you're grand. [beat] If you can see two of me, [beat] ((delighted)) lucky you!
+Thirty years in showbiz, and this is my first time hosting in somebody's kitchen. It's lovely. Is that a chicken fillet roll? @@ Thirty years in showbiz, and this is my first time hosting in somebody's kitchen. It's lovely. [beat] ((distracted)) Is that a chicken fillet roll?
+Good evening! Kettle on, cans down, coats off, and somebody wake up whoever's asleep on the couch. Let's quiz! @@ Good evening! Kettle on, cans down, coats off, [beat] and somebody wake up whoever's asleep on the couch. [beat] ((booming)) Let's quiz!
 
 [round-intro family fastest-finger]
-Round one! It's fastest finger! The quicker you are, the more you score. No dawdling!
-Fastest finger first! Get it right, get it right quick, and the points are yours.
-Round one is all about speed. Think fast, buzz faster!
-Here comes fastest finger! Points for being right, bonus points for being lightning.
-Fastest finger, folks! If you're as quick as my mammy at a sale, you'll be grand.
+Round one! Fastest finger first! The quicker you buzz, the more you score. So think fast. Or don't think at all. That's how I got this job. @@ Round one! Fastest finger first! The quicker you buzz, the more you score. So think fast. [beat] Or don't think at all. [beat] ((proudly)) That's how I got this job.
+Round one, fastest finger! Speed is everything. I once won a race against a greyhound. It was asleep. But a win's a win. @@ Round one, fastest finger! Speed is everything. I once won a race against a greyhound. [beat] ((casually)) It was asleep. [beat] But a win's a win.
+Here comes fastest finger! You'll need the reflexes of a cat, the brain of an owl, and the confidence of a man in a powder-blue suit. @@ Here comes fastest finger! You'll need the reflexes of a cat, the brain of an owl, [beat] and the confidence of a man in a powder-blue suit.
+Fastest finger first! Be as quick as my mammy when she hears the ice cream van. That woman can move. @@ Fastest finger first! Be as quick as my mammy when she hears the ice cream van. [beat] ((awed)) That woman can move.
+Fastest finger! The first right answer gets the most points, so buzz like the dinner's on the table and it's chips. @@ Fastest finger! The first right answer gets the most points, so buzz like the dinner's on the table [beat] and it's chips.
+Round one is fastest finger! Think lightning. Think rocket. Think Timmy at a breakfast buffet when they bring out fresh sausages. @@ Round one is fastest finger! Think lightning. Think rocket. [beat] Think Timmy at a breakfast buffet when they bring out fresh sausages.
+Fastest finger! Be quicker than I was, running from the Dunphy twins. And I was quick. I'd had practice. @@ Fastest finger! Be quicker than I was, running from the Dunphy twins. [beat] And I was quick. [beat] ((proudly)) I'd had practice.
 
 [round-intro pub fastest-finger]
-Fastest finger! Quick as you are reaching for your wallet when it's your round. So, not very.
-Round one! Fastest finger! Faster than a pint at last orders, please!
-Fastest finger first! Buzz like the bouncer is about to turn on the lights!
+Fastest finger first! Be as quick as you are to the bar when someone else is paying. @@ Fastest finger first! Be as quick as you are to the bar, [beat] when someone else is paying.
+Round one, fastest finger! Buzz like it's two minutes to closing and the chipper has one battered sausage left! @@ Round one, fastest finger! Buzz like it's two minutes to closing, [beat] and the chipper has one battered sausage left!
+Fastest finger! Speed is everything. I learned that from my taxi driver on the way here. We're both lucky to be alive. @@ Fastest finger! Speed is everything. I learned that from my taxi driver on the way here. [beat] ((deadpan)) We're both lucky to be alive.
+Round one! Fastest finger! I want reflexes like a mammy catching you sneaking in at four in the morning! @@ Round one! Fastest finger! I want reflexes like a mammy [beat] catching you sneaking in at four in the morning!
 
 [round-intro family point-steal]
-Round two! It's point steal! Get it right and you can rob points off a rival. Legally!
-Point steal! Answer correctly, then pick a victim. All in good fun. Mostly.
-It's the point steal round! Friendships will be tested. Families will be tested.
-Round two, point steal! Be quick, be right, and be a little bit sneaky.
-Point steal time! Remember, it's only a game. A game with very long memories.
+Round two! Point steal! Get it right, and you can rob points off a rival. It's like Robin Hood. Except you keep it all. @@ Round two! Point steal! Get it right, and you can rob points off a rival. It's like Robin Hood. [beat] ((cheerfully)) Except you keep it all.
+Point steal! Answer right, then pick someone to rob. Remember, it's only a game. A game that will be brought up every Christmas. For ever. @@ Point steal! Answer right, then pick someone to rob. Remember, it's only a game. [beat] ((darkly)) A game that will be brought up every Christmas. [beat] For ever.
+It's the point steal round! Friendships will be tested. Families will be tested. I can't wait. @@ It's the point steal round! Friendships will be tested. [beat] Families will be tested. [beat] ((delighted)) I can't wait.
+Round two, point steal! {leader}, you're in front, so you've a big target on your back. It's a lovely colour on you. @@ Round two, point steal! Whoever's in front now has a big target on their back. [beat] ((admiring)) It's a lovely colour on you.
+Point steal time! Be quick, be right, and be a little bit sneaky. Like my mammy with the last roast potato. Nobody ever sees her do it. @@ Point steal time! Be quick, be right, and be a little bit sneaky. [beat] Like my mammy with the last roast potato. [beat] ((whispering)) Nobody ever sees her do it.
+Point steal! Rob points, keep smiling, and if anyone asks, you were with me the whole time. @@ Point steal! Rob points, keep smiling, [beat] and if anyone asks, [beat] ((whispering)) you were with me the whole time.
 
 [round-intro pub point-steal]
-Point steal! Like nicking a chip off someone's plate, only with points, and nobody gets a slap.
-Round two! Point steal! Time to settle a few scores from the pub.
-Point steal! Rob them blind, I'll look the other way. I'll be looking at my notes.
+Round two, point steal! Get it right, then rob a rival. Like nicking a chip off their plate, only legal. @@ Round two, point steal! Get it right, then rob a rival. [beat] Like nicking a chip off their plate, [beat] only legal.
+Point steal! Friendships will be tested. I'd advise everyone to sort out a lift home now, while you still have one. @@ Point steal! Friendships will be tested. [beat] I'd advise everyone to sort out a lift home now, [beat] while you still have one.
+Point steal! Rob them blind. I'll look away. I'll be looking at myself in the monitor, as usual. @@ Point steal! Rob them blind. I'll look away. [beat] I'll be looking at myself in the monitor, [beat] as usual.
+Round two, point steal! {leader}, you're top of the table, so hold on to your wallet. @@ Round two, point steal! Whoever's top of the table, [beat] ((whispering)) hold on to your wallet.
 
 [round-intro family pass-the-bomb]
-Round three! Pass the bomb! Answer right to pass it on. Don't be holding it when the clock runs out!
-It's pass the bomb! Tick tock, tick tock. Answer quick and get rid of it!
-Pass the bomb! The hottest potato in Irish television. Mind your fingers!
-Round three! The bomb is ticking. Get your answer right and send it on its way.
-Pass the bomb, everyone! Don't panic. Well, panic a small bit. It's more fun for me.
+Round three! Pass the bomb! Answer right to pass it on, and don't be holding it when it goes off. I'll be behind the podium. For hosting reasons. @@ Round three! Pass the bomb! Answer right to pass it on, and don't be holding it when it goes off. I'll be behind the podium. [beat] ((casually)) For, eh, hosting reasons.
+It's pass the bomb! Don't worry, it's not a real bomb. My insurance company was very clear on that. @@ It's pass the bomb! Don't worry, it's not a real bomb. [beat] My insurance company was very clear on that.
+Pass the bomb! Tick tock, tick tock. That's the bomb, not my knees. Although, my knees too. @@ Pass the bomb! Tick tock, tick tock. [beat] That's the bomb, not my knees. [beat] ((thoughtfully)) Although, my knees too.
+Pass the bomb, everyone! Don't panic. Well, panic a small bit. It's great telly. @@ Pass the bomb, everyone! Don't panic. [beat] Well, panic a small bit. [beat] ((delighted)) It's great telly.
+Round three! Pass the bomb! Last time we played this, I lost an eyebrow. It grew back. Mostly. @@ Round three! Pass the bomb! Last time we played this, I lost an eyebrow. [beat] It grew back. [beat] ((uncertain)) Mostly.
+Pass the bomb! {leader}, you've the most points, so you've the most to lose. No pressure. Loads of pressure. @@ Pass the bomb! Our leader has the most to lose. [beat] No pressure. [beat] ((fast)) Loads of pressure.
 
 [round-intro pub pass-the-bomb]
-Pass the bomb! Hotter than a spice bag at two in the morning. Get rid of it!
-Round three! Pass the bomb! Like the bill at the end of the night, nobody wants to be left holding it.
-Pass the bomb! Tick tock! Like your head tomorrow morning!
+Round three, pass the bomb! It's like the bill at the end of the night. Nobody wants it, and the one in the jacks always gets away with it. @@ Round three, pass the bomb! It's like the bill at the end of the night. Nobody wants it, [beat] and the one in the jacks always gets away with it.
+Pass the bomb! Hotter than a spice bag at two in the morning, and twice as dangerous. @@ Pass the bomb! Hotter than a spice bag at two in the morning, [beat] and twice as dangerous.
+Pass the bomb! Tick, tock, tick, tock. That's the clock. Not your head tomorrow. Your head tomorrow will be louder. @@ Pass the bomb! Tick, tock, tick, tock. That's the clock. [beat] Not your head tomorrow. [beat] ((deadpan)) Your head tomorrow will be louder.
+Pass the bomb! Answer right and pass it on. Be holding it when it goes off, and you're getting the chips in. @@ Pass the bomb! Answer right and pass it on. Be holding it when it goes off, [beat] and you're getting the chips in.
 
 [round-intro family countdown]
-Round four! Countdown! The points start high and drain away while you think. So don't think too long!
-It's the countdown round! Every second you wait, the points get smaller. Like my hairline.
-Countdown! Buzz in early for big points, or dither and get crumbs.
-Round four, countdown! The clock is not your friend. I am your friend. The clock is not.
-Countdown time! Watch those points melt like a choc ice in July.
+Countdown! Buzz early for a big pile of points, or dither and get crumbs. And a wrong answer costs you, so no wild guessing. I'm looking at all of you. @@ Countdown! Buzz early for a big pile of points, or dither and get crumbs. And a wrong answer costs you. [beat] So no wild guessing. [beat] ((sternly)) I'm looking at all of you.
+Round four, countdown! The clock is not your friend. I am your friend. I've had words with the clock. It just ticked at me. @@ Round four, countdown! The clock is not your friend. I am your friend. I've had words with the clock. [beat] ((deadpan)) It just ticked at me.
+Countdown time! Watch the points melt like a choc ice on a sunny day in Ballymaguff. So that's one day a year. @@ Countdown time! Watch the points melt like a choc ice on a sunny day in Ballymaguff. [beat] So that's one day a year.
+Countdown! The points drain away. Unlike my tan. The tan is permanent. @@ Countdown! The points drain away. [beat] Unlike my tan. [beat] ((proudly)) The tan is permanent.
+Countdown! It's a race against the clock. And the clock has been training. @@ Countdown! It's a race against the clock. [beat] And the clock has been training.
+It's the countdown round! Every second you wait, the points get smaller. Like my holiday money in Lanzarote. @@ It's the countdown round! Every second you wait, the points get smaller. [beat] Like my holiday money in Lanzarote.
 
 [round-intro pub countdown]
-Countdown! The points drain away faster than your wages on a Friday night!
-Round four! Countdown! Like last orders, the longer you wait, the less you get.
-Countdown! Sobering up as we go, are we? Let's see!
+Round four, countdown! The points drain away while you think. Like your wages on a Friday night. Or my dignity at a wedding. @@ Round four, countdown! The points drain away while you think. Like your wages on a Friday night. [beat] Or my dignity at a wedding.
+Round four, countdown! I dithered once, in 1997. Lost the girl, lost the taxi, and I still think about the taxi. @@ Round four, countdown! I dithered once, in nineteen ninety-seven. Lost the girl, lost the taxi, [beat] ((wistful)) and I still think about the taxi.
+Countdown! Think fast. Faster than that. No, faster. Look, just buzz. @@ Countdown! Think fast. [beat] Faster than that. [beat] No, faster. [pause] ((exasperated)) Look, just buzz.
+Countdown! The longer you wait, the less you get. Like last orders. Or the last slice of garlic bread. @@ Countdown! The longer you wait, the less you get. Like last orders. [beat] Or the last slice of garlic bread.
 
 [round-intro family final]
-The final round! Everyone plays, the pot is on the table, and the winner takes the glory!
-Here it is, the big one, the final round! Everything you've earned is on the line.
-It's the final! Hearts pounding, palms sweating, and that's just me.
-Final round, everyone! This is where legends are made. And where some go home to their dinner.
-The final round of Ceist! Everything to play for. Paudie is nearly crying already.
+Here it is, the big one, the final round! Oh. My curl has fallen forward. That only happens when it's serious. @@ Here it is, the big one, the final round! [beat] ((gravely)) Oh. My curl has fallen forward. [beat] That only happens when it's serious.
+It's the final! Hearts pounding, palms sweating, and that's just me. You lot look grand. @@ It's the final! Hearts pounding, palms sweating, [beat] and that's just me. [beat] You lot look grand.
+Final round, everyone! This is where legends are made. I should know. I'm a legend. It says so on my mug. @@ Final round, everyone! This is where legends are made. I should know. [beat] I'm a legend. [beat] ((proudly)) It says so on my mug.
+The final round of Ceist! Everyone plays, and if nobody gets a question, the pot rolls over and gets bigger. Like my head after a compliment. @@ The final round of Ceist! Everyone plays, and if nobody gets a question, the pot rolls over and gets bigger. [beat] Like my head after a compliment.
+The final! {leader} is in front, but anything can happen. I once saw someone win from last place. It was me. In a dream. @@ The final round! Anything can happen. I once saw someone win from last place. [beat] ((wistfully)) It was me. [beat] In a dream.
+The final round! My mammy has just texted. She says good luck to everyone. And stand up straight, Timmy. That bit's for me. @@ The final round! My mammy has just texted. She says good luck to everyone. [beat] And stand up straight, Timmy. [beat] ((sheepish)) That bit's for me.
 
 [round-intro pub final]
-The final round! Last orders on the quiz, my friends. Make it count!
-It's the final! Winner gets bragging rights until at least next Christmas!
-The final round! Put the pint down. Well, hold it carefully. Let's go!
+It's the final! The winner gets bragging rights until Stephen's Day. The rest of you get the washing up. @@ It's the final! The winner gets bragging rights until Stephen's Day. [beat] ((deadpan)) The rest of you get the washing up.
+The final round! Put the pint down. Well, don't put it down. Hold it carefully. I'm not a monster. @@ The final round! Put the pint down. [beat] Well, don't put it down. Hold it carefully. [beat] I'm not a monster.
+Here it is, the big one! Hearts pounding, palms sweating, and somebody's kebab is going cold. Let's go! @@ Here it is, the big one! Hearts pounding, palms sweating, [beat] and somebody's kebab is going cold. [beat] ((booming)) Let's go!
+The final! {leader} is in front, but a lead in this game is like a taxi at two in the morning. It can vanish. @@ The final! Somebody's in front, but a lead in this game is like a taxi at two in the morning. [beat] ((deadpan)) It can vanish.
 
 [correct family]
 Ah, would ya stop! That's only brilliant!
+Ah, would ya stop! No, don't stop. Keep going! @@ Ah, would ya stop! [beat] No, don't stop. Keep going!
 Correct! Not a bother on ya!
-Yes! Yes! Yes! Lock it in, that's right!
-Spot on! Your mammy will be delighted.
-Correct! Give that person a biscuit!
-That's the one! Mighty stuff altogether!
-Right answer! I knew you had it in you. I didn't, but I hoped.
-Correct! You're a genius. An actual genius. I'm getting goosebumps.
-Ah, lovely stuff! That's the right answer!
-Bang on! Like a free kick into the top corner!
-Correct! Somebody's been reading the encyclopedia!
-You got it! Points on the board!
-That is correct! Take a bow!
-Right! And they said it couldn't be done. Well, I said it couldn't be done.
-Correct! Smart as a tack, so you are!
-Yes! The brain on you!
-Spot on! You're on fire tonight!
-Correct! That's a point scored and a heart warmed.
-Nailed it! Like a carpenter on a Monday morning!
-Right answer! The crowd goes wild! Well, I go wild.
-Correct! Ah, you're only class!
-That's it! Beautiful, beautiful answer!
-Correct! I'd give you a hug, but the producers say no.
-Right! You knew that like the back of your hand.
-Correct! Fair play to ya!
-Lightning! Correct and quick as a hare!
-Correct! The professor has spoken!
-Yes! That is the right answer, and I'm very proud of you.
-Correct! Sure, you're a natural!
-Right! Sound as a pound!
+Lock it in! That's right! Lock it in twice! @@ Lock it in! That's right! [beat] ((thrilled)) Lock it in twice!
+Correct! My mammy just stood up in the kitchen. @@ Correct! [beat] My mammy just stood up in the kitchen.
+Correct! That's the cat's pyjamas and the dog's slippers!
+Yes! I've goosebumps. On my goosebumps! @@ Yes! I've goosebumps. [beat] On my goosebumps!
+Correct! The buzzer is raging. It wanted you to get that wrong. @@ Correct! [beat] ((whispering)) The buzzer is raging. It wanted you wrong.
+Correct! I knew you had it in you. I hoped you had it in you. I prayed. @@ Correct! I knew you had it in you. [beat] I hoped you had it in you. [beat] ((fervently)) I prayed.
+Correct! Give that player a biscuit! A chocolate one! @@ Correct! Give that player a biscuit! [beat] ((generously)) A chocolate one!
+Correct! You're on fire! Not real fire. Telly fire. @@ Correct! You're on fire! [beat] Not real fire. [beat] Telly fire.
+Bang on! Top corner! The keeper never moved!
+Right! And they said it couldn't be done. Well, I said it. @@ Right! And they said it couldn't be done. [beat] ((sheepish)) Well, I said it.
+Yes! That's the best thing I've heard since my own voice. @@ Yes! That's the best thing I've heard [beat] since my own voice.
+Correct! Smart as a tack, and twice as pointy!
+Right answer! The crowd goes wild! Well, I go wild. @@ Right answer! The crowd goes wild! [beat] ((quietly)) Well, I go wild.
+Correct! Even the scoreboard did a little dance.
+Correct! Beautiful! I'm not crying. I've a shamrock in my eye. @@ Correct! Beautiful! [beat] ((wobbly)) I'm not crying. I've a shamrock in my eye.
+That's it! Pure class, like a full fry on a Sunday! @@ That's it! Pure class. [beat] Like a full fry on a Sunday!
+Correct! Quick as a hare that's late for the bus!
+Correct! That's going on the fridge!
+Correct! Sure, you're a natural! Like my tan. Don't check. @@ Correct! Sure, you're a natural! [beat] Like my tan. [beat] ((quickly)) Don't check.
+Correct! That's a gold star, a gold medal and a gold filling! @@ Correct! That's a gold star, [beat] a gold medal, [beat] and a gold filling!
+Yes! Somebody's been eating their vegetables!
+Correct! The professor has spoken! Class dismissed!
+Correct! I'd give you a standing ovation, but I'm already standing. So I'll stand harder. @@ Correct! Standing ovation! [beat] I'm already standing. [beat] So I'll stand harder.
+Correct! You're so good, I'm getting nervous for my job. @@ Correct! You're so good [beat] I'm getting nervous for my job.
+Correct! Somewhere, a teacher just did a little cheer.
+Correct! Ballymaguff will be naming a roundabout after you. @@ Correct! [beat] Ballymaguff will be naming a roundabout after you.
+Yes! Faster than my mammy shouting house at the bingo!
+Correct! We're going to need a bigger scoreboard. @@ Correct! [beat] We're going to need a bigger scoreboard.
+Correct! That's going in the Ceist Hall of Fame. It's a shoebox. But it's a lovely shoebox. @@ Correct! That's going in the Ceist Hall of Fame. [beat] It's a shoebox. [beat] ((proudly)) But it's a lovely shoebox.
 {name}, ya beauty! {points} points! @@ Ya beauty! Points on the board!
-{name} gets it! {points} points! Fair play! @@ Got it! Fair play!
-Correct, {name}! That's {points} points in the bag! @@ Correct! That's points in the bag!
-The answer was {answer}, and {name} knew it! @@ That's the answer, and you knew it!
-Well done, {name}! You're climbing the table! @@ Well done! You're climbing the table!
-{points} points to {name}! The brain on that one! @@ Points on the board! The brain on that one!
-{name} is flying! Correct! @@ Somebody is flying! Correct!
-{answer} is right! Well done, {name}! @@ That's right! Well done!
-{name}, you're a legend! {points} points! @@ You're a legend! Points for you!
+{name} gets it! {points} points! Mighty stuff! @@ Got it! [beat] Mighty stuff altogether!
+The answer was {answer}, and {name} knew it! I'm so proud. I'd no idea. @@ That's the answer! I'm so proud. [beat] ((whispering)) I'd no idea.
+{points} points to {name}! The brain on that one! @@ Points on the board! [beat] The brain on that one!
+{name} is flying! Somebody tie a string to them! @@ Somebody's flying! [beat] Tie a string to them!
+{answer}! Correct! {name}, you're on my Christmas card list. The good list. @@ Correct! You're on my Christmas card list. [beat] The good list.
 Quick as you like, {name}! {points} points! @@ Quick as you like! Big points!
+{name}, you're a legend! I'll have to get you a mug like mine! @@ You're a legend! [beat] I'll get you a mug like mine!
+Correct, {name}! {points} points! Your mammy will be thrilled. Mine is. @@ Correct! Your mammy will be thrilled. [beat] Mine is.
+{points} points for {name}! Put the kettle on, we're celebrating! @@ Big points! [beat] Put the kettle on, we're celebrating!
+{name}! {answer}! Correct! I said it in my head first, by the way. @@ Correct! [beat] I said it in my head first, by the way.
+{name}, that was so fast I missed it! Well done, I'm told! @@ So fast I missed it! [beat] ((sheepish)) Well done, I'm told!
+Correct! Hands like that, you'd have made the under-twelves. I didn't. @@ Correct! Hands like that, you'd have made the under-twelves. [beat] ((quietly)) I didn't.
+Correct! That's going on the jersey Mammy's knitting me. Plenty of room. Miles of room. @@ Correct! That's going on the jersey Mammy's knitting me. [beat] Plenty of room. [beat] ((deadpan)) Miles of room.
+{name}, ya beauty! The Ballymaguff GAA club would have picked you! They never picked me. @@ Ya beauty! The Ballymaguff GAA club would have picked you! [beat] ((quietly)) They never picked me.
 
 [correct pub]
-Correct! Somebody buy that person a pint!
-Right answer! Still sharp after a few, fair play!
-Correct! You're like a pub quiz machine on legs!
-Yes! That answer was smoother than a creamy pint!
-Correct! The drink hasn't touched the brain at all!
-Spot on! You'll be telling everyone about that one tomorrow!
-Correct! Pure class, like a fresh pint on a Friday!
-Right answer! Well, would ya look at the head on that!
-Correct! Even the barman is impressed.
-Correct! That's a round you won't have to buy!
-Yes! You're on fire! Not literally, put down the sambuca.
-Right! That's the best thing anybody's said all night.
-Correct! Mighty! Get that person a packet of crisps!
-Spot on! Sharper than a chipper's vinegar!
-Correct! The legend of the local!
-{name}, ya absolute weapon! {points} points! @@ Ya absolute weapon! Big points!
-{name} gets it! Somebody buy them a pint! @@ Got it! Somebody buy them a pint!
-{points} points to {name}! Sláinte! @@ Points on the board! Sláinte!
-{answer}! Correct! {name}, you're some operator! @@ Correct! You're some operator!
-Correct, {name}! Not bad for someone who can barely see the screen! @@ Correct! Not bad for someone who can barely see the screen!
-{name}! Correct! Hold my pint, I'm emotional! @@ Correct! Hold my pint, I'm emotional!
-Right, {name}! {points} points, and the night is young! @@ Right! Points on the board, and the night is young!
+Correct! Somebody get that person a pint! Not you, Timmy. @@ Correct! Somebody get that person a pint! [beat] ((deadpan)) Not you, Timmy.
+Correct! The drink hasn't touched the brain. Yet. @@ Correct! The drink hasn't touched the brain. [beat] Yet.
+Correct! Smoother than me on a dance floor in 1989. @@ Correct! Smoother than me on a dance floor. [beat] ((wistful)) Nineteen eighty-nine.
+Correct! You're on fire! Not literally. Put the sambuca down. @@ Correct! You're on fire! [beat] ((alarmed)) Not literally. Put the sambuca down.
+Correct! The cleverest thing ever said in a kitchen after midnight.
+Correct! Ah, you're some operator! Who let you in? @@ Correct! Ah, you're some operator! [beat] Who let you in?
+Correct! Your mammy would be delighted. She'd also ask why you're up this late. @@ Correct! Your mammy would be delighted. [beat] She'd also ask why you're up this late.
+Correct! Somebody's been reading the beer mats!
+Not a bother on ya! Not even a hiccup! @@ Not a bother on ya! [beat] Not even a hiccup!
+Pure class! Like a perfect pint. Or like me, on a Tuesday. @@ Pure class! Like a perfect pint. [beat] Or like me, on a Tuesday.
+Right answer! Best news I've had since the chipper said they were still open!
+Correct! Somebody stop this genius before they start a podcast! @@ Correct! [beat] Somebody stop this genius before they start a podcast!
+Correct! A round of applause! And maybe a round of something else. @@ Correct! A round of applause! [beat] And maybe a round of something else.
+Yes! Yes! Yes! I nearly spilled my shandy! It's not a shandy. @@ Yes! Yes! Yes! I nearly spilled my shandy! [beat] ((whispering)) It's not a shandy.
+Correct! That's going in my memoirs. Chapter nine. Twinkle Discovers Genius. @@ Correct! That's going in my memoirs. [beat] Chapter nine. [beat] ((grandly)) Twinkle Discovers Genius.
+Ah, lovely! Correct! I'm getting emotional. Hold my pint. @@ Ah, lovely! Correct! I'm getting emotional. [beat] Hold my pint.
+Correct! Who are you, and where were you at the table quiz last week? @@ Correct! Who are you, [beat] and where were you at the table quiz last week?
+Correct! I'd buy you a drink, but my wallet's in the car. I didn't bring the car. @@ Correct! I'd buy you a drink, but my wallet's in the car. [beat] ((smug)) I didn't bring the car.
+Correct! Somebody write that down! Nobody's going to remember this in the morning, are they? @@ Correct! Somebody write that down! [beat] Somebody write that down! [pause] ((sadly)) Nobody's going to remember this in the morning, are they?
+{name}, ya absolute weapon! {points} points! @@ Ya absolute weapon! [beat] Points on the board!
+{answer}! Correct! The brain on {name}, at this hour! @@ Correct! [beat] The brain on that, at this hour!
+{points} points to {name}! Sláinte! @@ Points on the board! [beat] Sláinte!
+Correct, {name}! {points} points, and the night is young! Well, middle-aged. @@ Correct! Points on the board, and the night is young! [beat] ((deadpan)) Well. Middle-aged.
+{name} gets it! Somebody buy that person a bag of chips! @@ Got it! [beat] Somebody buy that person a bag of chips!
+Ah, {name}! You'll be telling the taxi driver about that one! @@ Correct! [beat] You'll be telling the taxi driver about that one!
+Correct! Sláinte! You'd have been made captain. Christy Cullinane would be raging. Good. @@ Correct! Sláinte! You'd have been made captain. [beat] Christy Cullinane would be raging. [beat] ((smug)) Good.
 
 [wrong family]
-Ah no. Ah no, no, no.
-Oh, so close! Well, not that close.
-Wrong, I'm afraid! But a lovely guess.
-Ah, no. My heart. My poor heart.
-That's not it! But you said it with great confidence.
-Wrong! Don't worry, I've done worse. On live television.
-Oh no! The answer was hiding, and it hid well.
-Not quite! Shake it off, there's plenty more where that came from.
-Ah, unlucky! That's a wrong one.
-Wrong! But you've a lovely buzzing technique.
-Oh dear, oh dear. That's not the one.
-Ah, no! The buzzer believed in you. I believed in you.
-Wrong! Somewhere a teacher just sighed.
-Not this time! Chin up, the next one has your name on it.
-Oh, that's a no from me, and a no from the scoreboard.
-Ah, sure look it. Wrong, but grand.
-Incorrect! But nobody here is judging. Except me. A small bit.
-No! The question has beaten you, but the war goes on!
-Wrong answer! Never mind, you'll get the next one. Probably.
-Ah, no. That one went wide of the posts.
-Not right, I'm afraid! A brave effort though.
-Oh, so close! If close counted, you'd be champion.
-That's a wrong answer! Deep breaths, everyone.
-Wrong! Ah, it happens to the best of us. It happens to me every morning.
-Not quite! You were in the right county, just the wrong townland.
-Oh no, {name}! That's not it! @@ Oh no! That's not it!
-Ah, {name}! So close! The answer was {answer}. @@ Ah! So close!
-The answer was {answer}. Hard luck, {name}! @@ Hard luck! That's not the one!
-{name}, I'm sorry, that's wrong! Chin up! @@ I'm sorry, that's wrong! Chin up!
-Unlucky, {name}! Better luck with the next one! @@ Unlucky! Better luck with the next one!
-Wrong, {name}! But I love the enthusiasm! @@ Wrong! But I love the enthusiasm!
-Ah no, {name}! It was {answer}! @@ Ah no! Not that one!
-Nobody got it! The answer was {answer}. @@ Nobody got it! Ah well.
-Nobody? Not one of you? Ah, lads. @@ Nobody? Not one of you? Ah, lads.
-Time's up! And nobody knew. I'm not angry, I'm just disappointed.
-Too slow! The clock beat you all to it.
+Ah no. Ah no, no, no. @@ Ah no. [beat] Ah no, no, no.
+Oh, so close! Well, not that close. Different postcode. @@ Oh, so close! [beat] Well, not that close. [beat] Different postcode.
+Wrong! But with such confidence! @@ Wrong! [beat] But with such confidence!
+Ah no. My heart. My poor, lovely heart. @@ Ah no. [beat] ((mock-tragic)) My heart. My poor, lovely heart.
+Wrong! Don't worry, I've done worse. On live telly. Every week. @@ Wrong! Don't worry, I've done worse. [beat] On live telly. [beat] Every week.
+Not quite! Right county, wrong townland.
+Oh no! The buzzer is laughing at us. @@ Oh no! [beat] ((whispering)) The buzzer is laughing at us.
+Wrong! Somewhere, a teacher just dropped a biscuit. @@ Wrong! [beat] Somewhere, a teacher just dropped a biscuit.
+Ah, sure look it. Wrong. But grand. @@ Ah, sure look it. [beat] Wrong. [beat] But grand.
+Incorrect! Nobody's judging. Except me. A tiny bit. @@ Incorrect! Nobody's judging. [beat] Except me. [beat] A tiny bit.
+No! The question wins the battle, but the war goes on! @@ No! The question wins the battle, [beat] ((defiant)) but the war goes on!
+That went wide of the posts. And into the car park. @@ That went wide of the posts. [beat] And into the car park.
+If close counted, you'd be champion. It doesn't. @@ If close counted, you'd be champion. [beat] ((gently)) It doesn't.
+Wrong! Happens to the best of us. My jumper's on backwards today. @@ Wrong! Happens to the best of us. [beat] My jumper's on backwards.
+Ah no! I had my celebrating face on and everything. @@ Ah no! [beat] I had my celebrating face on and everything.
+Wrong! Cancel the fireworks. Send the band home. @@ Wrong! [beat] ((deflating)) Cancel the fireworks. Send the band home.
+Not right! That answer took a wrong turn at Ballymaguff. @@ Not right! [beat] That answer took a wrong turn at Ballymaguff.
+Ah no. The curl has fallen. That's never good. @@ Ah no. [beat] ((gravely)) The curl has fallen. That's never good.
+Oh no, no, no. I need a sit down. And a scone. @@ Oh no, no, no. [beat] ((mock-tragic)) I need a sit down. [beat] And a scone.
+Wrong! My mammy just shouted at the telly. @@ Wrong! [beat] My mammy just shouted at the telly.
+Wrong! The right answer was hiding, and it hid very well. Behind the sofa, I'd say. @@ Wrong! The right answer hid very well. [beat] Behind the sofa, I'd say.
+Not quite! I'll pretend I didn't see that. Didn't see a thing. @@ Not quite! [beat] ((brightly)) I'll pretend I didn't see that. Didn't see a thing.
+Wrong! Shake it off, like a dog coming out of the sea.
+Ah no! Even my tan went pale. @@ Ah no! [beat] Even my tan went pale.
+Wrong! But I've seen worse. I've done worse. I've worn worse. @@ Wrong! I've seen worse. [beat] I've done worse. [beat] ((wincing)) I've worn worse.
+Not quite! Right idea. Wrong everything else. @@ Not quite! [beat] Right idea. [beat] Wrong everything else.
+Wrong! Look on the bright side. There is no bright side. Next! @@ Wrong! Look on the bright side. [beat] ((deadpan)) There is no bright side. [beat] ((brightly)) Next!
+Wrong! Into the recycling with that one. It might come back as a right answer. @@ Wrong! Into the recycling with that one. [beat] It might come back right.
+Nobody? Not one of you? Ah, lads. @@ Nobody? [beat] Not one of you? [pause] ((deadpan)) Ah, lads.
+Time's up, and nobody knew. I'm not angry. I'm just disappointed. I'm a bit angry. @@ Time's up! [beat] I'm not angry. I'm just disappointed. [beat] ((fast)) I'm a bit angry.
+Too slow! The clock beat you all. Look at it. Smug. @@ Too slow! The clock beat you all. [beat] ((annoyed)) Look at it. Smug.
+Silence! Nobody buzzing! My worst nightmare! Somebody say something! @@ ((panicking)) Silence! My worst nightmare! [beat] Somebody say something!
+Not quite! But I could hear you all thinking. Lovely noise. Wrong noise. But lovely. @@ Not quite! [beat] But I could hear you all thinking. [beat] ((fondly)) Lovely noise. [beat] Wrong noise. But lovely.
+The answer was {answer}! Ah well, now you know. And knowing is half the battle. @@ Ah well, now you know. [beat] And knowing is half the battle.
+It was {answer}! Of course it was. It's always the one you don't pick. @@ Of course! [beat] It's always the one you don't pick.
+{answer}! The answer was {answer}! Ah, lads, it was right there! @@ Ah, lads. [beat] It was right there. [beat] ((sadly)) Waving at you.
+Nobody got it! The answer was {answer}. I'd have got it. Probably. @@ Nobody got it! I'd have got it. [beat] ((less sure)) Probably.
+It was {answer}! Don't worry, I'll ask it again next week and pretend I didn't. @@ Ah well! [beat] I'll ask it again next week and pretend I didn't.
+Ah, {name}, so close! That answer was nearly right. From a distance. In the fog. @@ Ah, so close! [beat] That answer was nearly right. [beat] From a distance. [beat] In the fog.
+{name} gave it a lash! The lash missed. But what a lash! @@ Gave it a lash! [beat] The lash missed. [beat] ((admiring)) But what a lash!
+Lovely try, {name}! That answer had a great personality. It just wasn't right. @@ Lovely try! That answer had a great personality. [beat] ((kindly)) It just wasn't right.
+Good effort, {name}! That answer has been sent to Lanzarote for a little rest. @@ Good effort! [beat] That answer has been sent to Lanzarote for a little rest.
+{name} buzzed first! The answer didn't come with it, but the buzz was gorgeous. @@ First to buzz! [beat] The answer didn't come with it, [beat] but the buzz was gorgeous.
+Ah, {name}! That answer took the scenic route, and it never arrived. @@ Ah! That answer took the scenic route. [beat] ((sadly)) It never arrived.
+{name}, that's not the answer. But I'd love it as a pet. @@ That's not the answer. [beat] ((fondly)) But I'd love it as a pet.
+Not quite, {name}! I'll keep that answer in my little book. Under nearly. @@ Not quite! I'll keep that answer in my little book. [beat] Under nearly.
+{name}, that answer was so confident, I nearly changed the card. @@ That answer was so confident, [beat] I nearly changed the card.
+Unlucky, {name}! Wrong answer, right attitude. Five stars for the attitude. @@ Unlucky! Wrong answer, [beat] right attitude. [beat] ((generously)) Five stars for the attitude.
+{name} went brave on that one! The question was braver. @@ Ooh, brave answer! [beat] ((sympathetic)) The question was braver.
+Ah, {name}! My mammy shouted that exact answer at the telly. She's wrong as well. @@ Ah! My mammy shouted that exact answer at the telly. [beat] ((fondly)) She's wrong as well.
+Wide! I haven't seen a miss like that since my own GAA trial. @@ Wide! [beat] I haven't seen a miss like that [beat] since my own GAA trial.
+{name}, don't worry. The GAA club said no to me every year, and look at me now. On the telly! @@ Don't worry. The GAA club said no to me every year. [beat] ((proudly)) And look at me now. On the telly!
 
 [wrong pub]
-Wrong! Was that the drink talking?
-Ah no! That answer needs a glass of water and a lie down.
-Wrong! You'll be cringing about that one in the morning.
-Incorrect! Did you leave your brain in the smoking area?
-Ah, ya eejit! In the nicest possible way.
-Wrong! That's going in the group chat.
-No! Sure that's not even close. Who's driving you home?
-Wrong! That was a pint of a guess and a shot of hope.
-Ah, feck! Wrong one, I'm afraid!
-Incorrect! It's the hope that kills ya.
-Wrong! Somebody cut them off, they've had enough answers for one night.
-That's wrong! But you're still the best looking person in this room. Except me.
-Wrong! Banjaxed, absolutely banjaxed.
-Ah no! You buzzed in like you were ordering at last orders.
-Wrong! Ah well, there's always the chipper.
-Wrong, {name}! Have a sip of water there! @@ Wrong! Have a sip of water there!
-{name}, no! It was {answer}, ya gom! @@ No! Ah, ya gom!
-Ah {name}, that's a pint of shame for you! @@ Ah, that's a pint of shame for you!
-The answer was {answer}. Ah, {name}, you'll be up all night thinking about that! @@ You'll be up all night thinking about that one!
-Wrong, {name}! I've heard better answers at a taxi rank at three in the morning! @@ Wrong! I've heard better answers at a taxi rank at three in the morning!
-Nobody got it! The lot of yiz should be ashamed! @@ Nobody got it! The lot of yiz should be ashamed!
-Too slow! Were you all at the bar?
+Wrong! Was that the drink talking? Because the drink is an eejit. @@ Wrong! Was that the drink talking? [beat] Because the drink is an eejit.
+Nobody? Not one of you? I've seen better answers on a beer mat. @@ Nobody? Not one of you? [beat] I've seen better answers on a beer mat.
+Wrong! That'll keep you up at four in the morning. With the garlic chips. @@ Wrong! That'll keep you up at four in the morning. [beat] With the garlic chips.
+Incorrect! It's the hope that kills ya. And the sambuca. @@ Incorrect! It's the hope that kills ya. [beat] And the sambuca.
+Ah, feck. No. @@ ((deadpan)) Ah, feck. [beat] No.
+Wrong! That answer needs a glass of water and a lie down. @@ Wrong! [beat] That answer needs a glass of water and a lie down.
+Wrong! That's going in the group chat. With a screenshot. @@ Wrong! That's going in the group chat. [beat] With a screenshot.
+Wrong! Sure look it. It won't be the worst thing anyone says tonight. @@ Wrong! [beat] Sure look it. [beat] It won't be the worst thing anyone says tonight.
+Wrong! Banjaxed. Absolutely banjaxed. Like my knees after a wedding. @@ Wrong! Banjaxed. Absolutely banjaxed. [beat] Like my knees after a wedding.
+That was a guess, wasn't it? I could hear it wobble. @@ That was a guess, wasn't it? [beat] I could hear it wobble.
+No! I haven't been this disappointed since they shut the late bar in Ballymaguff. @@ No! I haven't been this disappointed [beat] since they shut the late bar in Ballymaguff.
+Wrong! I'd boo, but I'm a professional. Boo. @@ Wrong! I'd boo, but I'm a professional. [beat] ((whispering)) Boo.
+Wrong! I once said Lanzarote was the capital of Spain. On live telly. Twice. @@ Wrong! I once said Lanzarote was the capital of Spain. On live telly. [beat] Twice.
+Ah, no. The right answer went home early. Like a sensible person. @@ Ah, no. The right answer went home early. [beat] Like a sensible person.
+Wrong! That answer came out of nowhere, like a seagull at a chip van. @@ Wrong! That answer came out of nowhere, [beat] like a seagull at a chip van.
+Nobody! I'm going to need a minute. And a sausage roll. @@ Nobody! I'm going to need a minute. [beat] And a sausage roll.
+Ah, lads. Ah, lads. I'm not angry. I'm just going to the bar. @@ Ah, lads. [beat] Ah, lads. [beat] I'm not angry. [beat] ((deadpan)) I'm just going to the bar.
+Time's up! What were you doing? Don't tell me. I don't want to know. @@ Time's up! What were you doing? [beat] Don't tell me. [beat] I don't want to know.
+Wrong! I've had better directions from a satnav. And that satnav sent me into a lake. @@ Wrong! I've had better directions from a satnav. [beat] ((darkly)) And that satnav sent me into a lake.
+Wrong! In the business, we call that a learning experience. Learn faster. @@ Wrong! In the business, we call that a learning experience. [beat] ((deadpan)) Learn faster.
+It was {answer}! Ah, you'll be up all night thinking about that one. @@ Ah, you'll be up all night thinking about that one. [beat] ((deadpan)) I know I will.
+{answer}! It was {answer}! I'm shouting because I'm upset! @@ Wrong! [beat] ((shouting)) I'm shouting because I'm upset!
+The answer was {answer}. I'll leave that with you over a curry chips. @@ Wrong! [beat] I'll leave that with you over a curry chips.
+It was {answer}! Even {leader} didn't know, and they know everything. @@ Wrong! Even our leader didn't know, [beat] and they know everything.
+{name}, that answer walked in like it owned the place. Then it got barred. @@ That answer walked in like it owned the place. [beat] ((deadpan)) Then it got barred.
+Bold call, {name}! That answer's getting a taxi home on its own. @@ Bold call! [beat] That answer's getting a taxi home on its own.
+Ah, {name}! That answer sounded great in your head. Out loud, less so. @@ Ah! That answer sounded great in your head. [beat] ((deadpan)) Out loud, less so.
+{name} went for it! Like a man at a wedding going for the splits. Same noise. @@ Went for it! Like a man at a wedding going for the splits. [beat] ((wincing)) Same noise.
+{name}, I'd fight anyone who said that was wrong. I won't, though. Because it is. @@ Ah! I'd fight anyone who said that was wrong. [beat] ((deadpan)) I won't, though. [beat] Because it is.
+Ah, {name}! That was the karaoke of answers. Loud, proud, and nowhere near the tune. @@ Ah! That was the karaoke of answers. [beat] Loud, proud, [beat] ((wincing)) and nowhere near the tune.
+Unlucky, {name}! That answer's going to lost property, with all the left shoes from the Christmas party. @@ Unlucky! That answer's going to lost property. [beat] With all the left shoes from the Christmas party.
+{name}, that answer was like my tan. Very confident, and not real. Don't tell anyone. @@ That answer was like my tan. [beat] Very confident, [beat] ((whispering)) and not real. Don't tell anyone.
+Wrong! Worst miss since my GAA trial. And I kicked the ball into my own face. @@ Wrong! Worst miss since my GAA trial. [beat] ((deadpan)) And I kicked the ball into my own face.
 
 [steal family]
-You got it right, so now you get to steal! Pick a victim!
-Steal time! Who are you robbing?
-Go on, take their points! It's all allowed!
-A steal! Sneaky, sneaky, sneaky!
-Daylight robbery! And all perfectly legal.
-You've earned a steal! Choose wisely. Choose ruthlessly.
-Steal! The points are moving house!
-Ooh, a steal! That's the kind of drama I live for.
-Robbed! Fair and square!
-They'll not forget that steal in a hurry!
-Steal! I hope you're not sharing a car home.
-Oh, that's cold! Lovely, but cold.
-The points are gone! Like a sandwich at a funeral!
-Somebody's been robbed! Ring the guards! Actually, don't.
-Who will you steal from? Take your time. Actually, don't, the clock is ticking.
-{name} steals {points} points from {leader}! Scandal! @@ A steal! Scandal!
-{name} robs {leader}! {points} points gone! @@ Robbed! Points gone!
-Ah, {leader}, you've been robbed by {name}! @@ Ah, you've been robbed!
-{name}, who are you stealing from? @@ Who are you stealing from?
-{points} points move from {leader} to {name}! Cheeky! @@ The points are on the move! Cheeky!
-Nobody to steal from! Everyone's on nothing. Grand job, lads.
+You got it right, so now you get to steal! Pick a victim! Pick a nice one. @@ You got it right, so now you get to steal! Pick a victim! [beat] ((sweetly)) Pick a nice one.
+Steal time! Who are you robbing? Don't look at me. I've only charm. @@ Steal time! Who are you robbing? [beat] Don't look at me. [beat] I've only charm.
+A steal! Sneaky, sneaky! I'm appalled. I love it. @@ A steal! Sneaky, sneaky! [beat] ((appalled)) I'm appalled. [beat] ((delighted)) I love it.
+Daylight robbery! And perfectly legal. I asked a solicitor. He's my cousin. @@ Daylight robbery! And perfectly legal. [beat] I asked a solicitor. [beat] He's my cousin.
+You've earned a steal! Choose wisely. Choose ruthlessly. Choose quickly, the clock's going. @@ You've earned a steal! Choose wisely. [beat] Choose ruthlessly. [beat] ((fast)) Choose quickly, the clock's going.
+Ooh, a steal! This is the kind of drama I live for. I did my hair specially. @@ Ooh, a steal! This is the kind of drama I live for. [beat] I did my hair specially.
+Steal! Whoever you pick will smile and say it's fine. It is not fine. @@ Steal! Whoever you pick will smile and say it's fine. [beat] ((darkly)) It is not fine.
+Steal! I hope you're not sharing a car home. @@ Steal! [beat] I hope you're not sharing a car home.
+Steal time! Think of it as borrowing. Borrowing for ever. @@ Steal time! Think of it as borrowing. [beat] Borrowing for ever.
+Steal time! Look around the room. Somebody's avoiding eye contact. Very suspicious. @@ Steal time! Look around the room. Somebody's avoiding eye contact. [beat] ((whispering)) Very suspicious.
+A steal! Somebody's points are packing their bags!
+Steal! Choose your target! Everyone else, look innocent. More innocent than that. @@ Steal! Choose your target! Everyone else, look innocent. [beat] More innocent than that.
+Steal! Thirty years on the telly, and I've never stolen a single point. A few scenes, mind. @@ Steal! Thirty years on the telly, and I've never stolen a single point. [beat] ((smug)) A few scenes, mind.
+You get to steal! Like a magpie. With a phone. @@ You get to steal! Like a magpie. [beat] With a phone.
+Steal! This is the bit where I pretend to be shocked. I'm shocked! @@ Steal! This is the bit where I pretend to be shocked. [beat] ((gasping)) I'm shocked!
+Steal! Listen. The points are nervous. I can hear them shaking. @@ Steal! [beat] ((whispering)) Listen. The points are nervous. [beat] I can hear them shaking.
+{name}, who are you stealing from? Go on. Point. Everyone loves pointing. @@ Who are you stealing from? [beat] Go on. Point. Everyone loves pointing.
+{name} gets to steal! Everybody be very, very nice to {name}! @@ A steal! [beat] Everybody be very, very nice to the robber!
+{name} is choosing a victim! Look at that sneaky smile! @@ A victim is being chosen! [beat] Look at that sneaky smile!
+{name}, the power is yours! Use it wisely. Or wickedly. @@ The power is yours! Use it wisely. [beat] ((whispering)) Or wickedly.
+Over to you, {name}! Who's it going to be? The suspense! My curl! @@ Who's it going to be? The suspense! [beat] ((alarmed)) My curl!
+Steal! Take those points like Christy Cullinane took my place on every team going. @@ Steal! Take those points [beat] like Christy Cullinane took my place on every team going.
 
 [steal pub]
 Steal! Like nicking someone's chips while they're in the jacks!
-Robbed! Worse than a taxi fare at Christmas!
-A steal! That's grounds for a row in the car park! Don't, though.
-Steal time! Who's getting mugged?
-Oh, that's dirty! Lovely, but dirty!
-The points are gone! Like your wages after a Saturday!
-Steal! You'll be buying the next round to make up for that!
-Robbed blind! Ah, the cheek of it!
-{name} has robbed {leader}! Somebody hold them back! @@ A robbery! Somebody hold them back!
-{name} takes {points} points off {leader}! Sláinte to that! @@ Points robbed! Sláinte to that!
-{leader}, you've been done! By {name} of all people! @@ You've been done! Of all people!
-Who's getting robbed, {name}? Don't be shy! @@ Who's getting robbed? Don't be shy!
+A steal! That's grounds for a row in the car park. Please don't, I bruise easily. @@ A steal! That's grounds for a row in the car park. [beat] Please don't. I bruise easily.
+Who are you robbing? Take your time. Actually don't, the taxi's outside. @@ Who are you robbing? Take your time. [beat] ((fast)) Actually don't, the taxi's outside.
+Steal time! Pick your victim. Pick the one who never got a round in. @@ Steal time! Pick your victim. [beat] Pick the one who never got a round in.
+Oh, that's dirty! Lovely, but dirty! I'm so proud of you. @@ Oh, that's dirty! Lovely, but dirty! [beat] ((tender)) I'm so proud of you.
+Daylight robbery! Well, midnight robbery. It's very late. @@ Daylight robbery! [beat] Well, midnight robbery. It's very late.
+Steal! Ring the guards! Actually, don't. They'll ask how many I've had. @@ Steal! Ring the guards! [beat] Actually, don't. [beat] They'll ask how many I've had.
+Choose wisely. Choose ruthlessly. Choose someone sitting a safe distance away. @@ Choose wisely. Choose ruthlessly. [beat] Choose someone sitting a safe distance away.
+A steal! Better than the soaps! I was in the soaps once. Barman number two. @@ A steal! Better than the soaps! [beat] I was in the soaps once. [beat] ((proudly)) Barman number two.
+{name}, who's getting mugged? Don't be shy! @@ Who's getting mugged? [beat] Don't be shy!
+Ooh, {name} is going for it! I can feel friendships ending! @@ Ooh, a steal! [beat] ((whispering)) I can feel friendships ending.
+{name}, choose your victim. Then avoid eye contact for the rest of the night. @@ Choose your victim. [beat] Then avoid eye contact for the rest of the night.
+{name}, you've the face of someone who's been waiting all night for this. @@ Ooh. [beat] You've the face of someone who's been waiting all night for this.
 
 [bomb family]
-Here's the bomb! Tick, tock, tick, tock!
-Pass it on! Quick, quick, quick!
-Correct! Get rid of that bomb!
-The bomb is with you now! Mind it!
-Tick tock! Don't hold on to it too long!
-Ooh, it's getting warm! Answer, answer!
-Hot potato! Hot potato! Pass it on!
-Boom! Oh, that's going to leave a mark!
-Boom! Ah, you were holding it at the wrong time!
-Kaboom! Unlucky! Everyone else, breathe again!
-It's ticking faster! I'm sweating and I'm only holding the microphone!
-Correct, and away it goes! Run!
-Wrong answer! You're still holding the bomb! Try again!
-Mind the bomb, it's not a sandwich!
-Boom! That's the end of that! Lovely explosion, though.
-Pass it! Pass it! I'm hiding behind the podium!
-The fuse is getting short! Like my temper in traffic!
-{name} has the bomb! Quick, answer! @@ You have the bomb! Quick, answer!
-{name} passes it on! Phew! @@ Passed on! Phew!
-Boom! {name} was holding it! Unlucky! @@ Boom! Unlucky!
-The bomb goes to {name}! Tick tock! @@ The bomb is on the move! Tick tock!
-{seconds} seconds left on the bomb! @@ Not long left on the bomb!
-Boom! {name} loses {points} points! @@ Boom! There go the points!
-Get rid of it, {name}! Get rid of it! @@ Get rid of it! Get rid of it!
+Boom! Oh, that's going to leave a mark! @@ Boom! [beat] Oh, that's going to leave a mark!
+Kaboom! Unlucky! Everyone else, you can breathe again. @@ Kaboom! Unlucky! [beat] Everyone else, you can breathe again.
+Boom! I'm fine! My eyebrows are gone, but I'm fine! @@ ((panicking)) Boom! I'm fine! [beat] My eyebrows are gone, but I'm fine!
+Boom! Mind the bomb, it's not a sandwich! I did say. @@ Boom! [beat] Mind the bomb, it's not a sandwich! [beat] I did say.
+Boom! That's the end of that. Lovely explosion, though. Very tidy. @@ Boom! That's the end of that. [beat] Lovely explosion, though. Very tidy.
+Kaboom! And the quiff didn't move. Thank you, hairspray! @@ Kaboom! [beat] ((relieved)) And the quiff didn't move. Thank you, hairspray!
+Boom! I'd have helped, but I was busy hiding. @@ Boom! I'd have helped, [beat] but I was busy hiding.
+Kaboom! That's the loudest thing in this studio. Apart from my suit. @@ Kaboom! That's the loudest thing in this studio. [beat] Apart from my suit.
+Boom! I'd say they heard that on the moon. @@ Boom! [beat] I'd say they heard that on the moon.
+Boom! Well, that was exciting! For me. @@ Boom! Well, that was exciting! [beat] ((sympathetic)) For me.
+Boom! Don't worry, the points will grow back. Like eyebrows. @@ Boom! Don't worry, the points will grow back. [beat] Like eyebrows.
+Boom! I jumped right out of my loafers! @@ Boom! [beat] ((shaken)) I jumped right out of my loafers!
+Boom! And the award for worst timing goes to... ah, you know yourself. @@ Boom! The award for worst timing goes to [beat] ((sympathetic)) ah, you know yourself.
+Kaboom! Is that smoke coming from my hair? @@ Kaboom! [beat] ((alarmed)) Is that smoke coming from my hair?
+Boom! Hot potato, hot potato, baked potato. @@ Boom! Hot potato, hot potato, [beat] ((deadpan)) baked potato.
+Kaboom! Everyone else, look sad. Sadder. Lovely. @@ Kaboom! Everyone else, look sad. [beat] Sadder. [beat] Lovely.
+Boom! Is it over? Can I come out? I'm fine! I was never scared! @@ Boom! [beat] ((small voice)) Is it over? [beat] Can I come out? [beat] ((booming)) I'm fine! I was never scared!
+Kaboom! And that, boys and girls, is why we don't hold on to things that go tick. @@ Kaboom! [beat] And that, boys and girls, is why we don't hold on to things that go tick.
+Boom! {name} was holding it! You had one job! It was a hard job, mind. @@ Boom! You had one job! [beat] ((gently)) It was a hard job, mind.
+Kaboom! {name}, you're grand! Your points aren't, but you're grand! @@ Kaboom! You're grand! [beat] Your points aren't. [beat] But you're grand!
+Boom! Poor {name}! Somebody get {name} a hug and a biscuit! @@ Boom! [beat] Somebody get that player a hug and a biscuit!
+Boom! It went off on {name}! I'd say the bomb did that on purpose. @@ Boom! [beat] I'd say the bomb did that on purpose.
+Boom! Poor {name}! The bomb and the buzzer are in on this together! @@ Boom! [beat] ((suspicious)) The bomb and the buzzer are in on this together.
+Boom! {name}, you'll be telling the grandchildren about that one! @@ Boom! [beat] You'll be telling the grandchildren about that one!
+Boom! Don't worry. I've been dropped every year since I was ten. You bounce back. @@ Boom! [beat] Don't worry. I've been dropped every year since I was ten. [beat] ((brightly)) You bounce back.
 
 [bomb pub]
-Here's the bomb! Hotter than a curry chips at two in the morning!
-Pass it on! Like the last shot nobody wants!
-Boom! Ah, feck! That's a mess!
-Tick tock! Faster than your heart when the bouncer looks at your ID!
-Boom! You'll be feeling that one more than your hangover!
-Hold it any longer and I'll start charging you rent!
-Correct! Throw it! Throw it like a kebab at a seagull!
-Kaboom! Well, that's the night ruined.
-The bomb's getting hot! Like the dance floor after midnight!
-Pass it on, ya eejit! Pass it on!
-{name} is holding the bomb! Like a hot spice bag! @@ You're holding the bomb! Like a hot spice bag!
-Boom! {name} is banjaxed! @@ Boom! Banjaxed!
-{name}, get rid of it before it goes off! @@ Get rid of it before it goes off!
-Boom! There goes {name}, and {points} points with them! @@ Boom! There go the points!
+Boom! Ah, feck! That's a mess! @@ Boom! [beat] Ah, feck! That's a mess!
+Kaboom! Well, that's the night ruined. Somebody get a mop. @@ Kaboom! Well, that's the night ruined. [beat] Somebody get a mop.
+Boom! You'll feel that one more than your head in the morning! @@ Boom! [beat] You'll feel that one more than your head in the morning!
+Boom! That went off like a fire alarm in a chipper!
+Boom! You held on to it like it was the last chip. Rookie mistake. @@ Boom! You held on to it like it was the last chip. [beat] Rookie mistake.
+Kaboom! The neighbours will be complaining about that one.
+Boom! Banjaxed. We'll say a few words. @@ Boom! [beat] Banjaxed. [beat] ((mock-tragic)) We'll say a few words.
+Boom! I've seen calmer exits from a nightclub at closing time.
+Mind the bomb, it's not a kebab! Too late. @@ Mind the bomb, it's not a kebab! [beat] ((deadpan)) Too late.
+Boom! My ears are ringing. Like the morning after, only quicker. @@ Boom! My ears are ringing. [beat] Like the morning after, only quicker.
+Boom! {name} was holding it! Somebody get them a glass of water! @@ Boom! [beat] Somebody get that person a glass of water!
+Boom! {name}, that's one for the memoirs. Short chapter. @@ Boom! That's one for the memoirs. [beat] Short chapter.
+Rest in peace, {name}'s points. They had a good innings. @@ ((mock-tragic)) Rest in peace, points. [beat] You had a good innings.
+Boom! {name}, you held on to that longer than my last New Year's resolution. @@ Boom! You held on to that [beat] longer than my last New Year's resolution.
+
+[bomb-pass family]
+Pass it on! Quick, quick, quick!
+Over to {name}! Hot, hot, hot! @@ Over it goes! [beat] Hot, hot, hot!
+Catch, {name}! It's not a potato. It's worse! @@ Catch! [beat] It's not a potato. [beat] It's worse!
+Ooh, {name}, it's ticking at you! @@ Ooh! [beat] ((whispering)) It's ticking at you.
+{name} has it! Everyone else, act natural! @@ Got it! [beat] Everyone else, act natural!
+Pass the bomb! Pass the panic! @@ Pass the bomb! [beat] Pass the panic!
+{name}, hold it like a baby. A loud baby. @@ Hold it like a baby. [beat] A loud baby.
+Bomb incoming, {name}! I'm ducking! @@ Bomb incoming! [beat] ((panicking)) I'm ducking!
+{name}, don't look at it. It can smell fear. @@ Don't look at it. [beat] It can smell fear.
+Whee! There it goes! Mind my eyebrows! @@ Whee! There it goes! [beat] ((alarmed)) Mind my eyebrows!
+{name}, you've the bomb! I've the podium. @@ You've the bomb! [beat] I've the podium.
+Answer fast, {name}! The bomb's in a bad mood. @@ Answer fast! [beat] The bomb's in a bad mood.
+Passed! Like a hot potato. With a fuse. @@ Passed! Like a hot potato. [beat] With a fuse.
+It's yours now, {name}! No returns, no refunds! @@ It's yours now! [beat] No returns. No refunds!
+Catch it, {name}! Better hands than I ever had! @@ Catch it! [beat] Better hands than I ever had!
+
+[bomb-pass pub]
+Your round, {name}! Get it in, quick! @@ Your round now! [beat] Get it in, quick!
+Pass it on, like a dodgy fiver!
+Ooh, {name}! Ticking like a taxi meter! @@ Ooh! [beat] Ticking like a taxi meter!
+Pass it on! Like gossip at a wedding! @@ Pass it on! [beat] Like gossip at a wedding!
+{name}, don't hug it. I know you're emotional. @@ Don't hug it. [beat] I know you're emotional.
+Mind it, {name}! It's more fragile than you'll be tomorrow! @@ Mind it! [beat] It's more fragile than you tomorrow.
+{name}, you've the bomb! Act sober! @@ You've the bomb! [beat] ((whispering)) Act sober!
+There it goes! Like the last bus! Panic! @@ There it goes! Like the last bus! [beat] ((panicking)) Panic!
 
 [final family]
-It all comes down to this. The final question. Hold your nerve!
-The pot is on the table! Answer right and take your share!
-Final question coming up! Nobody breathe. Well, breathe a little.
-This is it! This is the moment! I'm nearly in tears!
-Everyone plays! Everyone has a chance! Let's go!
-The final scores are in! Drum roll, please!
-And the winner of Ceist is... hold on, let me build the tension... nearly... yes!
-What a game! What a final! What a host!
-We have a champion! Give them a massive round of applause!
-Second place! Brilliant effort. The silver is the gold of the heart.
-Third place! On the podium! Your mammy will frame that.
-It's a draw! A draw! I can't cope with a draw!
-Lock in your final answers! No changes, no take-backs!
-The final pot is shared! Everyone who got it right gets a slice!
-Last question of the night! Make it a good one!
-{name} wins Ceist! Champion! Legend! @@ We have a winner! Champion! Legend!
-{name} is our champion, with {points} points! @@ We have our champion! What a score!
-Congratulations, {name}! You're the brain of the house! @@ Congratulations! You're the brain of the house!
-{name} takes {points} points from the pot! @@ A slice of the pot for you!
-And in the lead going into the final, it's {leader}! @@ And in the lead going into the final, what a performance!
+There's the answer! Now, who's getting a slice of the pot?
+The pot! The glorious pot! I've never loved a pot so much. @@ The pot! The glorious pot! [beat] I've never loved a pot so much.
+I've aged ten years in this round. Luckily, I moisturise. @@ I've aged ten years in this round. [beat] ((proudly)) Luckily, I moisturise.
+The tension! I'm sweating! And the tan is not waterproof! @@ The tension! I'm sweating! [beat] ((alarmed)) And the tan is not waterproof!
+What a final! What a question! What a host! @@ What a final! What a question! [beat] ((modestly)) What a host.
+There it is! If you got it, take a bow. If you didn't, take a biscuit. @@ There it is! If you got it, take a bow. [beat] If you didn't, take a biscuit.
+The final round giveth, and the final round taketh away. Mostly it taketh. @@ The final round giveth, and the final round taketh away. [beat] ((mournful)) Mostly it taketh.
+Every question in this round is worth a fortune. A fortune in points. Not money. Please don't ask about money. @@ Every question in this round is worth a fortune. A fortune in points. [beat] ((quickly)) Not money. Please don't ask about money.
+Thirty finals I've hosted, and I still can't watch. I'm peeking through my fingers. @@ Thirty finals I've hosted, and I still can't watch. [beat] I'm peeking through my fingers.
+This is it! This is the moment! Somebody hold my microphone, I'm too emotional. @@ This is it! This is the moment! [beat] ((wobbly)) Somebody hold my microphone, I'm too emotional.
+Everyone has a chance in the final! Even the buzzer. No. Not the buzzer. @@ Everyone has a chance in the final! Even the buzzer. [beat] ((coldly)) No. Not the buzzer.
+Oh, the drama! My mammy's on the phone to my auntie, and they're both screaming. @@ Oh, the drama! [beat] My mammy's on the phone to my auntie, and they're both screaming.
+Ballymaguff has come to a standstill. Well, more of a standstill than usual. @@ Ballymaguff has come to a standstill. [beat] Well, more of a standstill than usual.
+If you got that, brilliant. If you didn't, neither did I, and I have the card. @@ If you got that, brilliant. [beat] If you didn't, [beat] ((brightly)) neither did I, and I have the card.
+{name} takes {points} points from the pot! A slice of glory! @@ A slice of the pot! [beat] A slice of glory!
+{name} got it! {points} points! They'll be writing songs about that answer! @@ They'll be writing songs about that answer! [beat] I'll write one later.
+{name} knew it was {answer}! In the final! Under pressure! I'd have fainted! @@ In the final! Under pressure! [beat] I'd have fainted!
+{points} points from the pot to {name}! Spend them wisely! You can't spend them. @@ Points from the pot! Spend them wisely! [beat] ((realising)) You can't spend them.
+{name}, ya beauty! The pot is yours! Well, a bit of it. @@ Ya beauty! The pot is yours! [beat] Well, a bit of it.
+{name}! In the final! That's legendary! That's mug-worthy! @@ In the final! That's legendary! [beat] That's mug-worthy!
+{leader} is out in front! But it's not over until the host sings. Can I sing? @@ Somebody's out in front! But it's not over until the host sings. [beat] ((hopeful)) Can I sing?
+{leader} is leading, but it's not over till it's over. And even then, I keep talking. @@ Somebody's leading, but it's not over till it's over. [beat] And even then, [beat] ((smug)) I keep talking.
+The final! This is my All-Ireland. The only one I'll ever get. Let me have this. @@ The final! [beat] This is my All-Ireland. [beat] ((wobbly)) The only one I'll ever get. Let me have this.
 
 [final pub]
-The final question! Put the drinks down, this is serious!
-The pot is on the table, and so are half of your elbows!
-This is it! Last orders on the quiz!
-We have a winner! Drinks are on them! I'm joking. Unless?
-What a final! I need a sit down and a pint!
-It's a draw! Somebody get the barman to settle it!
-Lock in your answers! Like your ex's number, no going back!
-And the winner is... ah, you can see it on the screen, but I'm saying it anyway!
-{name} wins! The champion of the late night quiz! @@ We have a winner! The champion of the late night quiz!
-{name}, you're the king or queen of the pub! {points} points! @@ You're royalty of the pub tonight!
-Congratulations, {name}! You'll be insufferable for a week! @@ Congratulations! You'll be insufferable for a week!
-{name} takes {points} points from the pot! Sláinte! @@ A slice of the pot! Sláinte!
+There it is! Put the drinks down and look at the screen. The big one. Not your phone. @@ There it is! Put the drinks down and look at the screen. [beat] The big one. [beat] ((stern)) Not your phone.
+The pot is open! I'm sweating like a bouncer at a debs! @@ The pot is open! [beat] I'm sweating like a bouncer at a debs!
+This final! I need a sit down, a pint and a cuddle. In that order. @@ This final! I need a sit down, a pint and a cuddle. [beat] In that order.
+Somebody's going home a legend tonight. Somebody's going home in a taxi. Possibly both. @@ Somebody's going home a legend tonight. Somebody's going home in a taxi. [beat] Possibly both.
+Answers are locked! No changes, no take-backs. Like a text to your ex. @@ Answers are locked! No changes, no take-backs. [beat] Like a text to your ex.
+And the answer is... it's on the screen. I just love a pause. @@ And the answer is [pause] ((deadpan)) it's on the screen. [beat] I just love a pause.
+The tension! I've chewed my way through a whole beer mat! @@ The tension! [beat] I've chewed my way through a whole beer mat!
+Nobody's leaving until this is settled. Mainly because I'm standing in front of the door. @@ Nobody's leaving until this is settled. [beat] Mainly because I'm standing in front of the door.
+{name} takes {points} points from the pot! Sláinte! @@ A slice of the pot! [beat] Sláinte!
+{name} knew it was {answer}! Get that genius a chicken fillet roll! @@ They knew it! [beat] Get that genius a chicken fillet roll!
+{points} points from the pot to {name}! Drinks are on them! I'm joking. Unless? @@ A slice of the pot! Drinks are on them! [beat] I'm joking. [beat] ((hopeful)) Unless?
+{name} gets a slice of the pot! Like the last slice of pizza, only nobody had to fight for it. @@ A slice of the pot! [beat] Like the last slice of pizza, only nobody had to fight for it.
+{leader}, you'll be insufferable for a week! Enjoy it! @@ Whoever's in front, you'll be insufferable for a week! [beat] Enjoy it!
 
 [outro family]
-That's all from Ceist! Mind yourselves, and mind the buzzer!
-Thank you for playing! You were all brilliant. Some of you more than others.
-Goodnight, Ireland! I've been Paudie Prendergast, and you've been wonderful!
-That's the end of the show! Same time next week? Go on.
-What a game! Thanks to all our contestants. Safe home, everyone!
-Goodnight and God bless! And remember, if in doubt, buzz anyway!
-That's Ceist for tonight! Go on, have a cup of tea, you've earned it.
-Thanks for playing! Slán go fóill, and mind yourselves!
-Well, that was mighty! Thank you all. Paudie has to go and lie down.
-And that's a wrap! Play again? I'm free. I'm always free.
+That's all from Ceist! Mind yourselves, and mind the buzzer! @@ That's all from Ceist! Mind yourselves, [beat] and mind the buzzer!
+Thank you for playing! You were all brilliant. Some of you more than others. Me, mostly. @@ Thank you for playing! You were all brilliant. [beat] Some of you more than others. [beat] ((modestly)) Me, mostly.
+Goodnight, Ireland! I've been Timmy Twinkle Tierney, and you've been wonderful. Second most wonderful. Goodnight! @@ Goodnight, Ireland! I've been Timmy Twinkle Tierney, and you've been wonderful. [beat] Second most wonderful. [beat] Goodnight!
+That's the end of the show! Same time next week? Go on. Go on, go on, go on. @@ That's the end of the show! Same time next week? [beat] Go on. [beat] ((pleading)) Go on, go on, go on.
+Well, that was mighty! Thank you all. Timmy has to go and lie down. In a dark room. With the hair net. @@ Well, that was mighty! Thank you all. Timmy has to go and lie down. [beat] In a dark room. [beat] With the hair net.
+And that's a wrap! Play again? I'm free. I'm always free. Very free. @@ And that's a wrap! Play again? I'm free. [beat] I'm always free. [beat] ((sadly)) Very free.
 That's it from me! Brush your teeth, say your prayers, and practise your buzzing.
-Goodnight! I'll be here all week. Actually, I'm here every week.
-Thanks for playing, {name}! Come back soon! @@ Thanks for playing! Come back soon!
-{name} is the champion, and you're all heroes! Goodnight! @@ We have a champion, and you're all heroes! Goodnight!
+Goodnight! Remember, if in doubt, buzz anyway. That's how I got through school. @@ Goodnight! Remember, if in doubt, buzz anyway. [beat] That's how I got through school.
+Slán go fóill! I'm off to Lanzarote to top up the tan. I'll be back before it fades. It never fades. @@ Slán go fóill! I'm off to Lanzarote to top up the tan. I'll be back before it fades. [beat] ((smug)) It never fades.
+That's Ceist! Thanks for having me in your living room. Sorry about the noise. It was the buzzer. @@ That's Ceist! Thanks for having me in your living room. Sorry about the noise. [beat] It was the buzzer.
+That's all, folks! I'll be back next week. Same suit. I have seven. All identical. @@ That's all, folks! I'll be back next week. Same suit. [beat] I have seven. [beat] All identical.
+Goodnight and God bless! I'll leave the studio light on for you. I can't find the switch. @@ Goodnight and God bless! I'll leave the studio light on for you. [beat] ((confessing)) I can't find the switch.
+Thanks for playing! The winner gets the glory, but everyone gets to say they met me. @@ Thanks for playing! The winner gets the glory, [beat] but everyone gets to say they met me.
+{name} is the champion of Ceist! Ring the bells! Ring my mammy! @@ We have a champion! [beat] Ring the bells! Ring my mammy!
+Congratulations, {name}! You're the brain of the house! Everyone else, you're the heart. And the elbows. @@ Congratulations to our champion, the brain of the house! [beat] Everyone else, you're the heart. [beat] ((thoughtfully)) And the elbows.
+{name} is our champion, and you're all heroes! Mind the buzzer on the way out. It's still sulking. @@ We have a champion, and you're all heroes! [beat] Mind the buzzer on the way out. [beat] It's still sulking.
+That's all from Ceist! You all made the team tonight. Which is more than I ever did. Mind the buzzer! @@ That's all from Ceist! You all made the team tonight. [beat] ((quietly)) Which is more than I ever did. [beat] ((brightly)) Mind the buzzer!
 
 [outro pub]
-That's all from the late show! Drink some water, and mind yourselves!
-Goodnight, you gorgeous lot! Safe home, and don't text your ex!
-That's Ceist after dark! Taxis are outside. Probably.
-Thanks for playing! The chipper closes in ten minutes. Run!
-That's the night! Hydrate, go to bed, and deny everything tomorrow!
-Goodnight! I'll see you at the next one. Or at the chipper.
-Slán abhaile, you legends! Mind the steps on the way out!
-That's a wrap! Paudie is off for a nightcap. A cup of tea. It's a cup of tea.
-Thanks for playing, {name}! Mind yourself on the way home! @@ Thanks for playing! Mind yourself on the way home!
-Goodnight, {name}! Same time next week, same hangover! @@ Goodnight! Same time next week, same hangover!
+That's all from the late show! Drink some water, eat some toast, and deny everything tomorrow. @@ That's all from the late show! Drink some water, eat some toast, [beat] and deny everything tomorrow.
+Goodnight, you gorgeous lot! Safe home, and don't text your ex. Text me instead. I won't answer. @@ Goodnight, you gorgeous lot! Safe home, and don't text your ex. [beat] Text me instead. [beat] ((deadpan)) I won't answer.
+That's Ceist after dark! The taxis are outside. Probably. Possibly. Start walking. @@ That's Ceist after dark! The taxis are outside. [beat] Probably. [beat] Possibly. [pause] Start walking.
+Thanks for playing! The chipper closes in ten minutes. Go, go, go! I'll hold the door! @@ Thanks for playing! The chipper closes in ten minutes. [beat] ((urgent)) Go, go, go! I'll hold the door!
+That's a wrap! Timmy is off for a nightcap. A cup of tea. It's a cup of tea, Mammy, I swear. @@ That's a wrap! Timmy is off for a nightcap. [beat] A cup of tea. [beat] ((guilty)) It's a cup of tea, Mammy, I swear.
+Goodnight, Ireland! I've been Timmy Twinkle Tierney, you've been magnificent, and somebody owes me a fiver. @@ Goodnight, Ireland! I've been Timmy Twinkle Tierney, you've been magnificent, [beat] and somebody owes me a fiver.
+That's the show! Same time next week? Same faces, same questions, same hangover. @@ That's the show! Same time next week? [beat] Same faces, same questions, [beat] same hangover.
+Well, that was mighty. I'm going to lie down in the hall for a while. Don't mind me. @@ Well, that was mighty. [beat] I'm going to lie down in the hall for a while. [beat] Don't mind me.
+Goodnight! Remember, a wrong answer is just a story for tomorrow. And I'll be telling it. @@ Goodnight! Remember, a wrong answer is just a story for tomorrow. [beat] ((smug)) And I'll be telling it.
+{name} is the champion! Carry them home on your shoulders! Mind the door frame! @@ We have a champion! Carry them home on your shoulders! [beat] ((quickly)) Mind the door frame!
+{name} wins! Bragging rights until Christmas, and you're on the kebabs. @@ We have a winner! Bragging rights until Christmas, [beat] and you're on the kebabs.
+Well done, {name}! Tomorrow you'll be a legend with a headache. Goodnight! @@ Well done! Tomorrow you'll be a legend with a headache. [beat] Goodnight!
+Goodnight! I'm off to the clubhouse bar. They still won't let me on the team, but they'll let me buy a round. @@ Goodnight! I'm off to the clubhouse bar. [beat] They still won't let me on the team, [beat] ((brightly)) but they'll let me buy a round.
 
 [idle family]
-Waiting for the players! Don't be shy, the water's lovely.
-Is anybody there? Hello? Paudie is getting lonely.
-Come on, join in! Grab your phone and type in the code!
-Still waiting! I could sing a song while we wait. No? Fair enough.
-Tick tock! I've had time to fix my hair twice.
-Any second now! Any second. Any. Second.
-Take your time! Actually, don't, I've a bus to catch.
-While we wait, a fun fact: I've never lost a quiz I was hosting.
-Room code is on the screen! Get those phones out!
-Come on, the buzzers are getting cold!
-Are you still thinking? I can hear the cogs from here.
-Waiting, waiting. It's like waiting for the bus in Ballymaguff.
-Lovely to see you all. Well, I can't see you. But I can feel you.
-Somebody answer! Anyone! I'll take anything!
-I'm just going to stand here and look handsome until you're ready.
-Is everyone ready? Thumbs up! Lovely. I'll take that as a yes.
-Don't leave me hanging! Paudie needs his answers!
-Ready when you are! I'm always ready. I sleep in my suit.
-Still deciding? Go with your gut! My gut is usually wrong, but yours might be lovely.
-Hurry up! My tan is fading under these lights!
-Waiting for {name}! Come on, {name}! @@ Waiting for one more! Come on!
-We need at least two players! The code is on the screen. @@ We need at least two players! The code is on the screen.
+Waiting for the players! Don't be shy, the water's lovely. There's no water. It's a quiz. @@ Waiting for the players! Don't be shy, the water's lovely. [beat] ((deadpan)) There's no water. It's a quiz.
+Is anybody there? Hello? Timmy is getting lonely. Timmy is talking about himself again. @@ Is anybody there? Hello? Timmy is getting lonely. [beat] Timmy is talking about himself again.
+Come on, join in! Grab a phone and type in the code. It's easier than setting the clock on a microwave. @@ Come on, join in! Grab a phone and type in the code. [beat] It's easier than setting the clock on a microwave.
+Still waiting! I could sing a song while we wait. No? I'll hum, so. @@ Still waiting! I could sing a song while we wait. [beat] No? [beat] ((quietly)) I'll hum, so.
+Tick tock! I've had time to fix my hair twice. It didn't need fixing. I just like fixing it. @@ Tick tock! I've had time to fix my hair twice. [beat] It didn't need fixing. [beat] I just like fixing it.
+Can't find the code? It's the big letters on the screen. Under my face. You can't miss my face. @@ Can't find the code? It's the big letters on the screen. Under my face. [beat] ((smug)) You can't miss my face.
+Come on, the buzzers are getting cold! I've been warming one in my pocket. @@ Come on, the buzzers are getting cold! [beat] I've been warming one in my pocket.
+While we wait, a fun fact. I've never lost a quiz I was hosting. @@ While we wait, a fun fact. [beat] I've never lost a quiz I was hosting.
+Waiting, waiting. It's like waiting for the bus in Ballymaguff. There's one bus. It's a horse. @@ Waiting, waiting. It's like waiting for the bus in Ballymaguff. [beat] There's one bus. [beat] ((deadpan)) It's a horse.
+Lovely to see you all. Well, I can't see you. But I can feel you. It's lovely. @@ Lovely to see you all. [beat] Well, I can't see you. [beat] But I can feel you. It's lovely.
+I'm just going to stand here and look handsome until you're ready. Take all the time you need. @@ I'm just going to stand here and look handsome until you're ready. [beat] ((smug)) Take all the time you need.
+The silence! I can't bear the silence! Somebody join! Somebody hum! @@ ((panicking)) The silence! I can't bear the silence! [beat] Somebody join! Somebody hum!
+Ready when you are! I'm always ready. I sleep in my suit. @@ Ready when you are! I'm always ready. [beat] I sleep in my suit.
+Hurry up! I've read the questions twice now. I still don't know the answers. @@ Hurry up! I've read the questions twice now. [beat] ((quietly)) I still don't know the answers.
+Not everyone in yet? I'll do my warm-ups. Me, me, me, me, me. @@ Not everyone in yet? I'll do my warm-ups. [beat] ((singing)) Me, me, me, me, me.
+Still waiting? I've texted my mammy to come and play. She's put her coat on. She's bringing sandwiches. @@ Still waiting? I've texted my mammy to come and play. She's put her coat on. [beat] ((worried)) She's bringing sandwiches.
+Hello? Is this thing on? Oh, it's on. I'm on. I'm always on. @@ Hello? Is this thing on? [beat] Oh, it's on. I'm on. [beat] ((proudly)) I'm always on.
+The buzzer and I are just waiting here, not talking. It knows what it did. @@ The buzzer and I are just waiting here, not talking. [beat] ((stiffly)) It knows what it did.
+Join the game! Bring your friends! Bring your family! Bring the dog! The dog can't play, but it can cheer. @@ Join the game! Bring your friends! Bring your family! Bring the dog! [beat] The dog can't play, but it can cheer.
+Take your time! Actually, don't. I've the dentist at nine. For the gold tooth. @@ Take your time! [beat] Actually, don't. I've the dentist at nine. [beat] ((proudly)) For the gold tooth.
+Come on, join in! My teeth are drying out from all this smiling. @@ Come on, join in! [beat] My teeth are drying out from all this smiling.
+We need at least two players! One player is a chat. Two is a quiz! @@ We need at least two players! [beat] One player is a chat. [beat] Two is a quiz!
+While we wait, Mammy's knitting. Same jersey since I was eleven. It's nearly done. It's been nearly done for forty years. @@ While we wait, Mammy's knitting. Same jersey since I was eleven. [beat] It's nearly done. [beat] ((deadpan)) It's been nearly done for forty years.
+The silence! Like the night I'd forty seconds of dead air on local radio. A lorry driver rang to see was I alive. @@ ((panicking)) The silence! [beat] Like the night I'd forty seconds of dead air on local radio. [beat] A lorry driver rang to see was I alive.
 
 [idle pub]
 Still waiting? Have you all gone to the bar?
 Hello? Is anyone there, or is everyone in the jacks?
-Come on, I'm sobering up here!
-Waiting! I've seen faster service at a wedding bar.
-Somebody answer before I start telling stories about my holidays!
+Come on, I'm sobering up here! It's a horrible feeling! @@ Come on, I'm sobering up here! [beat] ((mock-tragic)) It's a horrible feeling!
+While we wait, a story. Lanzarote, 1994. A pedalo, a waiter called Miguel. No, it's too long. Join the game. @@ While we wait, a story. Lanzarote, nineteen ninety-four. A pedalo, [beat] a waiter called Miguel. [pause] ((deadpan)) No, it's too long. Join the game.
+The room code is on the screen! Not the takeaway menu. The screen. @@ The room code is on the screen! [beat] Not the takeaway menu. [beat] The screen.
+I've seen faster service at a wedding bar during the first dance. @@ I've seen faster service at a wedding bar [beat] during the first dance.
 Tick tock! The chipper won't wait for us, you know.
-Are you thinking, or are you just staring at your pint?
 Still here! Still gorgeous! Still waiting!
-Get your phones out! Not to text your ex, to join the game!
-Right, I'll wait. I'll just stand here in silence. Like a bouncer.
-Waiting on {name}! Somebody nudge them! @@ Waiting on one more! Somebody give them a nudge!
-Hurry up! Last orders were an hour ago!
+I'll just stand here and glow. That's the tan. It's not the drink. @@ I'll just stand here and glow. [beat] That's the tan. [beat] ((firmly)) It's not the drink.
+Phones out! Not to order a taxi. Well, order the taxi, then join the game. @@ Phones out! Not to order a taxi. [beat] Well, order the taxi. [beat] Then join the game.
+Hurry up! Last orders were an hour ago, and my patience went before that. @@ Hurry up! Last orders were an hour ago, [beat] and my patience went before that.
+While we wait, a reminder. What's said in the kitchen stays in the kitchen. Unless it's funny. @@ While we wait, a reminder. What's said in the kitchen stays in the kitchen. [beat] ((smug)) Unless it's funny.
+Is everyone in? Count the heads. Now count them again. There's an extra one. Is that a coat? @@ Is everyone in? Count the heads. [beat] Now count them again. [beat] ((suspicious)) There's an extra one. [pause] Is that a coat?
 
 [slag family]
-Ah, you buzzed in so fast, you forgot to think!
-That's a bold answer. Bold as brass, wrong as a three euro note.
-You're doing great! Well, you're doing.
-I've seen faster thinking from a sheep on a Sunday!
-Sure, you're only warming up. For the last twenty minutes.
-That face! I'd love to know what's going on behind it.
-Is the phone working? Because the buzzer seems to be on a tea break!
-Lovely buzzing! Shame about the answer!
-You're like a weather forecast. Confident, and usually wrong!
-I'm not saying you're slow, but the clock had time for a nap.
-Don't worry, I failed my driving test three times. You're in good company.
-You keep that up and you'll be on the podium. The bottom of it.
-Ah, you're doing your best, and that's what counts. It doesn't count for points, mind.
-That was a guess, wasn't it? I can always tell.
-You've the face of someone who knows the answer, and the buzzer of someone who doesn't!
-Sure, it's the taking part that counts. That's what I tell myself every Christmas.
-You looked so sure! You looked like a professor! A professor of guessing!
-I love your confidence. I'd love it more if it came with right answers.
-Everybody gets one wrong. And two. And sometimes three.
-You've gone quiet! Thinking, or napping?
-Ooh, the scoreboard is not your friend tonight!
-Even my mammy got that one, and she thinks the internet is a fishing net!
-Bottom of the table, but top of my heart!
-Don't look at me like that! I only read the questions!
-Last place! But last is just first, backwards.
-Steady on, Einstein! Leave some points for the rest of them!
-{name} is top of the table! Somebody stop them! @@ We have a runaway leader! Somebody stop them!
-{name}, are you even playing, or just admiring my suit? @@ Are you playing, or just admiring my suit?
-{name} is having a quiet one tonight. A very quiet one. @@ Somebody is having a quiet one tonight. A very quiet one.
-{leader} is miles ahead! The rest of you, wake up! @@ Our leader is miles ahead! The rest of you, wake up!
-{name} is on a roll! Could somebody give them a challenge? @@ Somebody's on a roll! Could anyone give them a challenge?
-Look at {name}, flying it! I've a tear in my eye! @@ Look at that, flying it! I've a tear in my eye!
+That round, the buzzers went in so fast, the brains didn't get a chance! @@ That round, the buzzers went in so fast, [beat] the brains didn't get a chance!
+A few bold answers that round. Bold as brass, and wrong as a three euro note. @@ A few bold answers that round. Bold as brass, [beat] and wrong as a three euro note.
+You're all doing great! Well. You're all doing. @@ You're all doing great! [beat] Well. [beat] You're all doing.
+A few of you are only warming up. It's been twenty minutes. @@ A few of you are only warming up. [beat] ((deadpan)) It's been twenty minutes.
+Lovely buzzing, everyone! Shame about some of the answers! @@ Lovely buzzing, everyone! [beat] Shame about some of the answers!
+Those answers were like a weather forecast. Confident, and usually wrong. @@ Those answers were like a weather forecast. [beat] Confident, and usually wrong.
+Don't worry if you're near the bottom. I failed my driving test three times, and look at me now. I get the bus. @@ Don't worry if you're near the bottom. I failed my driving test three times. And look at me now. [beat] ((proudly)) I get the bus.
+Remember, it's the taking part that counts. That's what I tell myself every year at the Rose of Tralee. @@ Remember, it's the taking part that counts. [beat] That's what I tell myself every year [beat] at the Rose of Tralee.
+Some of you looked so sure! Like professors! Professors of guessing! @@ Some of you looked so sure! Like professors! [beat] Professors of guessing!
+I love your confidence. I'd love it more with right answers attached. @@ I love your confidence. [beat] I'd love it more with right answers attached.
+Bottom of the table, but top of my heart! @@ Bottom of the table, [beat] but top of my heart!
+Don't look at me like that! I only read the questions! They give me the answers on a card. @@ Don't look at me like that! I only read the questions! [beat] ((quietly)) They give me the answers on a card.
+Last place is just first place, backwards. And backwards is still a direction. @@ Last place is just first place, backwards. [beat] And backwards is still a direction.
+Look at that scoreboard! Some of you are flying. Some of you are still on the runway. @@ Look at that scoreboard! Some of you are flying. [beat] Some of you are [beat] ((tactfully)) still on the runway.
+The buzzer has been very busy. Not always at the right times. But very busy. @@ The buzzer has been very busy. [beat] Not always at the right times. [beat] But very busy.
+What a round! I laughed, I cried, I lost a loafer. @@ What a round! I laughed, I cried, [beat] I lost a loafer.
+Some of that thinking was slower than a sheep on a Sunday. A lovely sheep, mind. @@ Some of that thinking was slower than a sheep on a Sunday. [beat] A lovely sheep, mind.
+It's gone very quiet down the bottom. Thinking, or napping? Either is fine. I nap all the time. @@ It's gone very quiet down the bottom. Thinking, or napping? [beat] Either is fine. [beat] I nap all the time.
+That round had more ups and downs than the road to Ballymaguff. There's only one road, and it's all bumps. @@ That round had more ups and downs than the road to Ballymaguff. [beat] There's only one road, and it's all bumps.
+Keep it up, and some of you will make the podium. The bottom step. But still a step. @@ Keep it up, and some of you will make the podium. [beat] The bottom step. [beat] But still a step.
+That was a great round for the scoreboard. It's never had so much exercise. @@ That was a great round for the scoreboard. [beat] It's never had so much exercise.
+If you're at the bottom, don't panic. Nobody remembers who came last. Except me. I keep a little book. @@ If you're at the bottom, don't panic. Nobody remembers who came last. [beat] Except me. [beat] ((whispering)) I keep a little book.
+A few of those guesses were so wild, I'll have to put them in a zoo. @@ A few of those guesses were so wild, [beat] I'll have to put them in a zoo.
+Scores on the board! Some are high, some are low, and some are a lovely round number. Zero is very round. @@ Scores on the board! Some are high, some are low, [beat] and some are a lovely round number. [beat] ((gently)) Zero is very round.
+Don't worry about the scores. Focus on the fun. And the scores. Mostly the scores. @@ Don't worry about the scores. Focus on the fun. [beat] And the scores. [beat] ((fast)) Mostly the scores.
+My mammy has just texted me the scores. As if I can't see them. I'm standing right here. @@ My mammy has just texted me the scores. [beat] As if I can't see them. [beat] ((exasperated)) I'm standing right here.
+Every one of you got at least one thing right tonight. You turned up. @@ Every one of you got at least one thing right tonight. [beat] You turned up.
+{leader} is top of the table! Somebody stop them! Not me, I'm the host. @@ We have a runaway leader! Somebody stop them! [beat] Not me. I'm the host.
+{leader} is miles ahead! The rest of you, wake up! Gently. With a cup of tea. @@ Our leader is miles ahead! The rest of you, wake up! [beat] Gently. [beat] With a cup of tea.
+{leader} is on a roll! Could anyone give them a challenge? Anyone? Hello? @@ Somebody's on a roll! Could anyone give them a challenge? [beat] Anyone? [pause] Hello?
+Look at {leader}, flying it! I've a tear in my eye! Two tears! @@ Look at our leader, flying it! I've a tear in my eye! [beat] Two tears!
+{leader} is already practising the winner's face. It's very good. @@ Our leader is already practising the winner's face. [beat] ((approving)) It's very good.
+{leader} is leading! But remember the tortoise and the hare. Don't nap! @@ Our leader's in front! But remember the tortoise and the hare. [beat] Don't nap.
+{leader} is top of the table! I'd be suspicious, but I don't know the answers either. @@ Somebody's top of the table! I'd be suspicious, [beat] but I don't know the answers either.
+{leader} is out in front! The gap is small. Well, medium. Big. It's big. @@ Our leader is out in front! The gap is small. [beat] Well, medium. [beat] ((fast)) Big. It's big.
+{leader} is in the lead! I'd give them a crown, but I'm wearing it. @@ Our leader deserves a crown! [beat] But I'm wearing it.
+Near the bottom? Take it from a man who never made the GAA team. The bottom is where character is built. I'm all character. @@ Near the bottom? Take it from a man who never made the GAA team. [beat] The bottom is where character is built. [beat] ((proudly)) I'm all character.
+{leader} is out in front, like Christy Cullinane. Captain of everything. I'm not bitter. I'm keeping count. @@ Our leader is out in front, captain of everything, like a lad I was at school with. [beat] ((stiffly)) I'm not bitter. [beat] I'm keeping count.
 
 [slag pub]
-Ah, you answered that like a man explaining the offside rule after six pints!
-That answer was as wobbly as your walk home!
-You've the brains of a genius and the timing of a dodgy alarm clock!
-I'm not saying you've had a few, but you're answering in slow motion!
-You're like the last bus home. Late, and nobody's sure where you're going!
-You buzz like you're trying to get the barman's attention!
-I've seen better guesses at a tipsy table quiz in a GAA club!
-That's the confidence of someone with three pints in them!
-Don't worry, you're only losing to people who are also drunk!
-Your answers are like a kebab. Seemed like a good idea at the time!
-Ah, you're like a hangover. You keep coming back, but nobody's happy about it!
-The bottom of the table again! You're like a beer mat, always at the bottom!
-Is it the drink, or were you always like this? Don't answer that.
-You're doing grand! For someone who thought Dublin was a county in Kerry!
-Ah, you're some eejit! A lovely eejit, but an eejit!
-You're slower than the queue for the jacks!
-{name} is top of the table and unbearable with it! @@ Our leader is top of the table and unbearable with it!
-{name}, I've seen more life in a pint of flat stout! @@ I've seen more life in a pint of flat stout!
-{name} is losing! Somebody buy them a sympathy drink! @@ Somebody's losing! Buy them a sympathy drink!
-{leader} is miles ahead! The rest of yiz, put down the pints and focus! @@ Our leader is miles ahead! The rest of yiz, put down the pints and focus!
-{name} has gone very quiet. I think they're in the jacks. @@ Somebody's gone very quiet. I think they're in the jacks.
-Look at {name}! Smug as a cat with the last chicken nugget! @@ Look at that! Smug as a cat with the last chicken nugget!
+The scores are in! Some of you are flying. Some of you are still at the bar. @@ The scores are in! Some of you are flying. [beat] Some of you are still at the bar.
+Look at that scoreboard. Like the floor of a chipper at three in the morning. A mess, but a happy mess. @@ Look at that scoreboard. Like the floor of a chipper at three in the morning. [beat] A mess, [beat] but a happy mess.
+Bottom of the table? Like a beer mat. Always at the bottom, always holding things up. @@ Bottom of the table? Like a beer mat. [beat] Always at the bottom, [beat] always holding things up.
+Some of those answers were like a kebab. Seemed like a great idea at the time. @@ Some of those answers were like a kebab. [beat] Seemed like a great idea at the time.
+That last round had the confidence of three pints and the accuracy of five. @@ That last round had the confidence of three pints, [beat] and the accuracy of five.
+Some of you are buzzing like you're trying to catch the barman's eye. Lots of waving, no service. @@ Some of you are buzzing like you're trying to catch the barman's eye. [beat] Lots of waving, no service.
+I'm not saying the answers were slow, but I've been to Lanzarote and back. @@ I'm not saying the answers were slow, [beat] but I've been to Lanzarote and back.
+Lovely scores! Well, lovely-ish. Well, scores. @@ Lovely scores! [beat] Well, lovely-ish. [beat] ((deadpan)) Well. Scores.
+Don't worry about the scores. Nobody remembers who won the table quiz. Except the winners. For ever. @@ Don't worry about the scores. Nobody remembers who won the table quiz. [beat] Except the winners. [beat] ((darkly)) For ever.
+Look at the state of that scoreboard! I've seen tidier hen parties! @@ Look at the state of that scoreboard! [beat] I've seen tidier hen parties!
+Is it the drink, or were the questions always this hard? Don't answer that. It's the drink. @@ Is it the drink, or were the questions always this hard? [beat] Don't answer that. [beat] It's the drink.
+The scoreboard is like a hangover. It'll get worse before it gets better. @@ The scoreboard is like a hangover. [beat] It'll get worse before it gets better.
+Middle of the table! Like a midweek pint. Nobody's excited, but nobody's complaining. @@ Middle of the table! Like a midweek pint. [beat] Nobody's excited, but nobody's complaining.
+Last place! Ah, somebody has to keep the seat warm. @@ Last place! [beat] Ah, somebody has to keep the seat warm.
+Steady on! That buzzer is getting hammered like a fruit machine! @@ Steady on! [beat] That buzzer is getting hammered like a fruit machine!
+My mammy's watching at home, and she says, and I quote, who let that lot in? @@ My mammy's watching at home, and she says, and I quote, [beat] ((shrill)) who let that lot in?
+The quiet ones at the bottom are the dangerous ones. Or the asleep ones. Somebody check. @@ The quiet ones at the bottom are the dangerous ones. [beat] Or the asleep ones. [beat] Somebody check.
+Some of those guesses were braver than a man in shorts in Ballymaguff in January. @@ Some of those guesses were braver than a man in shorts [beat] in Ballymaguff in January.
+{leader} is top of the table and unbearable with it! @@ Our leader is top of the table, [beat] and unbearable with it!
+{leader} is in front! Smug as a seagull with a full bag of chips! @@ Look at our leader! [beat] Smug as a seagull with a full bag of chips!
+{leader} is flying! Somebody buy them a drink. A big one. Slow them down. @@ Our leader is flying! Somebody buy them a drink. [beat] ((whispering)) A big one. [beat] Slow them down.
+{leader} is out in front, doing nearly as well as I do. Nearly. @@ Our leader is out in front, doing nearly as well as I do. [beat] ((deadpan)) Nearly.
+{leader}, keep this up and you're buying the chips. That's the rule. I just made it up. @@ Whoever's on top, keep this up and you're buying the chips. [beat] That's the rule. [beat] I just made it up.
+{leader} is the legend of the local tonight! Somebody carry them to the bar! @@ We have a legend of the local tonight! [beat] Somebody carry them to the bar!
+
+[story family]
+A bit about me, while we wait. I was born in Ballymaguff, on the night of the county final. Mammy says I came out kicking. In the wrong direction. @@ A bit about me, while we wait. [beat] I was born in Ballymaguff, on the night of the county final. [beat] Mammy says I came out kicking. [beat] ((deadpan)) In the wrong direction.
+When I was small, all I wanted was to play for the Ballymaguff GAA club. The ball wanted nothing to do with me. We still don't speak. @@ When I was small, all I wanted was to play for the Ballymaguff GAA club. [beat] The ball wanted nothing to do with me. [beat] ((stiffly)) We still don't speak.
+In school, the Dunphy twins put my schoolbag up a tree every single day. I got it down every single day. I've been climbing ever since. Mostly trees. @@ In school, the Dunphy twins put my schoolbag up a tree every single day. [beat] I got it down every single day. [beat] ((proudly)) I've been climbing ever since. [beat] Mostly trees.
+Why do they call me Twinkle? My first GAA trial, Mammy sent me out in her sequinned cardigan. The coach roared, get off the pitch, Twinkle! And a star was born. @@ Why do they call me Twinkle? [beat] My first GAA trial, Mammy sent me out in her sequinned cardigan. [beat] The coach roared, get off the pitch, Twinkle! [beat] ((grandly)) And a star was born.
+The Dunphy twins called me Twinkle for the rest of school. They spelled it with a Q. Joke's on them. I had it printed on business cards. Correctly. @@ The Dunphy twins called me Twinkle for the rest of school. [beat] They spelled it with a Q. [beat] Joke's on them. I had it printed on business cards. [beat] ((proudly)) Correctly.
+Under-twelves. The coach, Big Dinny, said, Timmy, you have the hands of a pianist. I was thrilled. Then he said, a very bad pianist. @@ Under-twelves. The coach, Big Dinny, said, Timmy, you have the hands of a pianist. [beat] ((delighted)) I was thrilled. [beat] ((deadpan)) Then he said, a very bad pianist.
+I didn't make the under-twelves, so Mammy started knitting me a Ballymaguff jersey, for the day I make the team. She's still knitting it. It's longer than the pitch now. @@ I didn't make the under-twelves, so Mammy started knitting me a Ballymaguff jersey, for the day I make the team. [beat] She's still knitting it. [beat] It's longer than the pitch now.
+Under-fourteens. Cut again. But they let me be water boy! I spilled the water, so they made me assistant to the water. Then assistant to the bucket. @@ Under-fourteens. Cut again. But they let me be water boy! [beat] I spilled the water, so they made me assistant to the water. [beat] ((proudly)) Then assistant to the bucket.
+The only time the ball came near me in a match, I was carrying the water. I stopped it with my front tooth. Big Dinny said it was my best save. @@ The only time the ball came near me in a match, I was carrying the water. [beat] I stopped it with my front tooth. [beat] Big Dinny said it was my best save.
+Meanwhile, Christy Cullinane made every team going. Captain at twelve. Captain at fourteen. Captain of the school choir, and he can't sing. I'm not bitter. I'm just keeping count. @@ Meanwhile, Christy Cullinane made every team going. Captain at twelve. Captain at fourteen. [beat] Captain of the school choir, and he can't sing. [beat] ((stiffly)) I'm not bitter. I'm just keeping count.
+Minor trials. The fitness test was a beeping machine. It beeped, I ran. It beeped, I ran. It beeped, I lay down. That's where my feud with buzzers began. @@ Minor trials. The fitness test was a beeping machine. [beat] It beeped, I ran. It beeped, I ran. [beat] It beeped, I lay down. [beat] ((darkly)) That's where my feud with buzzers began.
+The letter came about the minor team. Dear Timmy. No. That was the whole letter. They didn't even sign it. I framed it anyway. @@ The letter came about the minor team. Dear Timmy. No. [beat] That was the whole letter. [beat] They didn't even sign it. [beat] ((proudly)) I framed it anyway.
+So I turned to showbiz. The school musical. I was Tree Number Three. I rustled so beautifully, the lead forgot her lines. Reviews were mixed. Mammy loved it. @@ So I turned to showbiz. The school musical. I was Tree Number Three. [beat] I rustled so beautifully, the lead forgot her lines. [beat] Reviews were mixed. [beat] Mammy loved it.
+We got a dog. I called him Captain, because I never got to be one. He made the Ballymaguff GAA team in a week. Mascot. Mammy knitted his jersey in an afternoon. @@ We got a dog. I called him Captain, because I never got to be one. [beat] He made the Ballymaguff GAA team in a week. Mascot. [beat] ((quietly)) Mammy knitted his jersey in an afternoon.
+At eighteen, my first job, on Ballymaguff Community Radio. Twinkle Till Dawn, two in the morning. Listeners? Mammy, and a lorry driver whose radio was stuck. @@ At eighteen, my first job, on Ballymaguff Community Radio. Twinkle Till Dawn, two in the morning. [beat] Listeners? Mammy, [beat] and a lorry driver whose radio was stuck.
+One night on the radio, I went silent for forty seconds. The lorry driver rang in to check I was alive. That's why I can't bear a silence. @@ One night on the radio, I went silent for forty seconds. [beat] The lorry driver rang in to check I was alive. [pause] ((gravely)) That's why I can't bear a silence.
+With my first wages from the radio, I had the chipped tooth replaced with a gold one. On the radio. Nobody could see it. Best money I ever spent. @@ With my first wages from the radio, I had the chipped tooth replaced with a gold one. [beat] On the radio. [beat] Nobody could see it. [beat] ((proudly)) Best money I ever spent.
+I auditioned to read the weather on the national telly. I pointed at Ballymaguff and said, sunny spells. It was a map of France. They said they'd ring me. @@ I auditioned to read the weather on the national telly. [beat] I pointed at Ballymaguff and said, sunny spells. [beat] ((deadpan)) It was a map of France. [beat] They said they'd ring me.
+I fell for Bernadette from the chemist. Three lovely years. Then she left me for a man who'd made the GAA team. Christy Cullinane. Of course it was. @@ I fell for Bernadette from the chemist. Three lovely years. [beat] Then she left me for a man who'd made the GAA team. [beat] Christy Cullinane. [pause] ((deadpan)) Of course it was.
+Bernadette and Christy got married in the clubhouse. The whole GAA team made a guard of honour. I made a guard of honour of one. With a tambourine. @@ Bernadette and Christy got married in the clubhouse. The whole GAA team made a guard of honour. [beat] I made a guard of honour of one. [beat] ((proudly)) With a tambourine.
+At thirty-one, I auditioned for a boy band. They said I was too old, too loud, and too blue. I said, so that's a yes? It was a no. @@ At thirty-one, I auditioned for a boy band. They said I was too old, too loud, and too blue. [beat] ((brightly)) I said, so that's a yes? [beat] ((deadpan)) It was a no.
+I put on a one-man show in the parish hall. Twinkle, the Musical. Four people came. Two left at the interval. The caretaker gave me a standing ovation. He was getting the keys. @@ I put on a one-man show in the parish hall. Twinkle, the Musical. Four people came. Two left at the interval. [beat] The caretaker gave me a standing ovation. [beat] He was getting the keys.
+Then, the big break. A real telly producer rang to offer me a Saturday-night show. I said yes so loud, he thought it was a fire alarm. He never rang back. @@ Then, the big break. A real telly producer rang to offer me a Saturday-night show. [beat] I said yes so loud, he thought it was a fire alarm. [beat] ((sadly)) He never rang back.
+Heartbroken, I went to Lanzarote. Hotel karaoke. I won Entertainer of the Week! They gave me a badge. I wear it to every show. It's cardboard. @@ Heartbroken, I went to Lanzarote. Hotel karaoke. I won Entertainer of the Week! [beat] They gave me a badge. [beat] I wear it to every show. [beat] ((whispering)) It's cardboard.
+I came home from Lanzarote with this tan, and it has never faded. Not once, in thirty years. Doctors are baffled. Mammy says it's the sun. I say it's destiny. @@ I came home from Lanzarote with this tan, and it has never faded. Not once, in thirty years. [beat] Doctors are baffled. [beat] Mammy says it's the sun. [beat] ((grandly)) I say it's destiny.
+Then, my moment. The quizmaster at the parish hall lost his voice, and I stepped in. He got his voice back years ago. He's not getting the microphone back. @@ Then, my moment. The quizmaster at the parish hall lost his voice, and I stepped in. [beat] He got his voice back years ago. [beat] ((smug)) He's not getting the microphone back.
+Christy Cullinane came on my quiz once. He didn't know the capital of Peru. I gave him a clue. I gave him four clues. I enjoyed every single one. @@ Christy Cullinane came on my quiz once. He didn't know the capital of Peru. [beat] I gave him a clue. I gave him four clues. [beat] ((smug)) I enjoyed every single one.
+The Dunphy twins wrote to me last year. Big fans. They wanted a signed photo. I sent two. And I spelled their names right, which is more than they ever did for me. @@ The Dunphy twins wrote to me last year. Big fans. They wanted a signed photo. [beat] I sent two. [beat] ((graciously)) And I spelled their names right, which is more than they ever did for me.
+Big news. After forty years, the Ballymaguff GAA club rang me. They wanted me. To draw the raffle. I was so emotional, I drew my own ticket. I won a ham. @@ Big news. After forty years, the Ballymaguff GAA club rang me. They wanted me. [beat] To draw the raffle. [beat] I was so emotional, I drew my own ticket. [beat] ((proudly)) I won a ham.
+An update on the jersey. Mammy's still knitting. It now goes from her kitchen to the church. The priest says it's a hazard. Mammy says it's nearly done. @@ An update on the jersey. Mammy's still knitting. [beat] It now goes from her kitchen to the church. [beat] The priest says it's a hazard. [beat] Mammy says it's nearly done.
+Last week, the club rang again. They need a water boy for the over-fifties. I said I'd think about it. I'd said yes before they finished the sentence. @@ Last week, the club rang again. They need a water boy for the over-fifties. [beat] I said I'd think about it. [beat] ((sheepish)) I'd said yes before they finished the sentence.
+So that's my story so far. Bullied, dropped, dumped, and now on your telly in a powder-blue suit. Mammy says it'll make a great film. She's casting the dog. @@ So that's my story so far. Bullied, dropped, dumped, and now on your telly in a powder-blue suit. [beat] Mammy says it'll make a great film. [beat] ((deadpan)) She's casting the dog.
+
+[story pub]
+The teenage disco in Ballymaguff. I asked eleven girls to dance. Eleven nos. The twelfth said yes. It was the DJ. He was busy. @@ The teenage disco in Ballymaguff. I asked eleven girls to dance. Eleven nos. [beat] The twelfth said yes. [beat] ((deadpan)) It was the DJ. He was busy.
+My debs. My date cancelled, so I brought Mammy. She danced with the whole GAA team and went home with three phone numbers. I got the bus. @@ My debs. My date cancelled, so I brought Mammy. [beat] She danced with the whole GAA team and went home with three phone numbers. [beat] ((sadly)) I got the bus.
+My first pint, I was eighteen, in the clubhouse bar, celebrating a big win for the team. Not my team. I wasn't on it. I celebrated on their behalf. @@ My first pint, I was eighteen, in the clubhouse bar, celebrating a big win for the team. [beat] Not my team. I wasn't on it. [beat] ((proudly)) I celebrated on their behalf.
+On Twinkle Till Dawn, our only ad was for the chipper. I read it so often, they paid me in battered sausages. Best-fed man in radio. @@ On Twinkle Till Dawn, our only ad was for the chipper. [beat] I read it so often, they paid me in battered sausages. [beat] ((proudly)) Best-fed man in radio.
+Bernadette's goodbye note said, Timmy, it's not you, it's the GAA. I said, but I'm not even in the GAA. She said, exactly. @@ Bernadette's goodbye note said, Timmy, it's not you, it's the GAA. [beat] I said, but I'm not even in the GAA. [beat] ((deadpan)) She said, exactly.
+At their wedding, I'd a few sherries and gave a speech. Nobody asked me to. Forty minutes. Christy says it's the longest he's ever been tackled. @@ At their wedding, I'd a few sherries and gave a speech. Nobody asked me to. Forty minutes. [beat] ((smug)) Christy says it's the longest he's ever been tackled.
+Christy's stag was in Galway. I wasn't invited, so I went anyway, one pub behind them all night. Best stag I was never at. @@ Christy's stag was in Galway. I wasn't invited, so I went anyway, one pub behind them all night. [beat] ((proudly)) Best stag I was never at.
+The one-man show had a bar at the interval. The bar took more money than the tickets. The bar got better reviews, too. @@ The one-man show had a bar at the interval. [beat] The bar took more money than the tickets. [beat] ((deadpan)) The bar got better reviews, too.
+Lanzarote, nineteen ninety-four. A pedalo, a waiter called Miguel, and eleven sangrias. I woke up on a different island. Still in the pedalo. @@ Lanzarote, nineteen ninety-four. A pedalo, a waiter called Miguel, and eleven sangrias. [beat] I woke up on a different island. [beat] ((deadpan)) Still in the pedalo.
+People ask, is the tan real? It's a real bottle, from a real chemist. Bernadette's chemist. She gives me a discount. Out of guilt. @@ People ask, is the tan real? [beat] It's a real bottle, from a real chemist. Bernadette's chemist. [beat] ((smug)) She gives me a discount. Out of guilt.
+My first night hosting the quiz in the pub, I read out the answers instead of the questions. Best scores in Ballymaguff history. They begged me to stay. @@ My first night hosting the quiz in the pub, I read out the answers instead of the questions. [beat] Best scores in Ballymaguff history. [beat] ((proudly)) They begged me to stay.
+Christy Cullinane got barred from the late bar in Ballymaguff. First thing he was ever dropped from. I bought the whole bar a round. Lemonade. I was driving. @@ Christy Cullinane got barred from the late bar in Ballymaguff. First thing he was ever dropped from. [beat] I bought the whole bar a round. [beat] ((primly)) Lemonade. I was driving.
+At the club dinner dance, I won a go on the mechanical bull. Four seconds. Still the longest I've ever lasted at anything GAA. @@ At the club dinner dance, I won a go on the mechanical bull. [beat] Four seconds. [beat] ((proudly)) Still the longest I've ever lasted at anything GAA.
+First match as water boy for the over-fifties. I brought the water, the oranges, and a hip flask, for medicinal purposes. We won. The hip flask is a hero. @@ First match as water boy for the over-fifties. I brought the water, the oranges, and a hip flask, for medicinal purposes. [beat] We won. [beat] ((grandly)) The hip flask is a hero.
+People ask, Timmy, after all that, any regrets? Just the one. I still owe Miguel a pedalo. @@ People ask, Timmy, after all that, any regrets? [beat] Just the one. [beat] ((wistful)) I still owe Miguel a pedalo.
