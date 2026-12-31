@@ -1,14 +1,14 @@
 // What the show does when the room state changes: which sound plays, which kind of
 // host line is said (and with which placeholders), and the host's pose.
 import type { HostLineKind } from '../shared/content';
-import type { PlayerView, RoundKind, StateMsg } from '../shared/protocol';
+import type { AwardId, PlayerView, RoundKind, StateMsg } from '../shared/protocol';
 import type { Pose } from './character';
 import type { SfxId } from './sfx';
 import type { Vars } from './lines';
 
 export interface Moment {
   sfx?: SfxId;
-  line?: { kind: HostLineKind; round?: RoundKind; vars: Vars };
+  line?: { kind: HostLineKind; round?: RoundKind; award?: AwardId; vars: Vars };
   pose?: Pose;
 }
 
@@ -25,6 +25,9 @@ export const BOMB_PASS_GAP_MS = 4000;
 export function bombPassAllowed(now: number, lastPassLineAt: number | null, voiceUntil: number): boolean {
   return now >= voiceUntil && (lastPassLineAt === null || now - lastPassLineAt >= BOMB_PASS_GAP_MS);
 }
+
+/** The sting under each award card. */
+const AWARD_SFX: Partial<Record<AwardId, SfxId>> = { robber: 'steal', robbed: 'steal', magnet: 'fuse', blasted: 'boom', spoon: 'scores' };
 
 export function momentsFor(prev: StateMsg | null, next: StateMsg): Moment[] {
   const out: Moment[] = [];
@@ -108,6 +111,15 @@ export function momentsFor(prev: StateMsg | null, next: StateMsg): Moment[] {
     case 'scores':
       if (changed) out.push({ sfx: 'scores', line: { kind: 'slag', vars: leadVars }, pose: 'idle' });
       break;
+    case 'awards': {
+      // each award card: its sting, and Timmy hands it out (the award's own lines, {name} = who won it)
+      if (!changed && prev?.award === next.award) break;
+      const a = next.results?.awards?.[next.award ?? 0];
+      if (!a) break;
+      const n = nameOf(next, a.playerId);
+      out.push({ sfx: AWARD_SFX[a.id] ?? 'correct', line: { kind: 'award', award: a.id, vars: n ? { name: n } : {} }, pose: a.id === 'blasted' ? 'shock' : 'cheer' });
+      break;
+    }
     case 'over':
       if (changed) out.push({ sfx: 'winner', line: { kind: 'outro', vars: lead ? { ...leadVars, name: lead.name } : {} }, pose: 'outro' });
       break;

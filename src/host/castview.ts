@@ -52,6 +52,9 @@ export function podiumState(p: PlayerView, s: StateMsg, ctx: CastCtx, res?: Play
     }
     case 'explode':
       return s.results?.explosion?.playerId === p.id ? 'wrong' : 'idle';
+    case 'awards':
+      // the award card's winner celebrates on their podium too
+      return s.results?.awards?.[s.award ?? 0]?.playerId === p.id ? 'correct' : 'idle';
     case 'scores':
     case 'over': {
       const rank = s.results?.standings?.find((x) => x.playerId === p.id)?.rank ?? rankOf(s, p);

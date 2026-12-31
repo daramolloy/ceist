@@ -1,0 +1,55 @@
+/* The end-of-game awards (src/host/awards.ts; docs/host-screen.md "Awards"). Transform and opacity
+   only, on small layers: the shadows and gradients are static. Entrances run on a fresh screen
+   (.show:not(.still)), and their end state is the element's plain style, so a redraw, reduced
+   motion and a paused show all show the finished card. Loops take their phase from --clk. */
+.awards { position: relative; width: 1320px; display: flex; flex-direction: column; align-items: center; gap: 14px; --d0: 0s; }
+.awards.aw-first { --d0: .9s; } /* the first card waits for the "Awards!" title to swoosh by */
+.aw-head { font-size: 40px; display: flex; align-items: baseline; gap: 16px; text-shadow: 0 4px 0 var(--pink); }
+.aw-irish { color: var(--gold); font-size: 52px; }
+.aw-dots { display: inline-flex; gap: 10px; margin-left: 18px; }
+.aw-dots i { width: 18px; height: 18px; border-radius: 50%; background: rgba(255,255,255,.25); border: 3px solid #fff; }
+.aw-dots i.done { background: #fff; }
+.aw-dots i.on { background: var(--gold); transform: scale(1.3); }
+
+.aw-card { position: relative; width: 1260px; height: 500px; display: grid; grid-template-columns: 360px 1fr 330px; align-items: center; border-radius: 44px;
+  background: linear-gradient(160deg, #4a22a8, #22105a 70%); border: 6px solid var(--gold); box-shadow: 0 16px 0 #b8860b, 0 30px 70px rgba(0,0,0,.55); }
+.aw-card.prize-spoon { background: linear-gradient(160deg, #0f7a4a, #0a3f2a 70%); }
+.aw-hero { position: relative; height: 100%; display: flex; align-items: flex-end; justify-content: center; }
+.aw-plinth { position: absolute; bottom: 26px; left: 50px; right: 50px; height: 40px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,200,61,.75), rgba(255,200,61,0)); }
+.aw-cast { --cw: 300px; margin-bottom: 34px; }
+.aw-body { text-align: center; padding: 0 10px; }
+.aw-ribbon { display: inline-block; background: var(--gold); color: var(--ink); font-size: 60px; padding: 10px 70px; transform-origin: 50% 50%;
+  clip-path: polygon(0 0, 100% 0, 94% 50%, 100% 100%, 0 100%, 6% 50%); }
+.aw-name { font-size: 92px; margin-top: 22px; text-shadow: 0 8px 0 var(--pink); line-height: 1.05; overflow-wrap: anywhere; }
+.aw-stat { font-size: 40px; margin-top: 18px; color: #ffe9a8; line-height: 1.2; }
+.aw-prize { position: relative; height: 100%; display: flex; align-items: center; justify-content: center; }
+.aw-rays { position: absolute; left: 50%; top: 50%; width: 380px; height: 380px; margin: -190px 0 0 -190px; animation: spin 12s linear infinite; animation-delay: var(--clk, 0s); }
+.aw-drop { position: relative; }
+.aw-swing { transform-origin: 50% 0; animation: awSwing 2.4s ease-in-out infinite alternate; animation-delay: var(--clk, 0s); }
+.pz-cup { width: 230px; height: 260px; display: block; }
+.pz-rosette { width: 220px; height: 275px; display: block; }
+.pz-spoon { width: 150px; height: 250px; display: block; transform: rotate(-12deg); }
+.aw-spark { position: absolute; left: 50%; top: 50%; width: 46px; height: 46px; margin: -23px 0 0 -23px;
+  transform: rotate(calc(var(--k) * 60deg)) translateY(-170px); }
+.aw-spark svg { width: 100%; height: 100%; display: block; animation: awTwinkle 1.6s ease-in-out infinite; animation-delay: calc(var(--clk, 0s) + var(--k) * -.27s); }
+@keyframes awSwing { from { transform: rotate(-6deg); } to { transform: rotate(6deg); } }
+@keyframes awTwinkle { 0%, 100% { transform: scale(.4); opacity: .2; } 50% { transform: scale(1); opacity: 1; } }
+
+/* entrances: the card flips in, the character jumps up, the ribbon unfurls, the name slams, the prize drops */
+.show:not(.still) .aw-head { animation: drop .5s calc(var(--d0)) cubic-bezier(.2,1.6,.4,1) both; }
+.show:not(.still) .aw-card { animation: awIn .7s calc(var(--d0) + .1s) cubic-bezier(.2,1.5,.4,1) both; }
+.show:not(.still) .aw-hero { animation: rise .55s calc(var(--d0) + .45s) cubic-bezier(.2,1.6,.4,1) both; }
+.show:not(.still) .aw-ribbon { animation: awUnfurl .5s calc(var(--d0) + .7s) cubic-bezier(.2,1.5,.4,1) both; }
+.show:not(.still) .aw-name { animation: awSlam .45s calc(var(--d0) + 1s) cubic-bezier(.3,0,.4,1) both; }
+.show:not(.still) .aw-stat { animation: rise .5s calc(var(--d0) + 1.5s) both; }
+.show:not(.still) .aw-drop { animation: awDrop .9s calc(var(--d0) + .8s) cubic-bezier(.3,1.5,.5,1) both; }
+.show:not(.still) .pz-rosette .aw-petals { transform-origin: 80px 80px; animation: spinIn .9s calc(var(--d0) + .9s) both; }
+.show:not(.still) .aw-dots i.on { animation: awDot .5s calc(var(--d0) + .2s) both; }
+@keyframes awIn { 0% { transform: scale(.25) rotate(-10deg); opacity: 0; } 70% { transform: scale(1.04) rotate(1deg); opacity: 1; } 100% { transform: none; } }
+@keyframes awUnfurl { from { transform: scaleX(0); opacity: 0; } }
+@keyframes awSlam { from { transform: scale(2.6); opacity: 0; } }
+@keyframes awDrop { 0% { transform: translateY(-640px); opacity: 0; } 10% { opacity: 1; } }
+@keyframes awDot { from { transform: scale(0); } to { transform: scale(1.3); } }
+
+.lowpower .aw-rays, .lowpower .aw-swing, .lowpower .aw-spark svg { animation: none !important; }
+@media (prefers-reduced-motion: reduce) { .awards, .awards * { animation: none !important; } }

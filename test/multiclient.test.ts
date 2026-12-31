@@ -172,7 +172,7 @@ describe('rooms over WebSockets (wrangler dev)', () => {
     phone.close();
   });
 
-  it('three phones play a full five-round game, with a drop-out and rejoin', async () => {
+  it('three phones play a full six-round game, with a drop-out and rejoin', async () => {
     const { code, hostToken } = await createRoom();
     expect(code).toMatch(/^[A-HJ-NP-Z]{4}$/);
     const host = new Client(wsPath(code, 'host', hostToken));
@@ -218,7 +218,7 @@ describe('rooms over WebSockets (wrangler dev)', () => {
     await host.waitFor(() => host.state!.players.find((p) => p.id === cid)?.connected === true, 5000, 'reconnected');
 
     await host.waitFor(() => host.state?.phase === 'over', 90_000, 'game over');
-    expect([...kinds]).toEqual(['fastest', 'steal', 'bomb', 'countdown', 'final']);
+    expect([...kinds]).toEqual(['fastest', 'steal', 'bomb', 'countdown', 'picture', 'final']);
 
     const final = host.state!;
     const standings = final.results!.standings!;
@@ -235,6 +235,78 @@ describe('rooms over WebSockets (wrangler dev)', () => {
     expect(host.msgs.some((m) => m.type === 'error')).toBe(false);
     [host, watch, aoife, brid, back].forEach((c) => c.close());
   }, 120_000);
+
+  it('the captain: first to join, runs the show from the phone, settings relayed to the TV, others refused', async () => {
+    const { code, hostToken } = await createRoom();
+    const host = new Client(wsPath(code, 'host', hostToken));
+    await host.open();
+    // the TV reports its own settings, as the host screen does on connect
+    host.send({ type: 'tvSettings', values: { rounds: 5, sfx: true }, phoneControl: true });
+    const [cap, other] = [new Client(wsPath(code, 'play')), new Client(wsPath(code, 'play'))];
+    await Promise.all([cap.open(), other.open()]);
+    cap.send({ type: 'join', name: 'Aoife', avatar: 'hare' });
+    await cap.waitFor(() => !!cap.playerId, 5000, 'welcome');
+    other.send({ type: 'join', name: 'Bríd', avatar: 'fox' });
+    await other.waitFor(() => !!other.playerId, 5000, 'welcome');
+    await other.waitFor(() => other.state?.captainId === cap.playerId, 5000, 'captain id');
+    expect(host.state?.captainId).toBe(cap.playerId);
+    // only the captain's phone gets the controls (the TV's local values, and that the TV is there)
+    await cap.waitFor(() => !!cap.state?.controls, 5000, 'controls');
+    expect(cap.state!.controls).toEqual({ tv: { rounds: 5, sfx: true }, tvOnline: true });
+    expect(other.state!.controls).toBeUndefined();
+    expect(host.state!.controls).toBeUndefined();
+
+    // a non-captain is refused
+    other.send({ type: 'start' });
+    other.send({ type: 'showSettings', patch: { level: 'child' } });
+    await other.waitFor(() => other.msgs.filter((m) => m.type === 'error' && m.code === 'not_captain').length === 2, 5000, 'not_captain');
+
+    // settings: the room applies the level; the TV is sent the patch and reports its rounds back
+    cap.send({ type: 'showSettings', patch: { level: 'teen', rounds: 3 } });
+    await host.waitFor(() => host.msgs.some((m) => m.type === 'remote' && m.action === 'settings'), 5000, 'remote settings');
+    const rs = host.msgs.find((m) => m.type === 'remote' && m.action === 'settings');
+    expect(rs).toEqual({ type: 'remote', by: cap.playerId, action: 'settings', patch: { level: 'teen', rounds: 3 } });
+    await host.waitFor(() => host.state?.settings?.level === 'teen', 5000, 'level teen');
+    host.send({ type: 'tvSettings', values: { rounds: 3, sfx: true }, phoneControl: true });
+    await cap.waitFor(() => cap.state?.controls?.tv?.rounds === 3, 5000, 'rounds reported');
+    // no phone ever hears the relay
+    expect([...cap.msgs, ...other.msgs].some((m) => m.type === 'remote')).toBe(false);
+
+    // start: the TV is asked (it runs its titles), then starts the room as usual
+    cap.send({ type: 'start' });
+    await host.waitFor(() => host.msgs.some((m) => m.type === 'remote' && m.action === 'start'), 5000, 'remote start');
+    host.send({ type: 'start' });
+    await cap.waitFor(() => cap.state?.phase === 'intro' || cap.state?.phase === 'question', 5000, 'started');
+    // pause and resume from the phone; Next is refused while paused
+    cap.send({ type: 'pause', on: true });
+    await host.waitFor(() => !!host.state?.paused, 5000, 'paused');
+    cap.send({ type: 'next' });
+    await cap.waitFor(() => cap.msgs.some((m) => m.type === 'error' && m.code === 'paused'), 5000, 'next refused while paused');
+    cap.send({ type: 'pause', on: false });
+    await host.waitFor(() => !host.state?.paused, 5000, 'resumed');
+    const before = `${host.state!.phase}|${host.state!.round?.questionNumber}`;
+    cap.send({ type: 'next' });
+    await host.waitFor(() => `${host.state!.phase}|${host.state!.round?.questionNumber}` !== before, 5000, 'skipped');
+    // the captain's phone never had a live question's answer
+    expect(cap.msgs.filter((m): m is StateMsg => m.type === 'state' && m.phase === 'question').every((m) => m.question?.answer === undefined && !m.nextQuestionId)).toBe(true);
+
+    // hand over, then the TV takes it back and turns phone control off
+    cap.send({ type: 'captain', playerId: other.playerId! });
+    await host.waitFor(() => host.state?.captainId === other.playerId, 5000, 'handed over');
+    host.send({ type: 'captain', playerId: cap.playerId! });
+    await host.waitFor(() => host.state?.captainId === cap.playerId, 5000, 'TV override');
+    host.send({ type: 'tvSettings', values: { rounds: 3, sfx: true }, phoneControl: false });
+    await cap.waitFor(() => cap.state?.phoneControl === false, 5000, 'phone control off');
+    cap.send({ type: 'pause', on: true });
+    await cap.waitFor(() => cap.msgs.some((m) => m.type === 'error' && m.code === 'controls_off'), 5000, 'controls_off');
+    // only the host screen may send its settings report
+    other.send({ type: 'tvSettings', values: {}, phoneControl: true });
+    await other.waitFor(() => other.msgs.some((m) => m.type === 'error' && m.code === 'not_host'), 5000, 'tvSettings not_host');
+    // the TV going away: the captain's sheet hears it
+    host.close();
+    await cap.waitFor(() => cap.state?.controls?.tvOnline === false, 5000, 'tv offline');
+    [cap, other].forEach((c) => c.close());
+  }, 60_000);
 
   it('rate-limits a phone that floods the room', async () => {
     const { code } = await createRoom();

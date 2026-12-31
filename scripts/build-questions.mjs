@@ -2,6 +2,7 @@
 //   content/questions/*.json          adult bank (audio.json is the read-aloud manifest, not a bank)
 //   content/questions/child/*.json    child bank (docs/levels.md)
 //   content/questions/teen/*.json     teen bank
+//   content/questions/pictures/<level>.json  picture questions (the picture round; scripts/pictures/build.mjs)
 // content/questions/audio.json ({ "<id>": { file, ms } }), if it exists, gives each question its `readMs`
 // (ms + 300): how long Timmy reads it aloud before the clock starts. No entry = not read aloud.
 // Until ticket C lands questions, falls back to test/fixtures/questions.json.
@@ -25,6 +26,15 @@ if (files.length) {
     for (const f of fs) questions.push(...JSON.parse(readFileSync(join(d, f), 'utf8')));
     if (fs.length) from += `, ${fs.length} ${l} file(s)`;
   }
+  // picture questions (all levels): content/questions/pictures/<level>.json, built by scripts/pictures/build.mjs
+  const pics = ['child', 'teen', 'adult'].map((l) => join(dir, 'pictures', `${l}.json`)).filter((f) => existsSync(f));
+  let picCount = 0;
+  for (const f of pics) {
+    const qs = JSON.parse(readFileSync(f, 'utf8'));
+    picCount += qs.length;
+    questions.push(...qs);
+  }
+  if (picCount) from += `, ${picCount} picture questions`;
 } else {
   questions = JSON.parse(readFileSync('test/fixtures/questions.json', 'utf8'));
   from = 'test/fixtures/questions.json (no content/questions/*.json yet)';

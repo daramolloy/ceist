@@ -4,8 +4,9 @@
 // and expires the room (wipes all storage) after 2 hours without client activity.
 import { DurableObject } from 'cloudflare:workers';
 import type { Question } from '../src/shared/content';
-import { parseClientMessage, type ErrorCode, type Role, type ServerMessage } from '../src/shared/protocol';
+import { parseClientMessage, parsePing, type ErrorCode, type Role, type ServerMessage } from '../src/shared/protocol';
 import { Engine, type EngineData } from './engine';
+import { Captaincy, isCaptainAction, type CaptainData } from './captain';
 import type { Env } from './index';
 import { TokenBucket } from './rate';
 import questionsJson from './generated/questions.json';
@@ -35,6 +36,10 @@ interface Attachment {
 export class Room extends DurableObject<Env> {
   private meta: Meta | null = null;
   private engine: Engine | null = null;
+  /** The captain (phone host controls, worker/captain.ts), saved as 'captain' next to the engine. */
+  private captain = Captaincy.restore(null);
+  /** A host socket being closed (not counted as a connected TV). */
+  private closing: WebSocket | null = null;
   private buckets = new WeakMap<WebSocket, { bucket: TokenBucket; dropped: number; warnedAt: number }>();
   private ticker: ReturnType<typeof setInterval> | null = null;
 
@@ -50,6 +55,7 @@ export class Room extends DurableObject<Env> {
       this.meta = (await ctx.storage.get<Meta>('meta')) ?? null;
       const data = await ctx.storage.get<EngineData>('engine');
       if (data) this.engine = Engine.restore(data, QUESTIONS);
+      this.captain = Captaincy.restore(await ctx.storage.get<CaptainData>('captain'));
     });
   }
 
@@ -65,6 +71,7 @@ export class Room extends DurableObject<Env> {
       this.meta = { hostToken: crypto.randomUUID().replace(/-/g, ''), createdAt: now, lastActive: now, code };
       const scale = Number(this.env.TIMING_SCALE ?? '1');
       this.engine = Engine.create(QUESTIONS, { now, timingScale: Number.isFinite(scale) && scale > 0 ? scale : 1 });
+      this.captain = Captaincy.restore(null);
       await this.save();
       await this.schedule();
       return Response.json({ hostToken: this.meta.hostToken });
@@ -101,6 +108,9 @@ export class Room extends DurableObject<Env> {
     const now = Date.now();
     if (!this.engine || !this.meta) return ws.close(4004, 'room expired');
     if (!this.allow(ws, now)) return;
+    // the debug overlay's round-trip probe: answered at once, the game never sees it
+    const ping = typeof raw === 'string' ? parsePing(raw) : null;
+    if (ping) return this.send(ws, { type: 'pong', t: ping.t, now });
     const msg = typeof raw === 'string' ? parseClientMessage(raw) : null;
     if (!msg) return this.err(ws, 'bad_message', 'Could not read that message.');
     const att = ws.deserializeAttachment() as Attachment;
@@ -129,6 +139,29 @@ export class Room extends DurableObject<Env> {
       return this.changed(now);
     }
 
+    // the captain (worker/captain.ts): the TV's own captain pick and settings report, and a joined
+    // phone's host controls (a phone that has not joined still gets not_host from the engine)
+    if (msg.type === 'tvSettings' || (msg.type === 'captain' && att.role === 'host')) {
+      if (att.role !== 'host') return this.err(ws, 'not_host', 'Only the host screen can do that.');
+      if (msg.type === 'tvSettings') this.captain.tvReport(msg.values, msg.phoneControl);
+      else {
+        const r = this.captain.hostPick(this.engine.data.players, msg.playerId);
+        if (!r.ok) return this.err(ws, r.error.code, r.error.msg);
+      }
+      return this.changed(now);
+    }
+    if (att.role === 'play' && att.playerId && isCaptainAction(msg)) {
+      const r = this.captain.act(this.engine, att.playerId, msg, now, this.tvOnline());
+      if (!r.ok) {
+        this.err(ws, r.error.code, r.error.msg);
+        if (ticked) await this.changed(now);
+        return;
+      }
+      if (r.relay) for (const tv of this.ctx.getWebSockets('host')) this.send(tv, r.relay);
+      return this.changed(now);
+    }
+    if (msg.type === 'captain' || msg.type === 'showSettings') return this.err(ws, 'not_joined', 'Join the game first.');
+
     const actor =
       att.role === 'host'
         ? ({ role: 'host' } as const)
@@ -155,6 +188,13 @@ export class Room extends DurableObject<Env> {
 
   private async dropped(ws: WebSocket) {
     const att = ws.deserializeAttachment() as Attachment | null;
+    // the TV going away: the captain's sheet says so (its TV settings and start wait for it)
+    if (this.engine && att?.role === 'host') {
+      this.closing = ws;
+      for (const o of this.ctx.getWebSockets('play')) if (this.captain.is((o.deserializeAttachment() as Attachment).playerId)) this.sendState(o, Date.now());
+      this.closing = null;
+      return;
+    }
     if (!this.engine || !att?.playerId) return;
     const still = this.ctx
       .getWebSockets('play')
@@ -171,7 +211,10 @@ export class Room extends DurableObject<Env> {
     const now = Date.now();
     if (!this.meta) return;
     if (now - this.meta.lastActive >= this.idleMs) return this.expire();
-    if (this.engine?.tick(now)) await this.changed(now);
+    const ticked = !!this.engine?.tick(now);
+    // a dropped captain's grace running out passes the captaincy on
+    const passed = !!this.engine && this.captain.sync(this.engine.data.players, now);
+    if (ticked || passed) await this.changed(now);
     else await this.schedule();
   }
 
@@ -192,9 +235,9 @@ export class Room extends DurableObject<Env> {
 
   private async schedule() {
     if (!this.meta) return;
-    const wake = this.engine?.nextWake() ?? null;
+    const wake = Math.min(this.engine?.nextWake() ?? Infinity, this.captain.nextWake(Date.now()) ?? Infinity);
     const expiry = this.meta.lastActive + this.idleMs;
-    await this.ctx.storage.setAlarm(wake != null ? Math.min(wake, expiry) : expiry);
+    await this.ctx.storage.setAlarm(Math.min(wake, expiry));
   }
 
   /** The clock to tick down to: none while paused (the screens freeze theirs at state.paused.since). */
@@ -222,11 +265,17 @@ export class Room extends DurableObject<Env> {
   // ------------------------------------------------------------------ helpers
 
   private async save() {
-    await this.ctx.storage.put({ meta: this.meta, engine: this.engine!.data });
+    await this.ctx.storage.put({ meta: this.meta, engine: this.engine!.data, captain: this.captain.data });
+  }
+
+  /** A host screen is connected (the captain's start and TV-local settings go to it). */
+  private tvOnline(): boolean {
+    return this.ctx.getWebSockets('host').some((w) => w !== this.closing && w.readyState === WebSocket.OPEN);
   }
 
   private async changed(now: number) {
     if (!this.engine || !this.meta) return;
+    this.captain.sync(this.engine.data.players, now);
     await this.save();
     await this.schedule();
     for (const ws of this.ctx.getWebSockets()) this.sendState(ws, now);
@@ -238,6 +287,11 @@ export class Room extends DurableObject<Env> {
     const att = ws.deserializeAttachment() as Attachment;
     const state = this.engine.view(now, att.role === 'play' ? att.playerId : undefined, att.role === 'host');
     state.code = this.meta.code;
+    const cap = this.captain.data;
+    if (cap.id) state.captainId = cap.id;
+    state.phoneControl = cap.phoneControl;
+    // the captain's phone alone hears the TV's local settings (no question data: those stay in the engine's view)
+    if (att.role === 'play' && this.captain.is(att.playerId)) state.controls = { tv: cap.tv ? { ...cap.tv } : null, tvOnline: this.tvOnline() };
     this.send(ws, state);
   }
 

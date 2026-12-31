@@ -3,6 +3,7 @@
 // the sounds and the keyboard shortcuts.
 import { isLevel, isPace, wsPath, type CreateRoomResponse, type ServerMessage, type StateMsg } from '../shared/protocol';
 import { pickToFit, readAloudFrom, readStartsIn, ShowAudio } from './audio';
+import { ShowMusic } from './music';
 import type { Pose } from './character';
 import { keyAction, type KeyAction } from './keys';
 import { bubbleMs, LinePicker, normaliseScript, type PickedLine } from './lines';
@@ -13,20 +14,26 @@ import { browserStore, StoryTeller } from './story';
 import { canFullscreen, findByNavId, focusables, isTextField, mediaKey, moveFocus, navIdOf, remoteKey, stepChoice, trackInputMode, type Dir } from './nav';
 import { loadSeen, recordSeen } from './seen';
 import { bombSvg, renderScreen, toolbarHtml, type RenderCtx } from './render';
-import { DEFAULT_SETTINGS, parseSettings, pubModeFor, SETTINGS_KEY, type HostSettings } from './settings';
+import { applyRemotePatch, DEFAULT_SETTINGS, parseSettings, pubModeFor, serializeSettings, SETTINGS_KEY, tvValues, type HostSettings } from './settings';
 import { ShowStats } from './stats';
 import { ARRIVAL_MS, CastWatch, castQuip } from './castview';
+import { castOf } from './castview';
+import { CastSound } from './castsound';
 import { CAST_STATES, type CastState } from '../shared/cast';
 import { castSheet, castStatesSheet } from '../shared/cast/sheet';
 import { stageScale, STAGE_H, STAGE_W } from './stage';
 import { openingCastTimes, openingHtml, openingMs, openingWanted, pieceHtml, PIECE_MS, setPiecesFor, studioClass, studioHtml, type Pt, type SetPiece } from './setpieces';
 import './show.css';
 import './setpieces.css';
+import './awards.css';
+import './pictures.css';
+import { preloadPicture } from './pictures';
+import { DebugOverlay, debugWanted } from './debug';
 
 type Role = 'host' | 'watch';
 const ROOM_KEY = 'ceist.host.room';
 /** Phases that end on a timer with Timmy talking or reading straight after: their lines must fit. */
-const TIMED_PHASES = new Set<string>(['intro', 'reveal', 'explode', 'scores']);
+const TIMED_PHASES = new Set<string>(['intro', 'reveal', 'explode', 'scores', 'awards']);
 
 export function startShow(role: Role, root: HTMLElement) {
   // the scaled 1920x1080 frame: the studio set (built once, so its loops never restart), the
@@ -54,8 +61,11 @@ export function startShow(role: Role, root: HTMLElement) {
 
   const settings: HostSettings = role === 'host' ? parseSettings(localStorage.getItem(SETTINGS_KEY)) : { ...DEFAULT_SETTINGS };
   const audio = new ShowAudio();
+  // the soundtrack (music.ts): on its own bus under the same master, beds and stings from the room state
+  const music = new ShowMusic(audio, { now: () => serverNow() });
   const applyAudio = () => {
     Object.assign(audio, { volume: settings.volume, sfxOn: settings.sfx, voiceOn: settings.voice });
+    Object.assign(music, { on: settings.music, level: settings.musicVolume, voiceOn: settings.voice });
     // voice off (key or settings checkbox) stops whatever Timmy is saying, a question clip included
     if (!settings.voice) audio.hush();
   };
@@ -124,6 +134,8 @@ export function startShow(role: Role, root: HTMLElement) {
   let line: { text: string; pose: Pose; since?: number } | null = null;
   const stats = new ShowStats();
   const castWatch = new CastWatch();
+  // the characters' buzz sounds and (now and then, never over Timmy) catchphrases: castsound.ts
+  const castSound = new CastSound({ audio });
   let castTimer = 0;
   let previewExtra: Partial<RenderCtx> = {};
   let pose: Pose = 'intro';
@@ -164,7 +176,7 @@ export function startShow(role: Role, root: HTMLElement) {
       role, now: gameNow(), line, pose, buzzing, settings, settingsOpen, offline: offline && !!state, stats: stats.view(), arrivals: castWatch.arrivals(serverNow()), ...previewExtra,
       joinUrl: `${location.origin}/play?code=${s.code ?? room?.code ?? ''}`,
     };
-    const key = `${s.phase}|${s.round?.index}|${s.question?.id}|${s.bomb?.holderId}`;
+    const key = `${s.phase}|${s.round?.index}|${s.question?.id}|${s.bomb?.holderId}|${s.award ?? ''}`;
     let html = renderScreen(s, ctx);
     if (key === lastKey) html = html.replace('class="show ', 'class="show still ');
     lastKey = key;
@@ -279,6 +291,8 @@ export function startShow(role: Role, root: HTMLElement) {
           if (from !== null) audio.readAloud(readClip(q.id), from);
         });
     }
+    // the music's bed and stings for this change (before the effects below: a sting stands in for the fanfare)
+    music.onState(state, next);
     if (role === 'host') {
       // this TV has now asked this question: the next games (any room) avoid it (seen.ts)
       if (next.phase === 'question' && next.question && next.question.id !== state?.question?.id) recordSeen(store, next.settings?.level ?? settings.level, next.question.id);
@@ -287,6 +301,8 @@ export function startShow(role: Role, root: HTMLElement) {
         prefetched = next.nextQuestionId;
         audio.prefetch(readClip(prefetched));
       }
+      // the next picture question's picture, loaded and decoded during the breather (host only: phones never hear of it)
+      if (next.nextImage) preloadPicture(next.nextImage);
       // and the host lines the reveal (or the blast) is likely to need
       if (settings.voice && next.phase === 'question' && next.question && next.question.id !== state?.question?.id) {
         const kind = next.round?.kind;
@@ -296,6 +312,12 @@ export function startShow(role: Role, root: HTMLElement) {
           if (l?.audio) audio.prefetch(l.audio);
         }
       }
+      // the awards: every card's line, while the first one is on
+      if (settings.voice && next.phase === 'awards' && state?.phase !== 'awards')
+        for (const a of next.results?.awards ?? []) {
+          const l = picker.peek('award', { pubMode: pub(), award: a.id });
+          if (l?.audio) audio.prefetch(l.audio);
+        }
     }
     stats.observe(state, next);
     // the cast: a cheeky entrance for each new arrival (a join or a pick), and a word from Timmy when he is free
@@ -320,7 +342,7 @@ export function startShow(role: Role, root: HTMLElement) {
         const fitMs = Math.min(passFitMs, next.deadline && TIMED_PHASES.has(next.phase) ? next.deadline - serverNow() - 300 : Infinity);
         // the scoreboard between rounds: the next chapter of his story when it fits the time left, else a slag
         const chapter = ml.kind === 'slag' && next.phase === 'scores' ? story.next({ pubMode: pub(), maxMs: fitMs }) : null;
-        let l = chapter ?? pickToFit(() => picker.pick(ml.kind, { pubMode: pub(), round: ml.round, vars: ml.vars }), fitMs);
+        let l = chapter ?? pickToFit(() => picker.pick(ml.kind, { pubMode: pub(), round: ml.round, award: ml.award, vars: ml.vars }), fitMs);
         if (ml.kind === 'bomb-pass') {
           if (l && l.durationMs > fitMs) l = null; // no pass line short enough for the hold: skip it, as before
           if (l) lastPassLineAt = serverNow();
@@ -332,7 +354,10 @@ export function startShow(role: Role, root: HTMLElement) {
         if (line) line.pose = m.pose;
       }
     }
-    if (next.phase === 'over' && state?.phase !== 'over') armOverStory(Math.max(0, voiceUntil - serverNow()) + 1500);
+    // the characters: a lock-in plays its character's sound; maybe a catchphrase once Timmy has had his say
+    castSound.locks(state, next, (id) => castOf(next).get(id));
+    castSound.onState(state, next, (id) => castOf(next).get(id), { now: serverNow(), voiceUntil, deadline: next.deadline && TIMED_PHASES.has(next.phase) ? next.deadline : undefined });
+    if (next.phase === 'over' && state?.phase !== 'over') armOverStory(Math.max(0, Math.max(voiceUntil, castSound.busyUntil) - serverNow()) + 1500);
     else if (next.phase !== 'over') clearTimeout(overTimer);
     if (next.code && room && next.code !== room.code) room = { ...room, code: next.code };
     // read aloud: Timmy reads each new question (and, for children, its choices) while the room waits
@@ -407,6 +432,7 @@ export function startShow(role: Role, root: HTMLElement) {
     opening.el.remove();
     opening = null;
     frame.classList.remove('opening-on');
+    music.opening(false);
     if (go) send({ type: 'start', seen: loadSeen(store, level()) });
   };
   const playOpening = () => {
@@ -419,6 +445,7 @@ export function startShow(role: Role, root: HTMLElement) {
     frame.classList.add('opening-on');
     el.addEventListener('click', () => endOpening(true)); // a click or tap anywhere skips it
     const timers = [window.setTimeout(() => endOpening(true), openingMs(players.length))];
+    music.opening(true); // the titles' music (it stands in for the fanfare below)
     audio.sfx('fanfare');
     for (const t of openingCastTimes(players.length)) timers.push(window.setTimeout(() => audio.sfx('join'), t));
     timers.push(window.setTimeout(() => fire({ kind: 'crowd', mood: 'cheer' }), 1200));
@@ -429,12 +456,14 @@ export function startShow(role: Role, root: HTMLElement) {
     switch (msg.type) {
       case 'state':
         return onState(msg);
+      case 'pong':
+        return debug?.pong(msg);
       case 'tick':
         if (state?.deadline && !state.paused) offset = state.deadline - msg.msLeft - Date.now();
         return;
       case 'buzz': {
         const i = state?.players.findIndex((p) => p.id === msg.playerId) ?? 0;
-        audio.sfx('buzz', 0.85 + 0.06 * Math.max(0, i));
+        castSound.buzz(state ? castOf(state).get(msg.playerId) : undefined, 0.85 + 0.06 * Math.max(0, i));
         buzzing = [...buzzing, msg.playerId];
         draw();
         setTimeout(() => {
@@ -443,6 +472,17 @@ export function startShow(role: Role, root: HTMLElement) {
         }, 700);
         return;
       }
+      case 'remote':
+        // the captain's phone (worker/captain.ts checked it): Start runs the titles as here; a settings
+        // patch is saved and applied like this screen's own settings panel (and reported back)
+        if (role !== 'host' || !settings.phoneControl) return;
+        if (msg.action === 'start') return act('start');
+        if (msg.action === 'settings') {
+          const changed = applyRemotePatch(settings, msg.patch, !state || state.phase === 'lobby' || state.phase === 'over');
+          if (changed.includes('voice') && !settings.voice) audio.hush();
+          return saveSettings();
+        }
+        return;
       case 'error':
         console.warn('room error', msg.code, msg.msg);
         if (msg.code === 'no_room' || msg.code === 'bad_token') {
@@ -457,6 +497,7 @@ export function startShow(role: Role, root: HTMLElement) {
   function tickTimers() {
     // frozen while paused: the digits, the ring, the melting value and the bomb wobble all stop
     const now = gameNow();
+    music.tick(now);
     for (const el of stage.querySelectorAll<HTMLElement>('.listen[data-until]')) el.classList.toggle('done', now >= Number(el.dataset.until));
     for (const el of stage.querySelectorAll<HTMLElement>('.timer[data-deadline]')) {
       // the clock does not run while the question is being read (data-from = readUntil)
@@ -493,7 +534,13 @@ export function startShow(role: Role, root: HTMLElement) {
   }
   // ?lowpower=1: fewer decorative animations and fewer timer updates (lowpower.ts; never switched on by itself)
   const lowPower = browserLowPower();
+  // ?debug=1: the corner panel for checking a TV (debug.ts)
+  const debug = debugWanted(location.search)
+    ? new DebugOverlay({ role, audio: () => audio.debug, phase: () => (state ? `${state.phase}${state.paused ? ' (paused)' : ''}` : 'none'), lowpower: () => lowPower.on, send: (m) => send(m), online: () => !offline })
+    : null;
+  if (debug) document.body.appendChild(debug.el);
   const loop = (t: number) => {
+    debug?.frame(t);
     lowPower.frame(t, document.visibilityState !== 'hidden');
     if (lowPower.tick(t)) tickTimers();
     requestAnimationFrame(loop);
@@ -526,6 +573,7 @@ export function startShow(role: Role, root: HTMLElement) {
         offline = false;
         backoff = 500;
         if (role === 'host') sendSettings();
+        debug?.opened();
         draw();
       };
       ws.onmessage = (e) => {
@@ -567,10 +615,14 @@ export function startShow(role: Role, root: HTMLElement) {
   }
 
   const send = (m: object) => ws?.readyState === WebSocket.OPEN && ws.send(JSON.stringify(m));
-  // `rounds` is an extra field: the server ignores it until the protocol supports it (see report.md).
-  const sendSettings = () => send({ type: 'settings', pubMode: settings.pubMode, voice: settings.voice, level: settings.level, pace: settings.pace, rounds: settings.rounds });
+  // `rounds`: the room plays that many rounds next game (between games only; protocol roundsFor).
+  // the TV-local show settings and the phone-control switch go along too, for the captain's phone (worker/captain.ts)
+  const sendSettings = () => {
+    send({ type: 'settings', pubMode: settings.pubMode, voice: settings.voice, level: settings.level, pace: settings.pace, rounds: settings.rounds });
+    send({ type: 'tvSettings', values: tvValues(settings), phoneControl: settings.phoneControl });
+  };
   const saveSettings = () => {
-    localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings));
+    localStorage.setItem(SETTINGS_KEY, serializeSettings(settings));
     applyAudio();
     sendSettings();
     draw();
@@ -723,7 +775,9 @@ export function startShow(role: Role, root: HTMLElement) {
     stage.addEventListener('change', (e) => {
       const t = e.target as HTMLInputElement;
       if (!t.name) return;
-      if (t.name === 'pubMode' || t.name === 'voice' || t.name === 'sfx') settings[t.name] = t.checked;
+      if (t.name === 'pubMode' || t.name === 'voice' || t.name === 'sfx' || t.name === 'phoneControl' || t.name === 'music') settings[t.name] = t.checked;
+      // the TV picks the captain (an override; the room checks they are here)
+      if (t.name === 'captain') return void send({ type: 'captain', playerId: t.value });
       if (t.name === 'level' && isLevel(t.value)) {
         if (state && state.phase !== 'lobby' && state.phase !== 'over') return draw(); // fixed during a game
         settings.level = t.value;
@@ -733,6 +787,7 @@ export function startShow(role: Role, root: HTMLElement) {
         settings.pace = t.value;
       }
       if (t.name === 'volume') settings.volume = Number(t.value);
+      if (t.name === 'musicVolume') settings.musicVolume = Number(t.value);
       if (t.name === 'rounds') settings.rounds = Number(t.value);
       saveSettings();
     });

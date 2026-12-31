@@ -2,6 +2,7 @@ import { beforeEach, describe, expect, it } from 'vitest';
 import { Engine, BOMB_PASS_HOLD_MS, BOMB_WRONG_MS, HISTORY_MAX, DEFAULT_TIMING, MIN_DWELL_MS, PACE_TIMING, SCORING, VOICE_TIMING, type CreateOptions } from '../worker/engine';
 import type { Question } from '../src/shared/content';
 import type { ChoiceIndex, RoundKind, StateMsg } from '../src/shared/protocol';
+import { ROUND_ORDER, roundsFor } from '../src/shared/protocol';
 import fixture from './fixtures/questions.json';
 
 const QUESTIONS = fixture as Question[];
@@ -16,7 +17,8 @@ let e: Engine;
 
 function make(cfg: CreateOptions = {}) {
   // the existing rules are written at the normal pace (pace tests below set their own)
-  return Engine.create(QUESTIONS, { seed: 7, now: t, ...cfg, settings: { pace: 'normal', ...cfg.settings } });
+  // the rules tests go straight from the last scoreboard to the end (the awards have their own tests: awards.test.ts)
+  return Engine.create(QUESTIONS, { seed: 7, now: t, awards: false, ...cfg, settings: { pace: 'normal', ...cfg.settings } });
 }
 function view(pid?: string): StateMsg {
   return e.view(t, pid);
@@ -471,7 +473,7 @@ describe('end of game', () => {
     expect(view().players.every((p) => p.score === 0)).toBe(true);
   });
 
-  it('a default game has five rounds in order with the spec names', () => {
+  it('a default game has six rounds in order (the picture round before the final) with the spec names', () => {
     join('A');
     e.apply(HOST, { type: 'start' }, t);
     const kinds: string[] = [];
@@ -481,7 +483,21 @@ describe('end of game', () => {
       e.apply(HOST, { type: 'next' }, t);
       if (v.phase === 'question' && v.round!.kind === 'bomb') wait(T.bomb);
     }
-    expect(kinds).toEqual(['fastest', 'steal', 'bomb', 'countdown', 'final']);
+    expect(kinds).toEqual(['fastest', 'steal', 'bomb', 'countdown', 'picture', 'final']);
+  });
+
+  it("the TV's rounds setting picks the start of the order with the final last, between games only", () => {
+    expect(roundsFor(6)).toEqual([...ROUND_ORDER]);
+    expect(roundsFor(3)).toEqual(['fastest', 'steal', 'final']);
+    expect(roundsFor(1)).toEqual(['fastest']);
+    join('A');
+    e.apply(HOST, { type: 'settings', pubMode: false, voice: true, rounds: 3 }, t);
+    expect(e.data.config.rounds).toEqual(['fastest', 'steal', 'final']);
+    e.apply(HOST, { type: 'start' }, t);
+    expect(view().round!.total).toBe(3);
+    // mid-game it is kept for later: the running game is not changed
+    e.apply(HOST, { type: 'settings', pubMode: false, voice: true, rounds: 6 }, t);
+    expect(e.data.config.rounds).toEqual(['fastest', 'steal', 'final']);
   });
 });
 

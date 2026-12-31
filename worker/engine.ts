@@ -2,17 +2,20 @@
 // lives in `data` (plain JSON) so the Room Durable Object can persist and restore it.
 import type { Question } from '../src/shared/content';
 import { CHARACTER_IDS, castAssignments, castMember, isCharacter, RANDOM_PICK } from '../src/shared/cast/roster';
+import { emptyStats, LUCKY_MS, pickAwards, type PlayerStats } from '../src/shared/awards';
 import {
   AVATARS,
   MAX_PLAYERS,
   NAME_MAX_LENGTH,
   ROUND_NAMES,
   ROUND_ORDER,
+  roundsFor,
   DEFAULT_LEVEL,
   LEVEL_TIME_SCALE,
   DEFAULT_PACE,
   PACE_TIME_SCALE,
   type Pace,
+  type Award,
   type BuzzEventMsg,
   type ChoiceIndex,
   type ClientMessage,
@@ -36,6 +39,8 @@ export const DEFAULT_TIMING = {
   explode: 4000,
   fastest: 15000,
   steal: 12000,
+  /** The picture round: a little longer than fastest finger, for looking (and the zoom pulling out). */
+  picture: 18000,
   stealPick: 10000,
   bomb: 10000,
   pass: 8000,
@@ -78,6 +83,8 @@ export const MIN_DWELL_MS = 3500;
 export const SCORING = {
   /** Right answer: base + bonus * (time left / time allowed). */
   fastest: { base: 500, bonus: 500 },
+  /** Picture round: like fastest finger, base + bonus * (time left / time allowed): answer while it is still zoomed in for more. */
+  picture: { base: 500, bonus: 500 },
   /** Right answer scores `correct`; the fastest right player robs up to `amount` from a target. */
   steal: { correct: 500, amount: 300 },
   /** Holder's right answer scores `correct`; holding it when it goes off costs `explode`. */
@@ -94,6 +101,7 @@ export const DEFAULT_QUESTIONS_PER_ROUND: Record<RoundKind, number> = {
   fastest: 8,
   steal: 6,
   bomb: 3,
+  picture: 6,
   countdown: 8,
   final: 6,
 };
@@ -113,6 +121,12 @@ export const BOMB_PASS_HOLD_MS = 3200;
  */
 export const BOMB_WRONG_MS = { voice: 3000, plain: 2500 };
 
+/**
+ * Each end-of-game award card is on screen this long (times `timingScale`; voice off: 1 s less), so
+ * Timmy's award line fits (docs/host-screen.md "Awards"). The host's Next skips to the next card.
+ */
+export const AWARD_MS: Record<Pace, number> = { relaxed: 7000, normal: 6000, snappy: 5000 };
+
 /** Question ids the room remembers having asked (across "Play again" and the TV's own list), oldest first. */
 export const HISTORY_MAX = 800;
 /** When every question fitting a round has been seen, pick among this many of the longest-unseen ones. */
@@ -123,6 +137,7 @@ const DIFFICULTY: Record<RoundKind, number[]> = {
   fastest: [1, 2],
   steal: [2, 3],
   bomb: [1, 2],
+  picture: [1, 2, 3],
   countdown: [2, 3],
   final: [3, 4],
 };
@@ -139,6 +154,8 @@ export interface GameConfig {
   readScale?: number;
   /** VOICE_TIMING, scaled: the talked-over phases with the voice on. Missing in older rooms = `timing`. */
   voiceTiming?: Pick<Timing, VoicePhase>;
+  /** The end-of-game awards before the winner (default on; tests of other rules turn them off). Missing in older rooms = on. */
+  awards?: boolean;
 }
 
 export interface CreateOptions {
@@ -151,6 +168,8 @@ export interface CreateOptions {
   seed?: number;
   now?: number;
   settings?: Partial<Settings>;
+  /** false: straight from the last scoreboard to the end screen, no awards. */
+  awards?: boolean;
 }
 
 // ------------------------------------------------------------------ state
@@ -205,6 +224,12 @@ export interface EngineData {
    * new games avoid them until the pool runs dry. Missing in older rooms.
    */
   history?: string[];
+  /** Per player, what the awards are made of (src/shared/awards.ts), this game. Missing in older rooms. */
+  stats?: Record<string, PlayerStats>;
+  /** The awards picked at the end of this game (shown in the awards phase, kept for the end screen). */
+  awards?: Award[] | null;
+  /** Awards phase: the card on screen. */
+  awardIndex?: number;
 }
 
 export type Actor = { role: 'host' } | { role: 'play'; playerId: string } | { role: 'watch' };
@@ -263,6 +288,7 @@ export class Engine {
       seed: o.seed ?? Math.floor(Math.random() * 2 ** 31),
       readScale: scale,
       voiceTiming,
+      awards: o.awards ?? true,
     };
     return new Engine(
       {
@@ -320,8 +346,10 @@ export class Engine {
     return LEVEL_TIME_SCALE[this.level] * PACE_TIME_SCALE[this.pace];
   }
   /** An answering-phase time, stretched for the level and the pace. */
-  private ans(k: 'fastest' | 'steal' | 'stealPick' | 'bomb' | 'pass' | 'countdown' | 'final'): number {
-    return Math.max(1, Math.round(this.t[k] * this.ansScale));
+  private ans(k: 'fastest' | 'steal' | 'stealPick' | 'bomb' | 'pass' | 'picture' | 'countdown' | 'final'): number {
+    // a room saved before the picture round has no picture timing (it never plays one, but be safe)
+    const t = this.t[k] ?? Math.round(DEFAULT_TIMING[k] * (this.data.config.readScale ?? 1));
+    return Math.max(1, Math.round(t * this.ansScale));
   }
   /** A pace length (PACE_TIMING) in this room's time scale. */
   private paceMs(k: 'ready' | 'reveal' | 'scores'): number {
@@ -345,6 +373,15 @@ export class Engine {
     const before = p.score;
     p.score = Math.max(0, p.score + delta);
     return p.score - before;
+  }
+  /** A player's running stats for the awards (made on first use). */
+  private st(id: string): PlayerStats {
+    const all = (this.data.stats ??= {});
+    return (all[id] ??= emptyStats());
+  }
+  /** The bomb landed on a player (a new bomb, a pass, a pass timeout). */
+  private holdBomb(id: string) {
+    this.st(id).bombHeld++;
   }
 
   // -------------------------------------------------------------- players
@@ -434,6 +471,8 @@ export class Engine {
         const level = msg.level && between ? msg.level : this.level;
         const pace = msg.pace && between ? msg.pace : this.pace;
         d.settings = { pubMode: msg.pubMode, voice: msg.voice, level, pace };
+        // the TV's "Rounds to play": the start of ROUND_ORDER with the final last, for the next game
+        if (msg.rounds !== undefined && between) d.config.rounds = roundsFor(msg.rounds);
         return { ok: true };
       }
       if (msg.type === 'start') {
@@ -564,6 +603,7 @@ export class Engine {
     const target = this.player(targetId);
     if (!target || target.id === p.id) return fail('bad_target', 'Pass it to someone else.');
     d.bomb!.holderId = target.id;
+    this.holdBomb(target.id);
     this.askQuestion(now, false, true);
     return { ok: true };
   }
@@ -611,6 +651,7 @@ export class Engine {
         const others = d.players.filter((p) => p.id !== holder);
         const pool = others.filter((p) => p.connected).length ? others.filter((p) => p.connected) : others;
         d.bomb!.holderId = pool[Math.floor(nextRandom(d) * pool.length)].id;
+        this.holdBomb(d.bomb!.holderId);
         this.askQuestion(now, false, true);
         break;
       }
@@ -635,6 +676,12 @@ export class Engine {
         break;
       case 'scores':
         if (d.roundIndex + 1 < d.config.rounds.length) this.intro(d.roundIndex + 1, now);
+        else this.startAwards(now);
+        break;
+      case 'awards':
+        // the next card, or (after the last) the winner
+        d.awardIndex = (d.awardIndex ?? 0) + 1;
+        if (d.awardIndex < (d.awards?.length ?? 0)) d.deadline = now + this.awardMs();
         else this.gameOver();
         break;
     }
@@ -652,6 +699,9 @@ export class Engine {
     d.used = [];
     d.rollover = 0;
     d.paused = null;
+    d.stats = {};
+    d.awards = null;
+    d.awardIndex = 0;
     this.intro(0, now);
   }
 
@@ -697,6 +747,7 @@ export class Engine {
     // the fuse stretches with the level and pace like the answer timers; reading time never burns it (see askQuestion)
     const fuse = Math.round((d.config.fuseMs ?? this.t.fuseMin + nextRandom(d) * (this.t.fuseMax - this.t.fuseMin)) * this.ansScale);
     d.bomb = { holderId: holder.id, bombNumber: (prev?.bombNumber ?? 0) + 1, fuseAt: now + fuse };
+    this.holdBomb(holder.id);
     d.questionNumber = d.bomb.bombNumber;
     d.results = null;
     this.askQuestion(now);
@@ -738,8 +789,18 @@ export class Engine {
   private upcomingQuestion(): Question {
     const d = this.data;
     const up = d.upcoming ? this.qById.get(d.upcoming) : undefined;
-    if (up && this.tonedPool().includes(up) && !d.used.includes(up.id)) return up;
+    if (up && this.roundPool(this.kind!).includes(up) && !d.used.includes(up.id)) return up;
     return this.pickQuestion(this.kind!);
+  }
+
+  /**
+   * The questions a round of `kind` draws from: the picture round asks picture questions only, every
+   * other round none (so the picture bank lasts); a level with no picture questions plays its usual ones.
+   */
+  private roundPool(kind: RoundKind): Question[] {
+    const toned = this.tonedPool();
+    const pics = toned.filter((q) => (kind === 'picture') === !!q.image);
+    return pics.length ? pics : toned;
   }
 
   /** The questions this game draws from: its level, and its tones (pub mode only exists at the adult level). */
@@ -764,7 +825,7 @@ export class Engine {
   private pickQuestion(kind: RoundKind): Question {
     const d = this.data;
     const used = new Set(d.used);
-    const toned = this.tonedPool();
+    const toned = this.roundPool(kind);
     const age = new Map((d.history ?? []).map((id, i) => [id, i]));
     const want = DIFFICULTY[kind];
     const fits = (q: Question) => want.includes(q.difficulty);
@@ -806,6 +867,10 @@ export class Engine {
       const correct = !!a && a.choice === q.answer;
       let delta = 0;
       if (kind === 'fastest' && correct) delta = this.s.fastest.base + Math.round((this.s.fastest.bonus * msLeft(a.at)) / live.limit);
+      else if (kind === 'picture' && correct) {
+        const sc = this.s.picture ?? SCORING.picture;
+        delta = sc.base + Math.round((sc.bonus * msLeft(a.at)) / live.limit);
+      }
       else if (kind === 'steal' && correct) delta = this.s.steal.correct;
       else if (kind === 'bomb' && correct) delta = this.s.bomb.correct;
       else if (kind === 'countdown' && a) {
@@ -814,13 +879,17 @@ export class Engine {
       }
       if (kind !== 'final') delta = this.addScore(p, delta);
       results.push({ playerId: p.id, choice: a ? a.choice : null, correct, delta, ms: a ? a.at - live.startedAt : null });
+      this.tally(p.id, a ? { ms: a.at - live.startedAt, left: msLeft(a.at) } : null, correct);
     }
     const res: Results = { questionId: q.id, answer: q.answer, perPlayer: results };
     if (kind === 'final') {
       const amount = this.pot();
       const winners = results.filter((r) => r.correct).map((r) => r.playerId);
       const share = winners.length ? Math.floor(amount / winners.length) : 0;
-      for (const r of results) if (r.correct) r.delta = this.addScore(this.player(r.playerId)!, share);
+      for (const r of results) if (r.correct) {
+        r.delta = this.addScore(this.player(r.playerId)!, share);
+        this.st(r.playerId).potWon += r.delta;
+      }
       d.rollover = winners.length ? 0 : amount;
       res.pot = { amount, share, winners, rollover: d.rollover };
     }
@@ -872,6 +941,13 @@ export class Engine {
   private doSteal(stealer: PlayerData, target: PlayerData, now: number) {
     const amount = -this.addScore(target, -this.s.steal.amount);
     this.addScore(stealer, amount);
+    if (amount > 0) {
+      const a = this.st(stealer.id), b = this.st(target.id);
+      a.stole += amount;
+      a.robberies++;
+      b.lost += amount;
+      b.robbed++;
+    }
     this.finishSteal({ stealerId: stealer.id, targetId: target.id, amount }, now);
   }
 
@@ -893,6 +969,10 @@ export class Engine {
     const d = this.data;
     const p = this.player(d.bomb!.holderId)!;
     const delta = this.addScore(p, -this.s.bomb.explode);
+    const ps = this.st(p.id);
+    ps.explosions++;
+    ps.bombLost -= delta;
+    ps.streak = 0;
     d.results = { perPlayer: [], explosion: { playerId: p.id, delta } };
     // it went off mid-question: the blast screen shows that question's answer (after a right answer,
     // in the pass phase, there is nothing left to tell)
@@ -912,12 +992,62 @@ export class Engine {
     d.results = { perPlayer: [], standings: this.standings() };
     d.live = null;
     d.deadline = now + this.dwell('scores');
+    // the comeback award: the worst place each player was in on a scoreboard before the last one
+    if (d.roundIndex + 1 < d.config.rounds.length)
+      for (const x of d.results.standings!) {
+        const s = this.st(x.playerId);
+        s.worstRank = Math.max(s.worstRank, x.rank);
+      }
+  }
+
+  /**
+   * After the last scoreboard: the end-of-game awards, one card at a time (src/shared/awards.ts), then
+   * the winner. No awards to give (or awards off): straight to the end.
+   */
+  private startAwards(now: number) {
+    const d = this.data;
+    const standings = this.standings();
+    d.awards = d.config.awards === false ? [] : pickAwards(d.players, d.stats ?? {}, standings);
+    d.awardIndex = 0;
+    if (!d.awards.length) return this.gameOver();
+    d.phase = 'awards';
+    d.upcoming = null;
+    d.live = null;
+    d.results = { perPlayer: [], standings, awards: structuredClone(d.awards) };
+    d.deadline = now + this.awardMs();
+  }
+
+  /** How long one award card stays up, in this room's time scale. */
+  private awardMs(): number {
+    const ms = AWARD_MS[this.pace] - (this.data.settings.voice ? 0 : 1000);
+    return Math.max(1, Math.round(ms * (this.data.config.readScale ?? 1)));
+  }
+
+  /** One question's result for a player's award stats: `a` = their answer (null = none in time). */
+  private tally(id: string, a: { ms: number; left: number } | null, correct: boolean) {
+    const s = this.st(id);
+    if (a) {
+      s.answered++;
+      s.answerMs += a.ms;
+    }
+    if (a && correct) {
+      s.correct++;
+      s.correctMs += a.ms;
+      s.fastestMs = s.fastestMs == null ? a.ms : Math.min(s.fastestMs, a.ms);
+      s.streak++;
+      s.bestStreak = Math.max(s.bestStreak, s.streak);
+      if (a.left <= Math.round(LUCKY_MS * (this.data.config.readScale ?? 1))) s.lucky++;
+      return;
+    }
+    if (a) s.wrong++;
+    s.streak = 0;
   }
 
   private gameOver() {
     const d = this.data;
     d.phase = 'over';
     d.results = { perPlayer: [], standings: this.standings() };
+    if (d.awards?.length) d.results.awards = structuredClone(d.awards);
     d.deadline = null;
     d.bomb = null;
   }
@@ -961,6 +1091,18 @@ export class Engine {
     if (q) {
       msg.question = { id: q.id, category: q.category, difficulty: q.difficulty, question: q.question, choices: [...q.choices] };
       if (q.emoji) msg.question.emoji = [...q.emoji];
+      if (q.image) {
+        const im = q.image;
+        // a zoomed picture stays off the phones until it is answered: the whole picture would give the zoom away
+        const hide = !!im.zoom && d.phase === 'question' && !!forPlayerId;
+        if (!hide) {
+          msg.question.image = { alt: im.alt, ...(im.src ? { src: im.src } : {}), ...(im.emoji ? { emoji: im.emoji } : {}) };
+          if (im.zoom) {
+            msg.question.image.focus = [...(im.focus ?? [0.5, 0.5])] as [number, number];
+            if (d.phase === 'question' && d.live && d.deadline != null) msg.question.image.zoom = { from: d.live.startedAt, to: d.deadline };
+          }
+        }
+      }
       if (d.phase !== 'question') msg.question.answer = q.answer;
       else if (d.live?.readMs) {
         msg.question.readMs = d.live.readMs;
@@ -984,10 +1126,16 @@ export class Engine {
       msg.upNext = { category: up?.category ?? '' };
     }
     if (d.paused) msg.paused = { since: d.paused.at };
+    if (d.phase === 'awards') msg.award = d.awardIndex ?? 0;
     // the host screen alone hears which question comes next, and only when it will be read aloud
     if (forHost && d.upcoming && d.settings.voice) {
       const up = this.qById.get(d.upcoming);
       if (up?.readMs && up.readMs > 0) msg.nextQuestionId = up.id;
+    }
+    // and its picture, to load during the breather (voice or not): only the file name, which says nothing
+    if (forHost && d.upcoming) {
+      const src = this.qById.get(d.upcoming)?.image?.src;
+      if (src) msg.nextImage = src;
     }
     return msg;
   }

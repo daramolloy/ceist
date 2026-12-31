@@ -29,6 +29,8 @@ const FADE_S = 0.12;
  * read (prefetched), the likely next host lines (prefetched) and a few recent ones.
  */
 export const VOICE_CACHE = 8;
+/** Cast clips kept decoded (castsound.ts): the room's buzz sounds and a few catchphrases, all under a second or two. */
+export const CLIP_CACHE = 24;
 
 /**
  * Per-effect level in dB, so the effects sit about 3 dB under the voice (-16 LUFS)
@@ -137,16 +139,16 @@ function browserFormat(): AudioFormat {
 class DecodeError extends Error {}
 
 // The parts of the Web Audio API used here (a fake one stands in for it in the tests).
-interface Param {
+export interface Param {
   value: number;
   setTargetAtTime(v: number, t: number, c: number): unknown;
   cancelScheduledValues(t: number): unknown;
 }
-interface Gain {
+export interface Gain {
   gain: Param;
   connect(n: unknown): unknown;
 }
-interface Source {
+export interface Source {
   buffer: unknown;
   playbackRate: Param;
   onended: (() => void) | null;
@@ -154,7 +156,7 @@ interface Source {
   start(when?: number, offset?: number): void;
   stop(when?: number): void;
 }
-interface Buf {
+export interface Buf {
   duration: number;
 }
 export interface Ctx {
@@ -199,6 +201,10 @@ export class ShowAudio {
   private voiceBus: Gain | null = null;
   private sfxBufs = new Map<string, Promise<Buf | null>>();
   private voiceBufs = new Map<string, Promise<Buf | null>>();
+  /** The cast's clips (castsound.ts): buzz sounds and catchphrases, decoded on first use, the last CLIP_CACHE kept. */
+  private clipBufs = new Map<string, Promise<Buf | null>>();
+  /** Catchphrases playing: Timmy's next line cuts them off. */
+  private speechClips = new Set<{ src: Source; gain: Gain }>();
   private voice: { src: Source; gain: Gain; path: string } | null = null;
   private wanted: Voice | null = null;
   private token = 0;
@@ -276,7 +282,10 @@ export class ShowAudio {
   }
   set voiceOn(v: boolean) {
     this.voiceOnV = v;
-    if (!v) this.hush();
+    if (!v) {
+      this.hush();
+      this.stopSpeechClips();
+    }
     this.updatePrompt();
   }
 
@@ -322,6 +331,11 @@ export class ShowAudio {
     return [...this.voiceBufs.keys()];
   }
 
+  /** For the ?debug=1 overlay (debug.ts): the AudioContext and how many clips are decoded or on their way. */
+  get debug(): { ctx: unknown; voice: number; sfx: number; clips: number } {
+    return { ctx: this.ctx, voice: this.voiceBufs.size, sfx: this.sfxBufs.size, clips: this.clipBufs.size };
+  }
+
   /** True once the browser lets the page make sound. */
   get unlocked() {
     return this.ctx?.state === 'running';
@@ -353,9 +367,12 @@ export class ShowAudio {
     }
   }
 
-  sfx(id: SfxId, rate = 1) {
+  /** An effect, `db` above or below its own level (SFX_DB). */
+  sfx(id: SfxId, rate = 1, db = 0) {
     const c = this.ctx;
     if (!c || !this.sfxOn || this.mutedV || this.volumeV <= 0 || c.state !== 'running' || this.pausedAt !== null) return;
+    // the music is playing its own version of this one (a round sting for the fanfare, a jingle): music.ts
+    if (this.sfxCover?.(id)) return;
     const p = this.sfxBufs.get(SFX[id]);
     if (!p) return;
     const asked = this.now();
@@ -366,11 +383,63 @@ export class ShowAudio {
       s.buffer = buf;
       s.playbackRate.value = rate;
       const g = c.createGain();
-      g.gain.value = dbToGain(SFX_DB[id]);
+      g.gain.value = dbToGain(SFX_DB[id] + db);
       s.connect(g);
       g.connect(this.sfxBus!);
       s.start();
     });
+  }
+
+  /** Timmy is talking, or a line of his is waiting to start (castsound.ts never starts a catchphrase over him). */
+  get talking(): boolean {
+    return !!this.voice || !!this.wanted;
+  }
+
+  /**
+   * A cast clip at `db` (castsound.ts): a character's buzz sound on the effects bus (ducked under Timmy like any
+   * effect), or with `speech` a catchphrase on the voice bus, which needs the voice on and which Timmy's next line
+   * cuts off. Dropped like an effect while the sound is off, locked or paused, or if it could not start at once.
+   */
+  clip(src: string, db: number, opts: { speech?: boolean } = {}) {
+    const c = this.ctx;
+    const speech = !!opts.speech;
+    const on = () => (speech ? this.voiceOnV : this.sfxOn) && !this.mutedV && this.volumeV > 0 && c?.state === 'running' && this.pausedAt === null;
+    if (!c || !src || this.failed.has(src) || !on()) return;
+    let p = this.clipBufs.get(src);
+    if (p) this.clipBufs.delete(src);
+    else p = this.decode(src);
+    this.clipBufs.set(src, p);
+    for (const k of this.clipBufs.keys()) if (this.clipBufs.size > CLIP_CACHE && k !== src) this.clipBufs.delete(k);
+    const asked = this.now();
+    p.then((buf) => {
+      if (!buf || !on() || this.now() - asked > (speech ? LINE_STALE_MS : 250) || (speech && this.talking)) return;
+      const s = c.createBufferSource();
+      s.buffer = buf;
+      const g = c.createGain();
+      g.gain.value = dbToGain(db);
+      s.connect(g);
+      g.connect((speech ? this.voiceBus : this.sfxBus)!);
+      if (speech) {
+        const h = { src: s, gain: g };
+        this.speechClips.add(h);
+        s.onended = () => this.speechClips.delete(h);
+      }
+      s.start();
+    });
+  }
+
+  private stopSpeechClips() {
+    if (!this.ctx) return;
+    const t = this.ctx.currentTime;
+    for (const h of this.speechClips) {
+      h.gain.gain.setTargetAtTime(0, t, FADE_S / 4);
+      try {
+        h.src.stop(t + FADE_S);
+      } catch {
+        /* already stopped */
+      }
+    }
+    this.speechClips.clear();
   }
 
   /** Timmy says a host line (cuts off, with a short fade, whatever he was saying). */
@@ -446,6 +515,7 @@ export class ShowAudio {
     };
     s.start(0, from / 1000);
     this.voice = v;
+    this.stopSpeechClips(); // Timmy first: a character's catchphrase gives way
     this.duck(true);
   }
 
@@ -468,6 +538,29 @@ export class ShowAudio {
       this.sfxBus.gain.cancelScheduledValues(this.ctx.currentTime);
       this.sfxBus.gain.setTargetAtTime(on ? DUCK : 1, this.ctx.currentTime, on ? 0.03 : 0.25);
     }
+    for (const f of this.duckers) f(on);
+  }
+
+  // ---------------------------------------------------------------- the music's hook (music.ts)
+  private duckers: Array<(on: boolean) => void> = [];
+  /** An effect the music is playing its own version of right now (music.ts): sfx() skips it. */
+  sfxCover: ((id: SfxId) => boolean) | null = null;
+
+  /**
+   * A bus for the music (music.ts), under the master: the volume, the mute and the game's pause apply to
+   * it. `onDuck` hears when Timmy starts (true) and stops (false) talking. Null without Web Audio.
+   */
+  musicBus(onDuck: (on: boolean) => void): { ctx: Ctx; bus: Gain } | null {
+    if (!this.ctx || !this.master) return null;
+    const bus = this.ctx.createGain();
+    bus.connect(this.master);
+    this.duckers.push(onDuck);
+    return { ctx: this.ctx, bus };
+  }
+
+  /** Fetches and decodes a file in this browser's format (the MP3 sibling where Ogg won't play); null if it can't be played. */
+  loadBuffer(src: string): Promise<Buf | null> {
+    return this.decode(src);
   }
 
   private decode(src: string): Promise<Buf | null> {

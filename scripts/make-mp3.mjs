@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 // MP3 copies of the game's Ogg audio, for browsers without Ogg (Safari on macOS, iPhone
 // and iPad before 18.4). For every .ogg under the given folders (default public/audio:
-// host lines, question reads and sound effects) writes a .mp3 next to it, mono, CBR
-// (32 kbps for speech, 64 kbps for the effects), same loudness (a plain transcode).
+// host lines, question reads, sound effects and music) writes a .mp3 next to it, CBR, mono
+// (32 kbps for speech, 64 kbps for the effects) or stereo 96 kbps for the music, same loudness.
+// (scripts/make-music.py writes the music's MP3s itself, from the masters; this redoes them from the Ogg.)
 // Skips files whose .mp3 is newer than the .ogg; runs one ffmpeg per CPU.
 // src/host/audio.ts asks for the .mp3 sibling when the browser can't play Ogg.
 //
@@ -31,11 +32,14 @@ function walk(dir, out = []) {
 }
 
 /** Speech at 32 kbps (mono voice stays clear and keeps the repo small); the effects (music, bangs) at 64 kbps. */
-const bitrate = (file) => (file.split(sep).includes('sfx') || file.includes('/sfx/') ? '64k' : '32k');
+const inDir = (file, d) => file.split(sep).includes(d) || file.includes(`/${d}/`);
+const bitrate = (file) => (inDir(file, 'music') ? '96k' : inDir(file, 'sfx') ? '64k' : '32k');
+/** The music (public/audio/music, scripts/make-music.py) stays stereo; speech and effects are mono. */
+const channels = (file) => (inDir(file, 'music') ? '2' : '1');
 
 function ffmpeg(src, dst) {
   const tmp = dst.replace(/\.mp3$/, '.tmp.mp3');
-  const a = ['-hide_banner', '-loglevel', 'error', '-y', '-i', src, '-map_metadata', '-1', '-vn', '-ac', '1', '-ar', '44100', '-c:a', 'libmp3lame', '-b:a', bitrate(src), tmp];
+  const a = ['-hide_banner', '-loglevel', 'error', '-y', '-i', src, '-map_metadata', '-1', '-vn', '-ac', channels(src), '-ar', '44100', '-c:a', 'libmp3lame', '-b:a', bitrate(src), tmp];
   return new Promise((resolve, reject) => {
     const p = spawn('ffmpeg', a, { stdio: ['ignore', 'ignore', 'pipe'] });
     let err = '';

@@ -1,15 +1,17 @@
 // Host and watch screens: one pure function from a room state message to HTML, so
 // every phase is testable without a browser. main.ts puts it on the page and keeps
 // the timers moving between states.
-import { DEFAULT_PACE, LEVELS, PACES, type Level, type Pace, type PlayerResult, type PlayerView, type Standing, type StateMsg } from '../shared/protocol';
+import { DEFAULT_PACE, LEVELS, PACES, ROUND_ORDER, type Level, type Pace, type PlayerResult, type PlayerView, type Standing, type StateMsg } from '../shared/protocol';
 import { categoryName } from '../shared/content';
 import { avatarSvg } from './avatars';
+import { awardsScreen } from './awards';
 import { playerBadge, playerCast, podiumCast } from './castview';
 import { hostSvg, HOST_NAME_HTML, type Pose } from './character';
 import {
   boltSvg, burst, chartTags, cloudSvg, coinFlight, coneSvg, crownSvg, flameSvg, podiumX, potSvg, shamrockSvg, sootSvg, splitPunch, spoonSvg, starSvg, tumbleweedSvg,
 } from './fx';
 import { KEY_HELP, KEY_HINT, type KeyAction } from './keys';
+import { PICTURE_BLURB, PICTURE_ICON, pictureDeco, pictureDemo, pictureFrame } from './pictures';
 import { qrSvg } from './qr';
 import { LEVEL_LABELS, PACE_LABELS, pubModeFor, type HostSettings } from './settings';
 import type { ShowStatsView } from './stats';
@@ -48,6 +50,7 @@ const ROUND_ICON: Record<string, string> = {
   fastest: ICON('<path d="M58 4L18 58h26l-8 38 46-58H54z" fill="#FFC21A" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>'),
   steal: ICON('<path d="M38 22h24l-6 10q30 14 26 44-2 18-32 18T18 76q-4-30 26-44z" fill="#C9A2FF" stroke="#fff" stroke-width="4"/><path d="M34 14q16 10 32 0" stroke="#fff" stroke-width="5" fill="none"/><text x="50" y="80" font-size="34" text-anchor="middle" font-weight="900" fill="#14082e">€</text>'),
   bomb: '',
+  picture: PICTURE_ICON,
   countdown: ICON('<path d="M24 8h52M24 92h52M30 8q0 30 20 42Q30 62 30 92M70 8q0 30-20 42 20 12 20 42" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M36 22h28q-4 14-14 22-10-8-14-22zM50 66q-12 6-14 20h28q-2-14-14-20z" fill="#14C76A"/>'),
   final: ICON('<path d="M28 10h44v26q0 24-22 28-22-4-22-28z" fill="#FFC83D" stroke="#fff" stroke-width="4"/><path d="M28 18H12q0 22 18 22M72 18h16q0 22-18 22" stroke="#FFC83D" stroke-width="6" fill="none"/><path d="M44 64h12v14H44zM30 80h40v12H30z" fill="#FFC83D" stroke="#fff" stroke-width="3"/>'),
 };
@@ -56,6 +59,7 @@ const ROUND_BLURB: Record<string, string> = {
   steal: 'Fastest right answer robs points off a rival of their choosing.',
   bomb: 'Only the holder can answer. Get it right and pass the bomb on. Do not be holding it when it goes off.',
   countdown: 'Points drain away while you think. Wrong answers cost you.',
+  picture: PICTURE_BLURB,
   final: 'Everyone plays for the pot. Right answers share it; nobody right, it rolls over.',
 };
 
@@ -67,6 +71,7 @@ function podium(p: PlayerView, s: StateMsg, ctx: RenderCtx, res: PlayerResult | 
   const holds = s.bomb?.holderId === p.id && (s.phase === 'question' || s.phase === 'pass' || (s.phase === 'reveal' && s.round?.kind === 'bomb'));
   if (holds) cls.push('has-bomb');
   if (s.stealerId === p.id) cls.push('stealer');
+  if (s.captainId === p.id) cls.push('captain');
   if (s.phase === 'explode' && s.results?.explosion?.playerId === p.id) cls.push('exploded');
   if (res) cls.push(res.correct ? 'correct' : res.choice === null ? 'noanswer' : 'incorrect');
   const steal = s.phase === 'reveal' ? s.results?.steal : undefined;
@@ -81,7 +86,7 @@ function podium(p: PlayerView, s: StateMsg, ctx: RenderCtx, res: PlayerResult | 
   const fx = !res ? '' : res.correct ? burst(levelOf(s, ctx)) : wrong ? `<div class="rain${res.delta ? ' has-n' : ''}">${cloudSvg()}${res.delta ? `<b class="delta down">${signed(res.delta)}</b>` : ''}</div>` : `<div class="zzz"><i>z</i><i>z</i><i>Z</i></div>`;
   const streak = ctx.stats?.streaks?.[p.id] ?? 0;
   const flame = streak >= 3 && LIVE.has(s.phase) ? `<div class="streak">${flameSvg()}<b>${streak}</b></div>` : '';
-  return `<div class="podium ${cls.join(' ')}" data-player="${esc(p.id)}"><div class="light"></div>${delta}${pick}${flame}<div class="pod-avatar">${podiumCast(p, index, s, ctx, res)}${holds ? bombSvg('mini') : ''}${fx}</div><div class="pod-name">${esc(p.name)}</div><div class="pod-score">${fmt(p.score)}</div></div>`;
+  return `<div class="podium ${cls.join(' ')}" data-player="${esc(p.id)}"><div class="light"></div>${delta}${pick}${flame}<div class="pod-avatar">${podiumCast(p, index, s, ctx, res)}${holds ? bombSvg('mini') : ''}${fx}</div>${s.captainId === p.id ? captainBadge() : ''}<div class="pod-name">${esc(p.name)}</div><div class="pod-score">${fmt(p.score)}</div></div>`;
 }
 const LIVE = new Set(['question', 'steal', 'pass', 'reveal']);
 
@@ -209,7 +214,11 @@ function questionCard(s: StateMsg, ctx: RenderCtx, banner = ''): string {
     s.phase === 'question' && s.readUntil
       ? `<div class="listen${ctx.now >= s.readUntil ? ' done' : ''}" data-until="${s.readUntil}">Listen…</div>`
       : '';
-  return `${questionHead(s, ctx)}<div class="question-card${isChart(s) ? ' compact' : ''}"><div class="q-text">${esc(s.question.question)}</div>${listen}</div>${banner}${answers(s, ctx)}`;
+  const card = `<div class="question-card${isChart(s) ? ' compact' : ''}"><div class="q-text">${esc(s.question.question)}</div>${listen}</div>`;
+  // a picture question: the picture big on the left, the question and its choices beside it (pictures.ts)
+  if (s.question.image)
+    return `${questionHead(s, ctx)}<div class="pic-q${isChart(s) ? ' charted' : ''}">${pictureFrame(s.question.image, s, ctx.now)}<div class="pic-side">${card}${banner}${answers(s, ctx)}</div></div>`;
+  return `${questionHead(s, ctx)}${card}${banner}${answers(s, ctx)}`;
 }
 
 function standings(s: StateMsg): { p: PlayerView; rank: number; score: number }[] {
@@ -293,6 +302,8 @@ function introDemo(kind: string): string {
       return `<div class="ri-demo demo-bomb">${mini(0)}${mini(1)}${mini(2, '<i class="d-soot"></i>')}<i class="d-hop"><b>${bombSvg()}</b></i><b class="d-boom">BOOM!</b></div>`;
     case 'countdown':
       return `<div class="ri-demo demo-countdown"><div class="d-tank"><i class="fill"></i><b class="d-val"></b></div>${[0, 1, 2].map(coin).join('')}${mini(1)}</div>`;
+    case 'picture':
+      return pictureDemo(mini);
     case 'final':
       return `<div class="ri-demo demo-final">${mini(0, '<b class="pts up">+1500</b>')}<i class="d-pot">${potSvg('pot-gold')}</i>${mini(1)}${mini(2, '<b class="pts up">+1500</b>')}${[0, 1, 2, 3].map(coin).join('')}</div>`;
   }
@@ -310,6 +321,8 @@ function introDeco(kind: string): string {
       return '<div class="ri-deco deco-bomb" aria-hidden="true"><i class="fuse"></i><i class="spark"></i></div>';
     case 'countdown':
       return '<div class="ri-deco deco-countdown" aria-hidden="true"><i class="face"></i><i class="hand"></i></div>';
+    case 'picture':
+      return pictureDeco();
     case 'final':
       return '<div class="ri-deco deco-final" aria-hidden="true"><i class="curtain l"></i><i class="curtain r"></i></div>';
   }
@@ -370,6 +383,9 @@ function main(s: StateMsg, ctx: RenderCtx): string {
     }
     case 'scores':
       return race(s, ctx);
+    case 'awards':
+      // the funny end-of-game awards, one card at a time (awards.ts)
+      return awardsScreen(s, levelOf(s, ctx), ctx.now);
     case 'over': {
       const rows = standings(s);
       const winners = rows.filter((x) => x.rank === 1);
@@ -392,8 +408,11 @@ function settingsPanel(st: StateMsg, ctx: RenderCtx): string {
 ${level === 'adult' ? chk('pubMode', s.pubMode, 'After-the-pub mode (cheekier questions and lines)', 'pub') : ''}
 ${chk('voice', s.voice, 'Host voice (off: speech bubbles only)', 'voice')}
 ${chk('sfx', s.sfx, 'Sound effects')}
+<div class="opt music-opt"><label><input type="checkbox" name="music"${s.music ? ' checked' : ''}> Music</label><input type="range" name="musicVolume" min="0" max="1" step="0.05" value="${s.musicVolume}" aria-label="Music level"${s.music ? '' : ' disabled'}></div>
+${chk('phoneControl', s.phoneControl, 'Phones can control the show (the captain gets Start, Next, Pause and these settings)')}
+${captainPicker(st)}
 <div class="opt"><span>Volume</span><button type="button" class="mini-btn" data-key="quieter" data-nav="quieter" aria-label="Quieter (key -)">−</button><input type="range" name="volume" min="0" max="1" step="0.05" value="${s.volume}" aria-label="Volume"><button type="button" class="mini-btn" data-key="louder" data-nav="louder" aria-label="Louder (key +)">+</button></div>
-<label class="opt">Rounds to play <input type="range" name="rounds" min="1" max="5" step="1" value="${s.rounds}"> <output>${s.rounds}</output></label>
+<label class="opt">Rounds to play <input type="range" name="rounds" min="1" max="${ROUND_ORDER.length}" step="1" value="${s.rounds}"> <output>${s.rounds}</output></label>
 <div class="keys">${KEY_HELP.map(([k, d]) => `<span><kbd>${esc(k)}</kbd> ${esc(d)}</span>`).join(' ')}</div>
 <div class="host-btns">${actionBtn('fullscreen', 'Full screen', 'settings-fullscreen', 'big-btn alt')}<button type="button" class="big-btn primary" data-key="settings" data-nav="settings-close">Close <kbd>S</kbd> <kbd>Back</kbd></button></div></div>`;
 }
@@ -455,4 +474,18 @@ export function toolbarHtml(): string {
   // the Pause button's label turns into Resume while paused (app.ts updateToolbar)
   const pause = `<button type="button" class="tb-btn" data-key="pause" data-nav="tb-pause"><span class="tb-label">Pause</span> <kbd>${esc(KEY_HINT.pause)}</kbd></button>`;
   return `<div class="toolbar" role="toolbar" aria-label="Show controls">${actionBtn('next', 'Next ▶', 'tb-next', 'tb-btn primary')}${pause}${actionBtn('settings', 'Settings', 'tb-settings', 'tb-btn')}${actionBtn('voice', 'Host voice', 'tb-voice', 'tb-btn')}${actionBtn('fullscreen', 'Full screen', 'tb-fullscreen', 'tb-btn')}</div>`;
+}
+
+/** The captain's armband on their podium (the player whose phone can run the show). */
+export function captainBadge(): string {
+  return `<div class="cap-badge" title="Captain: their phone can run the show"><b>C</b>Captain</div>`;
+}
+
+/** Settings: who the captain is; the TV can always pick (connected players only, the room checks). */
+function captainPicker(st: StateMsg): string {
+  const here = st.players.filter((p) => p.connected);
+  if (!here.length) return '';
+  return `<fieldset class="opt levels captains" data-seg="captain"><legend>Captain (their phone can run the show)</legend>${here
+    .map((p) => `<label class="lvl"><input type="radio" name="captain" value="${esc(p.id)}"${p.id === st.captainId ? ' checked' : ''}><span>${esc(p.name)}</span></label>`)
+    .join('')}</fieldset>`;
 }

@@ -77,6 +77,28 @@ test('every screen renders in preview mode (screenshots in test-results/e2e/prev
   expect(errors).toEqual([]);
 });
 
+test('picture questions: the picture loads big and crisp, zooms with the clock, shows whole at the reveal', async ({ page }) => {
+  const errors: string[] = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  test.setTimeout(120_000);
+  await page.setViewportSize({ width: 1920, height: 1080 });
+  for (const n of ['intro-picture', 'picture', 'picture-read', 'picture-emoji', 'picture-county', 'picture-reveal', 'picture-child']) {
+    await page.goto(`/host/?preview=${n}`);
+    await expect(page.locator('.show')).toBeVisible();
+    await page.waitForTimeout(1800);
+    if (n !== 'intro-picture') {
+      const frame = page.locator('.pic-frame');
+      await expect(frame).toBeVisible();
+      const box = (await frame.boundingBox())!;
+      expect(box.width).toBeGreaterThanOrEqual(700); // a big picture on the TV
+      const img = page.locator('.pic-frame img');
+      if (await img.count()) expect(await img.evaluate((i: HTMLImageElement) => i.complete && i.naturalWidth > 0)).toBe(true);
+    }
+    await page.screenshot({ path: `test-results/e2e/preview-${n}.png` });
+  }
+  expect(errors).toEqual([]);
+});
+
 test('mute button on the host and watch screens: survives redraws, M toggles it, remembered per screen', async ({ page, context }) => {
   await page.goto('/host/');
   const code = (await page.locator('.room-code').textContent())!;
@@ -419,4 +441,53 @@ test('the opening titles: Start in the lobby plays them (?opening=1), Space skip
   await expect(page.locator('.show[data-phase="intro"]')).toBeVisible();
   await expect(page.locator('.studio')).toHaveClass(/phase-intro/);
   expect(errors).toEqual([]);
+});
+
+const AWARD_SHOTS = process.env.AWARD_SHOTS ?? 'test-results/e2e/awards'; // the award cards and the debug overlay
+const AWARD_IDS = ['fastest', 'robber', 'robbed', 'magnet', 'blasted', 'lucky', 'comeback', 'streak', 'pot', 'brainbox', 'speedy', 'brave', 'thinker', 'spoon'];
+
+test('the end-of-game awards: every card draws, with its character, prize and stat (screenshots)', async ({ page }) => {
+  const errors: string[] = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  test.setTimeout(180_000);
+  for (const id of [...AWARD_IDS, 'robbed-child', 'spoon-child']) {
+    await page.goto(`/host/?preview=award-${id}`);
+    const card = page.locator('.aw-card');
+    await expect(card).toBeVisible();
+    await expect(card.locator('.aw-cast')).toBeVisible();
+    await expect(card.locator('.aw-stat')).not.toBeEmpty();
+    await page.waitForTimeout(2600); // the entrance: card, character, ribbon, name, prize, stat
+    // the card sits inside the stage, clear of the podiums
+    const box = (await card.boundingBox())!;
+    expect(box.y + box.height).toBeLessThan(800);
+    expect(box.width).toBeGreaterThan(1200);
+    await page.screenshot({ path: `${AWARD_SHOTS}/award-${id}.png` });
+  }
+  expect(errors).toEqual([]);
+});
+
+test('?debug=1: the corner panel shows fps, audio, phase and the room round trip, and copies a report', async ({ page, context }) => {
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  await page.goto('/host/?debug=1');
+  const panel = page.locator('.debug-panel');
+  await expect(panel).toBeVisible();
+  await expect(panel.locator('pre')).toContainText('fps');
+  await expect(panel.locator('pre')).toContainText(/rtt \d+ ms/, { timeout: 8000 });
+  await expect(panel.locator('pre')).toContainText('phase lobby');
+  await expect(panel.locator('pre')).toContainText('audio ');
+  await expect(panel.locator('pre')).toContainText('screen 1920x1080');
+  await page.waitForTimeout(5200); // a full 5 s window of frames
+  await panel.getByRole('button', { name: 'Copy report' }).click();
+  await expect(panel.getByRole('button')).toHaveText(/Copied!|Copy failed/);
+  const copied = await page.evaluate(() => navigator.clipboard.readText().catch(() => ''));
+  if (copied) expect(copied).toContain('Ceist! debug (host)');
+  await page.screenshot({ path: `${AWARD_SHOTS}/debug-overlay.png` });
+  await page.goto('/host/?preview=award-fastest&debug=1');
+  await expect(page.locator('.debug-panel pre')).toContainText('phase awards');
+  await page.waitForTimeout(2600);
+  await page.screenshot({ path: `${AWARD_SHOTS}/debug-overlay-awards.png` });
+  // without the flag there is no panel
+  await page.goto('/host/');
+  await expect(page.locator('.show')).toBeVisible();
+  await expect(page.locator('.debug-panel')).toHaveCount(0);
 });

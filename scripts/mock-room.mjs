@@ -121,6 +121,11 @@ function buildSteps(room) {
         steps.push({ phase: 'reveal', round: R(q), dur: 5000 });
       }
     }
+    // the last round: its scoreboard, then the end-of-game awards (three cards), then the winner
+    if (kinds.length - 1 === index) {
+      steps.push({ phase: 'scores', round: R(qCount), dur: 6000 });
+      for (let a = 0; a < 3; a++) steps.push({ phase: 'awards', round: R(qCount), dur: 5000, award: a });
+    }
     steps.push({ phase: kinds.length - 1 === index ? 'over' : 'scores', round: R(qCount), dur: kinds.length - 1 === index ? 0 : 6000 });
   });
   return steps;
@@ -150,6 +155,13 @@ function score(room) {
   if (room.stealResult) results.steal = room.stealResult;
   for (const x of per) room.players.find((p) => p.id === x.playerId).score += x.delta;
   return results;
+}
+
+function mockAwards(room) {
+  const order = standings(room).map((s) => s.playerId);
+  const last = order[order.length - 1];
+  const [a, b] = order;
+  return [{ id: 'spoon', playerId: last, value: 0 }, { id: 'robbed', playerId: b ?? a, value: 600, detail: 2 }, { id: 'fastest', playerId: a, value: 1840 }];
 }
 
 function standings(room) {
@@ -245,6 +257,14 @@ function enter(room, i) {
     case 'over':
       room.question = null;
       room.results = { perPlayer: [], standings: standings(room) };
+      if (st.phase === 'over' && room.awards) room.results.awards = room.awards;
+      break;
+    case 'awards':
+      // a scripted set (the real engine picks them from the game: src/shared/awards.ts)
+      room.question = null;
+      if (st.award === 0) room.awards = mockAwards(room);
+      room.results = { perPlayer: [], standings: standings(room), awards: room.awards };
+      room.extra.award = st.award;
       break;
   }
   broadcast(room);
@@ -268,6 +288,8 @@ function onClient(room, conn, raw) {
   const isHost = conn.role === 'host';
   if (['start', 'next', 'settings', 'pause'].includes(m.type) && !isHost) return conn.send({ type: 'error', code: 'not_host', msg: 'host only' });
   switch (m.type) {
+    case 'ping':
+      return conn.send({ type: 'pong', t: m.t, now: Date.now() });
     case 'settings':
       room.settings = { pubMode: !!m.pubMode, voice: !!m.voice, level: ['child', 'teen', 'adult'].includes(m.level) ? m.level : (room.settings.level ?? 'adult') };
       if (typeof m.rounds === 'number') room.rounds = Math.min(5, Math.max(1, m.rounds));

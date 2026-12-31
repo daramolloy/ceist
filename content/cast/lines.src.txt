@@ -1,0 +1,186 @@
+# Source for the cast's voices: content/cast/cast.json and public/audio/cast/ (built by scripts/build_cast.py).
+# One block per character (ids from src/shared/cast/roster.ts), in any order:
+#   [id]               starts the block
+#   voice: TEXT        the VoxCPM2 voice-design description for this character (a made-up person; never anyone
+#                      real). Designed once into content/cast/voice/<id>-s<seed>.wav, the clone prompt for every line.
+#   seed: N            the design seed (fixed, so the voice is the same every build; a new seed = a new voice)
+#   fx: FILTERS        optional ffmpeg audio filters applied after synthesis (pitch/formant fun for the animals and
+#                      the robot), e.g. rubberband=pitch=1.2; keep them light enough that the words stay clear
+#   right: TEXT        a catchphrase for a right answer
+#   wrong: TEXT        ... a wrong answer (or the bomb going off on them)
+#   win: TEXT          ... winning the game
+# Ids are positional (<id>-<kind>-NN), so add new lines at the end of their kind.
+# "TEXT @@ SPEECH" as in content/host/lines.src.txt: SPEECH is what the voice says (default TEXT).
+# House rules (docs/host.md "Tones"): funny and kind, fine for a five-year-old and a granny, the joke on the
+# character itself; never on anyone's looks, accent, county or anything a person cannot change. Short: these are
+# said in the gaps around Timmy (about two seconds at most), and only now and then (src/host/castsound.ts).
+# The buzz-in sounds are synthesised, not voiced: scripts/cast_buzz.py.
+
+[sheep]
+voice: A young Irish woman from the countryside with a soft Irish accent, a high, breathy, trembly voice, very nervous and talking fast, sweet and anxious.
+seed: 1
+fx: vibrato=f=6.5:d=0.1
+right: I got it! Oh, my nerves!
+right: Did I? I did! Baa-rilliant!
+wrong: Oh no. I'll just have a little lie down.
+wrong: Baa-d luck. I'm grand, I'm grand!
+win: Me? I won? Somebody catch me!
+win: Mammy, I won! And I didn't faint!
+
+[granny]
+voice: An elderly Irish grandmother in her eighties with a strong, warm Irish country accent, a little croaky, kind, wise and mischievous, chuckling as she talks.
+seed: 1
+right: Ah sure, I knew that in 1962. @@ Ah sure, I knew that in nineteen sixty-two.
+right: Not a bother on me, pet.
+wrong: Ah here!
+wrong: Ah here, that's not in my handbag.
+win: Biscuits for everyone!
+win: Put the kettle on, I'm the champion!
+
+[gull]
+voice: A cheeky, loud, raspy young Irish man with a strong Dublin accent, brash, squawky and full of mischief.
+seed: 1
+fx: rubberband=pitch=1.2:formant=shifted
+right: Squawk! Chips all round!
+right: Get in! Swooped it!
+wrong: Ah, me chips!
+wrong: Squawk! That was a seagull mistake.
+win: King of the harbour, me!
+win: Winner winner, chip dinner!
+
+[tourist]
+voice: A cheerful, excitable man in his forties with a friendly American accent, very polite and enthusiastic, delighted by absolutely everything.
+seed: 1
+right: Awesome! Is that the sun?
+right: Wow! Just like the brochure!
+wrong: Oh well. It's only a soft day!
+wrong: Soaked again. Still lovely!
+win: Best vacation ever!
+win: I won! Somebody take a photo!
+
+[spud]
+voice: A groovy, smooth Irish man with a deep, velvety voice and an Irish accent, a cool seventies disco DJ, laid back and very pleased with himself.
+seed: 1
+fx: aecho=0.8:0.7:90:0.22
+right: Oh yeah! Mash it up!
+right: Spud-tastic, baby!
+wrong: Ah, that was half-baked.
+wrong: Ouch. I've been mashed.
+win: Spud of the night! Hit the lights!
+win: Dance with me, everybody!
+
+[teapot]
+voice: A bright, bubbly, motherly Irish woman in her forties with a warm Irish accent, cheerful, fussy and hospitable, a little high and sing-song.
+seed: 1
+fx: rubberband=pitch=1.06
+right: Lovely! Pour yourself a cuppa!
+right: Ooh, I'm on the boil now!
+wrong: Ah, that one's a bit stewed.
+wrong: Oh dear. Tea and sympathy, please!
+win: Cuppas all round! I'll be mother!
+win: I'm whistling with joy!
+
+[puffin]
+voice: A proud, pompous, funny Irish man from the west of Ireland with a strong rural Irish accent, bright and chirpy and very pleased with himself.
+seed: 1
+fx: rubberband=pitch=1.14:formant=shifted
+right: Did you see that? The beak knows!
+right: Beak-tacular!
+wrong: I'll blame the wind off the islands.
+wrong: That was not the beak's fault.
+win: Make way for the beak!
+win: I'm flying home a champion!
+
+[wellie]
+voice: A lively, outdoorsy young Irish farm girl with a strong Irish country accent, loud, cheerful and bouncy.
+seed: 1
+right: Splish splash, I got that!
+right: Yes! Straight in the puddle!
+wrong: Ah, stuck in the bog again.
+wrong: Squelch. That was a soggy one.
+win: Puddle party! Everyone jump!
+win: I won! Where's my other wellie?
+
+[badger]
+voice: A soft-spoken, clever, precise Irish woman, a librarian, with a gentle Irish accent, quiet, dry and wry, speaking just above a whisper.
+seed: 1
+right: Correct. As I read in a book.
+right: Page forty-two. Obviously.
+wrong: Hmm. I'll look that up later.
+wrong: Shh. Nobody saw that.
+win: Quiet, please. The badger has won.
+win: I'd like to thank the library.
+
+[hare]
+voice: A hyper, breathless young Irish man with a strong Irish accent, very excitable, fast-talking, always in a hurry.
+seed: 1
+right: Zoom! Told you I was fast!
+right: Faster than a hare! Because I am one!
+wrong: Too fast! Way too fast!
+wrong: Ah, I ran right past the answer.
+win: Lap of honour! Zoom!
+win: First past the post, as usual!
+
+[cow]
+voice: A big, warm, theatrical Irish woman with a deep, rich, mellow Irish country voice, showbiz and grand, a musical star.
+seed: 1
+right: Moo-velous, darling!
+right: Clip-clop! Take a bow, Daisy!
+wrong: Moo. Not my best routine.
+wrong: Ah, I tripped over my hooves.
+win: Encore! Encore! Moo!
+win: A standing ovation for the cow!
+
+[seal]
+voice: A jolly, goofy Irish woman from the seaside with a strong Irish accent, giggly and playful, a little nasal.
+seed: 1
+fx: vibrato=f=4:d=0.05
+right: Arf arf! Fishy points!
+right: Goggles on, I nailed it!
+wrong: Ah, I'm all at sea.
+wrong: Splash. Out of my depth.
+win: Arf arf! Champion of the sea!
+win: Fish for everyone!
+
+[cone]
+voice: A sweet, giddy, sing-song young Irish woman with a soft Irish accent, bright and sugary, a little flustered.
+seed: 1
+fx: rubberband=pitch=1.05
+right: Ooh, that's the flake on top!
+right: Sweet as a sprinkle!
+wrong: Ah no, I'm melting!
+wrong: Drip, drip, drip. Oh dear.
+win: A ninety-nine and a flake! I won!
+win: Sprinkles for everyone!
+
+[robot]
+voice: A young Irish woman with a bright Irish accent, speaking slowly and evenly in a flat, deadpan monotone, like a robot.
+seed: 1
+fx: asplit[d][w];[w]afftfilt=real='hypot(re,im)':imag='0':win_size=512:overlap=0.75[r];[d][r]amix=inputs=2:weights=0.45 0.55:normalize=0
+right: Beep boop. Answer correct.
+right: Computing. Computing. Brilliant!
+wrong: Error. Error. Ah, sugar.
+wrong: Beep. Does not compute.
+win: Victory. Beep boop!
+win: I am the champion robot!
+
+[dog]
+voice: A loyal, eager, slightly breathless Irish man with a friendly Irish country accent, excited like a puppy, warm and goofy.
+seed: 1
+fx: rubberband=pitch=1.07
+right: Woof! Good boy! That's me!
+right: My tail's wagging. It'll be here in a minute.
+wrong: Ah, ruff luck.
+wrong: I'll fetch it next time.
+win: Walkies of victory!
+win: Best in show! Woof!
+
+[auntie]
+voice: A grand, dramatic, glamorous Irish aunt in her sixties with a refined Irish accent, gossipy, fussy and fabulous.
+seed: 1
+right: Oh, would you look at that! Fabulous!
+right: Write that down for the wedding speech!
+wrong: Oh, the shame! Mind my hat!
+wrong: Well, I never!
+win: I knew this hat was lucky!
+win: Tell the whole parish!

@@ -32,6 +32,11 @@
 #                 plus {name} {points} when someone won from the pot
 #   slag          scores screen after a round: {leader}
 #   outro         game over: {name} = {leader} = the winner
+#   award         an end-of-game award card (the awards phase, before the winner), one block
+#                 per award: [award family <id>] (ids in src/shared/awards.ts; spoon = the kind
+#                 consolation for last place): {name} = who won it. The spoken version never
+#                 names the award (child games show gentler names on the card: Most Robbed is
+#                 Most Generous) and fits the card, about 4 s at most; family tone only.
 #   story         Timmy's backstory, no placeholders: told IN ORDER as a running serial
 #                 (story-family-01, 02, ...) across games in a room, one at a time, in the
 #                 lobby (between idle lines), on the scores screen when there's time, and on
@@ -51,7 +56,7 @@ Good evening! A quick safety announcement. In the event of a wrong answer, pleas
 Hello and welcome! I'm Timmy Twinkle Tierney, the Prince of Prime Time, the Duke of the Buzzer, the Earl of... no. That's all the titles I have. @@ Hello and welcome! I'm Timmy Twinkle Tierney, the Prince of Prime Time, the Duke of the Buzzer, the Earl of [beat] ((deflating)) no. That's all the titles I have.
 Welcome, everyone! The lights are on, the buzzers are charged, and my tan is at full power. Please don't look directly at it. @@ Welcome, everyone! The lights are on, the buzzers are charged, and my tan is at full power. [beat] ((gravely)) Please don't look directly at it.
 Good evening, Ireland! And good evening to my mammy, who has the telly up so loud, the neighbours are playing along. @@ Good evening, Ireland! And good evening to my mammy, [beat] who has the telly up so loud, the neighbours are playing along.
-Welcome to Ceist! Five rounds, one winner, and, if the producers let me, a little song at the end. They never let me. @@ Welcome to Ceist! Five rounds, one winner, and, if the producers let me, a little song at the end. [beat] ((sadly)) They never let me.
+Welcome to Ceist! Six rounds, one winner, and, if the producers let me, a little song at the end. They never let me. @@ Welcome to Ceist! Six rounds, one winner, and, if the producers let me, a little song at the end. [beat] ((sadly)) They never let me.
 Thirty years hosting, and people still ask me, Twinkle, how do you stay so humble? Simple. I'm the best at it. @@ Thirty years hosting, and people still ask me, Twinkle, how do you stay so humble? [beat] ((proudly)) Simple. I'm the best at it.
 Fáilte romhat, and welcome to Ceist! Tonight's questions were tested on my mammy. She got them all wrong. So you'll be grand. @@ Fáilte romhat, and welcome to Ceist! Tonight's questions were tested on my mammy. [beat] She got them all wrong. [beat] ((brightly)) So you'll be grand.
 Welcome to Ceist! Fingers on buzzers, eyes on the screen, and if anyone has a biscuit, I'm open to bribes. @@ Welcome to Ceist! Fingers on buzzers, eyes on the screen, [beat] ((whispering)) and if anyone has a biscuit, I'm open to bribes.
@@ -137,6 +142,16 @@ Round four, countdown! The points drain away while you think. Like your wages on
 Round four, countdown! I dithered once, in 1997. Lost the girl, lost the taxi, and I still think about the taxi. @@ Round four, countdown! I dithered once, in nineteen ninety-seven. Lost the girl, lost the taxi, [beat] ((wistful)) and I still think about the taxi.
 Countdown! Think fast. Faster than that. No, faster. Look, just buzz. @@ Countdown! Think fast. [beat] Faster than that. [beat] No, faster. [pause] ((exasperated)) Look, just buzz.
 Countdown! The longer you wait, the less you get. Like last orders. Or the last slice of garlic bread. @@ Countdown! The longer you wait, the less you get. Like last orders. [beat] Or the last slice of garlic bread.
+
+[round-intro family picture-round]
+Round five, the picture round! I show you a picture, you tell me what it is. Like a holiday slideshow, only you're allowed to answer. @@ Round five, the picture round! I show you a picture, you tell me what it is. [beat] Like a holiday slideshow, [beat] only you're allowed to answer.
+The picture round! Some of them start zoomed right in, so the quicker you get it, the more you score. I did this with my passport photo. Nobody got it. @@ The picture round! Some of them start zoomed right in, so the quicker you get it, the more you score. [beat] I did this with my passport photo. [beat] ((sadly)) Nobody got it.
+Pictiúr! The picture round! Eyes on the telly, everyone. Not on me. I know it's hard. @@ Pick-tyoor! The picture round! Eyes on the telly, everyone. [beat] Not on me. [beat] ((modestly)) I know it's hard.
+Picture round! I painted all of these pictures myself. That's a lie. My mammy did. @@ Picture round! I painted all of these pictures myself. [beat] That's a lie. [beat] ((sheepish)) My mammy did.
+
+[round-intro pub picture-round]
+The picture round! If you're seeing two of everything, that's not the zoom. That's the pints. @@ The picture round! If you're seeing two of everything, [beat] that's not the zoom. [beat] ((deadpan)) That's the pints.
+Picture round! Squint if you have to. I squint at the mirror every morning. Then I wink at it. @@ Picture round! Squint if you have to. I squint at the mirror every morning. [beat] Then I wink at it.
 
 [round-intro family final]
 Here it is, the big one, the final round! Oh. My curl has fallen forward. That only happens when it's serious. @@ Here it is, the big one, the final round! [beat] ((gravely)) Oh. My curl has fallen forward. [beat] That only happens when it's serious.
@@ -662,3 +677,61 @@ Christy Cullinane got barred from the late bar in Ballymaguff. First thing he wa
 At the club dinner dance, I won a go on the mechanical bull. Four seconds. Still the longest I've ever lasted at anything GAA. @@ At the club dinner dance, I won a go on the mechanical bull. [beat] Four seconds. [beat] ((proudly)) Still the longest I've ever lasted at anything GAA.
 First match as water boy for the over-fifties. I brought the water, the oranges, and a hip flask, for medicinal purposes. We won. The hip flask is a hero. @@ First match as water boy for the over-fifties. I brought the water, the oranges, and a hip flask, for medicinal purposes. [beat] We won. [beat] ((grandly)) The hip flask is a hero.
 People ask, Timmy, after all that, any regrets? Just the one. I still owe Miguel a pedalo. @@ People ask, Timmy, after all that, any regrets? [beat] Just the one. [beat] ((wistful)) I still owe Miguel a pedalo.
+
+[award family fastest]
+The Fastest Finger award goes to {name}! Faster than my mammy at a jumble sale! @@ The Fastest Finger award! [beat] Faster than my mammy at a jumble sale!
+Fastest Finger: {name}! I blinked and missed it. I'm still blinking. @@ The Fastest Finger! [beat] I blinked and missed it. [beat] ((dazed)) I'm still blinking.
+For speed on the buzzer, {name}! Somebody check that thumb for a motor. @@ For speed on the buzzer! [beat] Somebody check that thumb for a motor.
+
+[award family robber]
+For the cheekiest swiping of the night, {name}! Lock up your biscuits! @@ For the cheekiest swiping of the night! [beat] ((whispering)) Lock up your biscuits.
+{name} swiped more points than a magpie at a wedding! Shameless. I love it. @@ More points swiped than a magpie at a wedding! [beat] ((admiring)) Shameless. I love it.
+
+[award family robbed]
+{name}, everyone helped themselves to your points! Ah, you've a big heart. @@ Everyone helped themselves to your points! [beat] ((fondly)) Ah, you've a big heart.
+{name}, they took your points, but they'll never take your smile! @@ They took your points, [beat] but they'll never take your smile!
+
+[award family magnet]
+That bomb followed {name} round like a puppy! It loves you. @@ That bomb followed you round like a puppy! [beat] ((fondly)) It loves you.
+The bomb kept coming back to {name}, like a boomerang with a grudge! @@ The bomb kept coming back, [beat] like a boomerang with a grudge!
+
+[award family blasted]
+Boom! And boom again! Somebody get {name} a damp cloth for that face. @@ Boom! [beat] And boom again! [beat] Somebody get a damp cloth for that face.
+It went off in {name}'s hands, and they never stopped smiling. A true professional. @@ It went off in your hands, and you never stopped smiling. [beat] ((solemnly)) A true professional.
+
+[award family lucky]
+In the very last second! {name}, were you guessing? Don't tell me. I don't want to know. @@ In the very last second! [beat] Were you guessing? [beat] ((hurriedly)) Don't tell me. I don't want to know.
+{name} left it late, and got it right! Like me at my driving test. @@ Left it late, and got it right! [beat] Like me at my driving test.
+
+[award family comeback]
+From way down there to way up here! {name}, the comeback of the century! @@ From way down there, to way up here! [beat] The comeback of the century!
+Nobody gave {name} a chance. Except my mammy. She gives everyone a chance. @@ Nobody gave them a chance. [beat] Except my mammy. [beat] ((fondly)) She gives everyone a chance.
+
+[award family streak]
+{name} was on fire! Right, right, right, and right again! Call the fire brigade! @@ Right, right, right, and right again! [beat] Somebody call the fire brigade!
+A hot streak for {name}! Hotter than my tan. And my tan is very hot. @@ What a streak! [beat] Hotter than my tan. [beat] ((proudly)) And my tan is very hot.
+
+[award family pot]
+The pot of gold goes to {name}! Spend it wisely. On me. @@ The pot of gold! [beat] Spend it wisely. [beat] ((cheekily)) On me.
+{name} found the pot at the end of the rainbow! No leprechauns were harmed. @@ Found the pot at the end of the rainbow! [beat] No leprechauns were harmed.
+
+[award family brainbox]
+The most right answers of the night! {name}, have you been reading the encyclopaedia again? @@ The most right answers of the night! [beat] Have you been reading the encyclopaedia again?
+{name} knew everything! Even I don't know everything. I know most things. @@ What a brain! [beat] Even I don't know everything. [beat] ((modestly)) I know most things.
+
+[award family speedy]
+Quick, quick, quick! {name} answers faster than I can ask! @@ Quick, quick, quick! [beat] Answers faster than I can ask!
+{name}, thumbs of lightning! Mind you don't wear out the phone. @@ Thumbs of lightning! [beat] Mind you don't wear out the phone.
+
+[award family brave]
+For having a go, every single time! {name}, never stop guessing. @@ For having a go, every single time! [beat] Never stop guessing.
+Wrong, and wrong again, but never afraid! That's the spirit, {name}! @@ Wrong, and wrong again, [beat] but never afraid! [beat] That's the spirit!
+
+[award family thinker]
+{name} took their time. Every. Single. Time. Worth the wait! @@ Took their time. [beat] Every. [beat] Single. [beat] Time. [beat] ((warmly)) Worth the wait!
+The deepest thinker in the room! {name}, I could hear the cogs turning from here. @@ The deepest thinker in the room! [beat] I could hear the cogs turning from here.
+
+[award family spoon]
+A special prize for the best sport in the room, {name}! Give them a big hand! @@ A special prize for the best sport in the room! [beat] Give them a big hand!
+Last, but never least! {name}, you're my favourite. Don't tell the others. @@ Last, but never least! [beat] ((whispering)) You're my favourite. Don't tell the others.
+{name} never gave up, and that's what Ceist is all about! @@ You never gave up, [beat] and that's what Ceist is all about!

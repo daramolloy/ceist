@@ -1,0 +1,1030 @@
+{
+ "source": "content/cast/lines.src.txt",
+ "sheet": "docs/host-screen.md#the-cast",
+ "voice": {
+  "engine": "voxcpm",
+  "model": "openbmb/VoxCPM2",
+  "licence": "Apache-2.0 (VoxCPM2 code and weights, OpenBMB)",
+  "approach": "each character's voice designed by VoxCPM2 from a written description and a fixed seed (no recording or imitation of any real person), then cloned from that synthetic reference clip; optional ffmpeg pitch/formant fx",
+  "refText": "Hello there, and welcome to the quiz! Oh, I'm delighted to be here. Right so, let's give it a go. Sure look it, we'll have great fun!"
+ },
+ "audio": {
+  "format": "ogg/opus",
+  "channels": 1,
+  "sampleRate": 48000,
+  "loudnessLufs": -16,
+  "speechBitrate": "28k",
+  "sfxBitrate": "64k",
+  "totalBytes": 784540
+ },
+ "characters": {
+  "sheep": {
+   "name": "Nervous Noreen",
+   "voice": {
+    "description": "A young Irish woman from the countryside with a soft Irish accent, a high, breathy, trembly voice, very nervous and talking fast, sweet and anxious.",
+    "seed": 1,
+    "fx": "vibrato=f=6.5:d=0.1",
+    "refAudio": "content/cast/voice/sheep-s1.wav"
+   },
+   "lines": [
+    {
+     "id": "sheep-right-01",
+     "kind": "right",
+     "text": "I got it! Oh, my nerves!",
+     "speech": "I got it! Oh, my nerves!",
+     "audio": "/audio/cast/lines/sheep-right-01.ogg",
+     "durationMs": 1569
+    },
+    {
+     "id": "sheep-right-02",
+     "kind": "right",
+     "text": "Did I? I did! Baa-rilliant!",
+     "speech": "Did I? I did! Baa-rilliant!",
+     "audio": "/audio/cast/lines/sheep-right-02.ogg",
+     "durationMs": 2061
+    },
+    {
+     "id": "sheep-wrong-01",
+     "kind": "wrong",
+     "text": "Oh no. I'll just have a little lie down.",
+     "speech": "Oh no. I'll just have a little lie down.",
+     "audio": "/audio/cast/lines/sheep-wrong-01.ogg",
+     "durationMs": 2017
+    },
+    {
+     "id": "sheep-wrong-02",
+     "kind": "wrong",
+     "text": "Baa-d luck. I'm grand, I'm grand!",
+     "speech": "Baa-d luck. I'm grand, I'm grand!",
+     "audio": "/audio/cast/lines/sheep-wrong-02.ogg",
+     "durationMs": 2062
+    },
+    {
+     "id": "sheep-win-01",
+     "kind": "win",
+     "text": "Me? I won? Somebody catch me!",
+     "speech": "Me? I won? Somebody catch me!",
+     "audio": "/audio/cast/lines/sheep-win-01.ogg",
+     "durationMs": 1888
+    },
+    {
+     "id": "sheep-win-02",
+     "kind": "win",
+     "text": "Mammy, I won! And I didn't faint!",
+     "speech": "Mammy, I won! And I didn't faint!",
+     "audio": "/audio/cast/lines/sheep-win-02.ogg",
+     "durationMs": 2056
+    }
+   ],
+   "buzz": {
+    "audio": "/audio/cast/sfx/sheep.ogg",
+    "durationMs": 680
+   }
+  },
+  "granny": {
+   "name": "Granny Bridie",
+   "voice": {
+    "description": "An elderly Irish grandmother in her eighties with a strong, warm Irish country accent, a little croaky, kind, wise and mischievous, chuckling as she talks.",
+    "seed": 1,
+    "fx": null,
+    "refAudio": "content/cast/voice/granny-s1.wav"
+   },
+   "lines": [
+    {
+     "id": "granny-right-01",
+     "kind": "right",
+     "text": "Ah sure, I knew that in 1962.",
+     "speech": "Ah sure, I knew that in nineteen sixty-two.",
+     "audio": "/audio/cast/lines/granny-right-01.ogg",
+     "durationMs": 2383
+    },
+    {
+     "id": "granny-right-02",
+     "kind": "right",
+     "text": "Not a bother on me, pet.",
+     "speech": "Not a bother on me, pet.",
+     "audio": "/audio/cast/lines/granny-right-02.ogg",
+     "durationMs": 1703
+    },
+    {
+     "id": "granny-wrong-01",
+     "kind": "wrong",
+     "text": "Ah here!",
+     "speech": "Ah here!",
+     "audio": "/audio/cast/lines/granny-wrong-01.ogg",
+     "durationMs": 817
+    },
+    {
+     "id": "granny-wrong-02",
+     "kind": "wrong",
+     "text": "Ah here, that's not in my handbag.",
+     "speech": "Ah here, that's not in my handbag.",
+     "audio": "/audio/cast/lines/granny-wrong-02.ogg",
+     "durationMs": 2249
+    },
+    {
+     "id": "granny-win-01",
+     "kind": "win",
+     "text": "Biscuits for everyone!",
+     "speech": "Biscuits for everyone!",
+     "audio": "/audio/cast/lines/granny-win-01.ogg",
+     "durationMs": 1980
+    },
+    {
+     "id": "granny-win-02",
+     "kind": "win",
+     "text": "Put the kettle on, I'm the champion!",
+     "speech": "Put the kettle on, I'm the champion!",
+     "audio": "/audio/cast/lines/granny-win-02.ogg",
+     "durationMs": 2052
+    }
+   ],
+   "buzz": {
+    "audio": "/audio/cast/sfx/granny.ogg",
+    "durationMs": 750
+   }
+  },
+  "gull": {
+   "name": "Seánie the Seagull",
+   "voice": {
+    "description": "A cheeky, loud, raspy young Irish man with a strong Dublin accent, brash, squawky and full of mischief.",
+    "seed": 1,
+    "fx": "rubberband=pitch=1.2:formant=shifted",
+    "refAudio": "content/cast/voice/gull-s1.wav"
+   },
+   "lines": [
+    {
+     "id": "gull-right-01",
+     "kind": "right",
+     "text": "Squawk! Chips all round!",
+     "speech": "Squawk! Chips all round!",
+     "audio": "/audio/cast/lines/gull-right-01.ogg",
+     "durationMs": 1668
+    },
+    {
+     "id": "gull-right-02",
+     "kind": "right",
+     "text": "Get in! Swooped it!",
+     "speech": "Get in! Swooped it!",
+     "audio": "/audio/cast/lines/gull-right-02.ogg",
+     "durationMs": 1371
+    },
+    {
+     "id": "gull-wrong-01",
+     "kind": "wrong",
+     "text": "Ah, me chips!",
+     "speech": "Ah, me chips!",
+     "audio": "/audio/cast/lines/gull-wrong-01.ogg",
+     "durationMs": 1198
+    },
+    {
+     "id": "gull-wrong-02",
+     "kind": "wrong",
+     "text": "Squawk! That was a seagull mistake.",
+     "speech": "Squawk! That was a seagull mistake.",
+     "audio": "/audio/cast/lines/gull-wrong-02.ogg",
+     "durationMs": 2040
+    },
+    {
+     "id": "gull-win-01",
+     "kind": "win",
+     "text": "King of the harbour, me!",
+     "speech": "King of the harbour, me!",
+     "audio": "/audio/cast/lines/gull-win-01.ogg",
+     "durationMs": 1487
+    },
+    {
+     "id": "gull-win-02",
+     "kind": "win",
+     "text": "Winner winner, chip dinner!",
+     "speech": "Winner winner, chip dinner!",
+     "audio": "/audio/cast/lines/gull-win-02.ogg",
+     "durationMs": 1518
+    }
+   ],
+   "buzz": {
+    "audio": "/audio/cast/sfx/gull.ogg",
+    "durationMs": 718
+   }
+  },
+  "tourist": {
+   "name": "Soggy Steve",
+   "voice": {
+    "description": "A cheerful, excitable man in his forties with a friendly American accent, very polite and enthusiastic, delighted by absolutely everything.",
+    "seed": 1,
+    "fx": null,
+    "refAudio": "content/cast/voice/tourist-s1.wav"
+   },
+   "lines": [
+    {
+     "id": "tourist-right-01",
+     "kind": "right",
+     "text": "Awesome! Is that the sun?",
+     "speech": "Awesome! Is that the sun?",
+     "audio": "/audio/cast/lines/tourist-right-01.ogg",
+     "durationMs": 1388
+    },
+    {
+     "id": "tourist-right-02",
+     "kind": "right",
+     "text": "Wow! Just like the brochure!",
+     "speech": "Wow! Just like the brochure!",
+     "audio": "/audio/cast/lines/tourist-right-02.ogg",
+     "durationMs": 1426
+    },
+    {
+     "id": "tourist-wrong-01",
+     "kind": "wrong",
+     "text": "Oh well. It's only a soft day!",
+     "speech": "Oh well. It's only a soft day!",
+     "audio": "/audio/cast/lines/tourist-wrong-01.ogg",
+     "durationMs": 1851
+    },
+    {
+     "id": "tourist-wrong-02",
+     "kind": "wrong",
+     "text": "Soaked again. Still lovely!",
+     "speech": "Soaked again. Still lovely!",
+     "audio": "/audio/cast/lines/tourist-wrong-02.ogg",
+     "durationMs": 1736
+    },
+    {
+     "id": "tourist-win-01",
+     "kind": "win",
+     "text": "Best vacation ever!",
+     "speech": "Best vacation ever!",
+     "audio": "/audio/cast/lines/tourist-win-01.ogg",
+     "durationMs": 1100
+    },
+    {
+     "id": "tourist-win-02",
+     "kind": "win",
+     "text": "I won! Somebody take a photo!",
+     "speech": "I won! Somebody take a photo!",
+     "audio": "/audio/cast/lines/tourist-win-02.ogg",
+     "durationMs": 1990
+    }
+   ],
+   "buzz": {
+    "audio": "/audio/cast/sfx/tourist.ogg",
+    "durationMs": 687
+   }
+  },
+  "spud": {
+   "name": "The Disco Spud",
+   "voice": {
+    "description": "A groovy, smooth Irish man with a deep, velvety voice and an Irish accent, a cool seventies disco DJ, laid back and very pleased with himself.",
+    "seed": 1,
+    "fx": "aecho=0.8:0.7:90:0.22",
+    "refAudio": "content/cast/voice/spud-s1.wav"
+   },
+   "lines": [
+    {
+     "id": "spud-right-01",
+     "kind": "right",
+     "text": "Oh yeah! Mash it up!",
+     "speech": "Oh yeah! Mash it up!",
+     "audio": "/audio/cast/lines/spud-right-01.ogg",
+     "durationMs": 1616
+    },
+    {
+     "id": "spud-right-02",
+     "kind": "right",
+     "text": "Spud-tastic, baby!",
+     "speech": "Spud-tastic, baby!",
+     "audio": "/audio/cast/lines/spud-right-02.ogg",
+     "durationMs": 1447
+    },
+    {
+     "id": "spud-wrong-01",
+     "kind": "wrong",
+     "text": "Ah, that was half-baked.",
+     "speech": "Ah, that was half-baked.",
+     "audio": "/audio/cast/lines/spud-wrong-01.ogg",
+     "durationMs": 1540
+    },
+    {
+     "id": "spud-wrong-02",
+     "kind": "wrong",
+     "text": "Ouch. I've been mashed.",
+     "speech": "Ouch. I've been mashed.",
+     "audio": "/audio/cast/lines/spud-wrong-02.ogg",
+     "durationMs": 1752
+    },
+    {
+     "id": "spud-win-01",
+     "kind": "win",
+     "text": "Spud of the night! Hit the lights!",
+     "speech": "Spud of the night! Hit the lights!",
+     "audio": "/audio/cast/lines/spud-win-01.ogg",
+     "durationMs": 1786
+    },
+    {
+     "id": "spud-win-02",
+     "kind": "win",
+     "text": "Dance with me, everybody!",
+     "speech": "Dance with me, everybody!",
+     "audio": "/audio/cast/lines/spud-win-02.ogg",
+     "durationMs": 1346
+    }
+   ],
+   "buzz": {
+    "audio": "/audio/cast/sfx/spud.ogg",
+    "durationMs": 709
+   }
+  },
+  "teapot": {
+   "name": "Tilly the Teapot",
+   "voice": {
+    "description": "A bright, bubbly, motherly Irish woman in her forties with a warm Irish accent, cheerful, fussy and hospitable, a little high and sing-song.",
+    "seed": 1,
+    "fx": "rubberband=pitch=1.06",
+    "refAudio": "content/cast/voice/teapot-s1.wav"
+   },
+   "lines": [
+    {
+     "id": "teapot-right-01",
+     "kind": "right",
+     "text": "Lovely! Pour yourself a cuppa!",
+     "speech": "Lovely! Pour yourself a cuppa!",
+     "audio": "/audio/cast/lines/teapot-right-01.ogg",
+     "durationMs": 2064
+    },
+    {
+     "id": "teapot-right-02",
+     "kind": "right",
+     "text": "Ooh, I'm on the boil now!",
+     "speech": "Ooh, I'm on the boil now!",
+     "audio": "/audio/cast/lines/teapot-right-02.ogg",
+     "durationMs": 2059
+    },
+    {
+     "id": "teapot-wrong-01",
+     "kind": "wrong",
+     "text": "Ah, that one's a bit stewed.",
+     "speech": "Ah, that one's a bit stewed.",
+     "audio": "/audio/cast/lines/teapot-wrong-01.ogg",
+     "durationMs": 1624
+    },
+    {
+     "id": "teapot-wrong-02",
+     "kind": "wrong",
+     "text": "Oh dear. Tea and sympathy, please!",
+     "speech": "Oh dear. Tea and sympathy, please!",
+     "audio": "/audio/cast/lines/teapot-wrong-02.ogg",
+     "durationMs": 2055
+    },
+    {
+     "id": "teapot-win-01",
+     "kind": "win",
+     "text": "Cuppas all round! I'll be mother!",
+     "speech": "Cuppas all round! I'll be mother!",
+     "audio": "/audio/cast/lines/teapot-win-01.ogg",
+     "durationMs": 2132
+    },
+    {
+     "id": "teapot-win-02",
+     "kind": "win",
+     "text": "I'm whistling with joy!",
+     "speech": "I'm whistling with joy!",
+     "audio": "/audio/cast/lines/teapot-win-02.ogg",
+     "durationMs": 1427
+    }
+   ],
+   "buzz": {
+    "audio": "/audio/cast/sfx/teapot.ogg",
+    "durationMs": 739
+   }
+  },
+  "puffin": {
+   "name": "Pádraig the Puffin",
+   "voice": {
+    "description": "A proud, pompous, funny Irish man from the west of Ireland with a strong rural Irish accent, bright and chirpy and very pleased with himself.",
+    "seed": 1,
+    "fx": "rubberband=pitch=1.14:formant=shifted",
+    "refAudio": "content/cast/voice/puffin-s1.wav"
+   },
+   "lines": [
+    {
+     "id": "puffin-right-01",
+     "kind": "right",
+     "text": "Did you see that? The beak knows!",
+     "speech": "Did you see that? The beak knows!",
+     "audio": "/audio/cast/lines/puffin-right-01.ogg",
+     "durationMs": 1926
+    },
+    {
+     "id": "puffin-right-02",
+     "kind": "right",
+     "text": "Beak-tacular!",
+     "speech": "Beak-tacular!",
+     "audio": "/audio/cast/lines/puffin-right-02.ogg",
+     "durationMs": 914
+    },
+    {
+     "id": "puffin-wrong-01",
+     "kind": "wrong",
+     "text": "I'll blame the wind off the islands.",
+     "speech": "I'll blame the wind off the islands.",
+     "audio": "/audio/cast/lines/puffin-wrong-01.ogg",
+     "durationMs": 1759
+    },
+    {
+     "id": "puffin-wrong-02",
+     "kind": "wrong",
+     "text": "That was not the beak's fault.",
+     "speech": "That was not the beak's fault.",
+     "audio": "/audio/cast/lines/puffin-wrong-02.ogg",
+     "durationMs": 1647
+    },
+    {
+     "id": "puffin-win-01",
+     "kind": "win",
+     "text": "Make way for the beak!",
+     "speech": "Make way for the beak!",
+     "audio": "/audio/cast/lines/puffin-win-01.ogg",
+     "durationMs": 1117
+    },
+    {
+     "id": "puffin-win-02",
+     "kind": "win",
+     "text": "I'm flying home a champion!",
+     "speech": "I'm flying home a champion!",
+     "audio": "/audio/cast/lines/puffin-win-02.ogg",
+     "durationMs": 1576
+    }
+   ],
+   "buzz": {
+    "audio": "/audio/cast/sfx/puffin.ogg",
+    "durationMs": 648
+   }
+  },
+  "wellie": {
+   "name": "Wellie Wendy",
+   "voice": {
+    "description": "A lively, outdoorsy young Irish farm girl with a strong Irish country accent, loud, cheerful and bouncy.",
+    "seed": 1,
+    "fx": null,
+    "refAudio": "content/cast/voice/wellie-s1.wav"
+   },
+   "lines": [
+    {
+     "id": "wellie-right-01",
+     "kind": "right",
+     "text": "Splish splash, I got that!",
+     "speech": "Splish splash, I got that!",
+     "audio": "/audio/cast/lines/wellie-right-01.ogg",
+     "durationMs": 2151
+    },
+    {
+     "id": "wellie-right-02",
+     "kind": "right",
+     "text": "Yes! Straight in the puddle!",
+     "speech": "Yes! Straight in the puddle!",
+     "audio": "/audio/cast/lines/wellie-right-02.ogg",
+     "durationMs": 1791
+    },
+    {
+     "id": "wellie-wrong-01",
+     "kind": "wrong",
+     "text": "Ah, stuck in the bog again.",
+     "speech": "Ah, stuck in the bog again.",
+     "audio": "/audio/cast/lines/wellie-wrong-01.ogg",
+     "durationMs": 2055
+    },
+    {
+     "id": "wellie-wrong-02",
+     "kind": "wrong",
+     "text": "Squelch. That was a soggy one.",
+     "speech": "Squelch. That was a soggy one.",
+     "audio": "/audio/cast/lines/wellie-wrong-02.ogg",
+     "durationMs": 2699
+    },
+    {
+     "id": "wellie-win-01",
+     "kind": "win",
+     "text": "Puddle party! Everyone jump!",
+     "speech": "Puddle party! Everyone jump!",
+     "audio": "/audio/cast/lines/wellie-win-01.ogg",
+     "durationMs": 2050
+    },
+    {
+     "id": "wellie-win-02",
+     "kind": "win",
+     "text": "I won! Where's my other wellie?",
+     "speech": "I won! Where's my other wellie?",
+     "audio": "/audio/cast/lines/wellie-win-02.ogg",
+     "durationMs": 1851
+    }
+   ],
+   "buzz": {
+    "audio": "/audio/cast/sfx/wellie.ogg",
+    "durationMs": 715
+   }
+  },
+  "badger": {
+   "name": "Bonnie the Badger",
+   "voice": {
+    "description": "A soft-spoken, clever, precise Irish woman, a librarian, with a gentle Irish accent, quiet, dry and wry, speaking just above a whisper.",
+    "seed": 1,
+    "fx": null,
+    "refAudio": "content/cast/voice/badger-s1.wav"
+   },
+   "lines": [
+    {
+     "id": "badger-right-01",
+     "kind": "right",
+     "text": "Correct. As I read in a book.",
+     "speech": "Correct. As I read in a book.",
+     "audio": "/audio/cast/lines/badger-right-01.ogg",
+     "durationMs": 1628
+    },
+    {
+     "id": "badger-right-02",
+     "kind": "right",
+     "text": "Page forty-two. Obviously.",
+     "speech": "Page forty-two. Obviously.",
+     "audio": "/audio/cast/lines/badger-right-02.ogg",
+     "durationMs": 1785
+    },
+    {
+     "id": "badger-wrong-01",
+     "kind": "wrong",
+     "text": "Hmm. I'll look that up later.",
+     "speech": "Hmm. I'll look that up later.",
+     "audio": "/audio/cast/lines/badger-wrong-01.ogg",
+     "durationMs": 1619
+    },
+    {
+     "id": "badger-wrong-02",
+     "kind": "wrong",
+     "text": "Shh. Nobody saw that.",
+     "speech": "Shh. Nobody saw that.",
+     "audio": "/audio/cast/lines/badger-wrong-02.ogg",
+     "durationMs": 1859
+    },
+    {
+     "id": "badger-win-01",
+     "kind": "win",
+     "text": "Quiet, please. The badger has won.",
+     "speech": "Quiet, please. The badger has won.",
+     "audio": "/audio/cast/lines/badger-win-01.ogg",
+     "durationMs": 2111
+    },
+    {
+     "id": "badger-win-02",
+     "kind": "win",
+     "text": "I'd like to thank the library.",
+     "speech": "I'd like to thank the library.",
+     "audio": "/audio/cast/lines/badger-win-02.ogg",
+     "durationMs": 1486
+    }
+   ],
+   "buzz": {
+    "audio": "/audio/cast/sfx/badger.ogg",
+    "durationMs": 751
+   }
+  },
+  "hare": {
+   "name": "Hurricane Harry",
+   "voice": {
+    "description": "A hyper, breathless young Irish man with a strong Irish accent, very excitable, fast-talking, always in a hurry.",
+    "seed": 1,
+    "fx": null,
+    "refAudio": "content/cast/voice/hare-s1.wav"
+   },
+   "lines": [
+    {
+     "id": "hare-right-01",
+     "kind": "right",
+     "text": "Zoom! Told you I was fast!",
+     "speech": "Zoom! Told you I was fast!",
+     "audio": "/audio/cast/lines/hare-right-01.ogg",
+     "durationMs": 2058
+    },
+    {
+     "id": "hare-right-02",
+     "kind": "right",
+     "text": "Faster than a hare! Because I am one!",
+     "speech": "Faster than a hare! Because I am one!",
+     "audio": "/audio/cast/lines/hare-right-02.ogg",
+     "durationMs": 2137
+    },
+    {
+     "id": "hare-wrong-01",
+     "kind": "wrong",
+     "text": "Too fast! Way too fast!",
+     "speech": "Too fast! Way too fast!",
+     "audio": "/audio/cast/lines/hare-wrong-01.ogg",
+     "durationMs": 2054
+    },
+    {
+     "id": "hare-wrong-02",
+     "kind": "wrong",
+     "text": "Ah, I ran right past the answer.",
+     "speech": "Ah, I ran right past the answer.",
+     "audio": "/audio/cast/lines/hare-wrong-02.ogg",
+     "durationMs": 1925
+    },
+    {
+     "id": "hare-win-01",
+     "kind": "win",
+     "text": "Lap of honour! Zoom!",
+     "speech": "Lap of honour! Zoom!",
+     "audio": "/audio/cast/lines/hare-win-01.ogg",
+     "durationMs": 1437
+    },
+    {
+     "id": "hare-win-02",
+     "kind": "win",
+     "text": "First past the post, as usual!",
+     "speech": "First past the post, as usual!",
+     "audio": "/audio/cast/lines/hare-win-02.ogg",
+     "durationMs": 1929
+    }
+   ],
+   "buzz": {
+    "audio": "/audio/cast/sfx/hare.ogg",
+    "durationMs": 616
+   }
+  },
+  "cow": {
+   "name": "Tap-Dancing Daisy",
+   "voice": {
+    "description": "A big, warm, theatrical Irish woman with a deep, rich, mellow Irish country voice, showbiz and grand, a musical star.",
+    "seed": 1,
+    "fx": null,
+    "refAudio": "content/cast/voice/cow-s1.wav"
+   },
+   "lines": [
+    {
+     "id": "cow-right-01",
+     "kind": "right",
+     "text": "Moo-velous, darling!",
+     "speech": "Moo-velous, darling!",
+     "audio": "/audio/cast/lines/cow-right-01.ogg",
+     "durationMs": 1268
+    },
+    {
+     "id": "cow-right-02",
+     "kind": "right",
+     "text": "Clip-clop! Take a bow, Daisy!",
+     "speech": "Clip-clop! Take a bow, Daisy!",
+     "audio": "/audio/cast/lines/cow-right-02.ogg",
+     "durationMs": 2055
+    },
+    {
+     "id": "cow-wrong-01",
+     "kind": "wrong",
+     "text": "Moo. Not my best routine.",
+     "speech": "Moo. Not my best routine.",
+     "audio": "/audio/cast/lines/cow-wrong-01.ogg",
+     "durationMs": 2156
+    },
+    {
+     "id": "cow-wrong-02",
+     "kind": "wrong",
+     "text": "Ah, I tripped over my hooves.",
+     "speech": "Ah, I tripped over my hooves.",
+     "audio": "/audio/cast/lines/cow-wrong-02.ogg",
+     "durationMs": 2314
+    },
+    {
+     "id": "cow-win-01",
+     "kind": "win",
+     "text": "Encore! Encore! Moo!",
+     "speech": "Encore! Encore! Moo!",
+     "audio": "/audio/cast/lines/cow-win-01.ogg",
+     "durationMs": 2502
+    },
+    {
+     "id": "cow-win-02",
+     "kind": "win",
+     "text": "A standing ovation for the cow!",
+     "speech": "A standing ovation for the cow!",
+     "audio": "/audio/cast/lines/cow-win-02.ogg",
+     "durationMs": 1777
+    }
+   ],
+   "buzz": {
+    "audio": "/audio/cast/sfx/cow.ogg",
+    "durationMs": 767
+   }
+  },
+  "seal": {
+   "name": "Sal the Seal",
+   "voice": {
+    "description": "A jolly, goofy Irish woman from the seaside with a strong Irish accent, giggly and playful, a little nasal.",
+    "seed": 1,
+    "fx": "vibrato=f=4:d=0.05",
+    "refAudio": "content/cast/voice/seal-s1.wav"
+   },
+   "lines": [
+    {
+     "id": "seal-right-01",
+     "kind": "right",
+     "text": "Arf arf! Fishy points!",
+     "speech": "Arf arf! Fishy points!",
+     "audio": "/audio/cast/lines/seal-right-01.ogg",
+     "durationMs": 1904
+    },
+    {
+     "id": "seal-right-02",
+     "kind": "right",
+     "text": "Goggles on, I nailed it!",
+     "speech": "Goggles on, I nailed it!",
+     "audio": "/audio/cast/lines/seal-right-02.ogg",
+     "durationMs": 1794
+    },
+    {
+     "id": "seal-wrong-01",
+     "kind": "wrong",
+     "text": "Ah, I'm all at sea.",
+     "speech": "Ah, I'm all at sea.",
+     "audio": "/audio/cast/lines/seal-wrong-01.ogg",
+     "durationMs": 1341
+    },
+    {
+     "id": "seal-wrong-02",
+     "kind": "wrong",
+     "text": "Splash. Out of my depth.",
+     "speech": "Splash. Out of my depth.",
+     "audio": "/audio/cast/lines/seal-wrong-02.ogg",
+     "durationMs": 1668
+    },
+    {
+     "id": "seal-win-01",
+     "kind": "win",
+     "text": "Arf arf! Champion of the sea!",
+     "speech": "Arf arf! Champion of the sea!",
+     "audio": "/audio/cast/lines/seal-win-01.ogg",
+     "durationMs": 2059
+    },
+    {
+     "id": "seal-win-02",
+     "kind": "win",
+     "text": "Fish for everyone!",
+     "speech": "Fish for everyone!",
+     "audio": "/audio/cast/lines/seal-win-02.ogg",
+     "durationMs": 1145
+    }
+   ],
+   "buzz": {
+    "audio": "/audio/cast/sfx/seal.ogg",
+    "durationMs": 717
+   }
+  },
+  "cone": {
+   "name": "Ninety-Nine Nuala",
+   "voice": {
+    "description": "A sweet, giddy, sing-song young Irish woman with a soft Irish accent, bright and sugary, a little flustered.",
+    "seed": 1,
+    "fx": "rubberband=pitch=1.05",
+    "refAudio": "content/cast/voice/cone-s1.wav"
+   },
+   "lines": [
+    {
+     "id": "cone-right-01",
+     "kind": "right",
+     "text": "Ooh, that's the flake on top!",
+     "speech": "Ooh, that's the flake on top!",
+     "audio": "/audio/cast/lines/cone-right-01.ogg",
+     "durationMs": 1438
+    },
+    {
+     "id": "cone-right-02",
+     "kind": "right",
+     "text": "Sweet as a sprinkle!",
+     "speech": "Sweet as a sprinkle!",
+     "audio": "/audio/cast/lines/cone-right-02.ogg",
+     "durationMs": 1081
+    },
+    {
+     "id": "cone-wrong-01",
+     "kind": "wrong",
+     "text": "Ah no, I'm melting!",
+     "speech": "Ah no, I'm melting!",
+     "audio": "/audio/cast/lines/cone-wrong-01.ogg",
+     "durationMs": 1526
+    },
+    {
+     "id": "cone-wrong-02",
+     "kind": "wrong",
+     "text": "Drip, drip, drip. Oh dear.",
+     "speech": "Drip, drip, drip. Oh dear.",
+     "audio": "/audio/cast/lines/cone-wrong-02.ogg",
+     "durationMs": 2053
+    },
+    {
+     "id": "cone-win-01",
+     "kind": "win",
+     "text": "A ninety-nine and a flake! I won!",
+     "speech": "A ninety-nine and a flake! I won!",
+     "audio": "/audio/cast/lines/cone-win-01.ogg",
+     "durationMs": 1922
+    },
+    {
+     "id": "cone-win-02",
+     "kind": "win",
+     "text": "Sprinkles for everyone!",
+     "speech": "Sprinkles for everyone!",
+     "audio": "/audio/cast/lines/cone-win-02.ogg",
+     "durationMs": 1342
+    }
+   ],
+   "buzz": {
+    "audio": "/audio/cast/sfx/cone.ogg",
+    "durationMs": 686
+   }
+  },
+  "robot": {
+   "name": "Robo Róisín",
+   "voice": {
+    "description": "A young Irish woman with a bright Irish accent, speaking slowly and evenly in a flat, deadpan monotone, like a robot.",
+    "seed": 1,
+    "fx": "asplit[d][w];[w]afftfilt=real='hypot(re,im)':imag='0':win_size=512:overlap=0.75[r];[d][r]amix=inputs=2:weights=0.45 0.55:normalize=0",
+    "refAudio": "content/cast/voice/robot-s1.wav"
+   },
+   "lines": [
+    {
+     "id": "robot-right-01",
+     "kind": "right",
+     "text": "Beep boop. Answer correct.",
+     "speech": "Beep boop. Answer correct.",
+     "audio": "/audio/cast/lines/robot-right-01.ogg",
+     "durationMs": 1584
+    },
+    {
+     "id": "robot-right-02",
+     "kind": "right",
+     "text": "Computing. Computing. Brilliant!",
+     "speech": "Computing. Computing. Brilliant!",
+     "audio": "/audio/cast/lines/robot-right-02.ogg",
+     "durationMs": 3045
+    },
+    {
+     "id": "robot-wrong-01",
+     "kind": "wrong",
+     "text": "Error. Error. Ah, sugar.",
+     "speech": "Error. Error. Ah, sugar.",
+     "audio": "/audio/cast/lines/robot-wrong-01.ogg",
+     "durationMs": 2681
+    },
+    {
+     "id": "robot-wrong-02",
+     "kind": "wrong",
+     "text": "Beep. Does not compute.",
+     "speech": "Beep. Does not compute.",
+     "audio": "/audio/cast/lines/robot-wrong-02.ogg",
+     "durationMs": 1906
+    },
+    {
+     "id": "robot-win-01",
+     "kind": "win",
+     "text": "Victory. Beep boop!",
+     "speech": "Victory. Beep boop!",
+     "audio": "/audio/cast/lines/robot-win-01.ogg",
+     "durationMs": 1679
+    },
+    {
+     "id": "robot-win-02",
+     "kind": "win",
+     "text": "I am the champion robot!",
+     "speech": "I am the champion robot!",
+     "audio": "/audio/cast/lines/robot-win-02.ogg",
+     "durationMs": 1637
+    }
+   ],
+   "buzz": {
+    "audio": "/audio/cast/sfx/robot.ogg",
+    "durationMs": 566
+   }
+  },
+  "dog": {
+   "name": "Rasher the Sausage Dog",
+   "voice": {
+    "description": "A loyal, eager, slightly breathless Irish man with a friendly Irish country accent, excited like a puppy, warm and goofy.",
+    "seed": 1,
+    "fx": "rubberband=pitch=1.07",
+    "refAudio": "content/cast/voice/dog-s1.wav"
+   },
+   "lines": [
+    {
+     "id": "dog-right-01",
+     "kind": "right",
+     "text": "Woof! Good boy! That's me!",
+     "speech": "Woof! Good boy! That's me!",
+     "audio": "/audio/cast/lines/dog-right-01.ogg",
+     "durationMs": 2058
+    },
+    {
+     "id": "dog-right-02",
+     "kind": "right",
+     "text": "My tail's wagging. It'll be here in a minute.",
+     "speech": "My tail's wagging. It'll be here in a minute.",
+     "audio": "/audio/cast/lines/dog-right-02.ogg",
+     "durationMs": 2060
+    },
+    {
+     "id": "dog-wrong-01",
+     "kind": "wrong",
+     "text": "Ah, ruff luck.",
+     "speech": "Ah, ruff luck.",
+     "audio": "/audio/cast/lines/dog-wrong-01.ogg",
+     "durationMs": 1188
+    },
+    {
+     "id": "dog-wrong-02",
+     "kind": "wrong",
+     "text": "I'll fetch it next time.",
+     "speech": "I'll fetch it next time.",
+     "audio": "/audio/cast/lines/dog-wrong-02.ogg",
+     "durationMs": 1005
+    },
+    {
+     "id": "dog-win-01",
+     "kind": "win",
+     "text": "Walkies of victory!",
+     "speech": "Walkies of victory!",
+     "audio": "/audio/cast/lines/dog-win-01.ogg",
+     "durationMs": 1266
+    },
+    {
+     "id": "dog-win-02",
+     "kind": "win",
+     "text": "Best in show! Woof!",
+     "speech": "Best in show! Woof!",
+     "audio": "/audio/cast/lines/dog-win-02.ogg",
+     "durationMs": 1761
+    }
+   ],
+   "buzz": {
+    "audio": "/audio/cast/sfx/dog.ogg",
+    "durationMs": 718
+   }
+  },
+  "auntie": {
+   "name": "Auntie Nóra",
+   "voice": {
+    "description": "A grand, dramatic, glamorous Irish aunt in her sixties with a refined Irish accent, gossipy, fussy and fabulous.",
+    "seed": 1,
+    "fx": null,
+    "refAudio": "content/cast/voice/auntie-s1.wav"
+   },
+   "lines": [
+    {
+     "id": "auntie-right-01",
+     "kind": "right",
+     "text": "Oh, would you look at that! Fabulous!",
+     "speech": "Oh, would you look at that! Fabulous!",
+     "audio": "/audio/cast/lines/auntie-right-01.ogg",
+     "durationMs": 2069
+    },
+    {
+     "id": "auntie-right-02",
+     "kind": "right",
+     "text": "Write that down for the wedding speech!",
+     "speech": "Write that down for the wedding speech!",
+     "audio": "/audio/cast/lines/auntie-right-02.ogg",
+     "durationMs": 1624
+    },
+    {
+     "id": "auntie-wrong-01",
+     "kind": "wrong",
+     "text": "Oh, the shame! Mind my hat!",
+     "speech": "Oh, the shame! Mind my hat!",
+     "audio": "/audio/cast/lines/auntie-wrong-01.ogg",
+     "durationMs": 1710
+    },
+    {
+     "id": "auntie-wrong-02",
+     "kind": "wrong",
+     "text": "Well, I never!",
+     "speech": "Well, I never!",
+     "audio": "/audio/cast/lines/auntie-wrong-02.ogg",
+     "durationMs": 856
+    },
+    {
+     "id": "auntie-win-01",
+     "kind": "win",
+     "text": "I knew this hat was lucky!",
+     "speech": "I knew this hat was lucky!",
+     "audio": "/audio/cast/lines/auntie-win-01.ogg",
+     "durationMs": 1696
+    },
+    {
+     "id": "auntie-win-02",
+     "kind": "win",
+     "text": "Tell the whole parish!",
+     "speech": "Tell the whole parish!",
+     "audio": "/audio/cast/lines/auntie-win-02.ogg",
+     "durationMs": 1126
+    }
+   ],
+   "buzz": {
+    "audio": "/audio/cast/sfx/auntie.ogg",
+    "durationMs": 636
+   }
+  }
+ }
+}

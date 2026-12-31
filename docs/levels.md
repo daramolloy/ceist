@@ -3,7 +3,7 @@
 Decided with the user on 29 Dec. These contracts are fixed so that the parallel tickets can work without stepping on each other.
 
 ## Decisions
-- **One level per game**: `child` (about 5 years old), `teen` (about 16) or `adult` (the existing game). The host picks it on the host screen before the game starts. It sets the question pool, timers and on-screen help. All five rounds are played at every level, the same as now.
+- **One level per game**: `child` (about 5 years old), `teen` (about 16) or `adult` (the existing game). The host picks it on the host screen before the game starts. It sets the question pool, timers and on-screen help. All six rounds (five, plus the picture round from 31 Dec) are played at every level.
 - **Every question is read aloud** by Timmy when voice is on. For child questions, the four choices are read too.
 - **New question banks**: about 600 child and about 600 teen questions, written by one agent and fact-checked by a different one, like the adult bank. The adult bank (content/questions/*.json, 1525 questions) is unchanged.
 - **New voice**: an open-weight TTS model with a licence that allows use on a public website, run locally on the user's GPU (RTX 5070 Ti, 16 GB, in WSL). Free, with no cloud TTS. The voice is designed from a text description (no cloning of a real person's voice). All audio is generated ahead of time and shipped, so the game still makes no third-party requests.
@@ -54,6 +54,7 @@ After a real game on a TV ("the pacing was off ... very stressful"), the host pi
 | answering phases (fastest, steal, stealPick, bomb, pass, countdown, final) | x1.3 | x1 | x0.85 |
 | bomb fuse range (25-45 s) and the countdown drain | x1.3 | x1 | x0.85 |
 | round intro, explosion, bomb-pass hold, read-aloud | unchanged | unchanged | unchanged |
+| each end-of-game award card (`AWARD_MS`, voice off 1 s less) | 7 s | 6 s | 5 s |
 
   The answer factor stacks with the level: a relaxed child game gives x2.6, a relaxed teen game x1.625. A shorter reveal or scoreboard is never under `MIN_DWELL_MS` (3.5 s); the host screen only picks a line that fits the time left (`pickToFit`), so a snappy game says shorter lines rather than cutting one off.
 - **Game length** (default 5 rounds, 4 players, voice on, adult bank with real read times; the real engine driven by simulated players, the slowest locking in at 60% of the clock; lobby and joining not included): relaxed about 19 min, normal about 15 min, snappy about 13 min. With a fixed 9 s slowest answer: 17.7 / 15.0 / 13.6 min. There are 26 breathers in a default game (7 + 5 + 2 bombs + 7 + 5).
@@ -64,3 +65,33 @@ After a real game on a TV ("the pacing was off ... very stressful"), the host pi
 - **Bomb round: the right answer.** A wrong answer (or none in time) used to go straight to a retry. Now the room shows a short `reveal` (`BOMB_WRONG_MS`: 3 s with the voice on, 2.5 s off, times `timingScale`): the missed question with its right answer highlighted, the holder's pick and "Wrong! / Too slow! <name> still has the bomb"; Timmy plays the wrong sting and says a `wrong` line only if it fits. The fuse does not burn during it (like the read-aloud and the pass hold), so the flash never costs the holder. Then the same holder gets a new question. The host's Next on a live bomb question skips the flash; Next during the flash opens the retry at once and the fuse keeps only what it really had. When the bomb goes off mid-question, the blast screen (and the phones) also show "The answer was …" for that question (not after a right answer, in the pass phase). Why a flash rather than only at the blast: a holder can miss several in a row before it goes off, and each one deserves its answer while it is fresh; the frozen fuse keeps the bomb's pressure fair.
 - **Prefetch.** The engine picks the next question ahead (`upcoming`): in the round intro (the first question), when a question closes and more are left (so through the reveal, the steal pick and the breather), and in the bomb round as soon as a question opens (for a retry or a pass). Only the host socket gets `nextQuestionId`, and only when it will be read aloud (voice on, the question has audio): no text and no answer, and phones and spectators never see it. A question picked ahead is dropped if pub mode is turned off before it opens. The host fetches and decodes `/audio/q/<id>` (Ogg or MP3, whichever the browser plays) with `ShowAudio.prefetch`; the voice cache (`VOICE_CACHE`, 8) never evicts the clip playing or waiting to start. At each new question the host also holds (`LinePicker.peek`) and prefetches the reveal lines it will probably say (correct and wrong; final; in the bomb round wrong and bomb).
 - **No repeats.** The room keeps `history` (ids asked, oldest first, at most `HISTORY_MAX` 800, saved with the engine) across "Play again", and the host TV keeps its own list per level in localStorage (`ceist.host.seen.<level>`, at most `MAX_SEEN` 500, src/host/seen.ts), sent as `start.seen` and merged under the room's own. Picking order: unseen at the round's difficulties, unseen one difficulty either side, any unseen; then (everything seen) a random one of the longest-unseen few (`STALE_PICK` 8, or a quarter of them) at the round's difficulties, then of any difficulty; only when the whole pool was asked in this game does a question repeat within a game (as before). A question counts as asked when it opens, not when it is picked ahead.
+
+## Picture questions and the picture round (31 Dec)
+- **Schema**: any question may carry `image: { src | emoji, alt, zoom?, focus? }` (src/shared/content.ts `QuestionImage`).
+  `src` is an opaque file name in public/images/q/ (`<12 hex>.svg`, a hash of the file, so the name never gives the
+  answer away); `emoji` is a string of system emoji (no file); `alt` is a neutral description ("A national flag");
+  `zoom: true` starts the picture zoomed right in at `focus` ([x, y], 0..1) and zooms out over the answering time.
+- **The picture round** (`picture`, "Pictiúr! The Picture Round") is round five of six, between countdown and the final:
+  6 questions, 18 s each (pace and level scale it like the other rounds), 500 points for a right answer plus up to 500
+  for speed. It asks only questions with a picture; the other rounds never do (worker/engine.ts `roundPool`). A pool
+  with no picture questions falls back to the ordinary questions, so old or custom banks still play. Its title card
+  has a rules diagram (a zoomed-in picture pulling back) and camera-flash dressing (src/host/pictures.ts).
+- **TV**: the picture is shown big (860 x 484 frame, 760 wide beside the reveal chart). The zoom is a CSS transform keyed
+  to the server clock (`zoom.from` = when Timmy stops reading, `zoom.to` = the deadline), so redraws and late joiners stay
+  in step and it holds still while the question is read. The reveal always shows the whole picture, unzoomed. Transform
+  and opacity animations only (weak TV sticks).
+- **Phones** get the picture small above the question, but never a zoomed picture while the question is live (it would
+  spoil the zoom). Spectator screens get what the TV gets.
+- **Preload**: the host-only `nextImage` in the state (like `nextQuestionId`) names the next question's picture, and the
+  TV preloads and decodes it during the breather. Phones never see it.
+- **Read-aloud**: Timmy reads the question text only (and the choices at child level), like any question.
+- **Banks** (content/questions/pictures/{child,teen,adult}.json, ids `pic-<level>-<category>-NNN`, built by
+  `node scripts/pictures/build.mjs`, `--fetch` to download the sources into .cache/pictures/): child 49 (flags, landmarks,
+  what-is-it, shapes and colours, emoji stories), teen 68 and adult 83 (flags, county GAA colours, landmarks, maps,
+  emoji puzzles). Right answer and distractors are written in scripts/pictures/bank.mjs; county colours questions never
+  offer two counties that wear the same colours.
+- **Sources and licences** (public/images/q/CREDITS.md, one row per file): flags are public domain SVGs from Wikimedia
+  Commons (licence checked through the Commons API, file page linked); maps are drawn from Natural Earth (public domain);
+  landmarks, jerseys and shapes are Ceist!'s own drawings (scripts/pictures/draw.mjs, CC0); emoji use the device's font.
+  No photos, logos, crests or characters. Every file is a minified SVG of at most 100 KB, with titles, metadata and ids
+  stripped; the credits name the kind of picture, never what it shows (test/pictures.test.ts checks all of this).

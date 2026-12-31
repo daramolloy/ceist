@@ -1,7 +1,9 @@
 // What the phone should show for a given state: pure, so it is unit-tested.
 import { categoryName } from '../shared/content';
-import type { ChoiceIndex, PlayerView, StateMsg } from '../shared/protocol';
+import { SHOW_SETTINGS, type ChoiceIndex, type PlayerView, type SettingValue, type ShowSettingDef, type StateMsg } from '../shared/protocol';
 import { CAST, castAssignments } from '../shared/cast/roster';
+import { awardInfo } from '../shared/awards';
+import type { CastState } from '../shared/cast/art';
 
 export type Screen =
   /** In the lobby: who you play (cast id) and every character, with who has the others. */
@@ -21,6 +23,8 @@ export type Screen =
       listening: boolean;
       /** Server time the read-aloud ends (when listening). */
       readUntil?: number;
+      /** A picture question's picture, small (the TV shows it big; a zoomed one never comes to the phone while live). */
+      image?: { src?: string; emoji?: string; alt: string };
     }
   | { screen: 'locked'; choice: ChoiceIndex }
   | { screen: 'wait'; text: string }
@@ -32,7 +36,10 @@ export type Screen =
   | { screen: 'boom'; mine: boolean; name: string; delta: number; answerText?: string }
   /** The host paused the game: nothing to press until it carries on. */
   | { screen: 'paused' }
-  | { screen: 'scores'; rank: number; score: number; over: boolean };
+  /** The end-of-game awards: the card on the TV; `mine` when it is this phone's (its character strikes `pose`). */
+  | { screen: 'award'; title: string; stat: string; name: string; mine: boolean; pose: CastState; index: number; count: number }
+  /** `awards`: at game over, the titles of the awards this phone won. */
+  | { screen: 'scores'; rank: number; score: number; over: boolean; awards?: string[] };
 
 /** `now` is the server-corrected time (the phone passes it); it only matters while a question is being read aloud. */
 export function screenFor(s: StateMsg, me: string, now: number = s.now ?? Date.now()): Screen {
@@ -58,6 +65,7 @@ export function screenFor(s: StateMsg, me: string, now: number = s.now ?? Date.n
         questionId: s.question.id,
         bomb: kind === 'bomb',
         ...(s.question.emoji ? { emoji: s.question.emoji } : {}),
+        ...(s.question.image && !s.question.image.zoom ? { image: { alt: s.question.image.alt, ...(s.question.image.src ? { src: s.question.image.src } : {}), ...(s.question.image.emoji ? { emoji: s.question.image.emoji } : {}) } } : {}),
         big: s.settings?.level === 'child',
         listening,
         ...(listening ? { readUntil: s.readUntil } : {}),
@@ -93,11 +101,20 @@ export function screenFor(s: StateMsg, me: string, now: number = s.now ?? Date.n
       const answerText = answerOf();
       return { screen: 'boom', mine: x?.playerId === me, name: name(x?.playerId), delta: x?.delta ?? 0, ...(answerText ? { answerText } : {}) };
     }
+    case 'awards': {
+      const list = s.results?.awards ?? [];
+      const index = Math.min(Math.max(0, s.award ?? 0), Math.max(0, list.length - 1));
+      const a = list[index];
+      if (!a) return { screen: 'wait', text: 'And now, the awards…' };
+      const info = awardInfo(a, s.settings?.level ?? 'adult');
+      return { screen: 'award', title: info.title, stat: info.stat, name: name(a.playerId), mine: a.playerId === me, pose: info.pose, index, count: list.length };
+    }
     case 'scores':
     case 'over': {
       const mine = s.results?.standings?.find((x) => x.playerId === me);
       const score = mine?.score ?? s.players.find((p) => p.id === me)?.score ?? 0;
-      return { screen: 'scores', rank: mine?.rank ?? 0, score, over: s.phase === 'over' };
+      const won = s.phase === 'over' ? (s.results?.awards ?? []).filter((a) => a.playerId === me).map((a) => awardInfo(a, s.settings?.level ?? 'adult').title) : [];
+      return { screen: 'scores', rank: mine?.rank ?? 0, score, over: s.phase === 'over', ...(won.length ? { awards: won } : {}) };
     }
   }
 }
@@ -116,4 +133,68 @@ export function castChoices(s: Pick<StateMsg, 'players'>, me: string): CastChoic
     const o = pid && pid !== me ? s.players.find((p) => p.id === pid) : undefined;
     return { id: c.id, name: c.name, bio: c.bio, mine: pid === me, ...(o ? { owner: o.name } : {}) };
   });
+}
+
+// ------------------------------------------------------------------ the captain's controls sheet
+
+/** One show setting as the captain's sheet draws it (from protocol SHOW_SETTINGS, so new ones just appear). */
+export interface ControlSetting {
+  key: string;
+  label: string;
+  kind: ShowSettingDef['kind'];
+  value: SettingValue | undefined;
+  choices?: { value: string; label: string }[];
+  min?: number;
+  max?: number;
+  /** Greyed out: a TV-local setting with no TV connected. */
+  disabled: boolean;
+  note?: string;
+}
+
+/** What the captain's host-controls sheet shows. */
+export interface Controls {
+  /** 'lobby' (Start the show + settings), 'over' (Play again + settings) or 'game' (Next, Pause/Resume). */
+  mode: 'lobby' | 'over' | 'game';
+  paused: boolean;
+  /** Between games only (the level, pace and rounds are fixed in a game). */
+  settings: ControlSetting[];
+  /** Who the captaincy can go to: the other players who are here. */
+  handTo: { id: string; name: string }[];
+  tvOnline: boolean;
+}
+
+export const isCaptain = (s: Pick<StateMsg, 'captainId'>, me: string) => !!me && s.captainId === me;
+
+/** The captain's sheet, or null: not the captain, or the TV turned phone control off. */
+export function controlsFor(s: StateMsg, me: string): Controls | null {
+  if (!isCaptain(s, me) || s.phoneControl === false) return null;
+  const mode = s.phase === 'lobby' ? 'lobby' : s.phase === 'over' ? 'over' : 'game';
+  const tvOnline = s.controls?.tvOnline ?? false;
+  const room = (s.settings ?? {}) as unknown as Record<string, SettingValue | undefined>;
+  const level = s.settings?.level;
+  const settings: ControlSetting[] =
+    mode === 'game'
+      ? []
+      : SHOW_SETTINGS.filter((d) => !d.adultOnly || level === 'adult').map((d) => {
+          const value = d.scope === 'room' ? room[d.key] : s.controls?.tv?.[d.key];
+          const off = d.scope === 'tv' && (!tvOnline || value === undefined);
+          return {
+            key: d.key,
+            label: d.label,
+            kind: d.kind,
+            value,
+            ...(d.choices ? { choices: d.choices.map((c) => ({ value: c, label: d.choiceLabels?.[c] ?? c })) } : {}),
+            ...(d.min != null ? { min: d.min } : {}),
+            ...(d.max != null ? { max: d.max } : {}),
+            disabled: off,
+            ...(off ? { note: 'TV not connected' } : {}),
+          };
+        });
+  return {
+    mode,
+    paused: !!s.paused,
+    settings,
+    handTo: s.players.filter((p) => p.id !== me && p.connected).map((p) => ({ id: p.id, name: p.name })),
+    tvOnline,
+  };
 }

@@ -1,0 +1,1051 @@
+[
+ {
+  "id": "pic-child-flags-001",
+  "category": "flags",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "Which country's flag is this?",
+  "choices": [
+   "Ireland",
+   "Brazil",
+   "Japan",
+   "Canada"
+  ],
+  "answer": 0,
+  "source": "https://en.wikipedia.org/wiki/Flag_of_Ireland",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "53c2d68a7f18.svg",
+   "alt": "A national flag"
+  }
+ },
+ {
+  "id": "pic-child-flags-002",
+  "category": "flags",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "Which country's flag is this?",
+  "choices": [
+   "The USA",
+   "Ireland",
+   "Japan",
+   "Canada"
+  ],
+  "answer": 2,
+  "source": "https://en.wikipedia.org/wiki/Flag_of_Japan",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "e1393b7d2e03.svg",
+   "alt": "A national flag"
+  }
+ },
+ {
+  "id": "pic-child-flags-003",
+  "category": "flags",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "Which country's flag is this?",
+  "choices": [
+   "Canada",
+   "Japan",
+   "Brazil",
+   "France"
+  ],
+  "answer": 0,
+  "source": "https://en.wikipedia.org/wiki/Flag_of_Canada",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "ac9f015bc885.svg",
+   "alt": "A national flag",
+   "zoom": true,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ },
+ {
+  "id": "pic-child-flags-004",
+  "category": "flags",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "Which country's flag is this?",
+  "choices": [
+   "Japan",
+   "The USA",
+   "Ireland",
+   "Italy"
+  ],
+  "answer": 1,
+  "source": "https://en.wikipedia.org/wiki/Flag_of_the_United_States",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "68f83c5c526f.svg",
+   "alt": "A national flag"
+  }
+ },
+ {
+  "id": "pic-child-flags-005",
+  "category": "flags",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "Which country's flag is this?",
+  "choices": [
+   "Brazil",
+   "Japan",
+   "France",
+   "Canada"
+  ],
+  "answer": 2,
+  "source": "https://en.wikipedia.org/wiki/Flag_of_France",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "1b0035428d10.svg",
+   "alt": "A national flag"
+  }
+ },
+ {
+  "id": "pic-child-flags-006",
+  "category": "flags",
+  "difficulty": 3,
+  "tone": "family",
+  "question": "Which country's flag is this?",
+  "choices": [
+   "Japan",
+   "Brazil",
+   "Ireland",
+   "France"
+  ],
+  "answer": 1,
+  "source": "https://en.wikipedia.org/wiki/Flag_of_Brazil",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "4e9947d021f5.svg",
+   "alt": "A national flag"
+  }
+ },
+ {
+  "id": "pic-child-flags-007",
+  "category": "flags",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "Which country's flag is this?",
+  "choices": [
+   "Brazil",
+   "Japan",
+   "Ireland",
+   "The United Kingdom"
+  ],
+  "answer": 3,
+  "source": "https://en.wikipedia.org/wiki/Union_Jack",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "e54fb79bb50d.svg",
+   "alt": "A national flag"
+  }
+ },
+ {
+  "id": "pic-child-flags-008",
+  "category": "flags",
+  "difficulty": 3,
+  "tone": "family",
+  "question": "Which country's flag is this?",
+  "choices": [
+   "The USA",
+   "Canada",
+   "Italy",
+   "Japan"
+  ],
+  "answer": 2,
+  "source": "https://en.wikipedia.org/wiki/Flag_of_Italy",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "d0ff38eee467.svg",
+   "alt": "A national flag"
+  }
+ },
+ {
+  "id": "pic-child-landmarks-001",
+  "category": "landmarks",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "What is this famous tower called?",
+  "choices": [
+   "The Eiffel Tower",
+   "Big Ben",
+   "The Pyramids of Giza",
+   "The Statue of Liberty"
+  ],
+  "answer": 0,
+  "source": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "05b63f34800b.svg",
+   "alt": "A drawing of a famous place"
+  }
+ },
+ {
+  "id": "pic-child-landmarks-002",
+  "category": "landmarks",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "What are these?",
+  "choices": [
+   "Castles",
+   "Lighthouses",
+   "Igloos",
+   "Pyramids"
+  ],
+  "answer": 3,
+  "source": "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "610efecd09d3.svg",
+   "alt": "A drawing of a famous place"
+  }
+ },
+ {
+  "id": "pic-child-landmarks-003",
+  "category": "landmarks",
+  "difficulty": 3,
+  "tone": "family",
+  "question": "Which famous landmark is this?",
+  "choices": [
+   "The Statue of Liberty",
+   "The Eiffel Tower",
+   "The Pyramids of Giza",
+   "Big Ben"
+  ],
+  "answer": 3,
+  "source": "https://en.wikipedia.org/wiki/Big_Ben",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "ffa48d8ad5eb.svg",
+   "alt": "A drawing of a famous place"
+  }
+ },
+ {
+  "id": "pic-child-landmarks-004",
+  "category": "landmarks",
+  "difficulty": 3,
+  "tone": "family",
+  "question": "Which famous landmark is this?",
+  "choices": [
+   "The Eiffel Tower",
+   "Big Ben",
+   "The Statue of Liberty",
+   "The Pyramids of Giza"
+  ],
+  "answer": 2,
+  "source": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "f37751460a58.svg",
+   "alt": "A drawing of a famous place"
+  }
+ },
+ {
+  "id": "pic-child-things-001",
+  "category": "things",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "What is this?",
+  "choices": [
+   "A castle",
+   "A boat",
+   "A shop",
+   "A tent"
+  ],
+  "answer": 0,
+  "source": "https://en.wikipedia.org/wiki/Castle",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "88bae6e297c2.svg",
+   "alt": "A drawing",
+   "zoom": true,
+   "focus": [
+    0.5,
+    0.75
+   ]
+  }
+ },
+ {
+  "id": "pic-child-things-002",
+  "category": "things",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "What is this?",
+  "choices": [
+   "A lighthouse",
+   "A rocket",
+   "A tree",
+   "A windmill"
+  ],
+  "answer": 0,
+  "source": "https://en.wikipedia.org/wiki/Lighthouse",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "5a0939a731b9.svg",
+   "alt": "A drawing"
+  }
+ },
+ {
+  "id": "pic-child-things-003",
+  "category": "things",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "What is this?",
+  "choices": [
+   "A windmill",
+   "A bus",
+   "A castle",
+   "A lighthouse"
+  ],
+  "answer": 0,
+  "source": "https://en.wikipedia.org/wiki/Windmill",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "2e08b88d5f32.svg",
+   "alt": "A drawing",
+   "zoom": true,
+   "focus": [
+    0.5,
+    0.36
+   ]
+  }
+ },
+ {
+  "id": "pic-child-things-004",
+  "category": "things",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "What is this?",
+  "choices": [
+   "A tent",
+   "An igloo",
+   "A castle",
+   "A cave"
+  ],
+  "answer": 1,
+  "source": "https://en.wikipedia.org/wiki/Igloo",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "d846ea74b89b.svg",
+   "alt": "A drawing"
+  }
+ },
+ {
+  "id": "pic-child-things-005",
+  "category": "things",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "What is this?",
+  "choices": [
+   "A bridge",
+   "A rainbow",
+   "A kite",
+   "A cloud"
+  ],
+  "answer": 1,
+  "source": "https://en.wikipedia.org/wiki/Rainbow",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "4fe53a81b7cd.svg",
+   "alt": "A drawing",
+   "zoom": true,
+   "focus": [
+    0.5,
+    0.3
+   ]
+  }
+ },
+ {
+  "id": "pic-child-things-006",
+  "category": "things",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "What is this?",
+  "choices": [
+   "A castle",
+   "A hill of sand",
+   "A volcano",
+   "A tent"
+  ],
+  "answer": 2,
+  "source": "https://en.wikipedia.org/wiki/Volcano",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "835d89daeb92.svg",
+   "alt": "A drawing"
+  }
+ },
+ {
+  "id": "pic-child-things-007",
+  "category": "things",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "What is this?",
+  "choices": [
+   "A plane",
+   "A car",
+   "A boat",
+   "A rocket"
+  ],
+  "answer": 3,
+  "source": "https://en.wikipedia.org/wiki/Rocket",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "7d45522b0c5b.svg",
+   "alt": "A drawing"
+  }
+ },
+ {
+  "id": "pic-child-shapes-001",
+  "category": "shapes",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "What shape is this?",
+  "choices": [
+   "A triangle",
+   "A circle",
+   "A star",
+   "A square"
+  ],
+  "answer": 1,
+  "source": "https://en.wikipedia.org/wiki/Circle",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "27494deeed4a.svg",
+   "alt": "A shape"
+  }
+ },
+ {
+  "id": "pic-child-shapes-002",
+  "category": "shapes",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "What shape is this?",
+  "choices": [
+   "A square",
+   "A heart",
+   "A triangle",
+   "A circle"
+  ],
+  "answer": 0,
+  "source": "https://en.wikipedia.org/wiki/Square",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "f4192685fc88.svg",
+   "alt": "A shape"
+  }
+ },
+ {
+  "id": "pic-child-shapes-003",
+  "category": "shapes",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "What shape is this?",
+  "choices": [
+   "A triangle",
+   "A square",
+   "A circle",
+   "A heart"
+  ],
+  "answer": 0,
+  "source": "https://en.wikipedia.org/wiki/Triangle",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "3f0b564fb456.svg",
+   "alt": "A shape"
+  }
+ },
+ {
+  "id": "pic-child-shapes-004",
+  "category": "shapes",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "What shape is this?",
+  "choices": [
+   "A moon",
+   "A circle",
+   "A heart",
+   "A star"
+  ],
+  "answer": 3,
+  "source": "https://en.wikipedia.org/wiki/Star_polygon",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "9ac9c1a52aee.svg",
+   "alt": "A shape"
+  }
+ },
+ {
+  "id": "pic-child-shapes-005",
+  "category": "shapes",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "What shape is this?",
+  "choices": [
+   "A star",
+   "A circle",
+   "A heart",
+   "A square"
+  ],
+  "answer": 2,
+  "source": "https://en.wikipedia.org/wiki/Heart_symbol",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "971b779023d6.svg",
+   "alt": "A shape"
+  }
+ },
+ {
+  "id": "pic-child-shapes-006",
+  "category": "shapes",
+  "difficulty": 3,
+  "tone": "family",
+  "question": "What shape is this?",
+  "choices": [
+   "A triangle",
+   "A heart",
+   "A rectangle",
+   "A circle"
+  ],
+  "answer": 2,
+  "source": "https://en.wikipedia.org/wiki/Rectangle",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "706f76c09e1b.svg",
+   "alt": "A shape"
+  }
+ },
+ {
+  "id": "pic-child-shapes-007",
+  "category": "shapes",
+  "difficulty": 3,
+  "tone": "family",
+  "question": "What shape is this?",
+  "choices": [
+   "A diamond",
+   "A circle",
+   "A moon",
+   "A heart"
+  ],
+  "answer": 0,
+  "source": "https://en.wikipedia.org/wiki/Rhombus",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "6861b4427b3b.svg",
+   "alt": "A shape"
+  }
+ },
+ {
+  "id": "pic-child-shapes-008",
+  "category": "shapes",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "What shape is this?",
+  "choices": [
+   "A heart",
+   "A moon",
+   "A square",
+   "A star"
+  ],
+  "answer": 1,
+  "source": "https://en.wikipedia.org/wiki/Crescent",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "b9a874b2b8ec.svg",
+   "alt": "A shape"
+  }
+ },
+ {
+  "id": "pic-child-shapes-009",
+  "category": "shapes",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "What colour is this balloon?",
+  "choices": [
+   "Green",
+   "Red",
+   "Blue",
+   "Yellow"
+  ],
+  "answer": 1,
+  "source": "https://en.wikipedia.org/wiki/Red",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "d9ec1e2de7b7.svg",
+   "alt": "A balloon"
+  }
+ },
+ {
+  "id": "pic-child-shapes-010",
+  "category": "shapes",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "What colour is this balloon?",
+  "choices": [
+   "Red",
+   "Pink",
+   "Yellow",
+   "Blue"
+  ],
+  "answer": 3,
+  "source": "https://en.wikipedia.org/wiki/Blue",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "c97876eda52f.svg",
+   "alt": "A balloon"
+  }
+ },
+ {
+  "id": "pic-child-shapes-011",
+  "category": "shapes",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "What colour is this balloon?",
+  "choices": [
+   "Red",
+   "Purple",
+   "Orange",
+   "Green"
+  ],
+  "answer": 3,
+  "source": "https://en.wikipedia.org/wiki/Green",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "2504a0a8cace.svg",
+   "alt": "A balloon"
+  }
+ },
+ {
+  "id": "pic-child-shapes-012",
+  "category": "shapes",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "What colour is this balloon?",
+  "choices": [
+   "Green",
+   "Purple",
+   "Blue",
+   "Yellow"
+  ],
+  "answer": 3,
+  "source": "https://en.wikipedia.org/wiki/Yellow",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "bd0b34a7cd33.svg",
+   "alt": "A balloon"
+  }
+ },
+ {
+  "id": "pic-child-shapes-013",
+  "category": "shapes",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "What colour is this balloon?",
+  "choices": [
+   "Orange",
+   "Green",
+   "Purple",
+   "Yellow"
+  ],
+  "answer": 2,
+  "source": "https://en.wikipedia.org/wiki/Purple",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "8b3cd97845ca.svg",
+   "alt": "A balloon"
+  }
+ },
+ {
+  "id": "pic-child-shapes-014",
+  "category": "shapes",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "What colour is this balloon?",
+  "choices": [
+   "Purple",
+   "Blue",
+   "Green",
+   "Orange"
+  ],
+  "answer": 3,
+  "source": "https://en.wikipedia.org/wiki/Orange",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "1e2e16b7e044.svg",
+   "alt": "A balloon"
+  }
+ },
+ {
+  "id": "pic-child-shapes-015",
+  "category": "shapes",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "How many stars can you see?",
+  "choices": [
+   "3",
+   "2",
+   "5",
+   "4"
+  ],
+  "answer": 0,
+  "source": "https://en.wikipedia.org/wiki/Counting",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "1b7c519dcac1.svg",
+   "alt": "Some shapes to count"
+  }
+ },
+ {
+  "id": "pic-child-shapes-016",
+  "category": "shapes",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "How many hearts can you see?",
+  "choices": [
+   "5",
+   "7",
+   "4",
+   "6"
+  ],
+  "answer": 0,
+  "source": "https://en.wikipedia.org/wiki/Counting",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "710edcd2cb1d.svg",
+   "alt": "Some shapes to count"
+  }
+ },
+ {
+  "id": "pic-child-shapes-017",
+  "category": "shapes",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "How many circles can you see?",
+  "choices": [
+   "4",
+   "5",
+   "6",
+   "3"
+  ],
+  "answer": 0,
+  "source": "https://en.wikipedia.org/wiki/Counting",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "5e1fd9e7d3b8.svg",
+   "alt": "Some shapes to count"
+  }
+ },
+ {
+  "id": "pic-child-shapes-018",
+  "category": "shapes",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "How many triangles can you see?",
+  "choices": [
+   "3",
+   "4",
+   "1",
+   "2"
+  ],
+  "answer": 3,
+  "source": "https://en.wikipedia.org/wiki/Counting",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "aa26830495f6.svg",
+   "alt": "Some shapes to count"
+  }
+ },
+ {
+  "id": "pic-child-shapes-019",
+  "category": "shapes",
+  "difficulty": 3,
+  "tone": "family",
+  "question": "How many stars can you see?",
+  "choices": [
+   "5",
+   "6",
+   "8",
+   "7"
+  ],
+  "answer": 1,
+  "source": "https://en.wikipedia.org/wiki/Counting",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "5080d3e18ee7.svg",
+   "alt": "Some shapes to count"
+  }
+ },
+ {
+  "id": "pic-child-shapes-020",
+  "category": "shapes",
+  "difficulty": 4,
+  "tone": "family",
+  "question": "How many hearts can you see?",
+  "choices": [
+   "8",
+   "9",
+   "10",
+   "7"
+  ],
+  "answer": 0,
+  "source": "https://en.wikipedia.org/wiki/Counting",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "src": "5dede8923624.svg",
+   "alt": "Some shapes to count"
+  }
+ },
+ {
+  "id": "pic-child-emoji-001",
+  "category": "emoji",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "Which story do these pictures tell?",
+  "choices": [
+   "The Ugly Duckling",
+   "Cinderella",
+   "The Three Little Pigs",
+   "Goldilocks"
+  ],
+  "answer": 2,
+  "source": "https://en.wikipedia.org/wiki/The_Three_Little_Pigs",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "emoji": "🐷🐷🐷🐺🏠",
+   "alt": "Emoji clues"
+  }
+ },
+ {
+  "id": "pic-child-emoji-002",
+  "category": "emoji",
+  "difficulty": 1,
+  "tone": "family",
+  "question": "Which story do these pictures tell?",
+  "choices": [
+   "Snow White",
+   "Hansel and Gretel",
+   "The Three Little Pigs",
+   "Goldilocks"
+  ],
+  "answer": 3,
+  "source": "https://en.wikipedia.org/wiki/Goldilocks_and_the_Three_Bears",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "emoji": "👧🐻🐻🐻🥣",
+   "alt": "Emoji clues"
+  }
+ },
+ {
+  "id": "pic-child-emoji-003",
+  "category": "emoji",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "Which story do these pictures tell?",
+  "choices": [
+   "The Three Little Pigs",
+   "The Frog Prince",
+   "Little Red Riding Hood",
+   "Cinderella"
+  ],
+  "answer": 2,
+  "source": "https://en.wikipedia.org/wiki/Little_Red_Riding_Hood",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "emoji": "👧🧺🌲🐺👵",
+   "alt": "Emoji clues"
+  }
+ },
+ {
+  "id": "pic-child-emoji-004",
+  "category": "emoji",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "Which story do these pictures tell?",
+  "choices": [
+   "Goldilocks",
+   "The Ugly Duckling",
+   "Snow White",
+   "Jack and the Beanstalk"
+  ],
+  "answer": 3,
+  "source": "https://en.wikipedia.org/wiki/Jack_and_the_Beanstalk",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "emoji": "👦🐄🌱☁️🏰",
+   "alt": "Emoji clues"
+  }
+ },
+ {
+  "id": "pic-child-emoji-005",
+  "category": "emoji",
+  "difficulty": 3,
+  "tone": "family",
+  "question": "Which story do these pictures tell?",
+  "choices": [
+   "Goldilocks",
+   "Snow White",
+   "Cinderella",
+   "Little Red Riding Hood"
+  ],
+  "answer": 1,
+  "source": "https://en.wikipedia.org/wiki/Snow_White",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "emoji": "👸🍎😴",
+   "alt": "Emoji clues"
+  }
+ },
+ {
+  "id": "pic-child-emoji-006",
+  "category": "emoji",
+  "difficulty": 3,
+  "tone": "family",
+  "question": "Which story do these pictures tell?",
+  "choices": [
+   "Jack and the Beanstalk",
+   "Snow White",
+   "The Three Little Pigs",
+   "Cinderella"
+  ],
+  "answer": 3,
+  "source": "https://en.wikipedia.org/wiki/Cinderella",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "emoji": "👠🎃🕛",
+   "alt": "Emoji clues"
+  }
+ },
+ {
+  "id": "pic-child-emoji-007",
+  "category": "emoji",
+  "difficulty": 2,
+  "tone": "family",
+  "question": "Which story do these pictures tell?",
+  "choices": [
+   "The Ugly Duckling",
+   "The Frog Prince",
+   "The Tortoise and the Hare",
+   "Goldilocks"
+  ],
+  "answer": 2,
+  "source": "https://en.wikipedia.org/wiki/The_Tortoise_and_the_Hare",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "emoji": "🐢🐇🏁",
+   "alt": "Emoji clues"
+  }
+ },
+ {
+  "id": "pic-child-emoji-008",
+  "category": "emoji",
+  "difficulty": 3,
+  "tone": "family",
+  "question": "Which story do these pictures tell?",
+  "choices": [
+   "Snow White",
+   "Cinderella",
+   "The Frog Prince",
+   "The Tortoise and the Hare"
+  ],
+  "answer": 2,
+  "source": "https://en.wikipedia.org/wiki/The_Frog_Prince",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "emoji": "🐸👑💋",
+   "alt": "Emoji clues"
+  }
+ },
+ {
+  "id": "pic-child-emoji-009",
+  "category": "emoji",
+  "difficulty": 3,
+  "tone": "family",
+  "question": "Which story do these pictures tell?",
+  "choices": [
+   "Goldilocks",
+   "The Ugly Duckling",
+   "The Frog Prince",
+   "The Three Little Pigs"
+  ],
+  "answer": 1,
+  "source": "https://en.wikipedia.org/wiki/The_Ugly_Duckling",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "emoji": "🦆🐣😢🦢",
+   "alt": "Emoji clues"
+  }
+ },
+ {
+  "id": "pic-child-emoji-010",
+  "category": "emoji",
+  "difficulty": 4,
+  "tone": "family",
+  "question": "Which story do these pictures tell?",
+  "choices": [
+   "Cinderella",
+   "Little Red Riding Hood",
+   "Hansel and Gretel",
+   "Jack and the Beanstalk"
+  ],
+  "answer": 2,
+  "source": "https://en.wikipedia.org/wiki/Hansel_and_Gretel",
+  "checked": true,
+  "level": "child",
+  "image": {
+   "emoji": "👦👧🌲🏠🍬🧙‍♀️",
+   "alt": "Emoji clues"
+  }
+ }
+]

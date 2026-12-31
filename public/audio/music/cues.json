@@ -1,0 +1,124 @@
+{
+ "bomb0": {
+  "loop": true,
+  "seconds": 6.857146,
+  "bpm": 140,
+  "desc": "Bomb tension bed, intensity 0",
+  "loopStart": 0.25,
+  "loopEnd": 7.107146
+ },
+ "correct": {
+  "loop": false,
+  "seconds": 3.21,
+  "bpm": 150,
+  "desc": "Right-answer jingle"
+ },
+ "lobby": {
+  "loop": true,
+  "seconds": 30.96775,
+  "bpm": 124,
+  "desc": "Lobby: the theme, A on whistle, B on fiddle",
+  "loopStart": 0.25,
+  "loopEnd": 31.21775
+ },
+ "opening": {
+  "loop": false,
+  "seconds": 15.853354,
+  "bpm": 140,
+  "desc": "Opening titles (one-shot)"
+ },
+ "think": {
+  "loop": true,
+  "seconds": 20.0,
+  "bpm": 96,
+  "desc": "Thinking bed (questions)",
+  "loopStart": 0.25,
+  "loopEnd": 20.25
+ },
+ "bomb1": {
+  "loop": true,
+  "seconds": 6.857146,
+  "bpm": 140,
+  "desc": "Bomb tension bed, intensity 1",
+  "loopStart": 0.25,
+  "loopEnd": 7.107146
+ },
+ "bomb2": {
+  "loop": true,
+  "seconds": 6.857146,
+  "bpm": 140,
+  "desc": "Bomb tension bed, intensity 2",
+  "loopStart": 0.25,
+  "loopEnd": 7.107146
+ },
+ "scores": {
+  "loop": true,
+  "seconds": 16.551729,
+  "bpm": 174,
+  "desc": "Scoreboard bed (a jig)",
+  "loopStart": 0.25,
+  "loopEnd": 16.801729
+ },
+ "over": {
+  "loop": true,
+  "seconds": 17.777771,
+  "bpm": 108,
+  "desc": "Game-over loop (the theme, laid back)",
+  "loopStart": 0.25,
+  "loopEnd": 18.027771
+ },
+ "sting-fastest": {
+  "loop": false,
+  "seconds": 5.01,
+  "bpm": 160,
+  "desc": "Round sting: Fastest Finger"
+ },
+ "sting-steal": {
+  "loop": false,
+  "seconds": 4.790729,
+  "bpm": 120,
+  "desc": "Round sting: Steal (sneaky)"
+ },
+ "sting-bomb": {
+  "loop": false,
+  "seconds": 5.568375,
+  "bpm": 120,
+  "desc": "Round sting: Pass the Bomb"
+ },
+ "sting-countdown": {
+  "loop": false,
+  "seconds": 6.01,
+  "bpm": 120,
+  "desc": "Round sting: Countdown (clock)"
+ },
+ "sting-final": {
+  "loop": false,
+  "seconds": 6.052396,
+  "bpm": 90,
+  "desc": "Round sting: the Final"
+ },
+ "boom": {
+  "loop": false,
+  "seconds": 4.766479,
+  "bpm": 120,
+  "desc": "Explosion sting (after the bang)"
+ },
+ "wrong": {
+  "loop": false,
+  "seconds": 2.247604,
+  "bpm": 110,
+  "desc": "Wrong-answer jingle (aww)"
+ },
+ "winner": {
+  "loop": false,
+  "seconds": 9.61,
+  "bpm": 100,
+  "desc": "Winner fanfare"
+ },
+ "sting-picture": {
+  "loop": false,
+  "seconds": 5.702292,
+  "bpm": 130,
+  "desc": "Round sting: the Picture round (snapshot)"
+ }
+}

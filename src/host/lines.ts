@@ -10,6 +10,8 @@ export interface Line {
   tone: Tone;
   /** round-intro only: D's round slug (fastest-finger, point-steal, pass-the-bomb, countdown, final). */
   round?: string;
+  /** award only: the award it announces (src/shared/awards.ts ids). */
+  award?: string;
   text: string;
   audio: string;
   durationMs: number;
@@ -27,6 +29,7 @@ const SLUGS: Record<RoundKind, string> = {
   steal: 'point-steal',
   bomb: 'pass-the-bomb',
   countdown: 'countdown',
+  picture: 'picture-round',
   final: 'final',
 };
 export const roundSlug = (k: RoundKind) => SLUGS[k];
@@ -45,6 +48,7 @@ export function normaliseScript(raw: unknown): Line[] {
       kind: o.kind as HostLineKind,
       tone: o.tone === 'pub' ? 'pub' : 'family',
       ...(typeof o.round === 'string' ? { round: o.round } : {}),
+      ...(typeof o.award === 'string' ? { award: o.award } : {}),
       text: o.text,
       audio,
       durationMs: dur,
@@ -71,7 +75,7 @@ export class LinePicker {
     this.held.clear();
   }
 
-  private candidates(kind: HostLineKind, opts: { pubMode: boolean; round?: RoundKind; vars?: Vars }): Line[] {
+  private candidates(kind: HostLineKind, opts: { pubMode: boolean; round?: RoundKind; award?: string; vars?: Vars }): Line[] {
     const slug = opts.round ? roundSlug(opts.round) : undefined;
     return this.lines.filter(
       (l) =>
@@ -79,18 +83,19 @@ export class LinePicker {
         !this.used.has(l.id) &&
         (opts.pubMode || l.tone === 'family') &&
         (kind !== 'round-intro' || !l.round || l.round === slug) &&
+        (kind !== 'award' || l.award === opts.award) &&
         (!opts.vars || fillable(l.text, opts.vars)),
     );
   }
 
-  private slot = (kind: HostLineKind, opts: { pubMode: boolean; round?: RoundKind }) => `${kind}|${opts.round ?? ''}|${opts.pubMode ? 'pub' : 'family'}`;
+  private slot = (kind: HostLineKind, opts: { pubMode: boolean; round?: RoundKind; award?: string }) => `${kind}|${opts.round ?? ''}|${opts.award ?? ''}|${opts.pubMode ? 'pub' : 'family'}`;
 
   /**
    * Chooses now (and holds) the line the next pick of this kind is likely to say, so its clip can be
    * loaded ahead (audio.ts prefetch). The next pick says it if it can (its placeholders filled, and
    * pickToFit's first try), else picks as usual. The same line comes back until it is picked.
    */
-  peek(kind: HostLineKind, opts: { pubMode: boolean; round?: RoundKind }): Line | null {
+  peek(kind: HostLineKind, opts: { pubMode: boolean; round?: RoundKind; award?: string }): Line | null {
     const key = this.slot(kind, opts);
     const h = this.held.get(key);
     if (h && !this.used.has(h.id)) return h;
@@ -101,7 +106,7 @@ export class LinePicker {
     return l;
   }
 
-  pick(kind: HostLineKind, opts: { pubMode: boolean; round?: RoundKind; vars: Vars }): PickedLine | null {
+  pick(kind: HostLineKind, opts: { pubMode: boolean; round?: RoundKind; award?: string; vars: Vars }): PickedLine | null {
     const key = this.slot(kind, opts);
     const h = this.held.get(key);
     if (h) {

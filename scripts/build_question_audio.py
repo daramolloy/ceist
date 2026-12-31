@@ -7,7 +7,8 @@ Run in WSL from the repo root with the venv of the chosen engine, for example:
   ~/.cache/ceist-piper/venv/bin/python scripts/build_question_audio.py --engine piper
 Use the same --engine/--voice as scripts/build_host.py so Timmy sounds the same in both.
 
-Reads content/questions/*.json (not audio.json) plus content/questions/child/*.json and content/questions/teen/*.json.
+Reads content/questions/*.json (not audio.json) plus content/questions/child/*.json, content/questions/teen/*.json
+and the picture questions, content/questions/pictures/<level>.json.
 Spoken text: the question; for child questions also "Is it A, B, C or D?" with the four choices. Irish words are
 respelled with build_host.PRONOUNCE and content/pronounce.json (build_host.spoken). Audio is normalised and encoded exactly like the host lines (build_host.encode:
 -16 LUFS, -1.5 dBFS limiter, mono 48 kHz Opus 28k). Resumable: finished clips are recorded in
@@ -35,6 +36,8 @@ def load_questions():
     files = sorted(f for f in glob.glob(os.path.join(QDIR, "*.json"))
                    if os.path.basename(f) not in ("audio.json", "audio-cache.json"))
     files += sorted(glob.glob(os.path.join(QDIR, "child", "*.json"))) + sorted(glob.glob(os.path.join(QDIR, "teen", "*.json")))
+    # picture questions: only the question is read (the picture is on the TV), plus the choices for children as usual
+    files += [p for p in (os.path.join(QDIR, "pictures", f"{l}.json") for l in ("child", "teen", "adult")) if os.path.exists(p)]
     qs, seen = [], set()
     for f in files:
         for q in json.load(open(f, encoding="utf-8")):

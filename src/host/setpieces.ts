@@ -10,6 +10,7 @@
 // All original art. Everything moves with transform/opacity only, on small layers with
 // pre-baked gradients (no animated filters, shadows or layout), particle counts are capped.
 import type { Level, PlayerView, StateMsg } from '../shared/protocol';
+import { awardInfo } from '../shared/awards';
 import { avatarSvg } from './avatars';
 import { hostSvg, HOST_NAME_HTML } from './character';
 import { shamrockSvg, starSvg } from './fx';
@@ -99,6 +100,17 @@ export function setPiecesFor(prev: StateMsg | null, next: StateMsg): SetPiece[] 
   if (prev && next.phase === 'question' && prev.phase === 'question' && prev.question?.id === next.question?.id) {
     const had = new Set(prev.answered ?? []);
     for (const id of next.answered ?? []) if (!had.has(id) && has(id)) out.push({ kind: 'lockin', at: id });
+  }
+  // the end-of-game awards: the title swooshes in, then each card gets its crowd reaction and confetti
+  if (next.phase === 'awards' && (changed || prev?.award !== next.award)) {
+    const a = next.results?.awards?.[next.award ?? 0];
+    if (changed) out.push({ kind: 'card', text: next.settings?.level === 'child' ? 'Prizes!' : 'Awards!', style: 'ready' });
+    if (a) {
+      const mood = awardInfo(a, next.settings?.level ?? 'adult').crowd;
+      out.push({ kind: 'crowd', mood });
+      if (mood !== 'gasp') out.push({ kind: 'confetti', big: false });
+    }
+    return out;
   }
   if (!changed) return out;
   const r = next.results;

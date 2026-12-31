@@ -26,7 +26,7 @@
   "bitrate": "28k",
   "loudnessLufs": -16,
   "truePeakDb": -1.5,
-  "totalBytes": 9111151
+  "totalBytes": 9607675
  },
  "placeholders": [
   "name",
@@ -130,10 +130,10 @@
    "id": "intro-family-11",
    "kind": "intro",
    "tone": "family",
-   "text": "Welcome to Ceist! Five rounds, one winner, and, if the producers let me, a little song at the end. They never let me.",
-   "speech": "Welcome to Ceist! Five rounds, one winner, and, if the producers let me, a little song at the end. They never let me.",
+   "text": "Welcome to Ceist! Six rounds, one winner, and, if the producers let me, a little song at the end. They never let me.",
+   "speech": "Welcome to Ceist! Six rounds, one winner, and, if the producers let me, a little song at the end. They never let me.",
    "audio": "/audio/host/intro-family-11.ogg",
-   "durationMs": 6132
+   "durationMs": 7396
   },
   {
    "id": "intro-family-12",
@@ -778,6 +778,66 @@
    "speech": "Countdown! The longer you wait, the less you get. Like last orders. Or the last slice of garlic bread.",
    "audio": "/audio/host/round-intro-countdown-pub-04.ogg",
    "durationMs": 5618
+  },
+  {
+   "id": "round-intro-picture-round-family-01",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "picture-round",
+   "text": "Round five, the picture round! I show you a picture, you tell me what it is. Like a holiday slideshow, only you're allowed to answer.",
+   "speech": "Round five, the picture round! I show you a picture, you tell me what it is. Like a holiday slideshow, only you're allowed to answer.",
+   "audio": "/audio/host/round-intro-picture-round-family-01.ogg",
+   "durationMs": 7090
+  },
+  {
+   "id": "round-intro-picture-round-family-02",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "picture-round",
+   "text": "The picture round! Some of them start zoomed right in, so the quicker you get it, the more you score. I did this with my passport photo. Nobody got it.",
+   "speech": "The picture round! Some of them start zoomed right in, so the quicker you get it, the more you score. I did this with my passport photo. Nobody got it.",
+   "audio": "/audio/host/round-intro-picture-round-family-02.ogg",
+   "durationMs": 7579
+  },
+  {
+   "id": "round-intro-picture-round-family-03",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "picture-round",
+   "text": "Pictiúr! The picture round! Eyes on the telly, everyone. Not on me. I know it's hard.",
+   "speech": "Pick-tyoor! The picture round! Eyes on the telly, everyone. Not on me. I know it's hard.",
+   "audio": "/audio/host/round-intro-picture-round-family-03.ogg",
+   "durationMs": 5487
+  },
+  {
+   "id": "round-intro-picture-round-family-04",
+   "kind": "round-intro",
+   "tone": "family",
+   "round": "picture-round",
+   "text": "Picture round! I painted all of these pictures myself. That's a lie. My mammy did.",
+   "speech": "Picture round! I painted all of these pictures myself. That's a lie. My mammy did.",
+   "audio": "/audio/host/round-intro-picture-round-family-04.ogg",
+   "durationMs": 5118
+  },
+  {
+   "id": "round-intro-picture-round-pub-01",
+   "kind": "round-intro",
+   "tone": "pub",
+   "round": "picture-round",
+   "text": "The picture round! If you're seeing two of everything, that's not the zoom. That's the pints.",
+   "speech": "The picture round! If you're seeing two of everything, that's not the zoom. That's the pints.",
+   "audio": "/audio/host/round-intro-picture-round-pub-01.ogg",
+   "durationMs": 4834
+  },
+  {
+   "id": "round-intro-picture-round-pub-02",
+   "kind": "round-intro",
+   "tone": "pub",
+   "round": "picture-round",
+   "text": "Picture round! Squint if you have to. I squint at the mirror every morning. Then I wink at it.",
+   "speech": "Picture round! Squint if you have to. I squint at the mirror every morning. Then I wink at it.",
+   "audio": "/audio/host/round-intro-picture-round-pub-02.ogg",
+   "durationMs": 4771
   },
   {
    "id": "round-intro-final-family-01",
@@ -5117,6 +5177,306 @@
    "speech": "People ask, Timmy, after all that, any regrets? Just the one. I still owe Miguel a pedalo.",
    "audio": "/audio/host/story-pub-15.ogg",
    "durationMs": 5666
+  },
+  {
+   "id": "award-fastest-family-01",
+   "kind": "award",
+   "tone": "family",
+   "award": "fastest",
+   "text": "The Fastest Finger award goes to {name}! Faster than my mammy at a jumble sale!",
+   "speech": "The Fastest Finger award! Faster than my mammy at a jumble sale!",
+   "audio": "/audio/host/award-fastest-family-01.ogg",
+   "durationMs": 3507
+  },
+  {
+   "id": "award-fastest-family-02",
+   "kind": "award",
+   "tone": "family",
+   "award": "fastest",
+   "text": "Fastest Finger: {name}! I blinked and missed it. I'm still blinking.",
+   "speech": "The Fastest Finger! I blinked and missed it. I'm still blinking.",
+   "audio": "/audio/host/award-fastest-family-02.ogg",
+   "durationMs": 4148
+  },
+  {
+   "id": "award-fastest-family-03",
+   "kind": "award",
+   "tone": "family",
+   "award": "fastest",
+   "text": "For speed on the buzzer, {name}! Somebody check that thumb for a motor.",
+   "speech": "For speed on the buzzer! Somebody check that thumb for a motor.",
+   "audio": "/audio/host/award-fastest-family-03.ogg",
+   "durationMs": 2761
+  },
+  {
+   "id": "award-robber-family-01",
+   "kind": "award",
+   "tone": "family",
+   "award": "robber",
+   "text": "For the cheekiest swiping of the night, {name}! Lock up your biscuits!",
+   "speech": "For the cheekiest swiping of the night! Lock up your biscuits.",
+   "audio": "/audio/host/award-robber-family-01.ogg",
+   "durationMs": 3719
+  },
+  {
+   "id": "award-robber-family-02",
+   "kind": "award",
+   "tone": "family",
+   "award": "robber",
+   "text": "{name} swiped more points than a magpie at a wedding! Shameless. I love it.",
+   "speech": "More points swiped than a magpie at a wedding! Shameless. I love it.",
+   "audio": "/audio/host/award-robber-family-02.ogg",
+   "durationMs": 4301
+  },
+  {
+   "id": "award-robbed-family-01",
+   "kind": "award",
+   "tone": "family",
+   "award": "robbed",
+   "text": "{name}, everyone helped themselves to your points! Ah, you've a big heart.",
+   "speech": "Everyone helped themselves to your points! Ah, you've a big heart.",
+   "audio": "/audio/host/award-robbed-family-01.ogg",
+   "durationMs": 4105
+  },
+  {
+   "id": "award-robbed-family-02",
+   "kind": "award",
+   "tone": "family",
+   "award": "robbed",
+   "text": "{name}, they took your points, but they'll never take your smile!",
+   "speech": "They took your points, but they'll never take your smile!",
+   "audio": "/audio/host/award-robbed-family-02.ogg",
+   "durationMs": 2621
+  },
+  {
+   "id": "award-magnet-family-01",
+   "kind": "award",
+   "tone": "family",
+   "award": "magnet",
+   "text": "That bomb followed {name} round like a puppy! It loves you.",
+   "speech": "That bomb followed you round like a puppy! It loves you.",
+   "audio": "/audio/host/award-magnet-family-01.ogg",
+   "durationMs": 3215
+  },
+  {
+   "id": "award-magnet-family-02",
+   "kind": "award",
+   "tone": "family",
+   "award": "magnet",
+   "text": "The bomb kept coming back to {name}, like a boomerang with a grudge!",
+   "speech": "The bomb kept coming back, like a boomerang with a grudge!",
+   "audio": "/audio/host/award-magnet-family-02.ogg",
+   "durationMs": 3116
+  },
+  {
+   "id": "award-blasted-family-01",
+   "kind": "award",
+   "tone": "family",
+   "award": "blasted",
+   "text": "Boom! And boom again! Somebody get {name} a damp cloth for that face.",
+   "speech": "Boom! And boom again! Somebody get a damp cloth for that face.",
+   "audio": "/audio/host/award-blasted-family-01.ogg",
+   "durationMs": 4344
+  },
+  {
+   "id": "award-blasted-family-02",
+   "kind": "award",
+   "tone": "family",
+   "award": "blasted",
+   "text": "It went off in {name}'s hands, and they never stopped smiling. A true professional.",
+   "speech": "It went off in your hands, and you never stopped smiling. A true professional.",
+   "audio": "/audio/host/award-blasted-family-02.ogg",
+   "durationMs": 4452
+  },
+  {
+   "id": "award-lucky-family-01",
+   "kind": "award",
+   "tone": "family",
+   "award": "lucky",
+   "text": "In the very last second! {name}, were you guessing? Don't tell me. I don't want to know.",
+   "speech": "In the very last second! Were you guessing? Don't tell me. I don't want to know.",
+   "audio": "/audio/host/award-lucky-family-01.ogg",
+   "durationMs": 4527
+  },
+  {
+   "id": "award-lucky-family-02",
+   "kind": "award",
+   "tone": "family",
+   "award": "lucky",
+   "text": "{name} left it late, and got it right! Like me at my driving test.",
+   "speech": "Left it late, and got it right! Like me at my driving test.",
+   "audio": "/audio/host/award-lucky-family-02.ogg",
+   "durationMs": 3480
+  },
+  {
+   "id": "award-comeback-family-01",
+   "kind": "award",
+   "tone": "family",
+   "award": "comeback",
+   "text": "From way down there to way up here! {name}, the comeback of the century!",
+   "speech": "From way down there, to way up here! The comeback of the century!",
+   "audio": "/audio/host/award-comeback-family-01.ogg",
+   "durationMs": 3297
+  },
+  {
+   "id": "award-comeback-family-02",
+   "kind": "award",
+   "tone": "family",
+   "award": "comeback",
+   "text": "Nobody gave {name} a chance. Except my mammy. She gives everyone a chance.",
+   "speech": "Nobody gave them a chance. Except my mammy. She gives everyone a chance.",
+   "audio": "/audio/host/award-comeback-family-02.ogg",
+   "durationMs": 4913
+  },
+  {
+   "id": "award-streak-family-01",
+   "kind": "award",
+   "tone": "family",
+   "award": "streak",
+   "text": "{name} was on fire! Right, right, right, and right again! Call the fire brigade!",
+   "speech": "Right, right, right, and right again! Somebody call the fire brigade!",
+   "audio": "/audio/host/award-streak-family-01.ogg",
+   "durationMs": 3843
+  },
+  {
+   "id": "award-streak-family-02",
+   "kind": "award",
+   "tone": "family",
+   "award": "streak",
+   "text": "A hot streak for {name}! Hotter than my tan. And my tan is very hot.",
+   "speech": "What a streak! Hotter than my tan. And my tan is very hot.",
+   "audio": "/audio/host/award-streak-family-02.ogg",
+   "durationMs": 3981
+  },
+  {
+   "id": "award-pot-family-01",
+   "kind": "award",
+   "tone": "family",
+   "award": "pot",
+   "text": "The pot of gold goes to {name}! Spend it wisely. On me.",
+   "speech": "The pot of gold! Spend it wisely. On me.",
+   "audio": "/audio/host/award-pot-family-01.ogg",
+   "durationMs": 3382
+  },
+  {
+   "id": "award-pot-family-02",
+   "kind": "award",
+   "tone": "family",
+   "award": "pot",
+   "text": "{name} found the pot at the end of the rainbow! No leprechauns were harmed.",
+   "speech": "Found the pot at the end of the rainbow! No leprechauns were harmed.",
+   "audio": "/audio/host/award-pot-family-02.ogg",
+   "durationMs": 3335
+  },
+  {
+   "id": "award-brainbox-family-01",
+   "kind": "award",
+   "tone": "family",
+   "award": "brainbox",
+   "text": "The most right answers of the night! {name}, have you been reading the encyclopaedia again?",
+   "speech": "The most right answers of the night! Have you been reading the encyclopaedia again?",
+   "audio": "/audio/host/award-brainbox-family-01.ogg",
+   "durationMs": 3360
+  },
+  {
+   "id": "award-brainbox-family-02",
+   "kind": "award",
+   "tone": "family",
+   "award": "brainbox",
+   "text": "{name} knew everything! Even I don't know everything. I know most things.",
+   "speech": "What a brain! Even I don't know everything. I know most things.",
+   "audio": "/audio/host/award-brainbox-family-02.ogg",
+   "durationMs": 3648
+  },
+  {
+   "id": "award-speedy-family-01",
+   "kind": "award",
+   "tone": "family",
+   "award": "speedy",
+   "text": "Quick, quick, quick! {name} answers faster than I can ask!",
+   "speech": "Quick, quick, quick! Answers faster than I can ask!",
+   "audio": "/audio/host/award-speedy-family-01.ogg",
+   "durationMs": 2493
+  },
+  {
+   "id": "award-speedy-family-02",
+   "kind": "award",
+   "tone": "family",
+   "award": "speedy",
+   "text": "{name}, thumbs of lightning! Mind you don't wear out the phone.",
+   "speech": "Thumbs of lightning! Mind you don't wear out the phone.",
+   "audio": "/audio/host/award-speedy-family-02.ogg",
+   "durationMs": 2298
+  },
+  {
+   "id": "award-brave-family-01",
+   "kind": "award",
+   "tone": "family",
+   "award": "brave",
+   "text": "For having a go, every single time! {name}, never stop guessing.",
+   "speech": "For having a go, every single time! Never stop guessing.",
+   "audio": "/audio/host/award-brave-family-01.ogg",
+   "durationMs": 3165
+  },
+  {
+   "id": "award-brave-family-02",
+   "kind": "award",
+   "tone": "family",
+   "award": "brave",
+   "text": "Wrong, and wrong again, but never afraid! That's the spirit, {name}!",
+   "speech": "Wrong, and wrong again, but never afraid! That's the spirit!",
+   "audio": "/audio/host/award-brave-family-02.ogg",
+   "durationMs": 3571
+  },
+  {
+   "id": "award-thinker-family-01",
+   "kind": "award",
+   "tone": "family",
+   "award": "thinker",
+   "text": "{name} took their time. Every. Single. Time. Worth the wait!",
+   "speech": "Took their time. Every. Single. Time. Worth the wait!",
+   "audio": "/audio/host/award-thinker-family-01.ogg",
+   "durationMs": 4114
+  },
+  {
+   "id": "award-thinker-family-02",
+   "kind": "award",
+   "tone": "family",
+   "award": "thinker",
+   "text": "The deepest thinker in the room! {name}, I could hear the cogs turning from here.",
+   "speech": "The deepest thinker in the room! I could hear the cogs turning from here.",
+   "audio": "/audio/host/award-thinker-family-02.ogg",
+   "durationMs": 3285
+  },
+  {
+   "id": "award-spoon-family-01",
+   "kind": "award",
+   "tone": "family",
+   "award": "spoon",
+   "text": "A special prize for the best sport in the room, {name}! Give them a big hand!",
+   "speech": "A special prize for the best sport in the room! Give them a big hand!",
+   "audio": "/audio/host/award-spoon-family-01.ogg",
+   "durationMs": 3196
+  },
+  {
+   "id": "award-spoon-family-02",
+   "kind": "award",
+   "tone": "family",
+   "award": "spoon",
+   "text": "Last, but never least! {name}, you're my favourite. Don't tell the others.",
+   "speech": "Last, but never least! You're my favourite. Don't tell the others.",
+   "audio": "/audio/host/award-spoon-family-02.ogg",
+   "durationMs": 4424
+  },
+  {
+   "id": "award-spoon-family-03",
+   "kind": "award",
+   "tone": "family",
+   "award": "spoon",
+   "text": "{name} never gave up, and that's what Ceist is all about!",
+   "speech": "You never gave up, and that's what Ceist is all about!",
+   "audio": "/audio/host/award-spoon-family-03.ogg",
+   "durationMs": 2433
   }
  ]
 }

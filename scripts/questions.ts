@@ -112,6 +112,48 @@ export function loadLevelQuestions(level: BankLevel, dir = QUESTIONS_DIR): { fil
   return loadQuestions(d);
 }
 
+// ---------------------------------------------------------------- picture questions (docs/levels.md "Picture questions")
+
+export type PictureLevel = 'child' | 'teen' | 'adult';
+export const PICTURE_LEVELS: PictureLevel[] = ['child', 'teen', 'adult'];
+export const PICTURE_CATEGORIES = ['flags', 'county-colours', 'landmarks', 'maps', 'emoji', 'things', 'shapes'];
+export const PICTURES_DIR = join(QUESTIONS_DIR, 'pictures');
+export const IMAGES_DIR = join(dirname(fileURLToPath(import.meta.url)), '..', 'public', 'images', 'q');
+export interface PictureQuestion extends Omit<Question, 'level'> {
+  level: PictureLevel;
+  image: { src?: string; emoji?: string; alt: string; zoom?: boolean; focus?: [number, number] };
+}
+const PICTURE_KEYS = new Set([...KEYS, 'level', 'image']);
+
+/** content/questions/pictures/<level>.json (built by scripts/pictures/build.mjs), or [] when missing. */
+export function loadPictureQuestions(level: PictureLevel, dir = PICTURES_DIR): PictureQuestion[] {
+  const f = join(dir, `${level}.json`);
+  return existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : [];
+}
+
+/** Schema check for a picture question: the adult schema plus level, family tone, an id pic-<level>-<category>-001 and the picture. */
+export function validatePictureQuestion(q: any, level: PictureLevel): string[] {
+  if (typeof q !== 'object' || q === null) return ['not an object'];
+  const p = validateQuestion(q).filter((x) => !/^unknown key (level|image)$/.test(x) && !x.startsWith('id must') && !x.startsWith('unknown category'));
+  for (const k of Object.keys(q)) if (!PICTURE_KEYS.has(k) && !p.includes(`unknown key ${k}`)) p.push(`unknown key ${k}`);
+  if (q.level !== level) p.push(`level must be ${level}`);
+  if (q.tone !== 'family') p.push('tone must be family');
+  if (!PICTURE_CATEGORIES.includes(q.category)) p.push(`unknown category ${q.category}`);
+  if (typeof q.id !== 'string' || !new RegExp(`^pic-${level}-${q.category}-\\d{3}$`).test(q.id)) p.push(`id must look like pic-${level}-<category>-001`);
+  const im = q.image;
+  if (typeof im !== 'object' || im === null) p.push('image missing');
+  else {
+    for (const k of Object.keys(im)) if (!['src', 'emoji', 'alt', 'zoom', 'focus'].includes(k)) p.push(`unknown image key ${k}`);
+    if ((im.src === undefined) === (im.emoji === undefined)) p.push('image needs exactly one of src and emoji');
+    if (im.src !== undefined && !/^[0-9a-f]{12}\.(svg|webp)$/.test(im.src)) p.push('image src must be an opaque hash name');
+    if (typeof im.alt !== 'string' || !im.alt.trim()) p.push('image alt missing');
+    if (im.zoom !== undefined && im.zoom !== true) p.push('image zoom must be true when set');
+    if (im.zoom && (!Array.isArray(im.focus) || im.focus.length !== 2 || im.focus.some((v: unknown) => typeof v !== 'number' || v < 0 || v > 1))) p.push('a zoomed image needs a focus in 0..1');
+    if (!im.zoom && im.focus !== undefined) p.push('focus is for zoomed images');
+  }
+  return p;
+}
+
 function pct(n: number, d: number): string {
   return d ? `${Math.round((100 * n) / d)} %` : '-';
 }

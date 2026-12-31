@@ -597,3 +597,10 @@ html.no-fullscreen [data-key="fullscreen"] { display: none !important; }
 .podium.offline .cast, .podium.offline .cast *, .podium.offline .cast-bob { animation: none !important; }
 .win-card .cast.avatar { width: 220px; height: 264px; margin: 0 auto; }
 .sooty .cast.avatar { width: 190px; height: 190px; }
+
+/* ---------------------------------------------------------------- the captain (phone host controls) */
+.podium .cap-badge { position: absolute; top: -24px; left: -20px; z-index: 3; display: flex; align-items: center; gap: 6px; padding: 3px 12px 3px 4px; border-radius: 999px; background: linear-gradient(#22c98a, #0b7a50); border: 3px solid #fff; color: #fff; font-size: 17px; font-weight: 800; letter-spacing: .02em; box-shadow: 0 4px 0 rgba(0,0,0,.35); transform: rotate(-8deg); }
+.podium .cap-badge b { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--gold); color: var(--ink); font-size: 18px; }
+.show:not(.still) .podium .cap-badge { animation: capIn .5s cubic-bezier(.2,1.6,.4,1) both; }
+@keyframes capIn { from { transform: rotate(-8deg) scale(0); } }
+.settings .captains { flex-wrap: wrap; }

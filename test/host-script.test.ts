@@ -7,13 +7,15 @@ import { fileURLToPath } from "node:url";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const script = JSON.parse(readFileSync(join(root, "content/host/script.json"), "utf8"));
 
-const KINDS = ["intro", "round-intro", "correct", "wrong", "steal", "bomb", "bomb-pass", "final", "outro", "idle", "slag", "story"] as const;
+const KINDS = ["intro", "round-intro", "correct", "wrong", "steal", "bomb", "bomb-pass", "final", "outro", "idle", "slag", "story", "award"] as const;
+/** The end-of-game awards (src/shared/awards.ts): family lines only, each award with its own block. */
+const AWARDS = ["fastest", "robber", "robbed", "magnet", "blasted", "lucky", "comeback", "streak", "pot", "brainbox", "speedy", "brave", "thinker", "spoon"] as const;
 const TONES = ["family", "pub"] as const;
-const ROUNDS = ["fastest-finger", "point-steal", "pass-the-bomb", "countdown", "final"] as const;
+const ROUNDS = ["fastest-finger", "point-steal", "pass-the-bomb", "countdown", "picture-round", "final"] as const;
 const MAX_TOTAL_BYTES = 15 * 1024 * 1024;
 
 type Line = {
-  id: string; kind: string; tone: string; round?: string;
+  id: string; kind: string; tone: string; round?: string; award?: string;
   text: string; speech: string; audio: string; durationMs: number;
 };
 const lines: Line[] = script.lines;
@@ -46,7 +48,7 @@ describe("host script: top level", () => {
 
   it("has about 400 to 600 lines", () => {
     expect(lines.length).toBeGreaterThanOrEqual(360);
-    expect(lines.length).toBeLessThanOrEqual(600);
+    expect(lines.length).toBeLessThanOrEqual(700);
   });
 });
 
@@ -63,6 +65,8 @@ describe("host script: every line", () => {
       expect(TONES, l.id).toContain(l.tone);
       if (l.kind === "round-intro") expect(ROUNDS, l.id).toContain(l.round);
       else expect(l.round, l.id).toBeUndefined();
+      if (l.kind === "award") expect(AWARDS, l.id).toContain(l.award);
+      else expect(l.award, l.id).toBeUndefined();
     }
   });
 
@@ -107,12 +111,17 @@ describe("host script: every line", () => {
 describe("host script: coverage", () => {
   it("covers every kind in both tones", () => {
     for (const k of KINDS) for (const t of TONES) {
+      if (k === "award") continue; // family only, checked below
       const n = lines.filter((l) => l.kind === k && l.tone === t).length;
       expect(n, `${k}/${t}`).toBeGreaterThanOrEqual(k === "round-intro" ? 10 : 4);
     }
   });
 
-  it("introduces each of the five rounds in both tones", () => {
+  it("hands out every award (family lines)", () => {
+    for (const a of AWARDS) expect(lines.filter((l) => l.kind === "award" && l.award === a && l.tone === "family").length, a).toBeGreaterThanOrEqual(2);
+  });
+
+  it("introduces each of the six rounds in both tones", () => {
     for (const r of ROUNDS) for (const t of TONES) {
       const n = lines.filter((l) => l.kind === "round-intro" && l.round === r && l.tone === t).length;
       expect(n, `${r}/${t}`).toBeGreaterThanOrEqual(2);

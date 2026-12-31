@@ -12,7 +12,7 @@ import {
   type ServerMessage,
   type StateMsg,
 } from '../shared/protocol';
-import { castOf, screenFor, type CastChoice, type Screen } from './model';
+import { castOf, controlsFor, isCaptain, screenFor, type CastChoice, type ControlSetting, type Controls, type Screen } from './model';
 
 const SESSION_KEY = 'ceist.session';
 const PROFILE_KEY = 'ceist.profile';
@@ -34,6 +34,8 @@ let pendingJoin: ClientMessage | null = null;
 let lastScreenKey = '';
 let flash = '';
 let listenTimer: ReturnType<typeof setTimeout> | undefined;
+/** The captain's host-controls sheet is open (it shuts itself when there is something to answer). */
+let sheetOpen = false;
 
 interface Profile { name: string; avatar: string; character?: string }
 const loadProfile = (): Profile => ({ name: '', avatar: AVATARS[0], ...load<Profile>(PROFILE_KEY) });
@@ -247,7 +249,61 @@ function showFlash(msg: string) {
 
 function header(s: StateMsg, me: string) {
   const p = s.players.find((x) => x.id === me);
-  return el('header', { class: 'top' }, el('span', { class: 'me' }, frag(castBadge(castOf(s).get(me) ?? '', 'me-badge')), ` ${p?.name ?? ''}`), el('span', { class: 'score' }, String(p?.score ?? 0)));
+  // the captain: a badge, and (phone control on) the button that opens the host controls
+  const cap = isCaptain(s, me) ? el('span', { class: 'cap-chip', title: 'You are the captain' }, el('b', {}, 'C'), 'Captain') : '';
+  const ctl = controlsFor(s, me)
+    ? el('button', { type: 'button', class: 'ctl-btn' + (sheetOpen ? ' on' : ''), ariaExpanded: sheetOpen, ariaLabel: 'Host controls', onclick: () => ((sheetOpen = !sheetOpen), haptic(15), render()) }, 'Host ▾')
+    : '';
+  return el(
+    'header',
+    { class: 'top' },
+    el('span', { class: 'me' }, frag(castBadge(castOf(s).get(me) ?? '', 'me-badge')), ` ${p?.name ?? ''}`, cap),
+    el('span', { class: 'top-right' }, ctl, el('span', { class: 'score' }, String(p?.score ?? 0))),
+  );
+}
+
+/** The captain's host controls: a bottom sheet over the game (Start / Next / Pause, the settings, hand it on). */
+function controlsSheet(c: Controls): HTMLElement {
+  const close = () => ((sheetOpen = false), render());
+  const act = (m: ClientMessage) => () => (send(m), haptic(25));
+  const btn = (label: string, cls: string, onclick: () => void, disabled = false) => el('button', { type: 'button', class: cls, onclick, disabled }, label);
+  const actions: HTMLElement[] = [];
+  if (c.mode === 'lobby') actions.push(btn('▶ Start the show', 'big go', act({ type: 'start' })));
+  else if (c.mode === 'over') actions.push(btn('▶ Play again', 'big go', act({ type: 'start' })));
+  else {
+    actions.push(btn('Next ▶ (skip ahead)', 'big go', act({ type: 'next' }), c.paused));
+    actions.push(btn(c.paused ? '▶ Resume' : '⏸ Pause', 'big alt', act({ type: 'pause', on: !c.paused })));
+  }
+  const setting = (cs: ControlSetting) => {
+    const set = (v: string | number | boolean) => () => (send({ type: 'showSettings', patch: { [cs.key]: v } }), haptic(15));
+    let ctl: HTMLElement;
+    if (cs.kind === 'bool')
+      ctl = el('button', { type: 'button', class: 'tog' + (cs.value ? ' on' : ''), ariaPressed: !!cs.value, ariaLabel: cs.label, disabled: cs.disabled, onclick: set(!cs.value) }, cs.value ? 'On' : 'Off');
+    else if (cs.kind === 'choice')
+      ctl = el('div', { class: 'seg', role: 'group', ariaLabel: cs.label }, ...(cs.choices ?? []).map((o) => el('button', { type: 'button', class: o.value === cs.value ? 'on' : '', ariaPressed: o.value === cs.value, disabled: cs.disabled, onclick: set(o.value) }, o.label)));
+    else {
+      const v = typeof cs.value === 'number' ? cs.value : (cs.min ?? 0);
+      ctl = el(
+        'div',
+        { class: 'step', role: 'group', ariaLabel: cs.label },
+        el('button', { type: 'button', ariaLabel: `Fewer ${cs.label.toLowerCase()}`, disabled: cs.disabled || v <= (cs.min ?? -Infinity), onclick: set(v - 1) }, '−'),
+        el('output', {}, cs.value === undefined ? '–' : String(v)),
+        el('button', { type: 'button', ariaLabel: `More ${cs.label.toLowerCase()}`, disabled: cs.disabled || v >= (cs.max ?? Infinity), onclick: set(v + 1) }, '+'),
+      );
+    }
+    return el('div', { class: 'set-row' + (cs.disabled ? ' off' : '') }, el('span', { class: 'set-label' }, cs.label, cs.note ? el('small', {}, ` (${cs.note})`) : ''), ctl);
+  };
+  const hand = c.handTo.length
+    ? el('section', { class: 'hand' }, el('h4', {}, 'Hand over the captaincy'), el('div', { class: 'hand-list' }, ...c.handTo.map((p) => btn(p.name, 'hand-to', act({ type: 'captain', playerId: p.id })))))
+    : '';
+  const sheet = el(
+    'div',
+    { class: 'sheet', role: 'dialog', ariaLabel: 'Host controls' },
+    el('div', { class: 'sheet-head' }, el('h3', {}, "Captain's controls"), btn('Close', 'sheet-close', close)),
+    el('div', { class: 'sheet-body' }, el('div', { class: 'sheet-actions' }, ...actions), c.settings.length ? el('section', { class: 'sets' }, el('h4', {}, 'Settings'), ...c.settings.map(setting)) : '', hand, c.tvOnline ? '' : el('p', { class: 'small' }, 'The TV is not connected: Start goes straight to the game.')),
+  );
+  const backdrop = el('div', { class: 'sheet-wrap' }, el('div', { class: 'sheet-back', onclick: close }), sheet);
+  return backdrop;
 }
 
 function buzzButton() {
@@ -372,6 +428,11 @@ function body(sc: Screen, s: StateMsg): HTMLElement {
         'main',
         { class: 'play' + (sc.bomb ? ' bomb' : '') + (sc.big ? ' big' : '') + (sc.listening ? ' listening' : '') },
         sc.bomb ? el('p', { class: 'hot' }, '💣 You have the bomb! Get it right to pass it on.') : '',
+        sc.image
+          ? sc.image.src
+            ? el('img', { class: 'pic', src: '/images/q/' + encodeURIComponent(sc.image.src), alt: sc.image.alt, decoding: 'async' })
+            : el('p', { class: 'pic emoji-pic', role: 'img', ariaLabel: sc.image.alt }, sc.image.emoji ?? '')
+          : '',
         el('p', { class: 'q' }, sc.question),
         sc.listening ? el('p', { class: 'listen', role: 'status' }, 'Listen…') : '',
         valueLabel(s),
@@ -444,7 +505,19 @@ function body(sc: Screen, s: StateMsg): HTMLElement {
         el('h2', {}, sc.over ? 'Game over!' : 'Scores'),
         el('p', { class: 'rank' }, sc.rank ? `You're ${ordinal(sc.rank)}` : ''),
         el('p', { class: 'delta' }, `${sc.score} points`),
+        sc.awards?.length ? el('p', { class: 'my-awards' }, `🏆 ${sc.awards.join(' · ')}`) : '',
         sc.over ? el('p', {}, 'Go raibh maith agat for playing Ceist!') : '',
+      );
+    case 'award':
+      // the end-of-game awards: yours, big, with your character in the award's pose; else who won it
+      return el(
+        'main',
+        { class: 'center award' + (sc.mine ? ' mine' : '') },
+        el('p', { class: 'small' }, `The Ceist! Awards · ${sc.index + 1} of ${sc.count}`),
+        sc.mine ? myCast(s, sc.pose) : '',
+        el('h2', {}, sc.mine ? `🏆 You won ${sc.title}!` : `🏆 ${sc.title}`),
+        sc.mine ? '' : el('p', { class: 'award-who' }, `goes to ${sc.name}`),
+        el('p', { class: 'award-stat' }, sc.stat),
       );
   }
 }
@@ -462,7 +535,12 @@ function render() {
   // while Timmy reads the question the buttons are off; draw again the moment the read-aloud ends
   clearTimeout(listenTimer);
   if (sc.screen === 'answer' && sc.listening && sc.readUntil) listenTimer = setTimeout(render, Math.max(0, sc.readUntil - now) + 30);
-  const key = JSON.stringify([sc, state.deadline, state.players, flash]);
+  const prevScreen = lastScreenKey ? (JSON.parse(lastScreenKey)[0] as Screen).screen : null;
+  // the host controls never get in the way of answering: something to press shuts the sheet
+  if (sheetOpen && prevScreen !== sc.screen && (sc.screen === 'answer' || sc.screen === 'pick')) sheetOpen = false;
+  const controls = controlsFor(state, session.playerId);
+  if (!controls) sheetOpen = false;
+  const key = JSON.stringify([sc, state.deadline, state.players, flash, state.captainId, controls, sheetOpen]);
   if (key === lastScreenKey) return;
   // haptics on the moments that matter
   const prev = lastScreenKey ? (JSON.parse(lastScreenKey)[0] as Screen) : null;
@@ -471,6 +549,7 @@ function render() {
     if (sc.screen === 'boom' && sc.mine) haptic([300, 100, 300]);
     if (sc.screen === 'answer' && sc.bomb) haptic([60, 60, 60]);
     if (sc.screen === 'pick') haptic(80);
+    if (sc.screen === 'award' && sc.mine) haptic([40, 60, 40, 60, 120]);
   }
   lastScreenKey = key;
   // remember the character for next time (the join asks for it again)
@@ -479,8 +558,10 @@ function render() {
   if (mine && profile.character !== mine) store(PROFILE_KEY, { ...profile, character: mine });
   // someone else picking redraws the lobby: keep the picker where it was scrolled to
   const y = prev?.screen === sc.screen ? window.scrollY : 0;
-  app.replaceChildren(header(state, session.playerId), body(sc, state), flash ? el('div', { class: 'flash', role: 'alert' }, flash) : '');
+  const sheetY = document.querySelector('.sheet-body')?.scrollTop ?? 0;
+  app.replaceChildren(header(state, session.playerId), body(sc, state), controls && sheetOpen ? controlsSheet(controls) : '', flash ? el('div', { class: 'flash', role: 'alert' }, flash) : '');
   if (y) window.scrollTo(0, y);
+  if (sheetY) document.querySelector('.sheet-body')?.scrollTo(0, sheetY);
 }
 
 // ------------------------------------------------------------------ boot

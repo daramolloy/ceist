@@ -1,0 +1,1298 @@
+{
+ "balloon/blue": {
+  "file": "c97876eda52f.svg",
+  "kind": "shape",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 757
+ },
+ "balloon/green": {
+  "file": "2504a0a8cace.svg",
+  "kind": "shape",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 757
+ },
+ "balloon/orange": {
+  "file": "1e2e16b7e044.svg",
+  "kind": "shape",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 757
+ },
+ "balloon/purple": {
+  "file": "8b3cd97845ca.svg",
+  "kind": "shape",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 757
+ },
+ "balloon/red": {
+  "file": "d9ec1e2de7b7.svg",
+  "kind": "shape",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 757
+ },
+ "balloon/yellow": {
+  "file": "bd0b34a7cd33.svg",
+  "kind": "shape",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 757
+ },
+ "count/circle/4/blue": {
+  "file": "5e1fd9e7d3b8.svg",
+  "kind": "shape",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 598
+ },
+ "count/heart/5/red": {
+  "file": "710edcd2cb1d.svg",
+  "kind": "shape",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1149
+ },
+ "count/heart/8/pink": {
+  "file": "5dede8923624.svg",
+  "kind": "shape",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1767
+ },
+ "count/star/3/yellow": {
+  "file": "1b7c519dcac1.svg",
+  "kind": "shape",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 931
+ },
+ "count/star/6/orange": {
+  "file": "5080d3e18ee7.svg",
+  "kind": "shape",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1745
+ },
+ "count/triangle/2/green": {
+  "file": "aa26830495f6.svg",
+  "kind": "shape",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 473
+ },
+ "county-map/Cork": {
+  "file": "f0976f4c3d0d.svg",
+  "kind": "map",
+  "maker": "Ceist! (drawn from Natural Earth data)",
+  "source": "https://www.naturalearthdata.com/",
+  "licence": "Public domain (Natural Earth terms of use); this rendering CC0 1.0",
+  "bytes": 70556
+ },
+ "county-map/Donegal": {
+  "file": "30242fc9eda8.svg",
+  "kind": "map",
+  "maker": "Ceist! (drawn from Natural Earth data)",
+  "source": "https://www.naturalearthdata.com/",
+  "licence": "Public domain (Natural Earth terms of use); this rendering CC0 1.0",
+  "bytes": 70030
+ },
+ "county-map/Dublin": {
+  "file": "a1470067ff31.svg",
+  "kind": "map",
+  "maker": "Ceist! (drawn from Natural Earth data)",
+  "source": "https://www.naturalearthdata.com/",
+  "licence": "Public domain (Natural Earth terms of use); this rendering CC0 1.0",
+  "bytes": 67540
+ },
+ "county-map/Galway": {
+  "file": "b6d5cbb4da33.svg",
+  "kind": "map",
+  "maker": "Ceist! (drawn from Natural Earth data)",
+  "source": "https://www.naturalearthdata.com/",
+  "licence": "Public domain (Natural Earth terms of use); this rendering CC0 1.0",
+  "bytes": 69598
+ },
+ "county-map/Kerry": {
+  "file": "8c12af0e39c0.svg",
+  "kind": "map",
+  "maker": "Ceist! (drawn from Natural Earth data)",
+  "source": "https://www.naturalearthdata.com/",
+  "licence": "Public domain (Natural Earth terms of use); this rendering CC0 1.0",
+  "bytes": 68970
+ },
+ "county-map/Longford": {
+  "file": "064ac88fa223.svg",
+  "kind": "map",
+  "maker": "Ceist! (drawn from Natural Earth data)",
+  "source": "https://www.naturalearthdata.com/",
+  "licence": "Public domain (Natural Earth terms of use); this rendering CC0 1.0",
+  "bytes": 66304
+ },
+ "county-map/Louth": {
+  "file": "441683865926.svg",
+  "kind": "map",
+  "maker": "Ceist! (drawn from Natural Earth data)",
+  "source": "https://www.naturalearthdata.com/",
+  "licence": "Public domain (Natural Earth terms of use); this rendering CC0 1.0",
+  "bytes": 66474
+ },
+ "county-shape/Clare": {
+  "file": "00fea9b2b51c.svg",
+  "kind": "map",
+  "maker": "Ceist! (drawn from Natural Earth data)",
+  "source": "https://www.naturalearthdata.com/",
+  "licence": "Public domain (Natural Earth terms of use); this rendering CC0 1.0",
+  "bytes": 5777
+ },
+ "county-shape/Cork": {
+  "file": "467904508e0b.svg",
+  "kind": "map",
+  "maker": "Ceist! (drawn from Natural Earth data)",
+  "source": "https://www.naturalearthdata.com/",
+  "licence": "Public domain (Natural Earth terms of use); this rendering CC0 1.0",
+  "bytes": 11001
+ },
+ "county-shape/Donegal": {
+  "file": "dedd902f0c9f.svg",
+  "kind": "map",
+  "maker": "Ceist! (drawn from Natural Earth data)",
+  "source": "https://www.naturalearthdata.com/",
+  "licence": "Public domain (Natural Earth terms of use); this rendering CC0 1.0",
+  "bytes": 10031
+ },
+ "county-shape/Kerry": {
+  "file": "42828f2ec014.svg",
+  "kind": "map",
+  "maker": "Ceist! (drawn from Natural Earth data)",
+  "source": "https://www.naturalearthdata.com/",
+  "licence": "Public domain (Natural Earth terms of use); this rendering CC0 1.0",
+  "bytes": 8613
+ },
+ "county-shape/Mayo": {
+  "file": "aa09805689d6.svg",
+  "kind": "map",
+  "maker": "Ceist! (drawn from Natural Earth data)",
+  "source": "https://www.naturalearthdata.com/",
+  "licence": "Public domain (Natural Earth terms of use); this rendering CC0 1.0",
+  "bytes": 10187
+ },
+ "county-shape/Wexford": {
+  "file": "3f8ad2e8904a.svg",
+  "kind": "map",
+  "maker": "Ceist! (drawn from Natural Earth data)",
+  "source": "https://www.naturalearthdata.com/",
+  "licence": "Public domain (Natural Earth terms of use); this rendering CC0 1.0",
+  "bytes": 5029
+ },
+ "county/Antrim": {
+  "file": "4f5c91998c44.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1463
+ },
+ "county/Armagh": {
+  "file": "0490ac50ba84.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1463
+ },
+ "county/Carlow": {
+  "file": "82c2414fc213.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1591
+ },
+ "county/Cavan": {
+  "file": "a7b976653168.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1463
+ },
+ "county/Clare": {
+  "file": "3bd84f221870.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1524
+ },
+ "county/Cork": {
+  "file": "6b7890df6be2.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1463
+ },
+ "county/Derry": {
+  "file": "b235a5c72e03.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1527
+ },
+ "county/Donegal": {
+  "file": "283f422b73f0.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1463
+ },
+ "county/Down": {
+  "file": "852488924fc1.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1463
+ },
+ "county/Dublin": {
+  "file": "b2f50c109d9b.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1463
+ },
+ "county/Fermanagh": {
+  "file": "5294707f9278.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1463
+ },
+ "county/Galway": {
+  "file": "30aa83354d94.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1463
+ },
+ "county/Kerry": {
+  "file": "501297a8c1bf.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1527
+ },
+ "county/Kildare": {
+  "file": "1ee52326761b.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1463
+ },
+ "county/Kilkenny": {
+  "file": "a51f85c64466.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1716
+ },
+ "county/Laois": {
+  "file": "b12e8cc86096.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1527
+ },
+ "county/Limerick": {
+  "file": "989911952987.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1527
+ },
+ "county/Longford": {
+  "file": "4b229069b8f0.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1463
+ },
+ "county/Louth": {
+  "file": "d1120b19e851.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1527
+ },
+ "county/Mayo": {
+  "file": "8d2af5fc3618.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1527
+ },
+ "county/Meath": {
+  "file": "fd7b66a6627a.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1463
+ },
+ "county/Monaghan": {
+  "file": "5473e63a1f10.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1463
+ },
+ "county/Offaly": {
+  "file": "2ae89d3c6a46.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1591
+ },
+ "county/Roscommon": {
+  "file": "6739b9d6272f.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1527
+ },
+ "county/Sligo": {
+  "file": "83b8d6556e7f.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1463
+ },
+ "county/Tipperary": {
+  "file": "6d376844b316.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1527
+ },
+ "county/Tyrone": {
+  "file": "a874a75b65cd.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1463
+ },
+ "county/Waterford": {
+  "file": "885f1296a888.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1527
+ },
+ "county/Westmeath": {
+  "file": "4f8b7586aae5.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1527
+ },
+ "county/Wexford": {
+  "file": "353b48b0e805.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1524
+ },
+ "county/Wicklow": {
+  "file": "d8846df2f8cf.svg",
+  "kind": "county colours",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1524
+ },
+ "flag/argentina": {
+  "file": "4e00fa75ddc7.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=342380",
+  "licence": "Public domain",
+  "bytes": 4349
+ },
+ "flag/australia": {
+  "file": "3e70d0c4f9bd.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=342951",
+  "licence": "Public domain",
+  "bytes": 1341
+ },
+ "flag/bangladesh": {
+  "file": "7ea4eb1e3ba4.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=342968",
+  "licence": "Public domain",
+  "bytes": 155
+ },
+ "flag/bhutan": {
+  "file": "e4fef2630763.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=433220",
+  "licence": "Public domain",
+  "bytes": 36864
+ },
+ "flag/brazil": {
+  "file": "4e9947d021f5.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=361734",
+  "licence": "Public domain",
+  "bytes": 4318
+ },
+ "flag/bulgaria": {
+  "file": "6bb75dcdc0ab.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=342993",
+  "licence": "Public domain",
+  "bytes": 228
+ },
+ "flag/canada": {
+  "file": "ac9f015bc885.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=360186",
+  "licence": "Public domain",
+  "bytes": 662
+ },
+ "flag/china": {
+  "file": "51eb07679986.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=436175",
+  "licence": "Public domain",
+  "bytes": 541
+ },
+ "flag/croatia": {
+  "file": "227d7c0b4d29.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=433228",
+  "licence": "Public domain",
+  "bytes": 67971
+ },
+ "flag/cyprus": {
+  "file": "e5d95522a678.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=433230",
+  "licence": "Public domain",
+  "bytes": 23918
+ },
+ "flag/estonia": {
+  "file": "32a8f18b8dff.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=343044",
+  "licence": "Public domain",
+  "bytes": 183
+ },
+ "flag/france": {
+  "file": "1b0035428d10.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=60739584",
+  "licence": "Public domain",
+  "bytes": 191
+ },
+ "flag/germany": {
+  "file": "5506b3e9b519.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=343071",
+  "licence": "Public domain",
+  "bytes": 273
+ },
+ "flag/ghana": {
+  "file": "007e055ad3b6.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=343073",
+  "licence": "Public domain",
+  "bytes": 255
+ },
+ "flag/greece": {
+  "file": "26fb690dd55b.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=20939691",
+  "licence": "Public domain",
+  "bytes": 242
+ },
+ "flag/hungary": {
+  "file": "3c3edc122d62.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=343602",
+  "licence": "Public domain",
+  "bytes": 195
+ },
+ "flag/iceland": {
+  "file": "9e3d1b112ccb.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=318251",
+  "licence": "Public domain",
+  "bytes": 249
+ },
+ "flag/india": {
+  "file": "1e2eee6a40b5.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=343608",
+  "licence": "Public domain",
+  "bytes": 730
+ },
+ "flag/ireland": {
+  "file": "53c2d68a7f18.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=343611",
+  "licence": "Public domain",
+  "bytes": 227
+ },
+ "flag/italy": {
+  "file": "d0ff38eee467.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=343615",
+  "licence": "Public domain",
+  "bytes": 229
+ },
+ "flag/ivory-coast": {
+  "file": "842e3114f775.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=421242",
+  "licence": "Public domain",
+  "bytes": 183
+ },
+ "flag/jamaica": {
+  "file": "c7ac1f21d9c1.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=23395023",
+  "licence": "Public domain",
+  "bytes": 276
+ },
+ "flag/japan": {
+  "file": "e1393b7d2e03.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=343621",
+  "licence": "Public domain",
+  "bytes": 165
+ },
+ "flag/kazakhstan": {
+  "file": "2691a2d8a7e5.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=18517170",
+  "licence": "Public domain",
+  "bytes": 9684
+ },
+ "flag/lebanon": {
+  "file": "e87ec545b3a5.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=433207",
+  "licence": "Public domain",
+  "bytes": 14789
+ },
+ "flag/malta": {
+  "file": "99f631ce04b5.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=433234",
+  "licence": "Public domain",
+  "bytes": 15334
+ },
+ "flag/monaco": {
+  "file": "db53c60a7405.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=343663",
+  "licence": "Public domain",
+  "bytes": 155
+ },
+ "flag/morocco": {
+  "file": "b0498053a106.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=10278102",
+  "licence": "Public domain",
+  "bytes": 258
+ },
+ "flag/nepal": {
+  "file": "02e25d33a750.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=343693",
+  "licence": "Public domain",
+  "bytes": 1135
+ },
+ "flag/netherlands": {
+  "file": "5b9cc9566f17.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=363168",
+  "licence": "Public domain",
+  "bytes": 215
+ },
+ "flag/new-zealand": {
+  "file": "f7e97f0d4953.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=343685",
+  "licence": "Public domain",
+  "bytes": 2034
+ },
+ "flag/norway": {
+  "file": "fae0677db5a6.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=388300",
+  "licence": "Public domain",
+  "bytes": 242
+ },
+ "flag/peru": {
+  "file": "856ff9360d24.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=350455",
+  "licence": "Public domain",
+  "bytes": 197
+ },
+ "flag/portugal": {
+  "file": "48121a54c1da.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=433235",
+  "licence": "Public domain",
+  "bytes": 11879
+ },
+ "flag/scotland": {
+  "file": "041a848d5511.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=388244",
+  "licence": "Public domain",
+  "bytes": 192
+ },
+ "flag/senegal": {
+  "file": "2a1770b9e2d7.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=433101",
+  "licence": "Public domain",
+  "bytes": 228
+ },
+ "flag/south-africa": {
+  "file": "bc1e0818fde9.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=343749",
+  "licence": "Public domain",
+  "bytes": 570
+ },
+ "flag/south-korea": {
+  "file": "cd60937c87ea.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=343752",
+  "licence": "Public domain",
+  "bytes": 562
+ },
+ "flag/spain": {
+  "file": "5297b3aebacc.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=151405237",
+  "licence": "Public domain",
+  "bytes": 173
+ },
+ "flag/sri-lanka": {
+  "file": "1822530ef871.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=433212",
+  "licence": "Public domain",
+  "bytes": 19053
+ },
+ "flag/sweden": {
+  "file": "434ae63a08fd.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=80822604",
+  "licence": "Public domain",
+  "bytes": 172
+ },
+ "flag/switzerland": {
+  "file": "9ba7da953004.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=363097",
+  "licence": "Public domain",
+  "bytes": 187
+ },
+ "flag/trinidad-and-tobago": {
+  "file": "5863e9e1d522.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=343763",
+  "licence": "Public domain",
+  "bytes": 250
+ },
+ "flag/turkey": {
+  "file": "6fb73a98c515.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=348909",
+  "licence": "Public domain",
+  "bytes": 287
+ },
+ "flag/uk": {
+  "file": "e54fb79bb50d.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=127049491",
+  "licence": "Public domain",
+  "bytes": 463
+ },
+ "flag/ukraine": {
+  "file": "b9db3673deaf.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=421234",
+  "licence": "Public domain",
+  "bytes": 176
+ },
+ "flag/uruguay": {
+  "file": "9b84bf84265e.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=28388395",
+  "licence": "Public domain",
+  "bytes": 5557
+ },
+ "flag/usa": {
+  "file": "68f83c5c526f.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=318418",
+  "licence": "Public domain",
+  "bytes": 781
+ },
+ "flag/wales": {
+  "file": "c8eb8725ff82.svg",
+  "kind": "flag",
+  "maker": "Wikimedia Commons contributors (authors named on the file page)",
+  "source": "https://commons.wikimedia.org/?curid=355609",
+  "licence": "Public domain",
+  "bytes": 16201
+ },
+ "landmark/arc": {
+  "file": "1a91579ead6f.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1242
+ },
+ "landmark/beckett": {
+  "file": "a6e5ed88b527.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1529
+ },
+ "landmark/bigben": {
+  "file": "ffa48d8ad5eb.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 3335
+ },
+ "landmark/brandenburg": {
+  "file": "08419aaa183e.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1446
+ },
+ "landmark/castle": {
+  "file": "88bae6e297c2.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 2080
+ },
+ "landmark/causeway": {
+  "file": "cce2fd5c6fe2.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 10232
+ },
+ "landmark/cliffs": {
+  "file": "707a8e0324fb.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1865
+ },
+ "landmark/colosseum": {
+  "file": "36ff245d17fd.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 3992
+ },
+ "landmark/dolmen": {
+  "file": "11a7750c4fab.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1332
+ },
+ "landmark/eiffel": {
+  "file": "05b63f34800b.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 2020
+ },
+ "landmark/empire": {
+  "file": "5117c7a5c74f.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 6178
+ },
+ "landmark/fuji": {
+  "file": "db08428aa512.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 677
+ },
+ "landmark/goldengate": {
+  "file": "8b5bead960e2.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1721
+ },
+ "landmark/greatwall": {
+  "file": "076c41f5e9e9.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1291
+ },
+ "landmark/hapenny": {
+  "file": "8d103fd0c303.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 4167
+ },
+ "landmark/hook": {
+  "file": "5e0a66163734.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1063
+ },
+ "landmark/igloo": {
+  "file": "d846ea74b89b.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 732
+ },
+ "landmark/liberty": {
+  "file": "f37751460a58.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1420
+ },
+ "landmark/lighthouse": {
+  "file": "5a0939a731b9.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1068
+ },
+ "landmark/moai": {
+  "file": "5f739cf79a58.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1612
+ },
+ "landmark/newgrange": {
+  "file": "38dee29db09a.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 7373
+ },
+ "landmark/opera": {
+  "file": "2ca1324b0533.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1930
+ },
+ "landmark/parthenon": {
+  "file": "e72a138756b5.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1737
+ },
+ "landmark/pisa": {
+  "file": "26d716f18acd.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 4532
+ },
+ "landmark/poolbeg": {
+  "file": "2ff3342d6d07.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 2143
+ },
+ "landmark/pyramids": {
+  "file": "610efecd09d3.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 774
+ },
+ "landmark/rainbow": {
+  "file": "4fe53a81b7cd.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1261
+ },
+ "landmark/rocket": {
+  "file": "7d45522b0c5b.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 2580
+ },
+ "landmark/roundtower": {
+  "file": "ba4ab6e19e52.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1661
+ },
+ "landmark/skellig": {
+  "file": "d04bbf2ca56d.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1045
+ },
+ "landmark/spire": {
+  "file": "d7e85925c227.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 2099
+ },
+ "landmark/stonehenge": {
+  "file": "f8f30987fd95.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 1385
+ },
+ "landmark/taj": {
+  "file": "1da8cd7dfb5b.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 2114
+ },
+ "landmark/towerbridge": {
+  "file": "fac483db5a60.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 2476
+ },
+ "landmark/volcano": {
+  "file": "835d89daeb92.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 698
+ },
+ "landmark/windmill": {
+  "file": "2e08b88d5f32.svg",
+  "kind": "drawing",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 2334
+ },
+ "map/Australia": {
+  "file": "247807c63eb5.svg",
+  "kind": "map",
+  "maker": "Ceist! (drawn from Natural Earth data)",
+  "source": "https://www.naturalearthdata.com/",
+  "licence": "Public domain (Natural Earth terms of use); this rendering CC0 1.0",
+  "bytes": 7180
+ },
+ "map/Chile": {
+  "file": "59de3a52360d.svg",
+  "kind": "map",
+  "maker": "Ceist! (drawn from Natural Earth data)",
+  "source": "https://www.naturalearthdata.com/",
+  "licence": "Public domain (Natural Earth terms of use); this rendering CC0 1.0",
+  "bytes": 5923
+ },
+ "map/Cuba": {
+  "file": "8c2701f69dad.svg",
+  "kind": "map",
+  "maker": "Ceist! (drawn from Natural Earth data)",
+  "source": "https://www.naturalearthdata.com/",
+  "licence": "Public domain (Natural Earth terms of use); this rendering CC0 1.0",
+  "bytes": 3126
+ },
+ "map/Greece": {
+  "file": "a708e480b326.svg",
+  "kind": "map",
+  "maker": "Ceist! (drawn from Natural Earth data)",
+  "source": "https://www.naturalearthdata.com/",
+  "licence": "Public domain (Natural Earth terms of use); this rendering CC0 1.0",
+  "bytes": 5376
+ },
+ "map/Iceland": {
+  "file": "b6c419770960.svg",
+  "kind": "map",
+  "maker": "Ceist! (drawn from Natural Earth data)",
+  "source": "https://www.naturalearthdata.com/",
+  "licence": "Public domain (Natural Earth terms of use); this rendering CC0 1.0",
+  "bytes": 5704
+ },
+ "map/India": {
+  "file": "529d89b0b0a4.svg",
+  "kind": "map",
+  "maker": "Ceist! (drawn from Natural Earth data)",
+  "source": "https://www.naturalearthdata.com/",
+  "licence": "Public domain (Natural Earth terms of use); this rendering CC0 1.0",
+  "bytes": 7075
+ },
+ "map/Ireland": {
+  "file": "8a2fd8e410c7.svg",
+  "kind": "map",
+  "maker": "Ceist! (drawn from Natural Earth data)",
+  "source": "https://www.naturalearthdata.com/",
+  "licence": "Public domain (Natural Earth terms of use); this rendering CC0 1.0",
+  "bytes": 3777
+ },
+ "map/Italy": {
+  "file": "7b0073094c38.svg",
+  "kind": "map",
+  "maker": "Ceist! (drawn from Natural Earth data)",
+  "source": "https://www.naturalearthdata.com/",
+  "licence": "Public domain (Natural Earth terms of use); this rendering CC0 1.0",
+  "bytes": 5071
+ },
+ "map/Japan": {
+  "file": "128aa2134001.svg",
+  "kind": "map",
+  "maker": "Ceist! (drawn from Natural Earth data)",
+  "source": "https://www.naturalearthdata.com/",
+  "licence": "Public domain (Natural Earth terms of use); this rendering CC0 1.0",
+  "bytes": 5652
+ },
+ "map/Madagascar": {
+  "file": "ea9185f07e38.svg",
+  "kind": "map",
+  "maker": "Ceist! (drawn from Natural Earth data)",
+  "source": "https://www.naturalearthdata.com/",
+  "licence": "Public domain (Natural Earth terms of use); this rendering CC0 1.0",
+  "bytes": 2299
+ },
+ "map/New Zealand": {
+  "file": "edc68766ffb4.svg",
+  "kind": "map",
+  "maker": "Ceist! (drawn from Natural Earth data)",
+  "source": "https://www.naturalearthdata.com/",
+  "licence": "Public domain (Natural Earth terms of use); this rendering CC0 1.0",
+  "bytes": 5167
+ },
+ "map/Sri Lanka": {
+  "file": "907ba772ae24.svg",
+  "kind": "map",
+  "maker": "Ceist! (drawn from Natural Earth data)",
+  "source": "https://www.naturalearthdata.com/",
+  "licence": "Public domain (Natural Earth terms of use); this rendering CC0 1.0",
+  "bytes": 1251
+ },
+ "map/United Kingdom": {
+  "file": "15da5f6c829b.svg",
+  "kind": "map",
+  "maker": "Ceist! (drawn from Natural Earth data)",
+  "source": "https://www.naturalearthdata.com/",
+  "licence": "Public domain (Natural Earth terms of use); this rendering CC0 1.0",
+  "bytes": 5386
+ },
+ "shape/circle/red": {
+  "file": "27494deeed4a.svg",
+  "kind": "shape",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 238
+ },
+ "shape/diamond/purple": {
+  "file": "6861b4427b3b.svg",
+  "kind": "shape",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 249
+ },
+ "shape/heart/pink": {
+  "file": "971b779023d6.svg",
+  "kind": "shape",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 324
+ },
+ "shape/moon/yellow": {
+  "file": "b9a874b2b8ec.svg",
+  "kind": "shape",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 268
+ },
+ "shape/rectangle/orange": {
+  "file": "706f76c09e1b.svg",
+  "kind": "shape",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 260
+ },
+ "shape/square/blue": {
+  "file": "f4192685fc88.svg",
+  "kind": "shape",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 259
+ },
+ "shape/star/yellow": {
+  "file": "9ac9c1a52aee.svg",
+  "kind": "shape",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 389
+ },
+ "shape/triangle/green": {
+  "file": "3f0b564fb456.svg",
+  "kind": "shape",
+  "maker": "Ceist! (original drawing)",
+  "source": "scripts/pictures/draw.mjs",
+  "licence": "CC0 1.0 (own work)",
+  "bytes": 296
+ }
+}

@@ -39,9 +39,12 @@ OUT_JSON = os.path.join(ROOT, "content/host/script.json")
 CACHE_JSON = os.path.join(ROOT, "content/host/audio-cache.json")
 AUDIO_DIR = os.path.join(ROOT, "public/audio/host")
 
-KINDS = ["intro", "round-intro", "correct", "wrong", "steal", "bomb", "bomb-pass", "final", "outro", "idle", "slag", "story"]
+KINDS = ["intro", "round-intro", "correct", "wrong", "steal", "bomb", "bomb-pass", "final", "outro", "idle", "slag", "story", "award"]
 TONES = ["family", "pub"]
-ROUNDS = ["fastest-finger", "point-steal", "pass-the-bomb", "countdown", "final"]
+ROUNDS = ["fastest-finger", "point-steal", "pass-the-bomb", "countdown", "picture-round", "final"]
+# end-of-game awards: an [award tone <id>] block per award (src/shared/awards.ts; "spoon" is the consolation)
+AWARDS = ["fastest", "robber", "robbed", "magnet", "blasted", "lucky", "comeback", "streak", "pot", "brainbox", "speedy", "brave",
+          "thinker", "spoon"]
 PLACEHOLDERS = ["name", "points", "answer", "leader", "seconds"]
 LUFS, TRUE_PEAK, BITRATE = -16, -1.5, "28k"
 
@@ -324,7 +327,9 @@ def parse_source():
         if m:
             kind, tone, rnd = m.groups()
             assert kind in KINDS and tone in TONES, f"line {n}: bad header {s}"
-            assert (kind == "round-intro") == (rnd is not None) and (rnd is None or rnd in ROUNDS), f"line {n}: {s}"
+            # round-intro names its round, award its award; no other kind takes a third word
+            tags = ROUNDS if kind == "round-intro" else AWARDS if kind == "award" else None
+            assert (tags is not None) == (rnd is not None) and (rnd is None or rnd in tags), f"line {n}: {s}"
             block = (kind, tone, rnd)
             continue
         assert block, f"line {n}: text before any header"
@@ -338,7 +343,7 @@ def parse_source():
         counters[key] = counters.get(key, 0) + 1
         line = {"id": f"{key}-{counters[key]:02d}", "kind": kind, "tone": tone}
         if rnd:
-            line["round"] = rnd
+            line["award" if kind == "award" else "round"] = rnd
         line.update(text=strip_markup(text), speech=strip_markup(speech), markup=speech)
         lines.append(line)
     return lines
@@ -543,7 +548,7 @@ def main():
 
     out_lines = []
     for l in lines:
-        rec = {k: l[k] for k in ("id", "kind", "tone", "round", "text", "speech") if k in l}
+        rec = {k: l[k] for k in ("id", "kind", "tone", "round", "award", "text", "speech") if k in l}
         rec["audio"] = f"/audio/host/{l['id']}.ogg"
         rec["durationMs"] = ogg_duration_ms(os.path.join(AUDIO_DIR, l["id"] + ".ogg"))
         out_lines.append(rec)

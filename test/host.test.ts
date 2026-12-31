@@ -6,7 +6,7 @@ import { AVATARS, ROUND_NAMES, ROUND_ORDER } from '../src/shared/protocol';
 import { renderScreen, toolbarHtml, type RenderCtx } from '../src/host/render';
 import { LinePicker, normaliseScript, fillText, roundSlug } from '../src/host/lines';
 import { BOMB_PASS_GAP_MS, bombPassAllowed, leader, momentsFor } from '../src/host/moments';
-import { parseSettings, pubModeFor, DEFAULT_SETTINGS } from '../src/host/settings';
+import { parseSettings, pubModeFor, DEFAULT_SETTINGS, serializeSettings } from '../src/host/settings';
 import { keyAction, KEY_HINT } from '../src/host/keys';
 import { navIdOf, nearestInDirection, remoteKey, stepChoice } from '../src/host/nav';
 import { stageScale } from '../src/host/stage';
@@ -496,8 +496,12 @@ describe('settings, keys, scaling', () => {
   it('parses stored settings with defaults and clamps', () => {
     expect(parseSettings(null)).toEqual(DEFAULT_SETTINGS);
     expect(parseSettings('garbage')).toEqual(DEFAULT_SETTINGS);
-    expect(parseSettings(JSON.stringify({ pubMode: true, volume: 7, rounds: 9 }))).toEqual({ ...DEFAULT_SETTINGS, pubMode: true, volume: 1, rounds: 5 });
-    expect(DEFAULT_SETTINGS).toMatchObject({ pubMode: false, voice: true, rounds: 5, level: 'adult' });
+    expect(parseSettings(JSON.stringify({ pubMode: true, volume: 7, rounds: 9 }))).toEqual({ ...DEFAULT_SETTINGS, pubMode: true, volume: 1, rounds: 6 });
+    expect(DEFAULT_SETTINGS).toMatchObject({ pubMode: false, voice: true, rounds: 6, level: 'adult' });
+    // a TV saved before the picture round with the old maximum (5) gets every round; a current save keeps its 5
+    expect(parseSettings(JSON.stringify({ rounds: 5 })).rounds).toBe(6);
+    expect(parseSettings(serializeSettings({ ...DEFAULT_SETTINGS, rounds: 5 })).rounds).toBe(5);
+    expect(parseSettings(JSON.stringify({ rounds: 3 })).rounds).toBe(3);
     expect(parseSettings(JSON.stringify({ level: 'teen' })).level).toBe('teen');
     expect(parseSettings(JSON.stringify({ level: 'toddler' })).level).toBe('adult');
     // pace: relaxed by default, also for settings saved before it existed

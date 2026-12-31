@@ -22,7 +22,9 @@ describe('protocol', () => {
   it('settings carry an optional, validated level', () => {
     for (const level of ['child', 'teen', 'adult'])
       expect(parseClientMessage(`{"type":"settings","pubMode":false,"voice":true,"level":"${level}"}`)).toEqual({ type: 'settings', pubMode: false, voice: true, level });
-    expect(parseClientMessage('{"type":"settings","pubMode":false,"voice":true,"rounds":5}')).toEqual({ type: 'settings', pubMode: false, voice: true });
+    expect(parseClientMessage('{"type":"settings","pubMode":false,"voice":true,"rounds":5}')).toEqual({ type: 'settings', pubMode: false, voice: true, rounds: 5 });
+    for (const rounds of ['0', '7', '2.5', '"3"', 'null'])
+      expect(parseClientMessage(`{"type":"settings","pubMode":false,"voice":true,"rounds":${rounds}}`)).toBeNull();
     for (const level of ['"baby"', '"Child"', '1', 'null', '""'])
       expect(parseClientMessage(`{"type":"settings","pubMode":false,"voice":true,"level":${level}}`)).toBeNull();
   });
