@@ -9,7 +9,8 @@ export const HOST_NAME_HTML = HOST_NAME.replace(/&/g, '&amp;').replace(/"/g, '&q
 /** The sparkle on the gold tooth (a four-pointed star; animated in show.css, still under reduced motion). */
 const twinkle = `<g class="twinkle" transform="translate(167 130)"><path d="M0-11L2.2-2.2L11 0L2.2 2.2L0 11L-2.2 2.2L-11 0L-2.2-2.2Z" fill="#fff"/><circle r="2.4" fill="#fff8d0"/></g>`;
 
-export const POSES = ['intro', 'correct', 'wrong', 'bomb', 'final', 'outro', 'idle'] as const;
+/** 'cheer' (both arms up, a jump: everyone right, the opening, the winner) and 'shock' (hair on end, jaw on the floor: the blast) are the big-moment poses. */
+export const POSES = ['intro', 'correct', 'wrong', 'bomb', 'final', 'outro', 'idle', 'cheer', 'shock'] as const;
 export type Pose = (typeof POSES)[number];
 
 const C = { blue: '#8EC5FF', blueDark: '#5E9BE0', emerald: '#00A35C', tangerine: '#FF8A00', gold: '#FFC83D', silver: '#E6E9EF', tan: '#E9A877', tanDark: '#C9855A' };
@@ -27,6 +28,8 @@ const ARMS: Record<Pose, string> = {
   bomb: arm('M105 190L70 210L78 160') + hand(80, 150) + arm('M195 190L230 210L222 160') + hand(220, 150) + mic(220, 138, 15),
   final: arm('M105 190L70 140L84 92') + hand(86, 92) + arm('M195 190L230 140L216 92') + hand(214, 92) + `<g class="envelope"><rect x="76" y="40" width="148" height="70" rx="6" fill="${C.gold}" stroke="#a07800" stroke-width="3"/><path d="M76 40l74 40 74-40" fill="none" stroke="#a07800" stroke-width="3"/><circle cx="150" cy="80" r="10" fill="#c0262d"/></g>`,
   outro: arm('M105 190L70 240L100 270') + hand(102, 270) + mic(102, 258, -15) + `<g class="wave">${arm('M195 190L240 140L250 90')}${hand(250, 86)}</g>`,
+  cheer: arm('M105 190L64 130L52 70') + hand(52, 66) + arm('M195 190L236 130L248 70') + hand(248, 66) + mic(248, 54, 12),
+  shock: arm('M105 190L54 170L40 120') + hand(40, 116) + arm('M195 190L246 170L260 120') + hand(260, 116) + mic(40, 104, -25),
   idle: arm('M105 190L80 250L110 280') + hand(112, 280) + mic(112, 268, -5) + arm('M195 190L235 200L190 210') + hand(186, 210) + `<rect x="196" y="203" width="16" height="12" rx="3" fill="${C.gold}"/>`,
 };
 
@@ -36,8 +39,8 @@ export function hostSvg(pose: Pose): string {
   const face =
     pose === 'wrong'
       ? `<path d="M130 112q20-10 40 0" stroke="#5a3a20" stroke-width="5" fill="none" stroke-linecap="round"/><g class="mouth"><path d="M134 140q16-8 32 0" stroke="#7a2a20" stroke-width="5" fill="none" stroke-linecap="round"/></g>`
-      : pose === 'bomb'
-        ? `<g class="mouth"><ellipse cx="150" cy="140" rx="12" ry="14" fill="#7a2a20"/></g><circle cx="135" cy="114" r="7" fill="#fff"/><circle cx="165" cy="114" r="7" fill="#fff"/><circle cx="135" cy="114" r="3" fill="#1b1b2f"/><circle cx="165" cy="114" r="3" fill="#1b1b2f"/>`
+      : pose === 'bomb' || pose === 'shock'
+        ? `<g class="mouth"><ellipse cx="150" cy="140" rx="12" ry="${pose === 'shock' ? 22 : 14}" fill="#7a2a20"/></g><circle cx="135" cy="114" r="7" fill="#fff"/><circle cx="165" cy="114" r="7" fill="#fff"/><circle cx="135" cy="114" r="3" fill="#1b1b2f"/><circle cx="165" cy="114" r="3" fill="#1b1b2f"/>`
         : `<circle cx="136" cy="114" r="5" fill="#1b1b2f"/><circle cx="164" cy="114" r="5" fill="#1b1b2f"/><g class="mouth"><path d="M124 132q26 26 52 0z" fill="#7a2a20"/><path d="M127 133q23 8 46 0v6q-23 7-46 0z" fill="#fff"/><rect x="156" y="133" width="7" height="6" fill="${C.gold}" class="glint"/></g>${twinkle}`;
   const brows = pose === 'wrong' ? '' : `<path class="brows" d="M126 100q10-8 20-2M154 98q10-6 20 2" stroke="#9aa0ab" stroke-width="5" fill="none" stroke-linecap="round"/>`;
   return `<svg class="host-char pose-${pose}" viewBox="0 0 320 440" role="img" aria-label="${HOST_NAME_HTML}, your host">

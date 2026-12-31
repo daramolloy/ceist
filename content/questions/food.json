@@ -86,17 +86,16 @@
     "category": "food",
     "difficulty": 1,
     "tone": "pub",
-    "question": "In which Dublin brewery is Guinness made?",
+    "question": "Which Irish drink is nicknamed 'the black stuff'?",
     "choices": [
-      "Smithfield",
-      "St James's Gate",
-      "Kilmainham",
-      "Phoenix Park"
+      "Guinness",
+      "Baileys",
+      "Jameson",
+      "Club Orange"
     ],
-    "answer": 1,
+    "answer": 0,
     "source": "https://en.wikipedia.org/wiki/Guinness",
-    "checked": true,
-    "note": "Home of the black stuff since 1759."
+    "checked": true
   },
   {
     "id": "food-007",
@@ -152,15 +151,15 @@
     "category": "food",
     "difficulty": 1,
     "tone": "family",
-    "question": "The Great Famine of the 1840s was caused by blight destroying which crop?",
+    "question": "Which grain is malted to make most Irish whiskey and beer?",
     "choices": [
-      "Potatoes",
-      "Turnips",
-      "Oats",
-      "Wheat"
+      "Barley",
+      "Rice",
+      "Maize",
+      "Rye"
     ],
     "answer": 0,
-    "source": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)",
+    "source": "https://en.wikipedia.org/wiki/Malt",
     "checked": true
   },
   {
@@ -297,15 +296,15 @@
     "category": "food",
     "difficulty": 1,
     "tone": "family",
-    "question": "What is the English for the Irish word 'arán'?",
+    "question": "Which Irish fizzy orange drink, introduced in 1930, is famous for its bits?",
     "choices": [
-      "Cheese",
-      "Bread",
-      "Apple",
-      "Butter"
+      "Fanta",
+      "Club Orange",
+      "Tango",
+      "Lucozade"
     ],
     "answer": 1,
-    "source": "https://www.teanglann.ie/en/fgb/ar%C3%A1n",
+    "source": "https://en.wikipedia.org/wiki/Club_(soft_drink)",
     "checked": true
   },
   {
@@ -524,7 +523,7 @@
     "category": "food",
     "difficulty": 2,
     "tone": "pub",
-    "question": "Old Bushmills Distillery, claiming a licence from 1608, is in which county?",
+    "question": "Old Bushmills Distillery, on the north coast, is in which county?",
     "choices": [
       "Tyrone",
       "Antrim",
@@ -1601,17 +1600,16 @@
     "category": "food",
     "difficulty": 2,
     "tone": "pub",
-    "question": "The word 'poitín' comes from the Irish for a small what?",
+    "question": "A 'snakebite' in the pub is lager mixed with what?",
     "choices": [
-      "Poet",
-      "Pint",
-      "Potato",
-      "Pot"
+      "Stout",
+      "Cider",
+      "Whiskey",
+      "Lemonade"
     ],
-    "answer": 3,
-    "source": "https://en.wikipedia.org/wiki/Poit%C3%ADn",
-    "checked": true,
-    "note": "Poitín was traditionally made in a small pot still."
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Snakebite_(drink)",
+    "checked": true
   },
   {
     "id": "food-101",
@@ -1698,15 +1696,15 @@
     "category": "food",
     "difficulty": 2,
     "tone": "family",
-    "question": "Saffron spice is made from the stigmas of which flower?",
+    "question": "Halloumi, the squeaky grilling cheese, comes originally from which island?",
     "choices": [
-      "Daffodil",
-      "Poppy",
-      "Tulip",
-      "Crocus"
+      "Sicily",
+      "Cyprus",
+      "Crete",
+      "Malta"
     ],
-    "answer": 3,
-    "source": "https://en.wikipedia.org/wiki/Saffron",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Halloumi",
     "checked": true
   },
   {
@@ -1794,15 +1792,15 @@
     "category": "food",
     "difficulty": 3,
     "tone": "pub",
-    "question": "Draught Guinness is served with nitrogen mixed with which other gas?",
+    "question": "A hot toddy is usually made with whiskey, hot water, lemon and which sweetener?",
     "choices": [
-      "Hydrogen",
-      "Carbon dioxide",
-      "Helium",
-      "Oxygen"
+      "Honey",
+      "Golden syrup",
+      "Treacle",
+      "Jam"
     ],
-    "answer": 1,
-    "source": "https://en.wikipedia.org/wiki/Guinness",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Hot_toddy",
     "checked": true
   },
   {
@@ -2018,15 +2016,15 @@
     "category": "food",
     "difficulty": 3,
     "tone": "family",
-    "question": "Caesar salad was invented in which country?",
+    "question": "Which country does Parmesan (Parmigiano Reggiano) cheese come from?",
     "choices": [
+      "France",
       "Spain",
-      "Mexico",
-      "United States",
-      "Italy"
+      "Italy",
+      "Greece"
     ],
-    "answer": 1,
-    "source": "https://en.wikipedia.org/wiki/Caesar_salad",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Parmesan",
     "checked": true
   },
   {
@@ -2162,15 +2160,15 @@
     "category": "food",
     "difficulty": 4,
     "tone": "family",
-    "question": "Barry's Tea was founded in Cork in which year?",
+    "question": "Crubeens, a traditional Irish snack, are boiled what?",
     "choices": [
-      "1861",
-      "1931",
-      "1951",
-      "1901"
+      "Pigs' feet",
+      "Sheep's heads",
+      "Cows' tongues",
+      "Chicken wings"
     ],
-    "answer": 3,
-    "source": "https://en.wikipedia.org/wiki/Barry%27s_Tea",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Crubeens",
     "checked": true
   },
   {

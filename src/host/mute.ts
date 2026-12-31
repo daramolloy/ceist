@@ -40,17 +40,20 @@ export function makeMuteButton(onToggle: () => void): { el: HTMLButtonElement; u
   const el = document.createElement('button');
   el.type = 'button';
   el.className = 'mute-btn';
+  el.dataset.nav = 'mute';
   el.addEventListener('click', (e) => {
     e.stopPropagation();
     onToggle();
-    el.blur(); // so Space/Enter go on driving the game, not this button
+    // a mouse click lets go of the focus, so Space/Enter go on driving the game; a remote's OK
+    // (detail 0: a key, not a pointer) keeps it, so the arrows carry on from here
+    if (e.detail > 0) el.blur();
   });
   const update = (muted: boolean) => {
     el.classList.toggle('muted', muted);
     el.setAttribute('aria-pressed', String(muted));
     el.setAttribute('aria-label', muteLabel(muted));
     el.title = muteLabel(muted);
-    el.innerHTML = muteIcon(muted);
+    el.innerHTML = muteIcon(muted) + '<kbd class="hint">M</kbd>';
   };
   return { el, update };
 }

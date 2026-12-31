@@ -822,15 +822,15 @@
     "category": "ireland",
     "difficulty": 3,
     "tone": "family",
-    "question": "How are uilleann pipes filled with air?",
+    "question": "Tory Island, an Irish-speaking island, lies off the coast of which county?",
     "choices": [
-      "By blowing through a mouthpiece",
-      "By turning a handle",
-      "By a foot pedal",
-      "By a bellows pumped with the elbow"
+      "Donegal",
+      "Galway",
+      "Kerry",
+      "Mayo"
     ],
-    "answer": 3,
-    "source": "https://en.wikipedia.org/wiki/Uilleann_pipes",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Tory_Island",
     "checked": true
   },
   {
@@ -1401,7 +1401,7 @@
     "category": "ireland",
     "difficulty": 4,
     "tone": "family",
-    "question": "In road bowling, played mainly in Cork and Armagh, what do players throw along the road?",
+    "question": "In Irish road bowling, what do players throw along the road?",
     "choices": [
       "A small metal ball",
       "A wooden disc",

@@ -1,6 +1,7 @@
 // Ceist! authoritative game engine. Pure: no I/O, the clock is passed in, all state
 // lives in `data` (plain JSON) so the Room Durable Object can persist and restore it.
 import type { Question } from '../src/shared/content';
+import { CHARACTER_IDS, castAssignments, castMember, isCharacter, RANDOM_PICK } from '../src/shared/cast/roster';
 import {
   AVATARS,
   MAX_PLAYERS,
@@ -9,6 +10,9 @@ import {
   ROUND_ORDER,
   DEFAULT_LEVEL,
   LEVEL_TIME_SCALE,
+  DEFAULT_PACE,
+  PACE_TIME_SCALE,
+  type Pace,
   type BuzzEventMsg,
   type ChoiceIndex,
   type ClientMessage,
@@ -56,6 +60,21 @@ export const VOICE_TIMING: Pick<Timing, VoicePhase> = {
 };
 export type VoicePhase = 'intro' | 'reveal' | 'scores' | 'explode';
 
+/**
+ * What the pace setting adds on top of the timing above (ms, times `timingScale`; docs/levels.md "Pace").
+ * `ready`: the breather between questions (after a reveal, or a bomb going off, before the next one
+ * opens; 0 = straight on). `reveal`/`scores`: added to those phases (negative = shorter; never below
+ * MIN_DWELL_MS, and the host screen only picks a line that fits the time left). The answering phases,
+ * the bomb fuse and the countdown drain are multiplied by PACE_TIME_SCALE (src/shared/protocol.ts).
+ */
+export const PACE_TIMING: Record<Pace, { ready: number; reveal: number; scores: number }> = {
+  relaxed: { ready: 3000, reveal: 2500, scores: 3000 },
+  normal: { ready: 1500, reveal: 0, scores: 0 },
+  snappy: { ready: 0, reveal: -500, scores: -2000 },
+};
+/** A reveal or scoreboard is never shorter than this (times `timingScale`), whatever the pace. */
+export const MIN_DWELL_MS = 3500;
+
 export const SCORING = {
   /** Right answer: base + bonus * (time left / time allowed). */
   fastest: { base: 500, bonus: 500 },
@@ -70,7 +89,7 @@ export const SCORING = {
 };
 export type Scoring = typeof SCORING;
 
-/** Questions per round (bomb: number of bombs). Default game is about 20-25 minutes with host chat. */
+/** Questions per round (bomb: number of bombs). A default game runs about 19 / 15 / 13 minutes of game clock at relaxed / normal / snappy pace (docs/levels.md, "Pace"). */
 export const DEFAULT_QUESTIONS_PER_ROUND: Record<RoundKind, number> = {
   fastest: 8,
   steal: 6,
@@ -85,6 +104,19 @@ export const DEFAULT_QUESTIONS_PER_ROUND: Record<RoundKind, number> = {
  * before the read. readUntil, the answer gate, the deadline and the fuse all move back by the hold.
  */
 export const BOMB_PASS_HOLD_MS = 3200;
+
+/**
+ * After a wrong (or no) answer in the bomb round the room shows the right answer this long (times
+ * `timingScale`; a `reveal` phase with the holder's result) before the retry question opens. The
+ * fuse does not burn meanwhile. Long enough with the voice on for a short "wrong" line (docs/levels.md,
+ * "Bomb round: the right answer").
+ */
+export const BOMB_WRONG_MS = { voice: 3000, plain: 2500 };
+
+/** Question ids the room remembers having asked (across "Play again" and the TV's own list), oldest first. */
+export const HISTORY_MAX = 800;
+/** When every question fitting a round has been seen, pick among this many of the longest-unseen ones. */
+const STALE_PICK = 8;
 
 /** Preferred difficulties per round; widened when the pool runs dry. */
 const DIFFICULTY: Record<RoundKind, number[]> = {
@@ -130,6 +162,8 @@ interface PlayerData {
   score: number;
   connected: boolean;
   token: string;
+  /** Cast member (roster.ts), unique in the room. Missing in rooms from before the cast (filled on restore). */
+  character?: string;
 }
 
 interface Live {
@@ -159,6 +193,18 @@ export interface EngineData {
   stealerId: string | null;
   bomb: { holderId: string; bombNumber: number; fuseAt: number } | null;
   rollover: number;
+  /**
+   * The question already picked to come next (from the round intro, a reveal, a breather, or a bomb
+   * question for its retry or pass), so the host can fetch its read-aloud clip early. Missing in older rooms.
+   */
+  upcoming?: string | null;
+  /** Paused since this time (every clock stops; see pause()). Missing = not paused. */
+  paused?: { at: number } | null;
+  /**
+   * Questions asked in this room, plus the host TV's own seen list, oldest first (at most HISTORY_MAX):
+   * new games avoid them until the pool runs dry. Missing in older rooms.
+   */
+  history?: string[];
 }
 
 export type Actor = { role: 'host' } | { role: 'play'; playerId: string } | { role: 'watch' };
@@ -223,7 +269,7 @@ export class Engine {
         v: 1,
         config,
         rng: config.seed,
-        settings: { pubMode: false, voice: true, level: DEFAULT_LEVEL, ...o.settings },
+        settings: { pubMode: false, voice: true, level: DEFAULT_LEVEL, pace: DEFAULT_PACE, ...o.settings },
         phase: 'lobby',
         roundIndex: -1,
         questionNumber: 0,
@@ -243,6 +289,13 @@ export class Engine {
 
   static restore(data: EngineData, questions: Question[]): Engine {
     data.settings.level ??= DEFAULT_LEVEL;
+    // rooms saved before the pace setting keep the timing they were started with
+    data.settings.pace ??= 'normal';
+    // rooms saved before the cast: everyone gets the stand-in the screens were already showing
+    if (data.players.some((p) => !isCharacter(p.character))) {
+      const cast = castAssignments(data.players);
+      for (const p of data.players) p.character = cast.get(p.id);
+    }
     return new Engine(data, questions);
   }
 
@@ -259,9 +312,28 @@ export class Engine {
   private get level() {
     return this.data.settings.level ?? DEFAULT_LEVEL;
   }
-  /** An answering-phase time, stretched for the level (child x2, teen x1.25). */
+  private get pace(): Pace {
+    return this.data.settings.pace ?? 'normal';
+  }
+  /** The answer-time factor: level (child x2, teen x1.25) times pace (relaxed x1.3, snappy x0.85). */
+  private get ansScale(): number {
+    return LEVEL_TIME_SCALE[this.level] * PACE_TIME_SCALE[this.pace];
+  }
+  /** An answering-phase time, stretched for the level and the pace. */
   private ans(k: 'fastest' | 'steal' | 'stealPick' | 'bomb' | 'pass' | 'countdown' | 'final'): number {
-    return Math.max(1, Math.round(this.t[k] * LEVEL_TIME_SCALE[this.level]));
+    return Math.max(1, Math.round(this.t[k] * this.ansScale));
+  }
+  /** A pace length (PACE_TIMING) in this room's time scale. */
+  private paceMs(k: 'ready' | 'reveal' | 'scores'): number {
+    return Math.round(PACE_TIMING[this.pace][k] * (this.data.config.readScale ?? 1));
+  }
+  /** Reveal and scoreboard: the talked-over length plus the pace's extra dwell. */
+  private dwell(k: 'reveal' | 'scores'): number {
+    const base = this.talk(k);
+    const extra = this.paceMs(k);
+    if (extra >= 0) return base + extra;
+    // shorter at a snappy pace, but never below the floor (nor longer than it would have been)
+    return Math.min(base, Math.max(base + extra, Math.round(MIN_DWELL_MS * (this.data.config.readScale ?? 1))));
   }
   private get kind(): RoundKind | null {
     return this.data.roundIndex >= 0 ? this.data.config.rounds[this.data.roundIndex] : null;
@@ -277,7 +349,7 @@ export class Engine {
 
   // -------------------------------------------------------------- players
 
-  join(rawName: string, avatar: string, _now: number): JoinResult {
+  join(rawName: string, avatar: string, _now: number, character?: string): JoinResult {
     const d = this.data;
     if (d.players.length >= MAX_PLAYERS) return fail('room_full', `The room is full (${MAX_PLAYERS} players).`);
     let name = cleanName(rawName);
@@ -292,7 +364,46 @@ export class Engine {
     }
     const p: PlayerData = { id: `p${d.nextPlayer++}`, name, avatar, score: 0, connected: true, token: randomToken() };
     d.players.push(p);
+    // the character they asked for (their last pick) when it is free, else a stand-in they can change in the lobby
+    const free = this.freeCharacters();
+    p.character = character && free.includes(character) ? character : castAssignments(d.players).get(p.id);
     return { ok: true, playerId: p.id, token: p.token };
+  }
+
+  /** Characters nobody in the room plays. */
+  private freeCharacters(except?: PlayerData): string[] {
+    const used = new Set(this.data.players.filter((p) => p !== except && p.character).map((p) => p.character));
+    return CHARACTER_IDS.filter((c) => !used.has(c));
+  }
+
+  /**
+   * A phone picks its character (lobby or game over). 'random' = any free one but their own. A
+   * character a connected player has is refused; a disconnected player's is swapped for the picker's.
+   */
+  private pick(p: PlayerData, want: string): ApplyResult {
+    const d = this.data;
+    if (d.phase !== 'lobby' && d.phase !== 'over') return fail('wrong_phase', 'Pick your character before the game starts.');
+    if (want === RANDOM_PICK) {
+      const free = this.freeCharacters().filter((c) => c !== p.character);
+      if (!free.length) return fail('character_taken', 'Everyone is taken! Keep the one you have.');
+      p.character = free[Math.floor(Math.random() * free.length)];
+      return { ok: true };
+    }
+    if (!isCharacter(want)) return fail('bad_character', 'Pick a character from the list.');
+    if (p.character === want) return { ok: true };
+    const holder = d.players.find((o) => o !== p && o.character === want);
+    if (holder?.connected) return fail('character_taken', `${holder.name} is ${castMember(want)?.name ?? 'that one'}. Pick another!`);
+    if (holder) holder.character = p.character;
+    p.character = want;
+    return { ok: true };
+  }
+
+  /** A phone leaves for good (lobby only): the seat and the character are free again. */
+  private leave(p: PlayerData): ApplyResult {
+    const d = this.data;
+    if (d.phase !== 'lobby') return fail('wrong_phase', 'You can only leave in the lobby.');
+    d.players = d.players.filter((o) => o !== p);
+    return { ok: true };
   }
 
   rejoin(playerId: string, token: string, now: number): JoinResult {
@@ -306,33 +417,39 @@ export class Engine {
     const p = this.player(playerId);
     if (!p) return;
     p.connected = connected;
-    // a player dropping out may mean everyone left has answered
-    if (!connected && this.data.phase === 'question' && this.allAnswered()) this.closeQuestion(now);
+    // a player dropping out may mean everyone left has answered (while paused: checked on resume)
+    if (!connected && !this.data.paused && this.data.phase === 'question' && this.allAnswered()) this.closeQuestion(now);
   }
 
   // -------------------------------------------------------------- messages
 
   apply(actor: Actor, msg: ClientMessage, now: number): ApplyResult {
     const d = this.data;
-    if (msg.type === 'start' || msg.type === 'next' || msg.type === 'settings') {
+    if (msg.type === 'start' || msg.type === 'next' || msg.type === 'settings' || msg.type === 'pause') {
       if (actor.role !== 'host') return fail('not_host', 'Only the host screen can do that.');
+      if (msg.type === 'pause') return this.pause(msg.on, now);
       if (msg.type === 'settings') {
-        // the level can only change between games (lobby, or the end screen before "play again")
-        const level = msg.level && (d.phase === 'lobby' || d.phase === 'over') ? msg.level : this.level;
-        d.settings = { pubMode: msg.pubMode, voice: msg.voice, level };
+        // the level and pace can only change between games (lobby, or the end screen before "play again")
+        const between = d.phase === 'lobby' || d.phase === 'over';
+        const level = msg.level && between ? msg.level : this.level;
+        const pace = msg.pace && between ? msg.pace : this.pace;
+        d.settings = { pubMode: msg.pubMode, voice: msg.voice, level, pace };
         return { ok: true };
       }
       if (msg.type === 'start') {
         if (d.phase !== 'lobby' && d.phase !== 'over') return fail('wrong_phase', 'The game is already running.');
         if (d.players.length === 0) return fail('not_enough_players', 'Wait for someone to join.');
+        if (msg.seen) this.rememberSeen(msg.seen);
         this.newGame(now);
         return { ok: true };
       }
+      if (d.paused) return fail('paused', 'The game is paused.');
       return this.next(now);
     }
     if (actor.role !== 'play') return fail('not_joined', 'Join the game first.');
     const p = this.player(actor.playerId);
     if (!p) return fail('not_joined', 'Join the game first.');
+    if (d.paused && msg.type !== 'join' && msg.type !== 'rejoin') return fail('paused', 'The game is paused. Hang on!');
     switch (msg.type) {
       case 'buzz':
         if (d.phase === 'question' && d.live && now < d.live.startedAt) return fail('too_early', 'Listen to the question first!');
@@ -343,6 +460,10 @@ export class Engine {
         return this.steal(p, msg.targetId, now);
       case 'pass':
         return this.pass(p, msg.targetId, now);
+      case 'pick':
+        return this.pick(p, msg.character);
+      case 'leave':
+        return this.leave(p);
       case 'join':
       case 'rejoin':
         return fail('already_joined', 'You are already in.');
@@ -357,12 +478,61 @@ export class Engine {
       case 'over':
         return fail('wrong_phase', 'Nothing to skip.');
       case 'question':
-        this.closeQuestion(now);
+        // a skip: in the bomb round straight to the retry, without the right-answer flash
+        this.closeQuestion(now, true);
         break;
       default:
-        this.onDeadline(now);
+        // a skip from a reveal or a blast goes straight to the next question: no breather
+        this.onDeadline(now, true);
     }
     return { ok: true };
+  }
+
+  /**
+   * Pause or resume (host). Paused, nothing fires (nextWake is null) and players can do nothing; on
+   * resume every clock moves on by the paused time: the deadline, the read-aloud gate and the
+   * question's start (so speed bonuses and the countdown drain are as if no time passed), each locked
+   * answer's time, and the bomb fuse.
+   */
+  private pause(on: boolean, now: number): ApplyResult {
+    const d = this.data;
+    if (on) {
+      if (d.phase === 'lobby' || d.phase === 'over') return fail('wrong_phase', 'Nothing to pause.');
+      if (!d.paused) d.paused = { at: now };
+      return { ok: true };
+    }
+    if (!d.paused) return { ok: true };
+    const by = Math.max(0, now - d.paused.at);
+    d.paused = null;
+    if (d.deadline != null) d.deadline += by;
+    if (d.live) {
+      d.live.startedAt += by;
+      for (const a of Object.values(d.live.answers)) a.at += by;
+    }
+    if (d.bomb) d.bomb.fuseAt += by;
+    // someone who dropped out while paused may have been the last one still to answer
+    if (d.phase === 'question' && this.allAnswered()) this.closeQuestion(now);
+    return { ok: true };
+  }
+
+  /** Adds the host TV's seen list (oldest first) to the room's history, under what the room asked itself. */
+  private rememberSeen(ids: string[]) {
+    const d = this.data;
+    const known = ids.filter((id) => this.qById.has(id));
+    const merged = [...known, ...(d.history ?? [])];
+    // keep each id at its latest place
+    const last = new Map(merged.map((id, i) => [id, i]));
+    d.history = merged.filter((id, i) => last.get(id) === i).slice(-HISTORY_MAX);
+  }
+
+  /** A question was asked: it moves to the newest end of the history. */
+  private remember(id: string) {
+    const d = this.data;
+    const h = (d.history ??= []);
+    const i = h.indexOf(id);
+    if (i >= 0) h.splice(i, 1);
+    h.push(id);
+    if (h.length > HISTORY_MAX) h.splice(0, h.length - HISTORY_MAX);
   }
 
   private answer(p: PlayerData, questionId: string, choice: ChoiceIndex, now: number): ApplyResult {
@@ -403,6 +573,7 @@ export class Engine {
   /** Earliest time the engine needs `tick` (includes the secret fuse). */
   nextWake(): number | null {
     const d = this.data;
+    if (d.paused) return null;
     const times = [d.deadline, d.bomb && (d.phase === 'question' || d.phase === 'pass') ? d.bomb.fuseAt : null].filter(
       (x): x is number => x != null,
     );
@@ -423,7 +594,7 @@ export class Engine {
     return changed;
   }
 
-  private onDeadline(now: number) {
+  private onDeadline(now: number, skip = false) {
     const d = this.data;
     switch (d.phase) {
       case 'intro':
@@ -444,12 +615,23 @@ export class Engine {
         break;
       }
       case 'reveal':
-        if (d.questionNumber < this.count()) this.askQuestion(now, true);
-        else this.endRound(now);
+        if (this.kind === 'bomb') {
+          // the right answer after a wrong one (BOMB_WRONG_MS): the same holder gets a new question.
+          // The fuse was moved on by the whole flash; a skip takes back what it cut short.
+          if (d.deadline != null && d.deadline > now) d.bomb!.fuseAt -= d.deadline - now;
+          this.askQuestion(now);
+        } else if (d.questionNumber >= this.count()) this.endRound(now);
+        else if (!skip && this.paceMs('ready') > 0) this.ready(now);
+        else this.askQuestion(now, true);
         break;
       case 'explode':
-        if (d.bomb!.bombNumber < this.count()) this.newBomb(now);
-        else this.endRound(now);
+        if (d.bomb!.bombNumber >= this.count()) this.endRound(now);
+        else if (!skip && this.paceMs('ready') > 0) this.ready(now);
+        else this.newBomb(now);
+        break;
+      case 'ready':
+        if (this.kind === 'bomb') this.newBomb(now);
+        else this.askQuestion(now);
         break;
       case 'scores':
         if (d.roundIndex + 1 < d.config.rounds.length) this.intro(d.roundIndex + 1, now);
@@ -469,18 +651,36 @@ export class Engine {
     for (const p of d.players) p.score = 0;
     d.used = [];
     d.rollover = 0;
+    d.paused = null;
     this.intro(0, now);
   }
 
   private intro(index: number, now: number) {
     const d = this.data;
-    Object.assign(d, { phase: 'intro', roundIndex: index, questionNumber: 0, live: null, results: null, stealerId: null, bomb: null, rollover: 0 });
+    Object.assign(d, { phase: 'intro', roundIndex: index, questionNumber: 0, live: null, results: null, stealerId: null, bomb: null, rollover: 0, upcoming: null });
     d.deadline = now + this.talk('intro');
+    // the round's first question, picked now so the host can load its read-aloud during the intro
+    d.upcoming = this.pickQuestion(this.kind!).id;
   }
 
   private beginRound(now: number) {
     if (this.kind === 'bomb') this.newBomb(now);
     else this.askQuestion(now, true);
+  }
+
+  /**
+   * The breather before the next question (or the next bomb): its number and category are shown, the
+   * question itself is picked now and opens at the deadline (or on the host's Next).
+   */
+  private ready(now: number) {
+    const d = this.data;
+    d.upcoming = this.upcomingQuestion().id;
+    d.questionNumber = this.kind === 'bomb' ? d.bomb!.bombNumber + 1 : d.questionNumber + 1;
+    d.phase = 'ready';
+    d.live = null;
+    d.results = null;
+    d.stealerId = null;
+    d.deadline = now + this.paceMs('ready');
   }
 
   private newBomb(now: number) {
@@ -494,10 +694,8 @@ export class Engine {
       const i = order.findIndex((p) => p.id === prev.holderId);
       holder = order[(i + 1) % order.length];
     }
-    // the fuse stretches with the level like the answer timers; reading time never burns it (see askQuestion)
-    const fuse = Math.round(
-      (d.config.fuseMs ?? this.t.fuseMin + nextRandom(d) * (this.t.fuseMax - this.t.fuseMin)) * LEVEL_TIME_SCALE[this.level],
-    );
+    // the fuse stretches with the level and pace like the answer timers; reading time never burns it (see askQuestion)
+    const fuse = Math.round((d.config.fuseMs ?? this.t.fuseMin + nextRandom(d) * (this.t.fuseMax - this.t.fuseMin)) * this.ansScale);
     d.bomb = { holderId: holder.id, bombNumber: (prev?.bombNumber ?? 0) + 1, fuseAt: now + fuse };
     d.questionNumber = d.bomb.bombNumber;
     d.results = null;
@@ -511,7 +709,13 @@ export class Engine {
   private askQuestion(now: number, count = false, passed = false) {
     const d = this.data;
     const kind = this.kind!;
-    const q = this.pickQuestion(kind);
+    // usually picked ahead (intro, reveal, breather, the bomb question before); a breather also counted it
+    const q = this.upcomingQuestion();
+    d.upcoming = null;
+    d.used.push(q.id);
+    this.remember(q.id);
+    // the bomb round can need another question any moment (a retry or a pass): have it ready
+    if (kind === 'bomb') d.upcoming = this.pickQuestion(kind).id;
     if (count) d.questionNumber++;
     const limit = this.ans(kind);
     // read aloud: Timmy reads first; answers open, and every clock starts, at readUntil
@@ -530,30 +734,54 @@ export class Engine {
     if (kind !== 'bomb') d.results = null;
   }
 
+  /** The question picked ahead, if it is still fine to ask (pub mode may have been turned off since), else a new pick. */
+  private upcomingQuestion(): Question {
+    const d = this.data;
+    const up = d.upcoming ? this.qById.get(d.upcoming) : undefined;
+    if (up && this.tonedPool().includes(up) && !d.used.includes(up.id)) return up;
+    return this.pickQuestion(this.kind!);
+  }
+
+  /** The questions this game draws from: its level, and its tones (pub mode only exists at the adult level). */
+  private tonedPool(): Question[] {
+    const d = this.data;
+    const level = this.level;
+    // child and teen games are family tone from their own bank
+    const tones = level === 'adult' && d.settings.pubMode ? ['family', 'pub'] : ['family'];
+    const toned = this.questions.filter((q) => tones.includes(q.tone) && (q.level ?? 'adult') === level);
+    // no questions at this level yet (bank not written): play the adult family bank rather than nothing
+    return toned.length ? toned : this.questions.filter((q) => q.tone === 'family' && (q.level ?? 'adult') === 'adult');
+  }
+
+  /**
+   * A question for a round of `kind`: never one already asked this game, and not one this room or TV
+   * has asked before (`history`) while any unseen one is left. Order of preference: unseen at the round's
+   * difficulties, unseen one difficulty either side, any unseen; then (all seen) the longest-unseen at the
+   * round's difficulties, the longest-unseen of any difficulty; only when the whole pool was asked this
+   * game does a question come back within the game.
+   * Picking does not mark it used: askQuestion does, when it is actually asked.
+   */
   private pickQuestion(kind: RoundKind): Question {
     const d = this.data;
     const used = new Set(d.used);
-    const level = this.level;
-    // pub mode only exists at the adult level; child and teen games are family tone from their own bank
-    const tones = level === 'adult' && d.settings.pubMode ? ['family', 'pub'] : ['family'];
-    const pick = (lv: string) => this.questions.filter((q) => tones.includes(q.tone) && (q.level ?? 'adult') === lv);
-    let toned = pick(level);
-    // no questions at this level yet (bank not written): play the adult family bank rather than nothing
-    if (!toned.length) toned = this.questions.filter((q) => q.tone === 'family' && (q.level ?? 'adult') === 'adult');
-    const pools = [
-      toned.filter((q) => !used.has(q.id) && DIFFICULTY[kind].includes(q.difficulty)),
-      toned.filter((q) => !used.has(q.id)),
-    ];
+    const toned = this.tonedPool();
+    const age = new Map((d.history ?? []).map((id, i) => [id, i]));
+    const want = DIFFICULTY[kind];
+    const fits = (q: Question) => want.includes(q.difficulty);
+    const near = (q: Question) => want.some((w) => Math.abs(w - q.difficulty) <= 1);
+    const open = toned.filter((q) => !used.has(q.id));
+    const fresh = open.filter((q) => !age.has(q.id));
+    const stale = open.filter((q) => age.has(q.id)).sort((a, b) => age.get(a.id)! - age.get(b.id)!);
+    const oldest = (qs: Question[]) => qs.slice(0, Math.min(STALE_PICK, Math.max(1, Math.ceil(qs.length / 4))));
+    const pools = [fresh.filter(fits), fresh.filter(near), fresh, oldest(stale.filter(fits)), oldest(stale)];
     let pool = pools.find((p) => p.length);
     if (!pool) {
-      // bank exhausted: start reusing, but not the question just asked
+      // the whole pool asked this game: start reusing, but not the question just asked
       d.used = d.used.slice(-1);
       pool = toned.filter((q) => !d.used.includes(q.id));
       if (!pool.length) pool = toned.length ? toned : this.questions;
     }
-    const q = pool[Math.floor(nextRandom(d) * pool.length)];
-    d.used.push(q.id);
-    return q;
+    return pool[Math.floor(nextRandom(d) * pool.length)];
   }
 
   private allAnswered(): boolean {
@@ -564,7 +792,8 @@ export class Engine {
     return live.length > 0 && live.every((p) => d.live!.answers[p.id]);
   }
 
-  private closeQuestion(now: number) {
+  /** `skip` = the host's Next: in the bomb round a miss goes straight to the retry, with no right-answer flash. */
+  private closeQuestion(now: number, skip = false) {
     const d = this.data;
     const live = d.live!;
     const q = this.qById.get(live.questionId)!;
@@ -607,6 +836,13 @@ export class Engine {
         d.phase = 'pass';
         d.deadline = now + this.ans('pass');
         d.live = { questionId: q.id, startedAt: now, readMs: 0, limit: this.ans('pass'), answers: {} };
+      } else if (!right && !skip) {
+        // wrong, or no answer: show the right one for a moment (a reveal with the holder's result),
+        // then the same holder gets a new question (onDeadline). The fuse does not burn meanwhile.
+        const ms = this.bombWrongMs();
+        d.phase = 'reveal';
+        d.deadline = now + ms;
+        d.bomb!.fuseAt += ms;
       } else {
         d.bomb!.holderId = holder;
         this.askQuestion(now);
@@ -614,6 +850,8 @@ export class Engine {
       }
       return;
     }
+    // more to come in this round: pick the next question now, so the host can load its read-aloud
+    if (d.questionNumber < this.count()) d.upcoming = this.upcomingQuestion().id;
     if (kind === 'steal') {
       const fastest = results
         .filter((r) => r.correct)
@@ -628,7 +866,7 @@ export class Engine {
       }
     }
     d.phase = 'reveal';
-    d.deadline = now + this.talk('reveal');
+    d.deadline = now + this.dwell('reveal');
   }
 
   private doSteal(stealer: PlayerData, target: PlayerData, now: number) {
@@ -642,7 +880,13 @@ export class Engine {
     d.results = { ...d.results!, steal };
     d.stealerId = null;
     d.phase = 'reveal';
-    d.deadline = now + this.talk('reveal');
+    d.deadline = now + this.dwell('reveal');
+  }
+
+  /** The right-answer flash after a wrong bomb answer, in this room's time scale. */
+  private bombWrongMs(): number {
+    const ms = this.data.settings.voice ? BOMB_WRONG_MS.voice : BOMB_WRONG_MS.plain;
+    return Math.max(1, Math.round(ms * (this.data.config.readScale ?? 1)));
   }
 
   private explode(at: number) {
@@ -650,17 +894,24 @@ export class Engine {
     const p = this.player(d.bomb!.holderId)!;
     const delta = this.addScore(p, -this.s.bomb.explode);
     d.results = { perPlayer: [], explosion: { playerId: p.id, delta } };
+    // it went off mid-question: the blast screen shows that question's answer (after a right answer,
+    // in the pass phase, there is nothing left to tell)
+    const q = d.phase === 'question' && d.live ? this.qById.get(d.live.questionId) : undefined;
+    if (q) Object.assign(d.results, { questionId: q.id, answer: q.answer });
     d.live = null;
     d.phase = 'explode';
     d.deadline = at + this.talk('explode');
+    // the next bomb's first question stays picked (unless this was the last bomb)
+    if (d.bomb!.bombNumber >= this.count()) d.upcoming = null;
   }
 
   private endRound(now: number) {
     const d = this.data;
+    d.upcoming = null;
     d.phase = 'scores';
     d.results = { perPlayer: [], standings: this.standings() };
     d.live = null;
-    d.deadline = now + this.talk('scores');
+    d.deadline = now + this.dwell('scores');
   }
 
   private gameOver() {
@@ -682,8 +933,8 @@ export class Engine {
 
   // -------------------------------------------------------------- view
 
-  /** The state frame for one connection (pass the player id for a phone). */
-  view(now: number, forPlayerId?: string): StateMsg {
+  /** The state frame for one connection (pass the player id for a phone; `forHost` for the host screen). */
+  view(now: number, forPlayerId?: string, forHost = false): StateMsg {
     const d = this.data;
     const kind = this.kind;
     const msg: StateMsg = {
@@ -699,12 +950,14 @@ export class Engine {
             questionCount: this.count(),
           }
         : null,
-      players: d.players.map(({ id, name, avatar, score, connected }) => ({ id, name, avatar, score, connected })),
+      players: d.players.map(({ id, name, avatar, score, connected, character }) => ({ id, name, avatar, score, connected, ...(character ? { character } : {}) })),
       now,
       settings: { ...d.settings },
     };
-    const qid = d.live?.questionId ?? (d.phase !== 'explode' ? d.results?.questionId : undefined);
-    const q = qid && (d.phase === 'question' || d.phase === 'steal' || d.phase === 'pass' || d.phase === 'reveal') ? this.qById.get(qid) : undefined;
+    // a blast shows the question it interrupted, with its answer (explode() only keeps one then)
+    const qid = d.live?.questionId ?? d.results?.questionId;
+    const shown = d.phase === 'question' || d.phase === 'steal' || d.phase === 'pass' || d.phase === 'reveal' || d.phase === 'explode';
+    const q = qid && shown ? this.qById.get(qid) : undefined;
     if (q) {
       msg.question = { id: q.id, category: q.category, difficulty: q.difficulty, question: q.question, choices: [...q.choices] };
       if (q.emoji) msg.question.emoji = [...q.emoji];
@@ -726,6 +979,16 @@ export class Engine {
     if (d.phase === 'question' && d.live && kind === 'countdown')
       msg.value = { max: this.s.countdown.max, min: this.s.countdown.min, startedAt: d.live.startedAt };
     if (d.phase === 'question' && kind === 'final') msg.pot = this.pot();
+    if (d.phase === 'ready') {
+      const up = d.upcoming ? this.qById.get(d.upcoming) : undefined;
+      msg.upNext = { category: up?.category ?? '' };
+    }
+    if (d.paused) msg.paused = { since: d.paused.at };
+    // the host screen alone hears which question comes next, and only when it will be read aloud
+    if (forHost && d.upcoming && d.settings.voice) {
+      const up = this.qById.get(d.upcoming);
+      if (up?.readMs && up.readMs > 0) msg.nextQuestionId = up.id;
+    }
     return msg;
   }
 }

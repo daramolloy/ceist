@@ -1,5 +1,6 @@
 // Room Durable Object: one per room code. Holds the authoritative Engine, persists it to
-// the object's SQLite-backed storage after every change, drives timers with an alarm,
+// the object's SQLite-backed storage after every change (a pause too, so it survives a restart:
+// a paused engine has no wake time, so only the idle-expiry alarm is set), drives timers with an alarm,
 // and expires the room (wipes all storage) after 2 hours without client activity.
 import { DurableObject } from 'cloudflare:workers';
 import type { Question } from '../src/shared/content';
@@ -110,7 +111,7 @@ export class Room extends DurableObject<Env> {
     if (msg.type === 'join' || msg.type === 'rejoin') {
       if (att.role !== 'play') return this.err(ws, 'bad_message', 'Only phones join.');
       if (att.playerId) return this.err(ws, 'already_joined', 'You are already in.');
-      const r = msg.type === 'join' ? this.engine.join(msg.name, msg.avatar, now) : this.engine.rejoin(msg.playerId, msg.token, now);
+      const r = msg.type === 'join' ? this.engine.join(msg.name, msg.avatar, now, msg.character) : this.engine.rejoin(msg.playerId, msg.token, now);
       if (!r.ok) {
         this.err(ws, r.error.code, r.error.msg);
         if (ticked) await this.changed(now);
@@ -137,6 +138,8 @@ export class Room extends DurableObject<Env> {
     const r = this.engine.apply(actor, msg, now);
     if (!r.ok) this.err(ws, r.error.code, r.error.msg);
     else for (const ev of r.events ?? []) this.broadcastRaw(ev);
+    // a phone that left is a spectator now (it can join again)
+    if (r.ok && msg.type === 'leave') ws.serializeAttachment({ role: 'play' } satisfies Attachment);
     // buzzes and refused messages change nothing worth saving (unless a timer just fired)
     if (r.ok && msg.type !== 'buzz') await this.changed(now);
     else if (ticked) await this.changed(now);
@@ -194,12 +197,18 @@ export class Room extends DurableObject<Env> {
     await this.ctx.storage.setAlarm(wake != null ? Math.min(wake, expiry) : expiry);
   }
 
+  /** The clock to tick down to: none while paused (the screens freeze theirs at state.paused.since). */
+  private tickDeadline(): number | null {
+    const d = this.engine?.data;
+    return d && !d.paused ? d.deadline : null;
+  }
+
   private ensureTicker() {
-    const deadline = this.engine?.data.deadline ?? null;
+    const deadline = this.tickDeadline();
     if (deadline == null || this.ctx.getWebSockets().length === 0) return this.stopTicker();
     if (this.ticker) return;
     this.ticker = setInterval(() => {
-      const d = this.engine?.data.deadline ?? null;
+      const d = this.tickDeadline();
       if (d == null || this.ctx.getWebSockets().length === 0) return this.stopTicker();
       this.broadcastRaw({ type: 'tick', msLeft: Math.max(0, d - Date.now()) });
     }, 1000);
@@ -227,7 +236,7 @@ export class Room extends DurableObject<Env> {
   private sendState(ws: WebSocket, now: number) {
     if (!this.engine || !this.meta) return;
     const att = ws.deserializeAttachment() as Attachment;
-    const state = this.engine.view(now, att.role === 'play' ? att.playerId : undefined);
+    const state = this.engine.view(now, att.role === 'play' ? att.playerId : undefined, att.role === 'host');
     state.code = this.meta.code;
     this.send(ws, state);
   }

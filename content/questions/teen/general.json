@@ -447,15 +447,15 @@
     "category": "general",
     "difficulty": 2,
     "tone": "family",
-    "question": "Which is the hardest natural substance?",
+    "question": "How many bones are there in a typical adult human body?",
     "choices": [
-      "Diamond",
-      "Gold",
-      "Granite",
-      "Iron"
+      "186",
+      "206",
+      "256",
+      "306"
     ],
-    "answer": 0,
-    "source": "https://en.wikipedia.org/wiki/Diamond",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Human_skeleton",
     "checked": true
   },
   {
@@ -668,15 +668,15 @@
     "category": "general",
     "difficulty": 2,
     "tone": "family",
-    "question": "Which family of instruments does the trumpet belong to?",
+    "question": "At what temperature in degrees Fahrenheit does water freeze?",
     "choices": [
-      "Woodwind",
-      "Strings",
-      "Brass",
-      "Percussion"
+      "0",
+      "32",
+      "100",
+      "212"
     ],
-    "answer": 2,
-    "source": "https://en.wikipedia.org/wiki/Trumpet",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Fahrenheit",
     "checked": true
   },
   {
@@ -685,15 +685,15 @@
     "category": "general",
     "difficulty": 2,
     "tone": "family",
-    "question": "Which is the largest organ of the human body?",
+    "question": "Which detective, created by Agatha Christie, is famous for his moustache and his 'little grey cells'?",
     "choices": [
-      "Skin",
-      "Liver",
-      "Brain",
-      "Lungs"
+      "Sherlock Holmes",
+      "Hercule Poirot",
+      "Inspector Morse",
+      "Father Brown"
     ],
-    "answer": 0,
-    "source": "https://en.wikipedia.org/wiki/Human_skin",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Hercule_Poirot",
     "checked": true
   },
   {
@@ -787,15 +787,15 @@
     "category": "general",
     "difficulty": 3,
     "tone": "family",
-    "question": "How many keys does a standard modern piano have?",
+    "question": "How many seconds are there in one hour?",
     "choices": [
-      "88",
-      "76",
-      "96",
-      "64"
+      "600",
+      "1,200",
+      "3,600",
+      "6,000"
     ],
-    "answer": 0,
-    "source": "https://en.wikipedia.org/wiki/Piano",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Hour",
     "checked": true
   },
   {
@@ -957,15 +957,15 @@
     "category": "general",
     "difficulty": 3,
     "tone": "family",
-    "question": "How many lines are there on a musical stave?",
+    "question": "Which Italian city is famous for its canals and gondolas?",
     "choices": [
-      "Five",
-      "Four",
-      "Six",
-      "Seven"
+      "Rome",
+      "Florence",
+      "Venice",
+      "Milan"
     ],
-    "answer": 0,
-    "source": "https://en.wikipedia.org/wiki/Staff_(music)",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Venice",
     "checked": true
   },
   {
@@ -974,15 +974,15 @@
     "category": "general",
     "difficulty": 3,
     "tone": "family",
-    "question": "Which blood group is known as the universal donor for red cells?",
+    "question": "Which artist painted the Mona Lisa?",
     "choices": [
-      "AB positive",
-      "A positive",
-      "O negative",
-      "B negative"
+      "Michelangelo",
+      "Leonardo da Vinci",
+      "Raphael",
+      "Vincent van Gogh"
     ],
-    "answer": 2,
-    "source": "https://en.wikipedia.org/wiki/Blood_type",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Mona_Lisa",
     "checked": true
   },
   {
@@ -1042,15 +1042,15 @@
     "category": "general",
     "difficulty": 3,
     "tone": "family",
-    "question": "The Rubik's Cube was invented in which country?",
+    "question": "Which language has the most native speakers in the world?",
     "choices": [
-      "Japan",
-      "Germany",
-      "Hungary",
-      "Russia"
+      "English",
+      "Spanish",
+      "Hindi",
+      "Mandarin Chinese"
     ],
-    "answer": 2,
-    "source": "https://en.wikipedia.org/wiki/Rubik's_Cube",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/List_of_languages_by_number_of_native_speakers",
     "checked": true
   },
   {
@@ -1399,15 +1399,15 @@
     "category": "general",
     "difficulty": 4,
     "tone": "family",
-    "question": "In music, what does the term \"forte\" tell a player to do?",
+    "question": "What is the only even prime number?",
     "choices": [
-      "Play softly",
-      "Play quickly",
-      "Play slowly",
-      "Play loudly"
+      "0",
+      "2",
+      "4",
+      "8"
     ],
-    "answer": 3,
-    "source": "https://en.wikipedia.org/wiki/Dynamics_(music)",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Prime_number",
     "checked": true
   },
   {

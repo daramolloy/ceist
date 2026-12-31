@@ -225,7 +225,7 @@
     "category": "places",
     "difficulty": 1,
     "tone": "family",
-    "question": "The Curragh, home of the Irish Derby, is in which county?",
+    "question": "The Curragh, the famous racecourse and plain, is in which county?",
     "choices": [
       "Meath",
       "Laois",
@@ -327,17 +327,16 @@
     "category": "places",
     "difficulty": 2,
     "tone": "pub",
-    "question": "In which Cork town can you visit the Jameson distillery's old home?",
+    "question": "Which Dublin quarter on the south bank of the Liffey is famous for its pubs and nightlife?",
     "choices": [
-      "Fermoy",
-      "Bandon",
-      "Mallow",
-      "Midleton"
+      "Smithfield",
+      "Temple Bar",
+      "Stoneybatter",
+      "Rathmines"
     ],
-    "answer": 3,
-    "source": "https://en.wikipedia.org/wiki/Midleton",
-    "checked": true,
-    "note": "The Jameson Experience is there."
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Temple_Bar,_Dublin",
+    "checked": true
   },
   {
     "id": "places-021",
@@ -395,17 +394,16 @@
     "category": "places",
     "difficulty": 2,
     "tone": "family",
-    "question": "Which West Cork town is famous for its black pudding?",
+    "question": "Ennis is the county town of which county?",
     "choices": [
-      "Bantry",
-      "Macroom",
-      "Clonakilty",
-      "Skibbereen"
+      "Limerick",
+      "Galway",
+      "Clare",
+      "Tipperary"
     ],
     "answer": 2,
-    "source": "https://en.wikipedia.org/wiki/Clonakilty",
-    "checked": true,
-    "note": "Clonakilty black pudding is known worldwide."
+    "source": "https://en.wikipedia.org/wiki/Ennis",
+    "checked": true
   },
   {
     "id": "places-025",
@@ -803,17 +801,16 @@
     "category": "places",
     "difficulty": 3,
     "tone": "family",
-    "question": "In which year was the Battle of Kinsale, ending in defeat for the Gaelic Irish and Spanish?",
+    "question": "The Burren, famous for its bare limestone pavements, is mainly in which county?",
     "choices": [
-      "1641",
-      "1690",
-      "1588",
-      "1601"
+      "Clare",
+      "Galway",
+      "Kerry",
+      "Limerick"
     ],
-    "answer": 3,
-    "source": "https://en.wikipedia.org/wiki/Battle_of_Kinsale",
-    "checked": true,
-    "note": "It led to the Flight of the Earls."
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/The_Burren",
+    "checked": true
   },
   {
     "id": "places-049",
@@ -837,34 +834,32 @@
     "category": "places",
     "difficulty": 3,
     "tone": "family",
-    "question": "Birr Castle, which once had the world's largest telescope, is in which county?",
+    "question": "Which Mayo mountain do pilgrims climb on Reek Sunday?",
     "choices": [
-      "Tipperary",
-      "Laois",
-      "Offaly",
-      "Westmeath"
+      "Nephin",
+      "Croagh Patrick",
+      "Mweelrea",
+      "Errigal"
     ],
-    "answer": 2,
-    "source": "https://en.wikipedia.org/wiki/Birr_Castle",
-    "checked": true,
-    "note": "The Leviathan telescope was built in 1845."
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Croagh_Patrick",
+    "checked": true
   },
   {
     "id": "places-051",
     "category": "places",
     "difficulty": 3,
     "tone": "family",
-    "question": "Kildare town is closely associated with which female saint?",
+    "question": "Which large raised bog stretches across Offaly, Kildare, Meath, Laois and Westmeath?",
     "choices": [
-      "Saint Íde",
-      "Saint Ita",
-      "Saint Gobnait",
-      "Saint Brigid"
+      "The Bog of Allen",
+      "Clara Bog",
+      "Mongan Bog",
+      "The Bog of Erris"
     ],
-    "answer": 3,
-    "source": "https://en.wikipedia.org/wiki/Kildare",
-    "checked": true,
-    "note": "Brigid founded a monastery there."
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Bog_of_Allen",
+    "checked": true
   },
   {
     "id": "places-052",
@@ -956,17 +951,16 @@
     "category": "places",
     "difficulty": 4,
     "tone": "family",
-    "question": "Which standing stone on the Hill of Tara was said to cry out under the rightful High King?",
+    "question": "The Sperrin Mountains lie mainly in which two counties?",
     "choices": [
-      "The Blarney Stone",
-      "The Treaty Stone",
-      "The Turoe Stone",
-      "The Lia Fáil"
+      "Tyrone and Derry",
+      "Down and Armagh",
+      "Fermanagh and Tyrone",
+      "Antrim and Derry"
     ],
-    "answer": 3,
-    "source": "https://en.wikipedia.org/wiki/Lia_F%C3%A1il",
-    "checked": true,
-    "note": "It is the stone of destiny."
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Sperrins",
+    "checked": true
   },
   {
     "id": "places-058",
@@ -1699,15 +1693,15 @@
     "category": "places",
     "difficulty": 2,
     "tone": "pub",
-    "question": "Which Galway festival pairs oysters with a pint of the black stuff every September?",
+    "question": "Galway's summer race meeting, a famous week of craic, takes place at which racecourse?",
     "choices": [
-      "Arts Festival",
-      "Galway Races",
-      "Galway International Oyster Festival",
-      "Cúirt"
+      "Ballybrit",
+      "Leopardstown",
+      "Punchestown",
+      "Fairyhouse"
     ],
-    "answer": 2,
-    "source": "https://en.wikipedia.org/wiki/Galway_International_Oyster_Festival",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Ballybrit_Racecourse",
     "checked": true
   },
   {
@@ -2115,15 +2109,15 @@
     "category": "places",
     "difficulty": 4,
     "tone": "family",
-    "question": "The name Dún na nGall, Donegal in Irish, means fort of whom?",
+    "question": "Benbulben, the flat-topped mountain of Yeats country, is in which county?",
     "choices": [
-      "The Gaels",
-      "The foreigners",
-      "The giants",
-      "The saints"
+      "Leitrim",
+      "Mayo",
+      "Sligo",
+      "Donegal"
     ],
-    "answer": 1,
-    "source": "https://en.wikipedia.org/wiki/County_Donegal",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Benbulbin",
     "checked": true
   },
   {
@@ -2355,15 +2349,15 @@
     "category": "places",
     "difficulty": 3,
     "tone": "family",
-    "question": "Lake Baikal, the world's deepest lake, is in which country?",
+    "question": "Malin Head, the most northerly point of mainland Ireland, is in which county?",
     "choices": [
-      "Mongolia",
-      "Kazakhstan",
-      "Canada",
-      "Russia"
+      "Antrim",
+      "Derry",
+      "Sligo",
+      "Donegal"
     ],
     "answer": 3,
-    "source": "https://en.wikipedia.org/wiki/Lake_Baikal",
+    "source": "https://en.wikipedia.org/wiki/Malin_Head",
     "checked": true
   },
   {
@@ -2403,15 +2397,15 @@
     "category": "places",
     "difficulty": 3,
     "tone": "pub",
-    "question": "The pilsner style of lager takes its name from Plzeň, in which country?",
+    "question": "Which Scottish island is famous for its smoky, peaty single malt whiskies?",
     "choices": [
-      "Germany",
-      "Austria",
-      "Poland",
-      "Czech Republic"
+      "Skye",
+      "Islay",
+      "Arran",
+      "Mull"
     ],
-    "answer": 3,
-    "source": "https://en.wikipedia.org/wiki/Pilsner",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Islay_single_malts",
     "checked": true
   },
   {

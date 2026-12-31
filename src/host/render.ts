@@ -1,15 +1,17 @@
 // Host and watch screens: one pure function from a room state message to HTML, so
 // every phase is testable without a browser. main.ts puts it on the page and keeps
 // the timers moving between states.
-import { LEVELS, type Level, type PlayerResult, type PlayerView, type Standing, type StateMsg } from '../shared/protocol';
+import { DEFAULT_PACE, LEVELS, PACES, type Level, type Pace, type PlayerResult, type PlayerView, type Standing, type StateMsg } from '../shared/protocol';
+import { categoryName } from '../shared/content';
 import { avatarSvg } from './avatars';
+import { playerBadge, playerCast, podiumCast } from './castview';
 import { hostSvg, HOST_NAME_HTML, type Pose } from './character';
 import {
   boltSvg, burst, chartTags, cloudSvg, coinFlight, coneSvg, crownSvg, flameSvg, podiumX, potSvg, shamrockSvg, sootSvg, splitPunch, spoonSvg, starSvg, tumbleweedSvg,
 } from './fx';
-import { KEY_HELP } from './keys';
+import { KEY_HELP, KEY_HINT, type KeyAction } from './keys';
 import { qrSvg } from './qr';
-import { LEVEL_LABELS, pubModeFor, type HostSettings } from './settings';
+import { LEVEL_LABELS, PACE_LABELS, pubModeFor, type HostSettings } from './settings';
 import type { ShowStatsView } from './stats';
 import { ANSWER_COLOURS } from './theme';
 
@@ -30,6 +32,8 @@ export interface RenderCtx {
   offline?: boolean;
   /** Host pose when he is not talking. */
   pose?: Pose;
+  /** Player id -> server time their character arrived (a join or a pick): the cheeky entrance (castview.ts). */
+  arrivals?: Record<string, number>;
 }
 
 const ESC: Record<string, string> = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
@@ -55,12 +59,13 @@ const ROUND_BLURB: Record<string, string> = {
   final: 'Everyone plays for the pot. Right answers share it; nobody right, it rolls over.',
 };
 
-function podium(p: PlayerView, s: StateMsg, ctx: RenderCtx, res?: PlayerResult): string {
+function podium(p: PlayerView, s: StateMsg, ctx: RenderCtx, res: PlayerResult | undefined, index: number): string {
   const cls = [`av-${esc(p.avatar)}`];
   if (!p.connected) cls.push('offline');
   if (s.phase === 'question' && s.answered?.includes(p.id)) cls.push('locked');
   if (ctx.buzzing.includes(p.id)) cls.push('buzz');
-  if (s.bomb?.holderId === p.id && (s.phase === 'question' || s.phase === 'pass')) cls.push('has-bomb');
+  const holds = s.bomb?.holderId === p.id && (s.phase === 'question' || s.phase === 'pass' || (s.phase === 'reveal' && s.round?.kind === 'bomb'));
+  if (holds) cls.push('has-bomb');
   if (s.stealerId === p.id) cls.push('stealer');
   if (s.phase === 'explode' && s.results?.explosion?.playerId === p.id) cls.push('exploded');
   if (res) cls.push(res.correct ? 'correct' : res.choice === null ? 'noanswer' : 'incorrect');
@@ -76,14 +81,14 @@ function podium(p: PlayerView, s: StateMsg, ctx: RenderCtx, res?: PlayerResult):
   const fx = !res ? '' : res.correct ? burst(levelOf(s, ctx)) : wrong ? `<div class="rain${res.delta ? ' has-n' : ''}">${cloudSvg()}${res.delta ? `<b class="delta down">${signed(res.delta)}</b>` : ''}</div>` : `<div class="zzz"><i>z</i><i>z</i><i>Z</i></div>`;
   const streak = ctx.stats?.streaks?.[p.id] ?? 0;
   const flame = streak >= 3 && LIVE.has(s.phase) ? `<div class="streak">${flameSvg()}<b>${streak}</b></div>` : '';
-  return `<div class="podium ${cls.join(' ')}" data-player="${esc(p.id)}"><div class="light"></div>${delta}${pick}${flame}<div class="pod-avatar">${avatarSvg(p.avatar)}${s.bomb?.holderId === p.id && (s.phase === 'question' || s.phase === 'pass') ? bombSvg('mini') : ''}${fx}</div><div class="pod-name">${esc(p.name)}</div><div class="pod-score">${fmt(p.score)}</div></div>`;
+  return `<div class="podium ${cls.join(' ')}" data-player="${esc(p.id)}"><div class="light"></div>${delta}${pick}${flame}<div class="pod-avatar">${podiumCast(p, index, s, ctx, res)}${holds ? bombSvg('mini') : ''}${fx}</div><div class="pod-name">${esc(p.name)}</div><div class="pod-score">${fmt(p.score)}</div></div>`;
 }
 const LIVE = new Set(['question', 'steal', 'pass', 'reveal']);
 
 function podiums(s: StateMsg, ctx: RenderCtx): string {
   const by = new Map((s.results?.perPlayer ?? []).map((r) => [r.playerId, r]));
   const showRes = s.phase === 'reveal';
-  return `<div class="podiums n${s.players.length}">${s.players.map((p) => podium(p, s, ctx, showRes ? by.get(p.id) : undefined)).join('')}${showRes ? flights(s) : ''}</div>`;
+  return `<div class="podiums n${s.players.length}">${s.players.map((p, i) => podium(p, s, ctx, showRes ? by.get(p.id) : undefined, i)).join('')}${showRes ? flights(s) : ''}</div>`;
 }
 
 /** Coins flying across the podium row: from the robbed player to the robber, or from the pot to its winners. */
@@ -107,11 +112,13 @@ export function bombSvg(cls = ''): string {
 
 /** The level in play: the room's (authoritative) when the state carries it, else the host's own choice. */
 export const levelOf = (s: StateMsg, ctx: Pick<RenderCtx, 'settings'>): Level => s.settings?.level ?? ctx.settings.level;
+/** The pace in play, the same way. */
+export const paceOf = (s: StateMsg, ctx: Pick<RenderCtx, 'settings'>): Pace => s.settings?.pace ?? ctx.settings.pace ?? DEFAULT_PACE;
 
 const name = (s: StateMsg, id?: string | null) => esc(s.players.find((p) => p.id === id)?.name ?? '?');
 
 /** Reveal with results: the answers become an animated bar chart of who picked what. */
-const isChart = (s: StateMsg) => s.phase === 'reveal' && s.question?.answer !== undefined && (s.results?.perPlayer.length ?? 0) > 0;
+const isChart = (s: StateMsg) => s.phase === 'reveal' && s.round?.kind !== 'bomb' && s.question?.answer !== undefined && (s.results?.perPlayer.length ?? 0) > 0;
 
 function chart(s: StateMsg, ctx: RenderCtx): string {
   const q = s.question!;
@@ -125,11 +132,11 @@ function chart(s: StateMsg, ctx: RenderCtx): string {
       const state = i === q.answer ? ' right' : counts[i] ? ' wrong' : ' dim';
       const who = per
         .filter((r) => r.choice === i)
-        .map((r, k) => `<span class="who" style="--k:${k}">${avatarSvg(s.players.find((p) => p.id === r.playerId)?.avatar ?? '')}</span>`)
+        .map((r, k) => `<span class="who" style="--k:${k}">${playerBadge(s, r.playerId)}</span>`)
         .join('');
       const emoji = q.emoji?.[i] ? `<span class="emoji" aria-hidden="true">${esc(q.emoji[i])}</span>` : '';
       const tag = tags[i] ? `<div class="col-tag">${esc(tags[i])}</div>` : '<div class="col-tag empty"></div>';
-      return `<div class="answer a${i}${state}" style="--i:${i}">${tag}<div class="col-bar"><span class="whos">${who}</span><div class="col-fill" style="--f:${(counts[i] / most).toFixed(3)}"><b class="col-count">${counts[i]}</b></div></div><div class="col-label"><span class="shape">${ANSWER_COLOURS[i].letter}</span>${emoji}<span class="text">${esc(c)}</span></div></div>`;
+      return `<div class="answer a${i}${state}" style="--i:${i}">${i === q.answer ? '<i class="spot" aria-hidden="true"></i>' : ''}${tag}<div class="col-bar"><span class="whos">${who}</span><div class="col-fill" style="--f:${(counts[i] / most).toFixed(3)}"><b class="col-count">${counts[i]}</b></div></div><div class="col-label"><span class="shape">${ANSWER_COLOURS[i].letter}</span>${emoji}<span class="text">${esc(c)}</span></div></div>`;
     })
     .join('');
   return `<div class="answers chart">${cols}${nobody ? `<div class="tumble">${tumbleweedSvg()}</div>` : ''}</div>`;
@@ -138,7 +145,7 @@ function chart(s: StateMsg, ctx: RenderCtx): string {
 /** Fun stat callouts over the reveal: fastest right answer, a hot streak, or nobody at all. */
 function revealStickers(s: StateMsg, ctx: RenderCtx): string {
   const per = s.results?.perPlayer ?? [];
-  if (s.phase !== 'reveal' || !per.length) return '';
+  if (s.phase !== 'reveal' || !per.length || s.round?.kind === 'bomb') return '';
   const child = levelOf(s, ctx) === 'child';
   const out: string[] = [];
   const fastest = per.filter((r) => r.correct && r.ms !== null).sort((a, b) => a.ms! - b.ms!)[0];
@@ -158,12 +165,15 @@ function answers(s: StateMsg, ctx: RenderCtx): string {
   const q = s.question!;
   const reveal = q.answer !== undefined;
   const picked = new Set((s.results?.perPlayer ?? []).map((r) => r.choice));
-  return `<div class="answers">${q.choices
+  // while Timmy reads, the choices pop in one by one through the read (delays from the clock, so a redraw keeps them in step)
+  const read = !reveal && s.phase === 'question' && s.readUntil && q.readMs ? { start: s.readUntil - q.readMs, ms: q.readMs } : null;
+  const pop = (i: number) => (read ? ` style="--pop:${Math.round(read.start + read.ms * (0.3 + 0.16 * i) - ctx.now)}ms"` : '');
+  return `<div class="answers${read ? ' timed' : ''}">${q.choices
     .map((c, i) => {
       const state = !reveal ? '' : i === q.answer ? ' right' : picked.has(i as 0) ? ' wrong' : ' dim';
-      const who = reveal ? (s.results?.perPlayer ?? []).filter((r) => r.choice === i).map((r) => `<span class="who">${avatarSvg(s.players.find((p) => p.id === r.playerId)?.avatar ?? '')}</span>`).join('') : '';
+      const who = reveal ? (s.results?.perPlayer ?? []).filter((r) => r.choice === i).map((r) => `<span class="who">${playerBadge(s, r.playerId)}</span>`).join('') : '';
       const emoji = q.emoji?.[i] ? `<span class="emoji" aria-hidden="true">${esc(q.emoji[i])}</span>` : '';
-      return `<div class="answer a${i}${state}"><span class="shape">${ANSWER_COLOURS[i].letter}</span>${emoji}<span class="text">${esc(c)}</span><span class="whos">${who}</span></div>`;
+      return `<div class="answer a${i}${state}"${pop(i)}><span class="shape">${ANSWER_COLOURS[i].letter}</span>${emoji}<span class="text">${esc(c)}</span><span class="whos">${who}</span></div>`;
     })
     .join('')}</div>`;
 }
@@ -177,7 +187,7 @@ function questionHead(s: StateMsg, ctx: RenderCtx): string {
     const f = Math.min(1, Math.max(0, (ctx.now - s.value.startedAt) / span));
     const v = Math.round(s.value.max - (s.value.max - s.value.min) * f);
     // the points melt away like a 99 on a sunny day in Bundoran (app.ts keeps --f moving)
-    extra = `<div class="value-box melt" style="--f:${(1 - f).toFixed(3)}">${coneSvg()}<span class="worth">Worth</span> <span class="value" data-max="${s.value.max}" data-min="${s.value.min}" data-start="${s.value.startedAt}" data-deadline="${s.deadline}">${v}</span></div>`;
+    extra = `<div class="value-box melt" style="--f:${(1 - f).toFixed(3)}">${coneSvg()}<span class="drain" aria-hidden="true"><i></i><i></i><i></i></span><span class="tank" aria-hidden="true"><i></i></span><span class="worth">Worth</span> <span class="value" data-max="${s.value.max}" data-min="${s.value.min}" data-start="${s.value.startedAt}" data-deadline="${s.deadline}">${v}</span></div>`;
   }
   if (s.phase === 'question' && s.pot !== undefined) extra = `<div class="pot-box">${potSvg('pot-gold mini')}Pot <span class="pot">${fmt(s.pot)}</span></div>`;
   if (s.phase === 'reveal') extra = revealStickers(s, ctx);
@@ -190,15 +200,7 @@ function questionHead(s: StateMsg, ctx: RenderCtx): string {
   return `<div class="q-head"><div class="q-label">${label}</div><div class="q-cat cat-${esc(s.question?.category)}">${esc(catName(s.question?.category))}</div>${extra}${timer}</div>`;
 }
 
-const CAT_NAMES: Record<string, string> = {
-  sport: 'Sport', history: 'History', places: 'Places', 'tv-film-music': 'TV, Film & Music', 'food-drink': 'Food & Drink',
-  'cupla-focal': 'Cúpla Focal', 'slang-sayings': 'Slang & Sayings', 'irish-abroad': 'The Irish Abroad', general: 'General Knowledge',
-  // child and teen banks (docs/levels.md)
-  animals: 'Animals', 'colours-numbers': 'Colours & Numbers', food: 'Food', 'nature-space': 'Nature & Space', ireland: 'Ireland',
-  'stories-rhymes': 'Stories & Rhymes', 'music-film-tv': 'Music, Film & TV', 'games-internet': 'Games & Internet',
-  'science-tech': 'Science & Tech', geography: 'Geography',
-};
-const catName = (c?: string) => (c ? CAT_NAMES[c] ?? c : '');
+const catName = categoryName;
 
 function questionCard(s: StateMsg, ctx: RenderCtx, banner = ''): string {
   if (!s.question) return `<div class="center-msg">${banner || 'Get ready…'}</div>`;
@@ -248,7 +250,7 @@ function race(s: StateMsg, ctx: RenderCtx): string {
       const prop = lead ? crownSvg() : last ? (child ? `<span class="cheer">${starSvg()}</span>` : spoonSvg()) : '';
       const side = x(r.score) > RUN * 0.55 ? ' left' : '';
       const tag = up ? `<b class="overtake${side}">Overtake!</b>` : last ? `<b class="spoon-tag${side}">${child ? 'Keep going!' : 'Wooden spoon'}</b>` : '';
-      return `<div class="lane${lead ? ' lead' : ''}${last ? ' last' : ''}${up ? ' up' : ''}" style="--i:${i};--dy:${(r0 - i) * lh}px"><span class="rank">${r.rank}</span><span class="sname">${esc(r.p.name)}</span><div class="track"><div class="runner" style="--x0:${x(hasPrev ? prev[r.p.id] ?? 0 : 0)}px;--x1:${x(r.score)}px"><div class="hop">${avatarSvg(r.p.avatar)}${prop}</div>${tag}</div></div><span class="sscore">${fmt(r.score)}</span></div>`;
+      return `<div class="lane${lead ? ' lead' : ''}${last ? ' last' : ''}${up ? ' up' : ''}" style="--i:${i};--dy:${(r0 - i) * lh}px"><span class="rank">${r.rank}</span><span class="sname">${esc(r.p.name)}</span><div class="track"><div class="runner" style="--x0:${x(hasPrev ? prev[r.p.id] ?? 0 : 0)}px;--x1:${x(r.score)}px"><div class="hop">${playerBadge(s, r.p.id)}${prop}</div>${tag}</div></div><span class="sscore" style="--s0:${Math.round(hasPrev ? prev[r.p.id] ?? 0 : 0)};--s1:${Math.round(r.score)}">${fmt(r.score)}</span></div>`;
     })
     .join('');
   // the commentary line under the title, and a couple of stat callouts
@@ -269,18 +271,63 @@ function race(s: StateMsg, ctx: RenderCtx): string {
 /** Finish post: a tricolour on a pole. */
 const FLAG = `<svg class="flag" viewBox="0 0 60 100" aria-hidden="true"><rect x="4" y="4" width="6" height="94" rx="3" fill="#ddd"/><g class="cloth"><rect x="10" y="6" width="16" height="30" fill="#169b62"/><rect x="26" y="6" width="16" height="30" fill="#fff"/><rect x="42" y="6" width="16" height="30" fill="#ff883e"/></g></svg>`;
 
+/** Sunburst rays behind the round icon: pre-baked SVG wedges (fading out), turned as one layer. */
+const RAYS = `<svg viewBox="-100 -100 200 200" aria-hidden="true"><defs><radialGradient id="rayfade"><stop offset=".2" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs><g fill="url(#rayfade)">${Array.from({ length: 12 }, (_, k) => `<path d="M0 0L${(100 * Math.cos(((k * 30 - 6) * Math.PI) / 180)).toFixed(1)} ${(100 * Math.sin(((k * 30 - 6) * Math.PI) / 180)).toFixed(1)}A100 100 0 0 1 ${(100 * Math.cos(((k * 30 + 6) * Math.PI) / 180)).toFixed(1)} ${(100 * Math.sin(((k * 30 + 6) * Math.PI) / 180)).toFixed(1)}z"/>`).join('')}</g></svg>`;
+
+/** A little contestant for the round diagrams: a face on a podium (not anyone's avatar). */
+const MINI_C = ['#ff7a8a', '#5aa0ff', '#ffd75c', '#4fe095'];
+const mini = (k: number, extra = '') =>
+  `<div class="mini m${k}" style="--k:${k}"><svg viewBox="0 0 60 90" aria-hidden="true"><circle cx="30" cy="22" r="18" fill="${MINI_C[k % 4]}" stroke="#fff" stroke-width="3"/><circle cx="24" cy="19" r="3" fill="#1b1b2f"/><circle cx="36" cy="19" r="3" fill="#1b1b2f"/><path d="M22 28q8 6 16 0" stroke="#1b1b2f" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="6" y="44" width="48" height="44" rx="6" fill="#3a1b8a" stroke="#fff" stroke-width="3"/><circle class="lamp" cx="30" cy="58" r="6" fill="#777"/></svg>${extra}</div>`;
+const MINI_COIN = '<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="#FFC83D" stroke="#a07800" stroke-width="3"/><path d="M26 13a9 9 0 1 0 0 14M11 18h11M11 23h11" stroke="#a07800" stroke-width="3" fill="none" stroke-linecap="round"/></svg>';
+const GRAB = '<svg viewBox="0 0 120 80" aria-hidden="true"><rect x="0" y="30" width="62" height="20" rx="8" fill="#2a2a3a"/><path d="M56 22q30-12 50 4 10 10 0 22-8 8-24 8-18 6-26-4z" fill="#fff" stroke="#1b1b2f" stroke-width="4"/></svg>';
+
+/** The round's rules, acted out on a loop by little contestants (CSS on the --clk loop clock). */
+function introDemo(kind: string): string {
+  const coin = (k: number) => `<i class="d-coin" style="--k:${k}">${MINI_COIN}</i>`;
+  switch (kind) {
+    case 'fastest':
+      return `<div class="ri-demo demo-fastest">${mini(0, '<b class="pts">+1000</b>')}${mini(1, '<b class="pts">+700</b>')}${mini(2, '<b class="pts">+400</b>')}<i class="d-bolt">${ROUND_ICON.fastest}</i></div>`;
+    case 'steal':
+      return `<div class="ri-demo demo-steal">${mini(0, '<b class="pts down">-300</b>')}${mini(1, '<b class="pts up">+300</b>')}<i class="d-grab"><b>${GRAB}</b></i>${[0, 1, 2].map(coin).join('')}</div>`;
+    case 'bomb':
+      return `<div class="ri-demo demo-bomb">${mini(0)}${mini(1)}${mini(2, '<i class="d-soot"></i>')}<i class="d-hop"><b>${bombSvg()}</b></i><b class="d-boom">BOOM!</b></div>`;
+    case 'countdown':
+      return `<div class="ri-demo demo-countdown"><div class="d-tank"><i class="fill"></i><b class="d-val"></b></div>${[0, 1, 2].map(coin).join('')}${mini(1)}</div>`;
+    case 'final':
+      return `<div class="ri-demo demo-final">${mini(0, '<b class="pts up">+1500</b>')}<i class="d-pot">${potSvg('pot-gold')}</i>${mini(1)}${mini(2, '<b class="pts up">+1500</b>')}${[0, 1, 2, 3].map(coin).join('')}</div>`;
+  }
+  return '';
+}
+
+/** The title card's dressing, one per round type: speed lines, a searchlight, a burning fuse, a clock, curtains. */
+function introDeco(kind: string): string {
+  switch (kind) {
+    case 'fastest':
+      return '<div class="ri-deco deco-fastest" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>';
+    case 'steal':
+      return '<div class="ri-deco deco-steal" aria-hidden="true"><i class="search"></i><i class="prints"></i></div>';
+    case 'bomb':
+      return '<div class="ri-deco deco-bomb" aria-hidden="true"><i class="fuse"></i><i class="spark"></i></div>';
+    case 'countdown':
+      return '<div class="ri-deco deco-countdown" aria-hidden="true"><i class="face"></i><i class="hand"></i></div>';
+    case 'final':
+      return '<div class="ri-deco deco-final" aria-hidden="true"><i class="curtain l"></i><i class="curtain r"></i></div>';
+  }
+  return '';
+}
+
 function main(s: StateMsg, ctx: RenderCtx): string {
   const host = ctx.role === 'host';
   switch (s.phase) {
     case 'lobby': {
       const qr = qrSvg(ctx.joinUrl);
       const who = s.players.length ? `${s.players.length} player${s.players.length === 1 ? '' : 's'} in. ${s.players.length >= 2 ? 'Ready when you are!' : 'Need at least 2.'}` : 'Waiting for players…';
-      return `<div class="lobby"><div class="join-card"><div class="join-how">Join on your phone</div><div class="join-url">${esc(ctx.joinUrl.replace(/^https?:\/\//, ''))}</div><div class="code-label">Room code</div><div class="room-code">${esc(s.code ?? '----')}</div></div><div class="qr-card">${qr}<div class="qr-cap">Scan to play</div></div></div><div class="lobby-who">${who}</div><div class="lobby-level">Level: <b>${esc(LEVEL_LABELS[levelOf(s, ctx)])}</b>${host ? ' <small>(S for settings)</small>' : ''}</div>${host ? `<button class="big-btn" data-key="start">Start the show <kbd>Space</kbd></button>` : ''}`;
+      return `<div class="lobby"><div class="join-card"><div class="join-how">Join on your phone</div><div class="join-url">${esc(ctx.joinUrl.replace(/^https?:\/\//, ''))}</div><div class="code-label">Room code</div><div class="room-code">${esc(s.code ?? '----')}</div></div><div class="qr-card">${qr}<div class="qr-cap">Scan to play</div></div></div><div class="lobby-who">${who}</div><div class="lobby-level">Level: <b>${esc(LEVEL_LABELS[levelOf(s, ctx)])}</b> · Pace: <b>${esc(PACE_LABELS[paceOf(s, ctx)])}</b></div>${host ? `<div class="host-btns">${actionBtn('start', 'Start the show', 'start', 'big-btn primary')}${actionBtn('settings', 'Settings', 'settings-open', 'big-btn alt')}${actionBtn('fullscreen', 'Full screen', 'fullscreen', 'big-btn alt')}</div>` : ''}`;
     }
     case 'intro': {
       const r = s.round!;
       const [irish, english] = r.name.split('!');
-      return `<div class="round-intro round-${r.kind}"><div class="ri-num">Round ${r.index + 1} of ${r.total}</div><div class="ri-name"><span class="ri-irish">${esc(irish)}!</span><span class="ri-english">${esc((english ?? '').trim())}</span></div><div class="ri-icon"><div class="ri-rays"></div>${r.kind === 'bomb' ? bombSvg() : ROUND_ICON[r.kind]}</div><div class="ri-blurb">${esc(ROUND_BLURB[r.kind])}</div></div>`;
+      return `<div class="round-intro round-${r.kind}">${introDeco(r.kind)}<div class="ri-num">Round ${r.index + 1} of ${r.total}</div><div class="ri-name"><span class="ri-irish">${esc(irish)}!</span><span class="ri-english">${esc((english ?? '').trim())}</span></div><div class="ri-stage"><div class="ri-icon"><div class="ri-rays">${RAYS}</div>${r.kind === 'bomb' ? bombSvg() : ROUND_ICON[r.kind]}</div>${introDemo(r.kind)}</div><div class="ri-blurb">${esc(ROUND_BLURB[r.kind])}</div></div>`;
     }
     case 'question': {
       const banner = s.round?.kind === 'bomb' && s.bomb ? `<div class="bomb-banner"${fuseAttrs(s)}>${bombSvg('pulse')}<span>${name(s, s.bomb.holderId)} has the bomb!</span></div>` : '';
@@ -295,22 +342,38 @@ function main(s: StateMsg, ctx: RenderCtx): string {
       let banner = '';
       if (r?.steal) banner = r.steal.targetId ? `<div class="steal-banner done">${SWAG}<span class="big">${name(s, r.steal.stealerId)}</span> robbed <span class="big">${name(s, r.steal.targetId)}</span> for ${fmt(r.steal.amount)}!</div>` : `<div class="steal-banner done">No steal this time.</div>`;
       // drumroll: the pot rattles, then the share lands and the coins fly to the winners' podiums
+      // the bomb round: a wrong answer (or none) flashes the right one before the holder's next question
+      if (s.round?.kind === 'bomb' && s.bomb) {
+        const missed = r?.perPlayer.find((x) => x.playerId === s.bomb!.holderId)?.choice == null;
+        banner = `<div class="bomb-banner wrong">${bombSvg()}<span>${missed ? 'Too slow!' : 'Wrong!'} ${name(s, s.bomb.holderId)} still has the bomb</span></div>`;
+      }
       if (r?.pot) banner = r.pot.winners.length ? `<div class="pot-banner drum">${potSvg()}<span class="pot-text">Pot of ${fmt(r.pot.amount)} shared: ${fmt(r.pot.share)} each to ${r.pot.winners.map((w) => name(s, w)).join(', ')}</span></div>` : `<div class="pot-banner drum rolls">${potSvg()}<span class="pot-text">Nobody got it! ${fmt(r.pot.rollover)} rolls over.</span></div>`;
       return questionCard(s, ctx, banner);
+    }
+    case 'ready': {
+      // the breather between questions: what is coming up, nothing to read or answer yet
+      const r = s.round!;
+      const bomb = r.kind === 'bomb';
+      const label = `${bomb ? 'Bomb' : 'Question'} ${r.questionNumber} of ${r.questionCount}`;
+      const cat = s.upNext?.category;
+      return `<div class="ready-card"><div class="ready-title">${bomb ? 'Next bomb…' : 'Next question…'}</div><div class="ready-num">${label}</div>${cat ? `<div class="q-cat cat-${esc(cat)}">${esc(catName(cat))}</div>` : ''}<div class="ready-sub">${levelOf(s, ctx) === 'child' ? 'Get ready!' : 'Catch your breath…'}</div></div>`;
     }
     case 'explode': {
       const e = s.results?.explosion;
       const victim = s.players.find((p) => p.id === e?.playerId);
       const smoke = `<div class="smoke">${Array.from({ length: 5 }, (_, k) => `<i style="--k:${k}"></i>`).join('')}</div>`;
-      const sooty = victim ? `<div class="sooty">${smoke}${avatarSvg(victim.avatar)}${sootSvg()}</div>` : '';
-      return `<div class="explode"><div class="boom-burst"></div><div class="boom-word">BOOM!</div>${sooty}<div class="boom-who">${name(s, e?.playerId)} was left holding it${e ? ` <span class="delta down">${signed(e.delta)}</span>` : ''}</div></div>`;
+      const sooty = victim ? `<div class="sooty">${smoke}${playerCast(s, victim.id, 'wrong', ctx.now, 'avatar')}${sootSvg()}</div>` : '';
+      // it went off mid-question: that question's answer, so nobody is left wondering
+      const q = s.question;
+      const ans = q && q.answer !== undefined ? `<div class="boom-answer">The answer was <span class="shape a${q.answer}">${ANSWER_COLOURS[q.answer].letter}</span> <b>${esc(q.choices[q.answer])}</b></div>` : '';
+      return `<div class="explode"><div class="boom-burst"></div><div class="boom-word">BOOM!</div>${sooty}<div class="boom-who">${name(s, e?.playerId)} was left holding it${e ? ` <span class="delta down">${signed(e.delta)}</span>` : ''}</div>${ans}</div>`;
     }
     case 'scores':
       return race(s, ctx);
     case 'over': {
       const rows = standings(s);
       const winners = rows.filter((x) => x.rank === 1);
-      return `<div class="over"><div class="confetti">${Array.from({ length: 40 }, (_, i) => `<i style="--i:${i}"></i>`).join('')}</div><div class="over-title">${winners.length > 1 ? 'Joint winners!' : 'And the winner is…'}</div><div class="winner">${winners.map((w) => `<div class="win-card">${crownSvg()}${avatarSvg(w.p.avatar)}<div class="wname">${esc(w.p.name)}</div><div class="wscore">${fmt(w.score)}</div></div>`).join('')}</div><div class="runners">${rows.filter((x) => x.rank !== 1).map((x) => `<span>${x.rank}. ${esc(x.p.name)} ${fmt(x.score)}</span>`).join('')}</div>${host ? `<button class="big-btn" data-key="start">Play again <kbd>Space</kbd></button>` : ''}</div>`;
+      return `<div class="over"><div class="over-spots" aria-hidden="true"><i></i><i></i></div><div class="confetti">${Array.from({ length: 20 }, (_, i) => `<i style="--i:${i}"></i>`).join('')}</div><div class="over-title">${winners.length > 1 ? 'Joint winners!' : 'And the winner is…'}</div><div class="winner">${winners.map((w) => `<div class="win-card">${crownSvg()}${playerCast(s, w.p.id, 'win', ctx.now, 'avatar')}<div class="wname">${esc(w.p.name)}</div><div class="wscore">${fmt(w.score)}</div></div>`).join('')}</div><div class="runners">${rows.filter((x) => x.rank !== 1).map((x) => `<span>${x.rank}. ${esc(x.p.name)} ${fmt(x.score)}</span>`).join('')}</div>${host ? `<div class="host-btns">${actionBtn('start', 'Play again', 'start', 'big-btn primary')}${actionBtn('settings', 'Settings', 'settings-open', 'big-btn alt')}</div>` : ''}</div>`;
     }
   }
 }
@@ -320,19 +383,45 @@ function settingsPanel(st: StateMsg, ctx: RenderCtx): string {
   const level = levelOf(st, ctx);
   // the level is fixed once a game is running (the room refuses the change)
   const locked = st.phase !== 'lobby' && st.phase !== 'over';
-  const chk = (n: string, v: boolean, label: string) => `<label class="opt"><input type="checkbox" name="${n}"${v ? ' checked' : ''}> ${label}</label>`;
-  const picker = `<fieldset class="opt levels"${locked ? ' disabled' : ''}><legend>Level${locked ? ' (set in the lobby)' : ''}</legend>${LEVELS.map(
-    (l) => `<label class="lvl"><input type="radio" name="level" value="${l}"${l === level ? ' checked' : ''}> ${esc(LEVEL_LABELS[l])}</label>`,
-  ).join('')}</fieldset>`;
+  const chk = (n: string, v: boolean, label: string, key?: KeyAction) =>
+    `<label class="opt"><input type="checkbox" name="${n}"${v ? ' checked' : ''}> ${label}${key ? ` <kbd>${esc(KEY_HINT[key])}</kbd>` : ''}</label>`;
+  const picker = segmented('level', 'Level', LEVELS, LEVEL_LABELS, level, locked, 'opt levels');
+  const pacePicker = segmented('pace', 'Pace', PACES, PACE_LABELS, paceOf(st, ctx), locked, 'opt levels paces');
   return `<div class="settings" role="dialog" aria-label="Settings"><h2>Settings</h2>
-${picker}
-${level === 'adult' ? chk('pubMode', s.pubMode, 'After-the-pub mode (cheekier questions and lines)') : ''}
-${chk('voice', s.voice, 'Host voice (off: speech bubbles only)')}
+<div class="pickers">${picker}${pacePicker}</div>
+${level === 'adult' ? chk('pubMode', s.pubMode, 'After-the-pub mode (cheekier questions and lines)', 'pub') : ''}
+${chk('voice', s.voice, 'Host voice (off: speech bubbles only)', 'voice')}
 ${chk('sfx', s.sfx, 'Sound effects')}
-<label class="opt">Volume <input type="range" name="volume" min="0" max="1" step="0.05" value="${s.volume}"></label>
+<div class="opt"><span>Volume</span><button type="button" class="mini-btn" data-key="quieter" data-nav="quieter" aria-label="Quieter (key -)">−</button><input type="range" name="volume" min="0" max="1" step="0.05" value="${s.volume}" aria-label="Volume"><button type="button" class="mini-btn" data-key="louder" data-nav="louder" aria-label="Louder (key +)">+</button></div>
 <label class="opt">Rounds to play <input type="range" name="rounds" min="1" max="5" step="1" value="${s.rounds}"> <output>${s.rounds}</output></label>
-<table class="keys">${KEY_HELP.map(([k, d]) => `<tr><td><kbd>${esc(k)}</kbd></td><td>${esc(d)}</td></tr>`).join('')}</table>
-<button class="big-btn" data-key="settings">Close <kbd>S</kbd></button></div>`;
+<div class="keys">${KEY_HELP.map(([k, d]) => `<span><kbd>${esc(k)}</kbd> ${esc(d)}</span>`).join(' ')}</div>
+<div class="host-btns">${actionBtn('fullscreen', 'Full screen', 'settings-fullscreen', 'big-btn alt')}<button type="button" class="big-btn primary" data-key="settings" data-nav="settings-close">Close <kbd>S</kbd> <kbd>Back</kbd></button></div></div>`;
+}
+
+/**
+ * A row of choices (level, pace...): radios styled as one segmented control. On a TV remote the
+ * arrows left and right change the choice, up and down move to the next row (nav.ts, app.ts).
+ */
+export function segmented<T extends string>(name: string, legend: string, values: readonly T[], labels: Record<T, string>, current: T, locked: boolean, cls: string): string {
+  return `<fieldset class="${cls}" data-seg="${name}"${locked ? ' disabled' : ''}><legend>${esc(legend)}${locked ? ' (set in the lobby)' : ''}</legend>${values
+    .map((v) => `<label class="lvl"><input type="radio" name="${name}" value="${v}"${v === current ? ' checked' : ''}><span>${esc(labels[v])}</span></label>`)
+    .join('')}</fieldset>`;
+}
+
+/** An on-screen button for a host action, its key as a small label: a TV remote has no letter keys. */
+export function actionBtn(a: KeyAction, label: string, nav: string, cls = 'big-btn'): string {
+  return `<button type="button" class="${cls}" data-key="${a}" data-nav="${nav}">${label} <kbd>${esc(KEY_HINT[a])}</kbd></button>`;
+}
+
+/**
+ * The game is paused: a big card over the frozen show (the timers stop at state.paused.since, the
+ * animations are paused by show.css), with a Resume button on the host screen.
+ */
+function pausedOverlay(ctx: RenderCtx): string {
+  const icon = '<svg class="paused-icon" viewBox="0 0 100 100" aria-hidden="true"><rect x="22" y="14" width="20" height="72" rx="6"/><rect x="58" y="14" width="20" height="72" rx="6"/></svg>';
+  const sub = ctx.role === 'host' ? 'Put the kettle on. Everything waits for you.' : 'The host has paused the game. Back in a moment!';
+  const btn = ctx.role === 'host' ? `<div class="host-btns">${actionBtn('pause', 'Resume ▶', 'resume', 'big-btn primary')}</div>` : '';
+  return `<div class="paused-overlay" role="dialog" aria-label="Paused"><div class="paused-card">${icon}<div class="paused-title">Paused</div><div class="paused-sub">${esc(sub)}</div>${btn}</div></div>`;
 }
 
 /** Timmy's speech bubble. `--age` keeps its pop (and a punchline's beat) in step across redraws. */
@@ -350,9 +439,20 @@ export function renderScreen(s: StateMsg, ctx: RenderCtx): string {
   const level = levelOf(s, ctx);
   const pub = pubModeFor(level, s.settings?.pubMode ?? ctx.settings.pubMode);
   const top = `<header class="topbar"><div class="logo">Ceist<span>!</span></div><div class="round-label">${r ? `${esc(r.name)} <small>Round ${r.index + 1}/${r.total}</small>` : ''}</div><div class="code-chip">${s.phase === 'lobby' ? '' : `Join: <b>${esc(s.code ?? '')}</b>`}${level !== 'adult' ? ` <span class="level-tag">${esc(LEVEL_LABELS[level])}</span>` : ''}${pub ? ' <span class="pub-tag">After the pub</span>' : ''}</div></header>`;
-  const pose: Pose = ctx.line?.pose ?? ctx.pose ?? (s.phase === 'explode' ? 'bomb' : s.phase === 'over' ? 'outro' : 'idle');
+  const pose: Pose = ctx.line?.pose ?? ctx.pose ?? (s.phase === 'explode' ? 'shock' : s.phase === 'over' ? 'outro' : 'idle');
   const hostZone = `<div class="host-zone${ctx.line ? ' talking' : ''}" style="--tw:-${Math.round(ctx.now % 2600)}ms"><div class="host-name">${HOST_NAME_HTML}</div>${hostSvg(pose)}${ctx.line ? bubble(ctx.line, ctx.now) : ''}</div>`;
   // a tricolour wipe on the big transitions (round intro, scoreboard, winner)
   const sting = s.phase === 'intro' || s.phase === 'scores' || s.phase === 'over' ? '<div class="sting" aria-hidden="true"><i></i><i></i><i></i></div>' : '';
-  return `<div class="show phase-${s.phase}${r ? ' round-' + r.kind : ''} lvl-${level}" data-phase="${s.phase}" data-level="${level}">${sting}${top}<main class="center">${main(s, ctx)}</main>${hostZone}${podiums(s, ctx)}${ctx.role === 'host' && ctx.settingsOpen ? settingsPanel(s, ctx) : ''}${ctx.offline ? '<div class="offline-banner">Reconnecting…</div>' : ''}${ctx.role === 'watch' ? '<div class="watch-tag">Spectating</div>' : ''}</div>`;
+  const paused = s.paused && s.phase !== 'lobby' && s.phase !== 'over';
+  return `<div class="show phase-${s.phase}${r ? ' round-' + r.kind : ''} lvl-${level}${paused ? ' is-paused' : ''}" data-phase="${s.phase}" data-level="${level}" style="--clk:-${Math.round(ctx.now % 12_000)}ms"${r?.kind === 'bomb' && (s.phase === 'question' || s.phase === 'pass') ? fuseAttrs(s) : ''}>${sting}${top}<main class="center">${main(s, ctx)}</main>${hostZone}${podiums(s, ctx)}${paused ? pausedOverlay(ctx) : ''}${ctx.role === 'host' && ctx.settingsOpen ? settingsPanel(s, ctx) : ''}${ctx.offline ? '<div class="offline-banner">Reconnecting…</div>' : ''}${ctx.role === 'watch' ? '<div class="watch-tag">Spectating</div>' : ''}</div>`;
+}
+
+/**
+ * The host's in-game controls (app.ts puts them in the overlay, outside the redrawn stage, so
+ * the focus stays put): shown on a pointer move or any remote key, hidden again after a few seconds.
+ */
+export function toolbarHtml(): string {
+  // the Pause button's label turns into Resume while paused (app.ts updateToolbar)
+  const pause = `<button type="button" class="tb-btn" data-key="pause" data-nav="tb-pause"><span class="tb-label">Pause</span> <kbd>${esc(KEY_HINT.pause)}</kbd></button>`;
+  return `<div class="toolbar" role="toolbar" aria-label="Show controls">${actionBtn('next', 'Next ▶', 'tb-next', 'tb-btn primary')}${pause}${actionBtn('settings', 'Settings', 'tb-settings', 'tb-btn')}${actionBtn('voice', 'Host voice', 'tb-voice', 'tb-btn')}${actionBtn('fullscreen', 'Full screen', 'tb-fullscreen', 'tb-btn')}</div>`;
 }

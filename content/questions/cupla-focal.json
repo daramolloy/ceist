@@ -1654,17 +1654,16 @@
     "category": "cupla-focal",
     "difficulty": 1,
     "tone": "pub",
-    "question": "In the pub, what is \"the craic\"?",
+    "question": "At the bar, what does 'ceann eile' mean?",
     "choices": [
-      "Fun and enjoyable conversation",
+      "Another one",
       "Last orders",
-      "A type of whiskey",
-      "A card game"
+      "No more",
+      "Bottoms up"
     ],
     "answer": 0,
-    "source": "https://en.wikipedia.org/wiki/Craic",
-    "checked": true,
-    "note": "It can also mean news and gossip."
+    "source": "https://www.teanglann.ie/en/eid/ceann%20eile",
+    "checked": true
   },
   {
     "id": "cupla-focal-105",
@@ -2007,15 +2006,15 @@
     "category": "cupla-focal",
     "difficulty": 2,
     "tone": "family",
-    "question": "The English word \"galore\" comes from the Irish \"go leor\". What does that mean?",
+    "question": "What does the Irish word 'mór' mean?",
     "choices": [
-      "Nothing",
-      "Enough",
-      "Forbidden",
-      "Too little"
+      "Small",
+      "Big",
+      "Old",
+      "New"
     ],
     "answer": 1,
-    "source": "https://en.wiktionary.org/wiki/galore",
+    "source": "https://www.teanglann.ie/en/fgb/m%C3%B3r",
     "checked": true
   },
   {
@@ -2039,15 +2038,15 @@
     "category": "cupla-focal",
     "difficulty": 2,
     "tone": "pub",
-    "question": "In Ireland, what is a \"shebeen\", from the Irish \"síbín\"?",
+    "question": "At the bar, what is 'pionta' in English?",
     "choices": [
-      "A village shop",
-      "A fishing boat",
-      "An illicit bar",
-      "A tiny cottage"
+      "A pint",
+      "A penny",
+      "A glass of wine",
+      "A round"
     ],
-    "answer": 2,
-    "source": "https://en.wikipedia.org/wiki/Shebeen",
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/pionta",
     "checked": true
   },
   {
@@ -2263,15 +2262,15 @@
     "category": "cupla-focal",
     "difficulty": 3,
     "tone": "family",
-    "question": "In which year was the Gaelic League, Conradh na Gaeilge, founded?",
+    "question": "In which year did Irish-language radio Raidió na Gaeltachta first go on air?",
     "choices": [
-      "1893",
-      "1879",
-      "1845",
-      "1916"
+      "1952",
+      "1962",
+      "1972",
+      "1982"
     ],
-    "answer": 0,
-    "source": "https://en.wikipedia.org/wiki/Conradh_na_Gaeilge",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/RT%C3%89_Raidi%C3%B3_na_Gaeltachta",
     "checked": true
   },
   {
@@ -2551,15 +2550,15 @@
     "category": "cupla-focal",
     "difficulty": 4,
     "tone": "family",
-    "question": "The English phrase \"a slew of\" comes from the Irish \"slua\". What did slua mean?",
+    "question": "What does the Irish word 'sliabh', as in many mountain names, mean?",
     "choices": [
-      "Crowd",
-      "Storm",
-      "Spade",
-      "Slope"
+      "Mountain",
+      "River",
+      "Valley",
+      "Lake"
     ],
     "answer": 0,
-    "source": "https://en.wiktionary.org/wiki/slew",
+    "source": "https://www.teanglann.ie/en/fgb/sliabh",
     "checked": true
   },
   {
@@ -2648,15 +2647,15 @@
     "category": "cupla-focal",
     "difficulty": 4,
     "tone": "family",
-    "question": "What does the Irish \"bóithrín\", the source of \"boreen\", mean?",
+    "question": "What does 'ráth', as in Rathmines or Rathfarnham, mean in Irish place names?",
     "choices": [
-      "Little bog",
-      "Little road",
-      "Little cow",
-      "Little boat"
+      "Ringfort",
+      "River mouth",
+      "Rock",
+      "Royal road"
     ],
-    "answer": 1,
-    "source": "https://en.wikipedia.org/wiki/Boreen",
+    "answer": 0,
+    "source": "https://www.teanglann.ie/en/fgb/r%C3%A1th",
     "checked": true
   },
   {

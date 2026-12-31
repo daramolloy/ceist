@@ -342,7 +342,7 @@
     "category": "history",
     "difficulty": 2,
     "tone": "family",
-    "question": "Which Offaly monastery on the Shannon was founded by Saint Ciarán around 544?",
+    "question": "Which Offaly monastery was founded by Saint Ciarán around 544?",
     "choices": [
       "Clonard",
       "Monasterboice",
@@ -535,17 +535,16 @@
     "category": "history",
     "difficulty": 2,
     "tone": "pub",
-    "question": "In 1759 Arthur Guinness signed a 9,000-year lease on which Dublin brewery site?",
+    "question": "Whose portrait, as the figure of Ireland, appeared on Irish banknotes for much of the 20th century?",
     "choices": [
-      "St James's Gate",
-      "Kilmainham",
-      "Smithfield",
-      "Thomas Street"
+      "Maud Gonne",
+      "Lady Hazel Lavery",
+      "Countess Markievicz",
+      "Grace Gifford"
     ],
-    "answer": 0,
-    "source": "https://en.wikipedia.org/wiki/St._James's_Gate_Brewery",
-    "checked": true,
-    "note": "A very long round of drinks."
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Hazel_Lavery",
+    "checked": true
   },
   {
     "id": "history-035",
@@ -809,7 +808,7 @@
     "category": "history",
     "difficulty": 3,
     "tone": "family",
-    "question": "In which German city did Johannes Gutenberg develop his printing press?",
+    "question": "In which German city was Johannes Gutenberg born?",
     "choices": [
       "Berlin",
       "Mainz",
@@ -969,7 +968,7 @@
     "category": "history",
     "difficulty": 4,
     "tone": "pub",
-    "question": "Smithwick's brewery began in 1710 on the site of an abbey of which religious order?",
+    "question": "Smithwick's brewery began on the site of an abbey of which religious order?",
     "choices": [
       "Benedictine",
       "Cistercian",
@@ -985,15 +984,15 @@
     "category": "history",
     "difficulty": 4,
     "tone": "family",
-    "question": "Which hill in Westmeath is traditionally regarded as the mythological centre of Ireland?",
+    "question": "What were the judges of early Irish law called, giving their name to the whole legal system?",
     "choices": [
-      "Slieve Gullion",
-      "Knocknarea",
-      "Tara",
-      "Uisneach"
+      "Druids",
+      "Ollamhs",
+      "Brehons",
+      "Filí"
     ],
-    "answer": 3,
-    "source": "https://en.wikipedia.org/wiki/Uisneach",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Early_Irish_law",
     "checked": true
   },
   {
@@ -1497,15 +1496,15 @@
     "category": "history",
     "difficulty": 1,
     "tone": "family",
-    "question": "In which year did Neil Armstrong become the first person to walk on the Moon?",
+    "question": "What nickname was given to Ireland's economic boom of the mid-1990s to 2000s?",
     "choices": [
-      "1969",
-      "1965",
-      "1975",
-      "1972"
+      "The Emerald Boom",
+      "The Celtic Tiger",
+      "The Green Wave",
+      "The Shamrock Surge"
     ],
-    "answer": 0,
-    "source": "https://en.wikipedia.org/wiki/Apollo_11",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Celtic_Tiger",
     "checked": true
   },
   {
@@ -1513,7 +1512,7 @@
     "category": "history",
     "difficulty": 1,
     "tone": "family",
-    "question": "Famine-era emigrant ships nicknamed 'coffin ships' mainly crossed which ocean?",
+    "question": "Most Famine-era emigrant ships, many overcrowded and deadly, crossed which ocean?",
     "choices": [
       "Pacific",
       "Indian",
@@ -1689,7 +1688,7 @@
     "category": "history",
     "difficulty": 2,
     "tone": "family",
-    "question": "In which year did euro notes and coins replace the punt in Irish shops?",
+    "question": "In which year did euro notes and coins arrive in Irish shops?",
     "choices": [
       "1999",
       "2004",
@@ -1753,15 +1752,15 @@
     "category": "history",
     "difficulty": 2,
     "tone": "family",
-    "question": "Catholic Emancipation, led by Daniel O'Connell, became law in which year?",
+    "question": "Which British force, named after its mismatched uniforms, fought the IRA in the War of Independence?",
     "choices": [
-      "1869",
-      "1801",
-      "1829",
-      "1845"
+      "The Black and Tans",
+      "The Redcoats",
+      "The Yeomanry",
+      "The Peelers"
     ],
-    "answer": 2,
-    "source": "https://en.wikipedia.org/wiki/Catholic_Emancipation",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Black_and_Tans",
     "checked": true
   },
   {
@@ -1785,7 +1784,7 @@
     "category": "history",
     "difficulty": 2,
     "tone": "family",
-    "question": "Which Taoiseach was in office when the Good Friday Agreement was signed in 1998?",
+    "question": "Which Taoiseach was in office when the Good Friday Agreement was signed?",
     "choices": [
       "Albert Reynolds",
       "Bertie Ahern",
@@ -1849,15 +1848,15 @@
     "category": "history",
     "difficulty": 2,
     "tone": "pub",
-    "question": "Which singer won the Eurovision Song Contest for Ireland in 1970 with 'All Kinds of Everything'?",
+    "question": "Which Taoiseach was nicknamed 'the Teflon Taoiseach' because controversies never seemed to stick to him?",
     "choices": [
-      "Linda Martin",
-      "Eimear Quinn",
-      "Dana",
-      "Niamh Kavanagh"
+      "Charles Haughey",
+      "Bertie Ahern",
+      "Albert Reynolds",
+      "Garret FitzGerald"
     ],
-    "answer": 2,
-    "source": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1970",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Bertie_Ahern",
     "checked": true
   },
   {
@@ -2009,7 +2008,7 @@
     "category": "history",
     "difficulty": 3,
     "tone": "family",
-    "question": "Who chaired the Irish delegation that signed the Anglo-Irish Treaty in London in 1921?",
+    "question": "Who chaired the Irish delegation that signed the Anglo-Irish Treaty in 1921?",
     "choices": [
       "Éamon de Valera",
       "Arthur Griffith",
@@ -2618,7 +2617,7 @@
     "category": "history",
     "difficulty": 2,
     "tone": "family",
-    "question": "Jonathan Swift, author of Gulliver's Travels, was Dean of which Dublin cathedral?",
+    "question": "The writer Jonathan Swift was Dean of which Dublin cathedral?",
     "choices": [
       "Christ Church",
       "St Patrick's",
@@ -2778,15 +2777,15 @@
     "category": "history",
     "difficulty": 3,
     "tone": "pub",
-    "question": "Which Westmeath town is home to a distillery founded in 1757, a handy stop for a whiskey tour?",
+    "question": "In 1966, which O'Connell Street landmark was blown up, fifty years after the Easter Rising?",
     "choices": [
-      "Kilbeggan",
-      "Moate",
-      "Athlone",
-      "Mullingar"
+      "The Spire",
+      "Nelson's Pillar",
+      "The O'Connell Monument",
+      "The Parnell Monument"
     ],
-    "answer": 0,
-    "source": "https://en.wikipedia.org/wiki/Kilbeggan_Distillery",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Nelson%27s_Pillar",
     "checked": true
   },
   {
@@ -2906,15 +2905,15 @@
     "category": "history",
     "difficulty": 4,
     "tone": "family",
-    "question": "Irish doctor Francis Rynd is known for inventing which medical item in 1844?",
+    "question": "The 1882 Phoenix Park murders were carried out by which secret group?",
     "choices": [
-      "The clinical thermometer",
-      "The hypodermic needle",
-      "The stethoscope",
-      "The surgical saw"
+      "The Invincibles",
+      "The Ribbonmen",
+      "The Whiteboys",
+      "The Defenders"
     ],
-    "answer": 1,
-    "source": "https://en.wikipedia.org/wiki/Francis_Rynd",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Phoenix_Park_Murders",
     "checked": true
   },
   {
@@ -2922,15 +2921,15 @@
     "category": "history",
     "difficulty": 4,
     "tone": "family",
-    "question": "Louis Brennan, born in Castlebar, is best known for inventing which wire-guided weapon?",
+    "question": "The First Dáil met in January 1919 in which Dublin building?",
     "choices": [
-      "A mine",
-      "A depth charge",
-      "A rocket",
-      "A torpedo"
+      "Leinster House",
+      "Dublin Castle",
+      "The Mansion House",
+      "The GPO"
     ],
-    "answer": 3,
-    "source": "https://en.wikipedia.org/wiki/Louis_Brennan",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/First_D%C3%A1il",
     "checked": true
   },
   {

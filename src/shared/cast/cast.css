@@ -1,0 +1,144 @@
+/* Ceist! cast: animation states for every character (art.ts builds them all on one skeleton).
+   Cheap on a weak TV stick: only transform and opacity animate, never filters or shadows.
+   The big moves (bob, jump, dance, slump) are on .cast-bob, an HTML box the browser can
+   hand to the compositor; the SVG parts (eyes, arms, head) only move briefly in a moment,
+   or slowly (the blink). Loops take their phase from the clock (--ph, art.ts) so a redraw
+   carries on where it was; one-shot moments end on the state's still pose, which is also
+   what a .still redraw, reduced motion and low-power mode show. */
+
+.cast { position: relative; width: var(--cw, 160px); height: calc(var(--cw, 160px) * 1.2); }
+/* the floor shadow does not bob */
+.cast::before { content: ''; position: absolute; left: 18%; right: 18%; bottom: 1%; height: 7%; border-radius: 50%; background: rgba(0, 0, 0, .28); }
+.cast-bob { position: absolute; inset: 0; transform-origin: 50% 96%; will-change: transform; }
+.cast-fig { display: block; width: 100%; height: 100%; overflow: visible; }
+.cast-fig .c-head, .cast-fig .c-arm, .cast-fig .c-leg, .cast-fig .c-tail > g { transform-box: view-box; }
+.cast-fig .c-eye, .cast-fig .fx-star, .cast-fig .fx-bang, .cast-fig .fx-sweat { transform-box: fill-box; transform-origin: 50% 50%; }
+.cast-fig .m-open, .cast-fig .m-sad, .cast-fig .b-worry, .cast-fig .fx-star, .cast-fig .fx-bang, .cast-fig .fx-sweat { opacity: 0; }
+.cast-fig .c-head, .cast-fig .c-arm, .cast-fig .c-leg { transition: transform .25s cubic-bezier(.3, 1.4, .5, 1); }
+
+/* ------------------------------------------------------------ idle: bob and blink */
+.cast-bob { animation: castBob 2.4s var(--ph, 0s) ease-in-out infinite; }
+.cast .c-eye { animation: castBlink 4.8s var(--ph, 0s) infinite; }
+@keyframes castBob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px) scale(.99, 1.015); } }
+@keyframes castBlink { 0%, 93%, 100% { transform: none; } 95.5% { transform: scaleY(.1); } }
+/* Rasher's tail never stops */
+.cast .c-tail > g { animation: castWag .6s var(--ph, 0s) ease-in-out infinite alternate; }
+@keyframes castWag { from { transform: rotate(-12deg); } to { transform: rotate(16deg); } }
+
+/* ------------------------------------------------------------ entrance (a join or a new pick) */
+.cast.enter { animation: castEnter .9s var(--enter, 0s) cubic-bezier(.2, 1.2, .4, 1) both; }
+@keyframes castEnter {
+  0% { transform: translateY(-320px) rotate(-25deg) scale(.6); opacity: 0; }
+  45% { transform: translateY(0) rotate(0) scale(1.18, .82); opacity: 1; }
+  65% { transform: translateY(-34px) scale(.94, 1.08); }
+  85% { transform: translateY(0) scale(1.05, .95); }
+  100% { transform: none; }
+}
+
+/* ------------------------------------------------------------ buzz: a big startled jump */
+.st-buzz .cast-bob { animation: castJump .7s cubic-bezier(.2, 1, .4, 1) both; }
+@keyframes castJump {
+  0% { transform: scale(1.12, .84); }
+  30% { transform: translateY(-52px) scale(.9, 1.12); }
+  62% { transform: translateY(0) scale(1.1, .9); }
+  80% { transform: translateY(-8px); }
+  100% { transform: none; }
+}
+.st-buzz .c-arm-l { transform: rotate(135deg); }
+.st-buzz .c-arm-r { transform: rotate(-135deg); }
+.st-buzz .c-eye { animation: none; transform: scale(1.25); }
+.st-buzz .m-smile { opacity: 0; } .st-buzz .m-open { opacity: 1; }
+.st-buzz .fx-bang { opacity: 1; animation: castPop .5s cubic-bezier(.2, 1.8, .4, 1) both; }
+
+/* ------------------------------------------------------------ locked in: a confident nod */
+.st-locked .cast-bob { animation: castNod .45s ease-out both, castBob 2.4s var(--ph, 0s) ease-in-out .45s infinite; }
+@keyframes castNod { 0% { transform: none; } 40% { transform: translateY(6px) scale(1.04, .95); } 100% { transform: none; } }
+.st-locked .c-head { transform: rotate(-6deg); }
+.st-locked .c-arm-r { transform: rotate(-70deg); }
+
+/* ------------------------------------------------------------ bomb holder: the shivers */
+.st-nervous .cast-bob { animation: castShiver .16s linear infinite; }
+@keyframes castShiver { 0%, 100% { transform: translateX(-2px); } 50% { transform: translateX(2px); } }
+.st-nervous .m-smile { opacity: 0; } .st-nervous .m-sad { opacity: 1; }
+.st-nervous .b-norm { opacity: 0; } .st-nervous .b-worry { opacity: 1; }
+.st-nervous .fx-sweat { opacity: 1; }
+.st-nervous .c-arm-l { transform: rotate(-25deg); } .st-nervous .c-arm-r { transform: rotate(25deg); }
+
+/* ------------------------------------------------------------ right: hop, arms up, stars */
+.st-correct .cast-bob { animation: castHop .55s cubic-bezier(.3, 0, .5, 1) 3 both, castBob 2.4s var(--ph, 0s) ease-in-out 1.65s infinite; }
+@keyframes castHop { 0%, 100% { transform: none; } 15% { transform: scale(1.08, .9); } 50% { transform: translateY(-38px) scale(.96, 1.05); } 85% { transform: scale(1.06, .94); } }
+.st-correct .c-arm-l { transform: rotate(150deg); }
+.st-correct .c-arm-r { transform: rotate(-150deg); }
+.st-correct .m-smile { opacity: 0; } .st-correct .m-open { opacity: 1; }
+.st-correct .fx-star { opacity: 1; animation: castPop .5s cubic-bezier(.2, 1.8, .4, 1) both; }
+.st-correct .fx-star:nth-child(2) { animation-delay: .12s; } .st-correct .fx-star:nth-child(3) { animation-delay: .24s; }
+@keyframes castPop { from { transform: scale(0) rotate(-90deg); opacity: 0; } }
+
+/* ------------------------------------------------------------ wrong: comic dismay, then a slump */
+.st-wrong .cast-bob { transform: translateY(8px) scale(1.05, .92); animation: castSlump 1s ease-out both; }
+@keyframes castSlump {
+  0% { transform: none; }
+  15% { transform: translateY(-14px) scale(.95, 1.06); }
+  30% { transform: translateX(-7px) rotate(-5deg); }
+  45% { transform: translateX(7px) rotate(5deg); }
+  60% { transform: translateX(-4px) rotate(-2deg); }
+  100% { transform: translateY(8px) scale(1.05, .92); }
+}
+.st-wrong .c-head { transform: rotate(14deg) translateY(4px); }
+.st-wrong .c-arm-l { transform: rotate(-12deg); } .st-wrong .c-arm-r { transform: rotate(12deg); }
+.st-wrong .m-smile { opacity: 0; } .st-wrong .m-sad { opacity: 1; }
+.st-wrong .b-norm { opacity: 0; } .st-wrong .b-worry { opacity: 1; }
+.st-wrong .fx-sweat { opacity: 1; animation: castDrip 1.2s .3s ease-in both; }
+@keyframes castDrip { from { transform: translateY(-8px); opacity: 0; } 30% { opacity: 1; } }
+
+/* ------------------------------------------------------------ winner: a dance that never stops */
+.st-win .cast-bob { animation: castDance 1.2s var(--ph, 0s) ease-in-out infinite; }
+@keyframes castDance {
+  0%, 100% { transform: rotate(-7deg); }
+  25% { transform: translateY(-20px) scale(.97, 1.04); }
+  50% { transform: rotate(7deg); }
+  75% { transform: translateY(-20px) scale(.97, 1.04); }
+}
+.st-win .c-arm-l { transform: rotate(150deg); animation: castWaveL .6s var(--ph, 0s) ease-in-out infinite alternate; }
+.st-win .c-arm-r { transform: rotate(-150deg); animation: castWaveR .6s var(--ph, 0s) ease-in-out infinite alternate; }
+@keyframes castWaveL { from { transform: rotate(160deg); } to { transform: rotate(115deg); } }
+@keyframes castWaveR { from { transform: rotate(-115deg); } to { transform: rotate(-160deg); } }
+.st-win .m-smile { opacity: 0; } .st-win .m-open { opacity: 1; }
+.st-win .fx-star { opacity: 1; }
+.st-win .c-tail > g { animation-duration: .25s; }
+
+/* ------------------------------------------------------------ the rest at the end: a sulk */
+.st-lose .cast-bob { transform: translateY(6px) scale(1.03, .94); animation: castSulk 4.8s var(--ph, 0s) ease-in-out infinite; }
+@keyframes castSulk { 0%, 100% { transform: translateY(6px) scale(1.03, .94); } 50% { transform: translateY(3px) scale(1.02, .97); } }
+.st-lose .c-head { transform: rotate(16deg) translateY(5px); }
+.st-lose .c-arm-l { transform: rotate(-40deg); } .st-lose .c-arm-r { transform: rotate(40deg); }
+.st-lose .m-smile { opacity: 0; } .st-lose .m-sad { opacity: 1; }
+.st-lose .b-norm { opacity: 0; } .st-lose .b-worry { opacity: 1; }
+.st-lose .c-tail > g { animation: none; transform: rotate(30deg); }
+
+/* ------------------------------------------------------------ picked: ta-da! */
+.st-picked .cast-bob { animation: castTada .9s cubic-bezier(.2, 1.3, .4, 1) both, castBob 2.4s var(--ph, 0s) ease-in-out .9s infinite; }
+@keyframes castTada {
+  0% { transform: scale(.7) translateY(20px); }
+  40% { transform: translateY(-44px) rotate(-8deg) scale(1.08); }
+  70% { transform: scale(1.06, .94); }
+  100% { transform: none; }
+}
+.st-picked .c-arm-r { transform: rotate(-150deg); }
+.st-picked .c-arm-l { transform: rotate(-35deg); }
+.st-picked .c-head { transform: rotate(-6deg); }
+.st-picked .c-eye-r { animation: none; transform: scaleY(.12); }
+.st-picked .m-smile { opacity: 0; } .st-picked .m-open { opacity: 1; }
+.st-picked .fx-star { opacity: 1; animation: castPop .5s .2s cubic-bezier(.2, 1.8, .4, 1) both; }
+
+/* ------------------------------------------------------------ calm screens */
+/* the host's redraws within one screen (.show.still): no replays, the still pose stays */
+.show.still .cast.enter,
+.show.still .st-buzz .cast-bob, .show.still .st-wrong .cast-bob, .show.still .fx-star, .show.still .fx-bang, .show.still .fx-sweat { animation: none; }
+.show.still .st-correct .cast-bob, .show.still .st-picked .cast-bob, .show.still .st-locked .cast-bob { animation: castBob 2.4s var(--ph, 0s) ease-in-out infinite; }
+/* low power: no idle loops (the moments stay) */
+.lowpower .cast .c-eye, .lowpower .st-idle .cast-bob, .lowpower .st-lose .cast-bob, .lowpower .cast .c-tail > g { animation: none; }
+.lowpower .cast .c-head, .lowpower .cast .c-arm, .lowpower .cast .c-leg { transition: none; }
+@media (prefers-reduced-motion: reduce) {
+  .cast, .cast *, .cast-bob { animation: none !important; transition: none !important; }
+}

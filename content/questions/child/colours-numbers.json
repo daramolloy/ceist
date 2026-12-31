@@ -604,21 +604,21 @@
     "category": "colours-numbers",
     "difficulty": 4,
     "tone": "family",
-    "question": "What colour is an emerald?",
+    "question": "What is four plus four?",
     "choices": [
-      "Red",
-      "Green",
-      "Blue",
-      "Yellow"
+      "Six",
+      "Nine",
+      "Eight",
+      "Seven"
     ],
-    "answer": 1,
+    "answer": 2,
     "emoji": [
-      "🟥",
-      "🟩",
-      "🟦",
-      "🟨"
+      "6️⃣",
+      "9️⃣",
+      "8️⃣",
+      "7️⃣"
     ],
-    "source": "https://en.wikipedia.org/wiki/Emerald",
+    "source": "https://en.wikipedia.org/wiki/8",
     "checked": true
   },
   {

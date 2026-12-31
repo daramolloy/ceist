@@ -87,7 +87,7 @@ The host screen only says a line that fits the time left in its phase (src/host/
 | scores (story chapter, else slag) | 47 story | 9590 / 9867 / 10570 | 7000 | 10000 | story 6% -> 87% (slag 97%) |
 | bomb-pass hold (`BOMB_PASS_HOLD_MS`) | 23 | 2563 / 2731 / 3474 | none | 3200 (was 1500) | 0% -> 91% |
 
-A default game (28 reveals, 5 intros, 5 scoreboards, 3 bombs, roughly a dozen passes) runs about a minute longer with the voice on than before (+15 s intros, +14 s reveals, +15 s scoreboards, +1.5 s explosions, about +20 s of pass holds), still about 20-25 minutes. Re-measure after re-recording: `durationMs` per kind in content/host/script.json.
+A default game (28 reveals, 5 intros, 5 scoreboards, 3 bombs, roughly a dozen passes) runs about a minute longer with the voice on than before (+15 s intros, +14 s reveals, +15 s scoreboards, +1.5 s explosions, about +20 s of pass holds), The pace setting (docs/levels.md, "Pace") adds to the reveal and scoreboard on top of these and a breather between questions; a snappy game trims them, and the lines picked still fit. Re-measure after re-recording: `durationMs` per kind in content/host/script.json.
 
 ## Catchphrases
 

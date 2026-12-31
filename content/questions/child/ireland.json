@@ -97,7 +97,7 @@
     "category": "ireland",
     "difficulty": 1,
     "tone": "family",
-    "question": "Which little green plant with three leaves stands for Ireland?",
+    "question": "Which little green plant stands for Ireland?",
     "choices": [
       "Shamrock",
       "Cactus",
@@ -236,21 +236,21 @@
     "category": "ireland",
     "difficulty": 1,
     "tone": "family",
-    "question": "Which spiky animal snuffles about Irish gardens at night?",
+    "question": "In Irish, what is sneachta?",
     "choices": [
-      "Monkey",
-      "Penguin",
-      "Hedgehog",
-      "Crocodile"
+      "Rain",
+      "Snow",
+      "Wind",
+      "Sun"
     ],
-    "answer": 2,
+    "answer": 1,
     "emoji": [
-      "🐒",
-      "🐧",
-      "🦔",
-      "🐊"
+      "🌧️",
+      "❄️",
+      "💨",
+      "☀️"
     ],
-    "source": "https://en.wikipedia.org/wiki/Fauna_of_Ireland",
+    "source": "https://www.teanglann.ie/en/fgb/sneachta",
     "checked": true
   },
   {
@@ -282,21 +282,21 @@
     "category": "ireland",
     "difficulty": 1,
     "tone": "family",
-    "question": "Which sea animal often lies on rocks around Ireland's coast?",
+    "question": "Which black-and-white bird is often seen in Irish gardens and fields?",
     "choices": [
-      "Seal",
-      "Zebra",
-      "Camel",
-      "Giraffe"
+      "Magpie",
+      "Flamingo",
+      "Parrot",
+      "Peacock"
     ],
     "answer": 0,
     "emoji": [
-      "🦭",
-      "🦓",
-      "🐪",
-      "🦒"
+      "🐦‍⬛",
+      "🦩",
+      "🦜",
+      "🦚"
     ],
-    "source": "https://en.wikipedia.org/wiki/Grey_seal",
+    "source": "https://en.wikipedia.org/wiki/Eurasian_magpie",
     "checked": true
   },
   {
@@ -650,21 +650,21 @@
     "category": "ireland",
     "difficulty": 3,
     "tone": "family",
-    "question": "Which kind of bread is famous in Ireland?",
+    "question": "In Irish, what is a réalta?",
     "choices": [
-      "Soda bread",
-      "Sushi",
-      "Croissant",
-      "Taco"
+      "Moon",
+      "Cloud",
+      "Star",
+      "Sun"
     ],
-    "answer": 0,
+    "answer": 2,
     "emoji": [
-      "🍞",
-      "🍣",
-      "🥐",
-      "🌮"
+      "🌙",
+      "☁️",
+      "⭐",
+      "☀️"
     ],
-    "source": "https://en.wikipedia.org/wiki/Soda_bread",
+    "source": "https://en.wiktionary.org/wiki/r%C3%A9alta",
     "checked": true
   },
   {
@@ -949,21 +949,21 @@
     "category": "ireland",
     "difficulty": 2,
     "tone": "family",
-    "question": "Which bird with a red chest hops about Irish gardens in winter?",
+    "question": "In Irish, what is a bláth?",
     "choices": [
-      "Flamingo",
-      "Robin",
-      "Parrot",
-      "Penguin"
+      "Tree",
+      "Rock",
+      "Fish",
+      "Flower"
     ],
-    "answer": 1,
+    "answer": 3,
     "emoji": [
-      "🦩",
-      "🐦",
-      "🦜",
-      "🐧"
+      "🌳",
+      "🪨",
+      "🐟",
+      "🌸"
     ],
-    "source": "https://en.wikipedia.org/wiki/European_robin",
+    "source": "https://www.teanglann.ie/en/fgb/bl%C3%A1th",
     "checked": true
   },
   {
@@ -1018,21 +1018,21 @@
     "category": "ireland",
     "difficulty": 1,
     "tone": "family",
-    "question": "What do Irish families eat on Pancake Tuesday?",
+    "question": "What do Irish children leave out for Santa on Christmas Eve?",
     "choices": [
-      "Easter eggs",
-      "Pancakes",
-      "Turkey",
-      "Pumpkins"
+      "Wellies",
+      "Mince pies",
+      "Footballs",
+      "Umbrellas"
     ],
     "answer": 1,
     "emoji": [
-      "🥚",
-      "🥞",
-      "🦃",
-      "🎃"
+      "🥾",
+      "🥧",
+      "⚽",
+      "☂️"
     ],
-    "source": "https://en.wikipedia.org/wiki/Shrove_Tuesday",
+    "source": "https://en.wikipedia.org/wiki/Christmas_in_Ireland",
     "checked": true
   },
   {

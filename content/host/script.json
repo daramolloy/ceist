@@ -26,7 +26,7 @@
   "bitrate": "28k",
   "loudnessLufs": -16,
   "truePeakDb": -1.5,
-  "totalBytes": 9034673
+  "totalBytes": 9111151
  },
  "placeholders": [
   "name",
@@ -3983,6 +3983,42 @@
    "speech": "The silence! Like the night I'd forty seconds of dead air on local radio. A lorry driver rang to see was I alive.",
    "audio": "/audio/host/idle-family-24.ogg",
    "durationMs": 8686
+  },
+  {
+   "id": "idle-family-25",
+   "kind": "idle",
+   "tone": "family",
+   "text": "Pick your character on your phone, folks! And no, you can't be me. There's only one Twinkle.",
+   "speech": "Pick your character on your phone, folks! And no, you can't be me. There's only one Twinkle.",
+   "audio": "/audio/host/idle-family-25.ogg",
+   "durationMs": 4949
+  },
+  {
+   "id": "idle-family-26",
+   "kind": "idle",
+   "tone": "family",
+   "text": "Look at the cast we have tonight! I haven't seen a line-up like this since the county show. And that had a goat in a hat.",
+   "speech": "Look at the cast we have tonight! I haven't seen a line-up like this since the county show. And that had a goat in a hat.",
+   "audio": "/audio/host/idle-family-26.ogg",
+   "durationMs": 6770
+  },
+  {
+   "id": "idle-family-27",
+   "kind": "idle",
+   "tone": "family",
+   "text": "Don't like your character? Change it on your phone! I changed mine once. Mammy made me change it back.",
+   "speech": "Don't like your character? Change it on your phone! I changed mine once. Mammy made me change it back.",
+   "audio": "/audio/host/idle-family-27.ogg",
+   "durationMs": 5798
+  },
+  {
+   "id": "idle-family-28",
+   "kind": "idle",
+   "tone": "family",
+   "text": "Can't decide who to be? Press Surprise me! That's how I picked this suit.",
+   "speech": "Can't decide who to be? Press Surprise me! That's how I picked this suit.",
+   "audio": "/audio/host/idle-family-28.ogg",
+   "durationMs": 4575
   },
   {
    "id": "idle-pub-01",

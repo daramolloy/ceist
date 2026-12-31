@@ -2100,21 +2100,21 @@
     "category": "food",
     "difficulty": 2,
     "tone": "family",
-    "question": "What is ice made of?",
+    "question": "Which vegetable do Irish people often call a spud?",
     "choices": [
-      "Frozen water",
-      "Milk",
-      "Bread",
-      "Sugar"
+      "Carrot",
+      "Potato",
+      "Onion",
+      "Pea"
     ],
-    "answer": 0,
+    "answer": 1,
     "emoji": [
-      "💧",
-      "🥛",
-      "🍞",
-      "🍬"
+      "🥕",
+      "🥔",
+      "🧅",
+      "🫛"
     ],
-    "source": "https://en.wikipedia.org/wiki/Ice",
+    "source": "https://en.wiktionary.org/wiki/spud",
     "checked": true
   },
   {

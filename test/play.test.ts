@@ -22,6 +22,12 @@ describe('phone screen model', () => {
     });
   });
 
+  it('the breather between questions: "Get ready" with what is next and nothing to press', () => {
+    const s = st({ phase: 'ready', round: { ...round('fastest'), questionNumber: 3, questionCount: 8 }, upNext: { category: 'cupla-focal' }, you: { id: 'p1', choice: null } });
+    expect(screenFor(s, 'p1')).toEqual({ screen: 'ready', label: 'Question 3 of 8', category: 'Cúpla Focal' });
+    expect(screenFor({ ...s, round: { ...round('bomb'), questionNumber: 2, questionCount: 3 }, upNext: undefined }, 'p2')).toEqual({ screen: 'ready', label: 'Bomb 2 of 3' });
+  });
+
   it('answer buttons until locked in', () => {
     const s = st({ phase: 'question', round: round('fastest'), question: q, you: { id: 'p1', choice: null } });
     expect(screenFor(s, 'p1')).toMatchObject({ screen: 'answer', choices: ['a', 'b', 'c', 'd'] });
@@ -37,9 +43,9 @@ describe('phone screen model', () => {
 
   it('child games: big text and an emoji per choice', () => {
     const emoji: [string, string, string, string] = ['🐄', '🐕', '🦆', '🐑'];
-    const s = st({ phase: 'question', round: round('fastest'), question: { ...q, emoji }, settings: { pubMode: false, voice: true, level: 'child' }, you: { id: 'p1', choice: null } });
+    const s = st({ phase: 'question', round: round('fastest'), question: { ...q, emoji }, settings: { pubMode: false, voice: true, level: 'child', pace: 'relaxed' }, you: { id: 'p1', choice: null } });
     expect(screenFor(s, 'p1')).toMatchObject({ screen: 'answer', big: true, emoji });
-    const adult = st({ phase: 'question', round: round('fastest'), question: q, settings: { pubMode: false, voice: true, level: 'adult' } });
+    const adult = st({ phase: 'question', round: round('fastest'), question: q, settings: { pubMode: false, voice: true, level: 'adult', pace: 'relaxed' } });
     const sc = screenFor(adult, 'p1');
     expect(sc).toMatchObject({ screen: 'answer', big: false });
     expect(sc).not.toHaveProperty('emoji');

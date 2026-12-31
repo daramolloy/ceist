@@ -361,7 +361,7 @@
     "category": "screen",
     "difficulty": 2,
     "tone": "family",
-    "question": "Who succeeded Gay Byrne as host of The Late Late Show in 1999?",
+    "question": "Who took over as host of The Late Late Show in 1999?",
     "choices": [
       "Gerry Ryan",
       "Ryan Tubridy",
@@ -876,7 +876,7 @@
     "category": "screen",
     "difficulty": 3,
     "tone": "family",
-    "question": "The exterior of the Craggy Island parochial house in Father Ted is in which county?",
+    "question": "The exterior of the parochial house in Father Ted is in which county?",
     "choices": [
       "Galway",
       "Kerry",
@@ -1678,15 +1678,15 @@
     "category": "screen",
     "difficulty": 2,
     "tone": "pub",
-    "question": "What cheeky nickname do some Dubliners give the Molly Malone statue on Suffolk Street?",
+    "question": "Which Irish girl group had a 1998 UK number one with 'C'est la Vie'?",
     "choices": [
-      "The Belle with the Bell",
-      "The Tart with the Cart",
-      "The Girl with the Whirl",
-      "The Lass with the Glass"
+      "The Corrs",
+      "B*Witched",
+      "Bellefire",
+      "Girls Aloud"
     ],
     "answer": 1,
-    "source": "https://en.wikipedia.org/wiki/Molly_Malone",
+    "source": "https://en.wikipedia.org/wiki/B*Witched",
     "checked": true
   },
   {
@@ -2112,7 +2112,7 @@
     "category": "screen",
     "difficulty": 4,
     "tone": "family",
-    "question": "Who wrote 'Why Me?', Linda Martin's Eurovision winner of 1992?",
+    "question": "Who wrote 'Why Me?', Ireland's Eurovision winner of 1992?",
     "choices": [
       "Phil Coulter",
       "Bill Whelan",
@@ -2731,7 +2731,8 @@
     ],
     "answer": 1,
     "source": "https://en.wikipedia.org/wiki/Song_of_the_Sea_(2014_film)",
-    "checked": true
+    "checked": true,
+    "note": "A selkie is a seal that can shed its skin and take human form."
   },
   {
     "id": "screen-171",

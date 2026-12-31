@@ -328,7 +328,7 @@
     "category": "general",
     "difficulty": 2,
     "tone": "family",
-    "question": "Lord Kelvin, born in Belfast, lent his name to a unit measuring what?",
+    "question": "Lord Kelvin lent his name to a scientific unit measuring what?",
     "choices": [
       "Pressure",
       "Electric current",
@@ -622,15 +622,15 @@
     "category": "general",
     "difficulty": 2,
     "tone": "family",
-    "question": "In Irish, which animal is a 'broc'?",
+    "question": "Which is the largest planet in our solar system?",
     "choices": [
-      "Hare",
-      "Badger",
-      "Fox",
-      "Otter"
+      "Saturn",
+      "Jupiter",
+      "Neptune",
+      "Earth"
     ],
     "answer": 1,
-    "source": "https://www.teanglann.ie/en/fgb/broc",
+    "source": "https://science.nasa.gov/jupiter/facts/",
     "checked": true
   },
   {
@@ -654,15 +654,15 @@
     "category": "general",
     "difficulty": 3,
     "tone": "family",
-    "question": "On which Dublin bridge did William Rowan Hamilton carve his quaternion formula in 1843?",
+    "question": "Which planet is often called the Morning Star or the Evening Star?",
     "choices": [
-      "Broom Bridge",
-      "Ha'penny Bridge",
-      "Butt Bridge",
-      "O'Connell Bridge"
+      "Mars",
+      "Mercury",
+      "Venus",
+      "Jupiter"
     ],
-    "answer": 0,
-    "source": "https://en.wikipedia.org/wiki/Broom_Bridge",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Venus",
     "checked": true
   },
   {
@@ -798,15 +798,15 @@
     "category": "general",
     "difficulty": 3,
     "tone": "family",
-    "question": "Harry Ferguson, better known for tractors, built and flew his own aeroplane in which year?",
+    "question": "What is the chemical symbol for sodium?",
     "choices": [
-      "1903",
-      "1919",
-      "1909",
-      "1927"
+      "So",
+      "S",
+      "Na",
+      "Sd"
     ],
     "answer": 2,
-    "source": "https://en.wikipedia.org/wiki/Harry_Ferguson",
+    "source": "https://en.wikipedia.org/wiki/Sodium",
     "checked": true
   },
   {
@@ -911,7 +911,7 @@
     "category": "general",
     "difficulty": 3,
     "tone": "pub",
-    "question": "Which game bird did Guinness boss Hugh Beaver fail to shoot in 1951, inspiring the Guinness Book of Records?",
+    "question": "Which game bird did a Guinness managing director fail to shoot in 1951, sparking the idea for the Guinness Book of Records?",
     "choices": [
       "Woodcock",
       "Snipe",
@@ -1025,15 +1025,15 @@
     "category": "general",
     "difficulty": 4,
     "tone": "family",
-    "question": "Which Castlebar-born inventor patented a steerable torpedo in 1877?",
+    "question": "Which is the most abundant chemical element in the universe?",
     "choices": [
-      "James Martin",
-      "Louis Brennan",
-      "John Philip Holland",
-      "Harry Ferguson"
+      "Oxygen",
+      "Helium",
+      "Carbon",
+      "Hydrogen"
     ],
-    "answer": 1,
-    "source": "https://en.wikipedia.org/wiki/Louis_Brennan",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Abundance_of_the_chemical_elements",
     "checked": true
   },
   {
@@ -1299,7 +1299,7 @@
     "category": "general",
     "difficulty": 1,
     "tone": "family",
-    "question": "According to legend, which giant built the Giant's Causeway in County Antrim?",
+    "question": "According to legend, which giant built the Giant's Causeway?",
     "choices": [
       "Cú Chulainn",
       "Balor",
@@ -1732,15 +1732,15 @@
     "category": "general",
     "difficulty": 2,
     "tone": "family",
-    "question": "In Irish folklore, 'bean sí' (banshee) means 'woman of the what'?",
+    "question": "How many years are there in a millennium?",
     "choices": [
-      "Night",
-      "Sea",
-      "Mountain",
-      "Fairy mound"
+      "100",
+      "500",
+      "1,000",
+      "10,000"
     ],
-    "answer": 3,
-    "source": "https://en.wikipedia.org/wiki/Banshee",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Millennium",
     "checked": true
   },
   {
@@ -2148,15 +2148,15 @@
     "category": "general",
     "difficulty": 4,
     "tone": "family",
-    "question": "The English word 'slogan' comes from the Gaelic 'sluagh-ghairm', originally a what?",
+    "question": "Roughly how many Earth days does Mercury take to orbit the Sun?",
     "choices": [
-      "Blessing",
-      "Drinking toast",
-      "Battle cry",
-      "Lullaby"
+      "28",
+      "88",
+      "225",
+      "365"
     ],
-    "answer": 2,
-    "source": "https://en.wiktionary.org/wiki/slogan",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Mercury_(planet)",
     "checked": true
   },
   {
@@ -2260,7 +2260,7 @@
     "category": "general",
     "difficulty": 4,
     "tone": "family",
-    "question": "On which lake did the Children of Lir spend their first 300 years as swans?",
+    "question": "On which lake did the Children of Lir spend the first 300 years of their spell?",
     "choices": [
       "Lough Ree",
       "Lough Corrib",
@@ -2452,15 +2452,15 @@
     "category": "general",
     "difficulty": 1,
     "tone": "family",
-    "question": "Which river is the longest in Ireland?",
+    "question": "At sea level, at what temperature in degrees Celsius does water boil?",
     "choices": [
-      "Shannon",
-      "Boyne",
-      "Lee",
-      "Liffey"
+      "90",
+      "100",
+      "110",
+      "120"
     ],
-    "answer": 0,
-    "source": "https://en.wikipedia.org/wiki/River_Shannon",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Boiling_point",
     "checked": true
   },
   {
@@ -2516,15 +2516,15 @@
     "category": "general",
     "difficulty": 1,
     "tone": "family",
-    "question": "Carrauntoohil, in the Kerry mountains, is the highest mountain in which country?",
+    "question": "By the most common count in English-speaking countries, how many continents are there?",
     "choices": [
-      "Scotland",
-      "Wales",
-      "Ireland",
-      "Iceland"
+      "Five",
+      "Six",
+      "Seven",
+      "Eight"
     ],
     "answer": 2,
-    "source": "https://en.wikipedia.org/wiki/Carrauntoohil",
+    "source": "https://en.wikipedia.org/wiki/Continent",
     "checked": true
   },
   {
@@ -2692,15 +2692,15 @@
     "category": "general",
     "difficulty": 2,
     "tone": "family",
-    "question": "In Irish, what does the word 'sionnach' mean?",
+    "question": "Which is the largest ocean on Earth?",
     "choices": [
-      "Badger",
-      "Hare",
-      "Fox",
-      "Stoat"
+      "Atlantic",
+      "Indian",
+      "Arctic",
+      "Pacific"
     ],
-    "answer": 2,
-    "source": "https://www.teanglann.ie/en/eid/fox",
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Pacific_Ocean",
     "checked": true
   },
   {
@@ -3060,15 +3060,15 @@
     "category": "general",
     "difficulty": 4,
     "tone": "family",
-    "question": "Lake Titicaca lies on the border of Bolivia and which other country?",
+    "question": "Which planet appears to spin on its side, tilted nearly 90 degrees from the plane of its orbit?",
     "choices": [
-      "Colombia",
-      "Peru",
-      "Ecuador",
-      "Chile"
+      "Neptune",
+      "Saturn",
+      "Uranus",
+      "Venus"
     ],
-    "answer": 1,
-    "source": "https://en.wikipedia.org/wiki/Lake_Titicaca",
+    "answer": 2,
+    "source": "https://science.nasa.gov/uranus/facts/",
     "checked": true
   }
 ]

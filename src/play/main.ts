@@ -1,7 +1,7 @@
 // Ceist! phone controller (/play). Plain TS: join screen, big answer buttons, buzz,
 // steal and pass pickers, reconnect banner, haptics. All rules live on the server.
 import './play.css';
-import { AVATAR_EMOJI, avatarEmoji } from '../shared/avatars';
+import { castBadge, castHtml, castMember, isCharacter, RANDOM_PICK, type CastState } from '../shared/cast';
 import {
   AVATARS,
   NAME_MAX_LENGTH,
@@ -12,7 +12,7 @@ import {
   type ServerMessage,
   type StateMsg,
 } from '../shared/protocol';
-import { screenFor, type Screen } from './model';
+import { castOf, screenFor, type CastChoice, type Screen } from './model';
 
 const SESSION_KEY = 'ceist.session';
 const PROFILE_KEY = 'ceist.profile';
@@ -34,6 +34,17 @@ let pendingJoin: ClientMessage | null = null;
 let lastScreenKey = '';
 let flash = '';
 let listenTimer: ReturnType<typeof setTimeout> | undefined;
+
+interface Profile { name: string; avatar: string; character?: string }
+const loadProfile = (): Profile => ({ name: '', avatar: AVATARS[0], ...load<Profile>(PROFILE_KEY) });
+/** Markup from the shared art (cast SVG) as nodes. */
+function frag(html: string): DocumentFragment {
+  const t = document.createElement('template');
+  t.innerHTML = html;
+  return t.content;
+}
+/** The character this phone showed last, so a new pick strikes the "picked" pose once. */
+let shownCharacter = '';
 
 function load<T>(k: string): T | null {
   try {
@@ -163,8 +174,9 @@ function onMessage(m: ServerMessage) {
 // ------------------------------------------------------------------ join screen
 
 function renderJoin(message = '') {
-  const profile = load<{ name: string; avatar: string }>(PROFILE_KEY) ?? { name: '', avatar: AVATARS[0] };
-  let avatar = (AVATARS as readonly string[]).includes(profile.avatar) ? profile.avatar : AVATARS[0];
+  const profile = loadProfile();
+  // the old emoji avatar still goes with a join (the protocol wants one); the character is picked once in
+  const avatar = (AVATARS as readonly string[]).includes(profile.avatar) ? profile.avatar : AVATARS[0];
   const codeIn = el('input', {
     id: 'code',
     value: code,
@@ -176,18 +188,6 @@ function renderJoin(message = '') {
     ariaLabel: 'Room code',
   });
   const nameIn = el('input', { id: 'name', value: profile.name, maxLength: NAME_MAX_LENGTH, placeholder: 'Your name', ariaLabel: 'Your name', autocomplete: 'nickname' });
-  const grid = el('div', { class: 'avatars', role: 'radiogroup', ariaLabel: 'Avatar' });
-  for (const id of AVATARS) {
-    const b = el('button', { type: 'button', class: 'avatar' + (id === avatar ? ' picked' : ''), role: 'radio', ariaLabel: id, ariaChecked: id === avatar }, AVATAR_EMOJI[id]);
-    b.addEventListener('click', () => {
-      avatar = id;
-      grid.querySelectorAll('.avatar').forEach((x) => {
-        x.classList.toggle('picked', x === b);
-        x.setAttribute('aria-checked', String(x === b));
-      });
-    });
-    grid.append(b);
-  }
   const msg = el('p', { class: 'msg', role: 'alert' }, message);
   const form = el(
     'form',
@@ -195,8 +195,7 @@ function renderJoin(message = '') {
     el('h1', { class: 'logo' }, 'Ceist!'),
     el('label', {}, 'Room code', codeIn),
     el('label', {}, 'Name', nameIn),
-    el('div', { class: 'label' }, 'Pick your face'),
-    grid,
+    el('p', { class: 'join-hint' }, 'Next: pick your character!'),
     msg,
     el('button', { type: 'submit', class: 'big go' }, 'Join the game'),
   );
@@ -206,11 +205,12 @@ function renderJoin(message = '') {
     const n = (nameIn as HTMLInputElement).value.trim();
     if (c.length !== ROOM_CODE_LENGTH) return void (msg.textContent = 'The room code has 4 letters (it is on the TV).');
     if (!n) return void (msg.textContent = 'Put in your name.');
-    store(PROFILE_KEY, { name: n, avatar });
+    store(PROFILE_KEY, { ...profile, name: n, avatar });
     code = c;
     session = null;
     state = null;
-    pendingJoin = { type: 'join', name: n, avatar };
+    // ask for the character this phone played last time (the room gives a free one if it is taken)
+    pendingJoin = { type: 'join', name: n, avatar, ...(isCharacter(profile.character) ? { character: profile.character } : {}) };
     msg.textContent = 'Joining…';
     const old = ws;
     ws = null;
@@ -247,11 +247,19 @@ function showFlash(msg: string) {
 
 function header(s: StateMsg, me: string) {
   const p = s.players.find((x) => x.id === me);
-  return el('header', { class: 'top' }, el('span', { class: 'me' }, `${avatarEmoji(p?.avatar ?? '')} ${p?.name ?? ''}`), el('span', { class: 'score' }, String(p?.score ?? 0)));
+  return el('header', { class: 'top' }, el('span', { class: 'me' }, frag(castBadge(castOf(s).get(me) ?? '', 'me-badge')), ` ${p?.name ?? ''}`), el('span', { class: 'score' }, String(p?.score ?? 0)));
 }
 
 function buzzButton() {
-  return el('button', { type: 'button', class: 'buzz', onclick: () => (send({ type: 'buzz' }), haptic(30)) }, 'BUZZ!');
+  const jump = () => {
+    // your own character jumps with the buzzer (back to its pose after the jump)
+    for (const c of document.querySelectorAll<HTMLElement>('.me-cast')) {
+      const was = c.dataset.state ?? 'idle';
+      c.classList.replace(`st-${was}`, 'st-buzz');
+      setTimeout(() => c.classList.replace('st-buzz', `st-${was === 'picked' ? 'idle' : was}`), 700);
+    }
+  };
+  return el('button', { type: 'button', class: 'buzz', onclick: () => (send({ type: 'buzz' }), haptic(30), jump()) }, 'BUZZ!');
 }
 
 function timerBar(s: StateMsg) {
@@ -290,10 +298,53 @@ function valueLabel(s: StateMsg) {
   return '';
 }
 
+/** This phone's own character, reacting (cast.css states). */
+function myCast(s: StateMsg, st: CastState): DocumentFragment {
+  return frag(castHtml(castOf(s).get(session?.playerId ?? '') ?? '', st, { now: Date.now(), cls: 'me-cast' }));
+}
+
+/** The lobby: you, your character and the picker (one character per player; taken ones say who has them). */
+function lobbyScreen(sc: Extract<Screen, { screen: 'lobby' }>, s: StateMsg): HTMLElement {
+  const me = castMember(sc.character);
+  const fresh = sc.character !== shownCharacter;
+  shownCharacter = sc.character;
+  const hero = el('div', { class: 'me-hero' }, myCast(s, fresh ? 'picked' : 'idle'), el('div', { class: 'me-who' }, el('h2', {}, "You're in!"), el('p', { class: 'me-name' }, `You are ${me?.name ?? '…'}`), el('p', { class: 'me-bio' }, me?.bio ?? '')));
+  const pick = (character: string) => {
+    send({ type: 'pick', character });
+    haptic(30);
+  };
+  const card = (c: CastChoice) =>
+    el(
+      'button',
+      {
+        type: 'button',
+        class: 'cast-pick' + (c.mine ? ' mine' : '') + (c.owner ? ' taken' : ''),
+        disabled: !!c.owner,
+        ariaPressed: c.mine,
+        ariaLabel: c.owner ? `${c.name}, taken by ${c.owner}` : c.name,
+        onclick: () => !c.mine && pick(c.id),
+      },
+      frag(castHtml(c.id, 'idle', { cls: 'still' })),
+      el('b', {}, c.name),
+      el('span', { class: 'bio' }, c.owner ? `Taken by ${c.owner}` : c.bio),
+    );
+  const grid = el('div', { class: 'cast-grid', role: 'group', ariaLabel: 'Pick your character' }, ...sc.choices.map(card));
+  return el(
+    'main',
+    { class: 'lobby-pick' },
+    hero,
+    el('p', { class: 'small' }, `${sc.count} playing. Waiting for the host to start.`),
+    el('div', { class: 'pick-head' }, el('h3', {}, 'Pick your character'), el('button', { type: 'button', class: 'surprise', onclick: () => pick(RANDOM_PICK) }, 'Surprise me')),
+    grid,
+    buzzButton(),
+    el('button', { type: 'button', class: 'leave', onclick: () => (send({ type: 'leave' }), leave('You left the game. Join again any time!')) }, 'Leave the game'),
+  );
+}
+
 function body(sc: Screen, s: StateMsg): HTMLElement {
   switch (sc.screen) {
     case 'lobby':
-      return el('main', { class: 'center' }, el('h2', {}, "You're in!"), el('p', {}, `${sc.count} playing. Waiting for the host to start.`), buzzButton());
+      return lobbyScreen(sc, s);
     case 'intro':
       return el('main', { class: 'center intro' }, el('p', { class: 'small' }, `Round ${sc.number} of ${sc.total}`), el('h2', {}, sc.title), el('p', {}, 'Eyes on the TV!'));
     case 'answer': {
@@ -329,9 +380,18 @@ function body(sc: Screen, s: StateMsg): HTMLElement {
       );
     }
     case 'locked':
-      return el('main', { class: `center locked ${COLOURS[sc.choice]}` }, el('h2', {}, `${LETTERS[sc.choice]} locked in`), el('p', {}, 'Fingers crossed…'), timerBar(s));
+      return el('main', { class: `center locked ${COLOURS[sc.choice]}` }, myCast(s, 'locked'), el('h2', {}, `${LETTERS[sc.choice]} locked in`), el('p', {}, 'Fingers crossed…'), timerBar(s));
     case 'wait':
       return el('main', { class: 'center' }, el('h2', {}, sc.text), timerBar(s), buzzButton());
+    case 'ready':
+      // the breather between questions: nothing to press, a moment to talk
+      return el(
+        'main',
+        { class: 'center ready' },
+        el('h2', {}, 'Get ready…'),
+        el('p', { class: 'small' }, sc.label),
+        sc.category ? el('p', { class: 'cat' }, sc.category) : '',
+      );
     case 'pick': {
       const list = el('div', { class: 'targets' });
       for (const p of sc.targets)
@@ -347,7 +407,7 @@ function body(sc: Screen, s: StateMsg): HTMLElement {
                 list.querySelectorAll('button').forEach((b) => ((b as HTMLButtonElement).disabled = true));
               },
             },
-            el('span', {}, `${avatarEmoji(p.avatar)} ${p.name}`),
+            el('span', {}, frag(castBadge(castOf(s).get(p.id) ?? '', 'me-badge')), ` ${p.name}`),
             el('span', { class: 'pts' }, String(p.score)),
           ),
         );
@@ -356,6 +416,7 @@ function body(sc: Screen, s: StateMsg): HTMLElement {
     }
     case 'result': {
       const lines: (string | Node)[] = [
+        myCast(s, sc.correct || sc.stole ? 'correct' : 'wrong'),
         el('h2', {}, sc.correct ? 'Maith thú! Right!' : 'Ah no! Not that one.'),
         el('p', { class: 'delta' }, sc.delta > 0 ? `+${sc.delta}` : String(sc.delta)),
         el('p', {}, `Answer: ${sc.answerText}`),
@@ -365,11 +426,21 @@ function body(sc: Screen, s: StateMsg): HTMLElement {
       return el('main', { class: `center result ${sc.correct ? 'good' : 'bad'}` }, ...lines);
     }
     case 'boom':
-      return el('main', { class: 'center boom' + (sc.mine ? ' mine' : '') }, el('h2', {}, '💥 BOOM!'), el('p', {}, sc.mine ? `It went off on you! ${sc.delta}` : `It went off on ${sc.name}!`));
+      return el(
+        'main',
+        { class: 'center boom' + (sc.mine ? ' mine' : '') },
+        el('h2', {}, '💥 BOOM!'),
+        sc.mine ? myCast(s, 'wrong') : '',
+        el('p', {}, sc.mine ? `It went off on you! ${sc.delta}` : `It went off on ${sc.name}!`),
+        sc.answerText ? el('p', { class: 'small' }, `The answer was ${sc.answerText}`) : '',
+      );
+    case 'paused':
+      return el('main', { class: 'center paused' }, el('h2', {}, '⏸ Paused'), el('p', {}, 'The host paused the game. Hang on!'));
     case 'scores':
       return el(
         'main',
         { class: 'center' },
+        myCast(s, sc.rank === 1 && sc.score > 0 ? 'win' : sc.over ? 'lose' : 'idle'),
         el('h2', {}, sc.over ? 'Game over!' : 'Scores'),
         el('p', { class: 'rank' }, sc.rank ? `You're ${ordinal(sc.rank)}` : ''),
         el('p', { class: 'delta' }, `${sc.score} points`),
@@ -402,7 +473,14 @@ function render() {
     if (sc.screen === 'pick') haptic(80);
   }
   lastScreenKey = key;
+  // remember the character for next time (the join asks for it again)
+  const mine = castOf(state).get(session.playerId);
+  const profile = loadProfile();
+  if (mine && profile.character !== mine) store(PROFILE_KEY, { ...profile, character: mine });
+  // someone else picking redraws the lobby: keep the picker where it was scrolled to
+  const y = prev?.screen === sc.screen ? window.scrollY : 0;
   app.replaceChildren(header(state, session.playerId), body(sc, state), flash ? el('div', { class: 'flash', role: 'alert' }, flash) : '');
+  if (y) window.scrollTo(0, y);
 }
 
 // ------------------------------------------------------------------ boot

@@ -75,6 +75,7 @@ export function momentsFor(prev: StateMsg | null, next: StateMsg): Moment[] {
       const right = (r?.perPlayer ?? []).filter((p) => p.correct).sort((a, b) => b.delta - a.delta);
       const final = next.round?.kind === 'final';
       const anyRight = right.length > 0 || (r?.pot?.winners.length ?? 0) > 0;
+      const allRight = next.players.length >= 2 && right.length === next.players.length;
       const bestId = right[0]?.playerId ?? r?.pot?.winners[0];
       const best = nameOf(next, bestId);
       const vars: Vars = { ...leadVars };
@@ -93,14 +94,15 @@ export function momentsFor(prev: StateMsg | null, next: StateMsg): Moment[] {
       out.push({
         sfx: anyRight ? 'correct' : 'wrong',
         line: { kind: final ? 'final' : anyRight ? 'correct' : 'wrong', vars },
-        pose: final ? 'final' : anyRight ? 'correct' : 'wrong',
+        // everyone right (a room of two or more): the big pose
+        pose: final ? 'final' : allRight ? 'cheer' : anyRight ? 'correct' : 'wrong',
       });
       break;
     }
     case 'explode':
       if (changed) {
         const n = nameOf(next, next.results?.explosion?.playerId);
-        out.push({ sfx: 'boom', line: { kind: 'bomb', vars: n ? { name: n } : {} }, pose: 'bomb' });
+        out.push({ sfx: 'boom', line: { kind: 'bomb', vars: n ? { name: n } : {} }, pose: 'shock' });
       }
       break;
     case 'scores':

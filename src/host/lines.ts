@@ -61,23 +61,57 @@ const fillable = (text: string, vars: Vars) => [...text.matchAll(PH)].every((m) 
 
 export class LinePicker {
   private used = new Set<string>();
+  /** Lines chosen ahead by peek(), per kind, round and tone: the next pick of that kind says it if it can. */
+  private held = new Map<string, Line>();
   constructor(private lines: Line[], private rng: () => number = Math.random) {}
 
   /** Forget what was said (a new game). */
   reset() {
     this.used.clear();
+    this.held.clear();
   }
 
-  pick(kind: HostLineKind, opts: { pubMode: boolean; round?: RoundKind; vars: Vars }): PickedLine | null {
+  private candidates(kind: HostLineKind, opts: { pubMode: boolean; round?: RoundKind; vars?: Vars }): Line[] {
     const slug = opts.round ? roundSlug(opts.round) : undefined;
-    const cands = this.lines.filter(
+    return this.lines.filter(
       (l) =>
         l.kind === kind &&
         !this.used.has(l.id) &&
         (opts.pubMode || l.tone === 'family') &&
         (kind !== 'round-intro' || !l.round || l.round === slug) &&
-        fillable(l.text, opts.vars),
+        (!opts.vars || fillable(l.text, opts.vars)),
     );
+  }
+
+  private slot = (kind: HostLineKind, opts: { pubMode: boolean; round?: RoundKind }) => `${kind}|${opts.round ?? ''}|${opts.pubMode ? 'pub' : 'family'}`;
+
+  /**
+   * Chooses now (and holds) the line the next pick of this kind is likely to say, so its clip can be
+   * loaded ahead (audio.ts prefetch). The next pick says it if it can (its placeholders filled, and
+   * pickToFit's first try), else picks as usual. The same line comes back until it is picked.
+   */
+  peek(kind: HostLineKind, opts: { pubMode: boolean; round?: RoundKind }): Line | null {
+    const key = this.slot(kind, opts);
+    const h = this.held.get(key);
+    if (h && !this.used.has(h.id)) return h;
+    const cands = this.candidates(kind, opts);
+    if (!cands.length) return null;
+    const l = cands[Math.min(cands.length - 1, Math.floor(this.rng() * cands.length))];
+    this.held.set(key, l);
+    return l;
+  }
+
+  pick(kind: HostLineKind, opts: { pubMode: boolean; round?: RoundKind; vars: Vars }): PickedLine | null {
+    const key = this.slot(kind, opts);
+    const h = this.held.get(key);
+    if (h) {
+      this.held.delete(key);
+      if (!this.used.has(h.id) && fillable(h.text, opts.vars)) {
+        this.used.add(h.id);
+        return { ...h, text: fillText(h.text, opts.vars) };
+      }
+    }
+    const cands = this.candidates(kind, opts);
     if (!cands.length) return null;
     const l = cands[Math.min(cands.length - 1, Math.floor(this.rng() * cands.length))];
     this.used.add(l.id);

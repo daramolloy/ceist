@@ -231,6 +231,18 @@ kbd { font-family: system-ui, sans-serif; font-size: .55em; background: rgba(0,0
 .settings .levels .lvl { display: flex; align-items: center; gap: 8px; }
 .settings .levels input[type=radio] { width: 28px; height: 28px; }
 .settings .levels:disabled { opacity: .55; }
+.settings .pickers .levels { margin: 8px 0; }
+.settings .paces legend { min-width: 64px; }
+
+/* ---------------------------------------------------------------- the breather between questions (pace, docs/levels.md) */
+.ready-card { display: flex; flex-direction: column; align-items: center; gap: 22px; margin-top: 40px; text-align: center; }
+.ready-title { font-size: 84px; }
+.ready-num { font-size: 40px; opacity: .9; }
+.ready-card .q-cat { font-size: 36px; padding: 8px 30px; }
+.ready-sub { font-size: 28px; opacity: .7; }
+.show:not(.still) .ready-card { animation: readyIn .5s cubic-bezier(.3,1.4,.5,1) both; }
+@keyframes readyIn { from { opacity: 0; transform: scale(.85); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .show .ready-card { animation: none !important; } }
 
 /* ================================================================ comic graphics (fx.ts)
    Entrance animations only run on a fresh screen (.show:not(.still)); the end state of every
@@ -485,3 +497,103 @@ kbd { font-family: system-ui, sans-serif; font-size: .55em; background: rgba(0,0
 .mute-btn { position: absolute; left: 292px; top: 10px; width: 76px; height: 76px; padding: 12px; border-radius: 50%; border: 4px solid rgba(255,255,255,.85); background: rgba(0,0,0,.45); color: #fff; cursor: pointer; pointer-events: auto; box-shadow: 0 6px 18px rgba(0,0,0,.4); }
 .mute-btn:hover, .mute-btn:focus-visible { background: rgba(0,0,0,.7); outline: 4px solid var(--gold, #ffc83d); outline-offset: 2px; }
 .mute-btn.muted { background: #d7263d; border-color: #fff; }
+
+/* ---------------------------------------------------------------- low power (lowpower.ts: a TV that keeps dropping frames, or ?lowpower=1)
+   Stops the infinite decorative loops and the drop-shadow filters (a filter over animated SVG is
+   re-rendered every frame), halves the confetti. The moments (pops, slams, boings, the race, the
+   coins), the timer, the bomb and Timmy's talking mouth stay. */
+.lowpower .show::before, .lowpower .ri-rays { animation: none !important; will-change: auto; }
+.lowpower .ri-icon svg, .lowpower .podium .pod-avatar .avatar, .lowpower .host-char, .lowpower .runner .avatar { filter: none !important; }
+.lowpower .host-char .head, .lowpower .host-char .glint, .lowpower .host-char .twinkle, .lowpower .host-char .wave,
+.lowpower .rain .drop, .lowpower .zzz i, .lowpower .streak .flame, .lowpower .fly svg, .lowpower .pot-gold .pot-coins,
+.lowpower .sooty .soot-eyes, .lowpower .flag .cloth, .lowpower .runner .cheer .star, .lowpower .cone99 .drip,
+.lowpower .bomb .spark, .lowpower .ri-icon .ri-svg, .lowpower .ri-icon .bomb, .lowpower .steal-banner .swag { animation: none !important; }
+.lowpower .confetti i:nth-child(2n) { display: none; }
+
+/* ---------------------------------------------------------------- TV remote (nav.ts): on-screen buttons, focus ring, in-game toolbar
+   Every host action has a button with its key as a small label; the arrows move a big focus ring
+   between them (html.kbd-nav while the remote or keyboard is in use; :focus-visible as well). */
+.host-btns { display: flex; gap: 28px; justify-content: center; align-items: center; margin-top: 28px; }
+.host-btns .big-btn { margin-top: 0; }
+.big-btn { transition: transform .12s; }
+.big-btn.alt { font-size: 34px; padding: 16px 40px; background: linear-gradient(#fff, #d9d2ff); box-shadow: 0 10px 0 var(--violet), 0 18px 30px rgba(0,0,0,.4); }
+.big-btn kbd, .tb-btn kbd, .mini-btn kbd { font-size: .5em; font-weight: 700; padding: 2px 9px; margin-left: 6px; background: rgba(20,8,46,.16); border-radius: 8px; }
+/* (the :focus-visible rules are kept apart: an old TV browser that does not know it would drop the whole rule) */
+.kbd-nav .stage button:focus, .kbd-nav .stage-overlay button:focus, .kbd-nav .stage input:focus, .kbd-nav .sound-prompt:focus { outline: 6px solid #fff; outline-offset: 4px; box-shadow: 0 0 0 16px var(--pink), 0 18px 30px rgba(0,0,0,.5); }
+.stage button:focus-visible, .stage-overlay button:focus-visible, .stage input:focus-visible { outline: 6px solid #fff; outline-offset: 4px; box-shadow: 0 0 0 16px var(--pink), 0 18px 30px rgba(0,0,0,.5); }
+.kbd-nav .stage .big-btn:focus, .kbd-nav .stage-overlay .tb-btn:focus { transform: scale(1.07); }
+.stage .big-btn:focus-visible, .stage-overlay .tb-btn:focus-visible { transform: scale(1.07); }
+/* on the white settings card: a dark ring with the pink halo */
+.kbd-nav .settings button:focus, .kbd-nav .settings input:focus { outline: 5px solid var(--ink); outline-offset: 3px; box-shadow: 0 0 0 13px var(--pink); }
+.settings button:focus-visible, .settings input:focus-visible { outline: 5px solid var(--ink); outline-offset: 3px; box-shadow: 0 0 0 13px var(--pink); }
+
+/* level and pace: radios drawn as one segmented control (the radio itself stays focusable, invisibly) */
+.settings .levels .lvl { position: relative; gap: 0; }
+.settings .levels .lvl input { position: absolute; left: 0; top: 0; width: 1px; height: 1px; margin: 0; opacity: 0; outline: none !important; box-shadow: none !important; }
+.settings .levels .lvl span { display: inline-block; padding: 8px 24px; border-radius: 999px; background: #efeaff; border: 3px solid #c9bdf5; cursor: pointer; }
+.settings .levels .lvl input:checked + span { background: var(--violet); border-color: var(--violet); color: #fff; }
+.settings .levels legend { min-width: 84px; }
+.settings fieldset[disabled] .lvl span { opacity: .5; cursor: default; }
+.kbd-nav .settings .levels .lvl input:focus + span { outline: 5px solid var(--ink); outline-offset: 3px; box-shadow: 0 0 0 13px var(--pink); }
+.settings .levels .lvl input:focus-visible + span { outline: 5px solid var(--ink); outline-offset: 3px; box-shadow: 0 0 0 13px var(--pink); }
+.settings .keys { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 12px; font-size: 18px; opacity: .8; }
+.settings .host-btns { justify-content: flex-end; margin-top: 20px; gap: 22px; }
+.settings .host-btns .big-btn { font-size: 30px; padding: 12px 32px; box-shadow: 0 8px 0 #b8860b; }
+.settings .host-btns .big-btn.alt { box-shadow: 0 8px 0 var(--violet); }
+.settings .opt kbd { font-size: 18px; background: #eee; }
+.mini-btn { font-family: var(--font); font-size: 34px; min-width: 84px; height: 60px; border: 0; border-radius: 18px; background: var(--violet); color: #fff; cursor: pointer; }
+.mini-btn kbd { background: rgba(255,255,255,.25); }
+
+/* the mute button's key */
+.mute-btn kbd.hint { position: absolute; right: -12px; bottom: -12px; font-size: 18px; line-height: 1.2; padding: 1px 7px; background: var(--gold); color: var(--ink); border-radius: 8px; }
+
+/* in-game toolbar: top centre, over the round name; shown on a pointer move or any remote key (app.ts) */
+.toolbar { position: absolute; left: 50%; top: 8px; transform: translateX(-50%); display: flex; gap: 18px; padding: 12px 18px; border-radius: 999px; background: rgba(20,8,46,.9); box-shadow: 0 10px 30px rgba(0,0,0,.5); pointer-events: auto; opacity: 0; visibility: hidden; transition: opacity .25s, visibility 0s linear .25s; white-space: nowrap; }
+.toolbar.tb-on { opacity: 1; visibility: visible; transition: opacity .2s; }
+.tb-btn { font-family: var(--font); font-size: 30px; color: var(--ink); background: linear-gradient(#fff, #d9d2ff); border: 0; border-radius: 999px; padding: 12px 28px; cursor: pointer; box-shadow: 0 6px 0 var(--violet); transition: transform .12s; }
+.tb-btn.primary { background: linear-gradient(#ffe27a, var(--gold)); box-shadow: 0 6px 0 #b8860b; }
+.tb-btn[aria-pressed="false"] { opacity: .75; text-decoration: line-through; }
+
+/* ---- pause (K, the remote's play/pause, the toolbar's Pause): a card over the frozen show */
+.paused-overlay { position: absolute; inset: 0; z-index: 18; display: grid; place-items: center; background: rgba(12, 4, 30, .72); }
+.paused-card { display: flex; flex-direction: column; align-items: center; gap: 18px; background: #fff; color: var(--ink); border-radius: 40px; padding: 44px 90px 50px; box-shadow: 0 16px 0 var(--violet), 0 30px 70px rgba(0,0,0,.6); text-align: center; }
+.paused-icon { width: 120px; height: 120px; fill: var(--pink); }
+.paused-title { font-size: 130px; line-height: 1; text-shadow: 0 8px 0 var(--gold); }
+.paused-sub { font-size: 36px; font-family: system-ui, sans-serif; font-weight: 700; opacity: .8; }
+.paused-card .host-btns { margin-top: 14px; }
+.show:not(.still) .paused-card { animation: readyIn .4s cubic-bezier(.3,1.4,.5,1) both; }
+/* everything behind the card holds still (the timers are frozen in app.ts) */
+.show.is-paused > :not(.paused-overlay), .show.is-paused > :not(.paused-overlay) * { animation-play-state: paused !important; }
+@media (prefers-reduced-motion: reduce) { .show .paused-card { animation: none !important; } }
+
+/* ---- the bomb round: a wrong answer flashes the right one before the retry; a blast shows the answer it cut off */
+.bomb-banner.wrong { background: rgba(170, 20, 20, .7); }
+.round-bomb.phase-reveal .answers .answer.right { box-shadow: 0 0 0 6px #fff, 0 0 40px 10px rgba(20, 199, 106, .9); }
+.boom-answer { position: relative; margin-top: 26px; display: inline-flex; align-items: center; gap: 16px; font-size: 40px; background: rgba(0,0,0,.55); border-radius: 22px; padding: 12px 32px; }
+.boom-answer .shape { font-size: 36px; width: 56px; height: 56px; display: grid; place-items: center; border-radius: 50%; }
+.boom-answer .shape.a0 { background: var(--a0); } .boom-answer .shape.a1 { background: var(--a1); } .boom-answer .shape.a2 { background: var(--a2); color: var(--ink); } .boom-answer .shape.a3 { background: var(--a3); }
+.show:not(.still) .boom-answer { animation: readyIn .5s 1.2s cubic-bezier(.3,1.4,.5,1) both; }
+@media (prefers-reduced-motion: reduce) { .show .boom-answer { animation: none !important; } }
+/* no Fullscreen API here (a TV WebView): no dead Full screen buttons */
+html.no-fullscreen [data-key="fullscreen"] { display: none !important; }
+
+/* ---------------------------------------------------------------- the cast on the podiums
+   Each player's character (src/shared/cast, states in cast.css) stands on a lower podium:
+   the buzzer light is a lamp bar along the podium's top edge. Overrides the podium block above. */
+.podium { height: 150px; padding-top: 34px; }
+.podium .light { top: 8px; left: 16px; right: 16px; width: auto; height: 16px; margin-left: 0; border-radius: 10px; border-width: 3px; box-shadow: 0 3px 0 rgba(0,0,0,.4); background: linear-gradient(#fff, #777 45%, #333); }
+.podium .pod-avatar { top: -190px; width: 160px; height: 192px; margin-left: -80px; }
+.podium .pod-avatar .cast { --cw: 160px; }
+.podiums.n7 .podium .pod-avatar, .podiums.n8 .podium .pod-avatar { width: 150px; margin-left: -75px; }
+.podiums.n7 .podium .pod-avatar .cast, .podiums.n8 .podium .pod-avatar .cast { --cw: 150px; margin-top: 12px; }
+.podium .pod-avatar .bomb.mini { right: -30px; top: 40px; }
+.podium .delta { top: -236px; }
+.podium .pick { top: 30px; right: 8px; width: 38px; height: 38px; font-size: 22px; }
+.podium .streak { top: 30px; }
+.podium .rain { top: -52px; }
+/* the character does the dismay now (cast.css) */
+.show:not(.still) .podiums .podium.incorrect .pod-avatar { animation: none; }
+/* away: a still, faded character (no animation under the grey filter) */
+.podium.offline .cast, .podium.offline .cast *, .podium.offline .cast-bob { animation: none !important; }
+.win-card .cast.avatar { width: 220px; height: 264px; margin: 0 auto; }
+.sooty .cast.avatar { width: 190px; height: 190px; }

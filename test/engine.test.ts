@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it } from 'vitest';
-import { Engine, BOMB_PASS_HOLD_MS, DEFAULT_TIMING, SCORING, VOICE_TIMING, type CreateOptions } from '../worker/engine';
+import { Engine, BOMB_PASS_HOLD_MS, BOMB_WRONG_MS, HISTORY_MAX, DEFAULT_TIMING, MIN_DWELL_MS, PACE_TIMING, SCORING, VOICE_TIMING, type CreateOptions } from '../worker/engine';
 import type { Question } from '../src/shared/content';
 import type { ChoiceIndex, RoundKind, StateMsg } from '../src/shared/protocol';
 import fixture from './fixtures/questions.json';
@@ -15,7 +15,8 @@ let t = 1_000_000;
 let e: Engine;
 
 function make(cfg: CreateOptions = {}) {
-  return Engine.create(QUESTIONS, { seed: 7, now: t, ...cfg });
+  // the existing rules are written at the normal pace (pace tests below set their own)
+  return Engine.create(QUESTIONS, { seed: 7, now: t, ...cfg, settings: { pace: 'normal', ...cfg.settings } });
 }
 function view(pid?: string): StateMsg {
   return e.view(t, pid);
@@ -25,10 +26,16 @@ function join(name: string, avatar = 'fox') {
   if (!r.ok) throw new Error(r.error.code);
   return r.playerId;
 }
+/** The rules tests step straight over the breather between questions (the pace tests turn this off). */
+let skipReady = true;
 /** Move the clock and let the engine fire every due timer. */
 function wait(ms: number) {
   t += ms;
   e.tick(t);
+  if (skipReady && e.data.phase === 'ready') {
+    t = e.data.deadline!;
+    e.tick(t);
+  }
 }
 function right(): ChoiceIndex {
   return byId.get(view().question!.id)!.answer;
@@ -54,6 +61,7 @@ function startRound(kind: RoundKind, players: string[], cfg: CreateOptions = {})
 
 beforeEach(() => {
   t = 1_000_000;
+  skipReady = true;
   e = make();
 });
 
@@ -63,7 +71,7 @@ describe('joining', () => {
     expect(r.ok).toBe(true);
     if (!r.ok) return;
     expect(r.token).toMatch(/^[0-9a-f]{32}$/);
-    expect(view().players).toEqual([{ id: r.playerId, name: 'Aoife', avatar: 'hare', score: 0, connected: true }]);
+    expect(view().players).toEqual([{ id: r.playerId, name: 'Aoife', avatar: 'hare', score: 0, connected: true, character: 'hare' }]);
   });
 
   it('rejects bad names and avatars, de-duplicates names', () => {
@@ -125,7 +133,7 @@ describe('host control', () => {
 
   it('settings are stored and shown', () => {
     e.apply(HOST, { type: 'settings', pubMode: true, voice: false }, t);
-    expect(view().settings).toEqual({ pubMode: true, voice: false, level: 'adult' });
+    expect(view().settings).toEqual({ pubMode: true, voice: false, level: 'adult', pace: 'normal' });
   });
 });
 
@@ -294,19 +302,72 @@ describe('round 3: pass the bomb', () => {
     expect(view()).toMatchObject({ phase: 'question', bomb: { holderId: other } });
   });
 
-  it('a wrong answer keeps the bomb and brings a new question', () => {
+  it('a wrong answer keeps the bomb, shows the right answer for a moment, then brings a new question', () => {
     startRound('bomb', ['A', 'B'], { fuseMs: 60_000 });
     const holder = view().bomb!.holderId;
     const q1 = view().question!.id;
-    answer(holder, wrong());
+    const choice = wrong();
+    answer(holder, choice);
+    // the flash: the question that was missed, with its answer and the holder's pick, bomb still held
+    expect(view()).toMatchObject({ phase: 'reveal', bomb: { holderId: holder }, deadline: t + BOMB_WRONG_MS.voice });
+    expect(view().question).toMatchObject({ id: q1, answer: byId.get(q1)!.answer });
+    expect(view().results!.perPlayer).toEqual([expect.objectContaining({ playerId: holder, correct: false, choice })]);
+    // the phones see it too (it is over), but the holder alone answers: nobody can act on it
+    expect(view(holder).question!.answer).toBe(byId.get(q1)!.answer);
+    wait(BOMB_WRONG_MS.voice);
     expect(view()).toMatchObject({ phase: 'question', bomb: { holderId: holder } });
     expect(view().question!.id).not.toBe(q1);
+    expect(view().question!.answer).toBeUndefined();
     expect(view().results!.perPlayer).toEqual([expect.objectContaining({ playerId: holder, correct: false })]);
-    // timing out also keeps it
+    // timing out also keeps it, after the same flash
     const q2 = view().question!.id;
     wait(T.bomb);
+    expect(view()).toMatchObject({ phase: 'reveal', question: { id: q2 } });
+    expect(view().results!.perPlayer).toEqual([expect.objectContaining({ playerId: holder, choice: null })]);
+    wait(BOMB_WRONG_MS.voice);
     expect(view().bomb!.holderId).toBe(holder);
     expect(view().question!.id).not.toBe(q2);
+  });
+
+  it('the fuse does not burn during the right-answer flash; the host skip goes straight on', () => {
+    startRound('bomb', ['A', 'B'], { fuseMs: 20_000 });
+    const holder = view().bomb!.holderId;
+    t += 4_000;
+    answer(holder, wrong());
+    // 16 s of fuse left, frozen through the flash
+    expect(e.nextWake()).toBe(t + BOMB_WRONG_MS.voice);
+    wait(BOMB_WRONG_MS.voice);
+    expect(view().phase).toBe('question');
+    expect(e.data.bomb!.fuseAt).toBe(t + 16_000);
+    // Next during the flash: the retry opens at once and the fuse keeps only what it really had
+    t += 1_000;
+    answer(holder, wrong());
+    t += 500;
+    expect(e.apply(HOST, { type: 'next' }, t).ok).toBe(true);
+    expect(view().phase).toBe('question');
+    expect(e.data.bomb!.fuseAt).toBe(t + 15_000);
+    // Next on a live bomb question skips the flash (it counts as a miss: same holder, new question)
+    const q = view().question!.id;
+    expect(e.apply(HOST, { type: 'next' }, t).ok).toBe(true);
+    expect(view()).toMatchObject({ phase: 'question', bomb: { holderId: holder } });
+    expect(view().question!.id).not.toBe(q);
+  });
+
+  it('when the bomb goes off mid-question the blast shows that question\'s answer', () => {
+    startRound('bomb', ['A', 'B'], { fuseMs: 5_000, questionsPerRound: { bomb: 2 } });
+    const q = view().question!.id;
+    wait(5_000);
+    expect(view()).toMatchObject({ phase: 'explode', question: { id: q, answer: byId.get(q)!.answer }, results: { questionId: q, answer: byId.get(q)!.answer } });
+    // going off in the pass phase (the question was answered right): nothing to show
+    wait(view().deadline! - t);
+    const h = view().bomb!.holderId;
+    t += 4_000;
+    answer(h, right());
+    expect(view().phase).toBe('pass');
+    wait(1_000);
+    expect(view().phase).toBe('explode');
+    expect(view().question).toBeUndefined();
+    expect(view().results!.questionId).toBeUndefined();
   });
 
   it('a pass timeout hands the bomb to someone else', () => {
@@ -488,7 +549,7 @@ const levelOf = (id: string) => byId.get(id)!.level ?? 'adult';
 
 /** Like startRound, on the bank with level questions, with the level (and voice) set in the lobby. */
 function startLevel(kind: RoundKind, players: string[], level: 'child' | 'teen' | 'adult', cfg: CreateOptions = {}, bank: Question[] = BANK) {
-  e = Engine.create(bank, { seed: 7, now: t, rounds: [kind], ...cfg });
+  e = Engine.create(bank, { seed: 7, now: t, rounds: [kind], ...cfg, settings: { pace: 'normal', ...cfg.settings } });
   const ids = players.map((n) => join(n));
   expect(e.apply(HOST, { type: 'settings', pubMode: false, voice: true, level, ...cfg.settings }, t).ok).toBe(true);
   expect(e.apply(HOST, { type: 'start' }, t).ok).toBe(true);
@@ -538,23 +599,23 @@ describe('voice timing', () => {
 describe('levels', () => {
   it('the level defaults to adult, is set by the host and only changes between games', () => {
     e = Engine.create(BANK, { seed: 7, now: t });
-    expect(view().settings).toEqual({ pubMode: false, voice: true, level: 'adult' });
+    expect(view().settings).toEqual({ pubMode: false, voice: true, level: 'adult', pace: 'relaxed' });
     e.apply(HOST, { type: 'settings', pubMode: false, voice: true, level: 'child' }, t);
     expect(view().settings!.level).toBe('child');
     // a settings message without a level keeps it
     e.apply(HOST, { type: 'settings', pubMode: true, voice: false }, t);
-    expect(view().settings).toEqual({ pubMode: true, voice: false, level: 'child' });
+    expect(view().settings).toEqual({ pubMode: true, voice: false, level: 'child', pace: 'relaxed' });
     const a = join('A');
     e.apply(HOST, { type: 'start' }, t);
     // mid-game the other settings change but the level stays
     expect(e.apply(HOST, { type: 'settings', pubMode: false, voice: true, level: 'teen' }, t).ok).toBe(true);
-    expect(view().settings).toEqual({ pubMode: false, voice: true, level: 'child' });
+    expect(view().settings).toEqual({ pubMode: false, voice: true, level: 'child', pace: 'relaxed' });
     expect(e.apply(as(a), { type: 'settings', pubMode: false, voice: true, level: 'adult' }, t)).toMatchObject({ ok: false, error: { code: 'not_host' } });
   });
 
   it('each level plays only its own bank; pub mode only applies at the adult level', () => {
     const seen = (level: 'child' | 'teen' | 'adult', pubMode: boolean) => {
-      e = Engine.create(BANK, { seed: 3, now: t, rounds: ['fastest'], questionsPerRound: { fastest: 30 } });
+      e = Engine.create(BANK, { seed: 3, now: t, rounds: ['fastest'], questionsPerRound: { fastest: 30 }, settings: { pace: 'normal' } });
       join('A');
       e.apply(HOST, { type: 'settings', pubMode, voice: true, level }, t);
       e.apply(HOST, { type: 'start' }, t);
@@ -701,7 +762,7 @@ describe('read-aloud gate', () => {
   });
 
   it('timingScale scales the read-aloud time too', () => {
-    e = Engine.create(READ_BANK, { seed: 7, now: t, rounds: ['fastest'], timingScale: 0.1 });
+    e = Engine.create(READ_BANK, { seed: 7, now: t, rounds: ['fastest'], timingScale: 0.1, settings: { pace: 'normal' } });
     join('A');
     e.apply(HOST, { type: 'start' }, t);
     wait(Math.round(T.intro * 0.1));
@@ -780,6 +841,7 @@ describe('bomb pass hold (voice on)', () => {
     expect(view().readUntil).toBe(t + READ_MS); // a new bomb
     t = view().readUntil!;
     answer(view().bomb!.holderId, wrong());
+    wait(BOMB_WRONG_MS.voice); // the right-answer flash, then the retry: read at once
     expect(view().readUntil).toBe(t + READ_MS);
 
     startLevel('bomb', ['A', 'B'], 'adult', { fuseMs: 60_000, settings: { voice: false } }, READ_BANK);
@@ -799,7 +861,7 @@ describe('bomb pass hold (voice on)', () => {
   });
 
   it('timingScale scales the hold', () => {
-    e = Engine.create(READ_BANK, { seed: 7, now: t, rounds: ['bomb'], timingScale: 0.1, fuseMs: 60_000 });
+    e = Engine.create(READ_BANK, { seed: 7, now: t, rounds: ['bomb'], timingScale: 0.1, fuseMs: 60_000, settings: { pace: 'normal' } });
     const ids = ['A', 'B'].map((n) => join(n));
     e.apply(HOST, { type: 'start' }, t);
     wait(Math.round(T.intro * 0.1));
@@ -808,5 +870,421 @@ describe('bomb pass hold (voice on)', () => {
     answer(holder, right());
     e.apply(as(holder), { type: 'pass', targetId: ids.find((p) => p !== holder)! }, t);
     expect(view().readUntil).toBe(t + (HOLD + READ_MS) * 0.1);
+  });
+});
+
+describe('pace', () => {
+  /** A one-round game at a pace (voice on unless cfg says otherwise), through the intro to the first question. */
+  function startPace(kind: RoundKind, players: string[], pace: 'relaxed' | 'normal' | 'snappy', cfg: CreateOptions = {}, level: 'child' | 'teen' | 'adult' = 'adult') {
+    skipReady = false;
+    e = Engine.create(BANK, { seed: 7, now: t, rounds: [kind], ...cfg });
+    const ids = players.map((n) => join(n));
+    expect(e.apply(HOST, { type: 'settings', pubMode: false, voice: cfg.settings?.voice ?? true, level, pace }, t).ok).toBe(true);
+    e.apply(HOST, { type: 'start' }, t);
+    expect(view().deadline).toBe(t + (cfg.settings?.voice === false ? DEFAULT_TIMING.intro : T.intro)); // the intro never changes with the pace
+    wait(view().deadline! - t);
+    return ids;
+  }
+
+  it('new rooms default to relaxed; the host sets it between games only; a message without it keeps it', () => {
+    e = Engine.create(BANK, { seed: 7, now: t });
+    expect(view().settings!.pace).toBe('relaxed');
+    e.apply(HOST, { type: 'settings', pubMode: false, voice: true, pace: 'snappy' }, t);
+    expect(view().settings).toEqual({ pubMode: false, voice: true, level: 'adult', pace: 'snappy' });
+    e.apply(HOST, { type: 'settings', pubMode: true, voice: true }, t);
+    expect(view().settings!.pace).toBe('snappy');
+    join('A');
+    e.apply(HOST, { type: 'start' }, t);
+    expect(e.apply(HOST, { type: 'settings', pubMode: false, voice: true, pace: 'relaxed' }, t).ok).toBe(true);
+    expect(view().settings!.pace).toBe('snappy'); // fixed during a game
+  });
+
+  it('a room saved before the pace setting keeps the normal timing', () => {
+    startRound('fastest', ['A']);
+    const old = JSON.parse(JSON.stringify(e.data));
+    delete old.settings.pace;
+    delete old.upcoming;
+    const restored = Engine.restore(old, QUESTIONS);
+    expect(restored.view(t).settings!.pace).toBe('normal');
+    expect(restored.view(t).deadline).toBe(t + T.fastest);
+  });
+
+  it('relaxed: a breather between questions shows the next number and category, then opens that question', () => {
+    const [a] = startPace('fastest', ['A'], 'relaxed', { questionsPerRound: { fastest: 2 } });
+    expect(view().round!.questionNumber).toBe(1);
+    answer(a, right());
+    expect(view()).toMatchObject({ phase: 'reveal', deadline: t + VOICE_TIMING.reveal + PACE_TIMING.relaxed.reveal });
+    wait(view().deadline! - t);
+    const r = view(a);
+    expect(r).toMatchObject({ phase: 'ready', deadline: t + PACE_TIMING.relaxed.ready, round: { questionNumber: 2 } });
+    expect(r.question).toBeUndefined();
+    expect(r.results).toBeUndefined();
+    const cat = r.upNext!.category;
+    expect(cat).toBeTruthy();
+    expect(e.apply(as(a), { type: 'answer', questionId: 'x', choice: 0 }, t)).toMatchObject({ ok: false, error: { code: 'wrong_phase' } });
+    wait(PACE_TIMING.relaxed.ready);
+    expect(view()).toMatchObject({ phase: 'question', round: { questionNumber: 2 }, question: { category: cat } });
+    // the last question of a round goes straight to the scoreboard
+    answer(a, right());
+    wait(view().deadline! - t);
+    expect(view()).toMatchObject({ phase: 'scores', deadline: t + VOICE_TIMING.scores + PACE_TIMING.relaxed.scores });
+  });
+
+  it('the host can skip: Next on a reveal goes straight to the question, Next on the breather opens it', () => {
+    const [a] = startPace('fastest', ['A'], 'relaxed', { questionsPerRound: { fastest: 3 } });
+    answer(a, right());
+    e.apply(HOST, { type: 'next' }, t);
+    expect(view()).toMatchObject({ phase: 'question', round: { questionNumber: 2 } });
+    answer(a, right());
+    wait(view().deadline! - t);
+    expect(view().phase).toBe('ready');
+    e.apply(HOST, { type: 'next' }, t);
+    expect(view()).toMatchObject({ phase: 'question', round: { questionNumber: 3 } });
+  });
+
+  it('normal: a short breather and the original reveal and scoreboard; snappy: no breather, shorter dwell', () => {
+    let [a] = startPace('fastest', ['A'], 'normal', { questionsPerRound: { fastest: 2 } });
+    answer(a, right());
+    expect(view().deadline).toBe(t + VOICE_TIMING.reveal);
+    wait(VOICE_TIMING.reveal);
+    expect(view()).toMatchObject({ phase: 'ready', deadline: t + PACE_TIMING.normal.ready });
+
+    [a] = startPace('fastest', ['A'], 'snappy', { questionsPerRound: { fastest: 2 } });
+    answer(a, right());
+    expect(view().deadline).toBe(t + VOICE_TIMING.reveal + PACE_TIMING.snappy.reveal);
+    wait(view().deadline! - t);
+    expect(view()).toMatchObject({ phase: 'question', round: { questionNumber: 2 } });
+    answer(a, right());
+    wait(view().deadline! - t);
+    expect(view()).toMatchObject({ phase: 'scores', deadline: t + VOICE_TIMING.scores + PACE_TIMING.snappy.scores });
+    // never below the floor (voice off: 5 s reveal - 1 s)
+    [a] = startPace('fastest', ['A'], 'snappy', { settings: { voice: false } });
+    answer(a, right());
+    expect(view().deadline! - t).toBe(Math.max(MIN_DWELL_MS, DEFAULT_TIMING.reveal + PACE_TIMING.snappy.reveal));
+  });
+
+  it('answer times scale with the pace and stack with the level', () => {
+    for (const [pace, level, f] of [
+      ['relaxed', 'adult', 1.3],
+      ['normal', 'adult', 1],
+      ['snappy', 'adult', 0.85],
+      ['relaxed', 'child', 2.6],
+      ['relaxed', 'teen', 1.625],
+    ] as const) {
+      startPace('fastest', ['A'], pace, {}, level);
+      expect(view().deadline).toBe(t + Math.round(T.fastest * f));
+    }
+    const [a, b] = startPace('steal', ['A', 'B'], 'relaxed', { questionsPerRound: { steal: 2 } });
+    answer(a, right());
+    answer(b, right());
+    expect(view()).toMatchObject({ phase: 'steal', deadline: t + Math.round(T.stealPick * 1.3) });
+  });
+
+  it('the countdown drains over the longer clock', () => {
+    const [a, b] = startPace('countdown', ['A', 'B'], 'relaxed');
+    const { max, min } = SCORING.countdown;
+    expect(view().deadline).toBe(t + T.countdown * 1.3);
+    t += (T.countdown * 1.3) / 2;
+    answer(a, right());
+    answer(b, wrong());
+    expect(score(a)).toBe(Math.round(min + (max - min) / 2));
+  });
+
+  it('the bomb fuse scales too, and the next bomb gets a breather', () => {
+    startPace('bomb', ['A', 'B'], 'relaxed', { fuseMs: 20_000, questionsPerRound: { bomb: 2 } });
+    const start = t;
+    for (let i = 0; i < 400 && view().phase !== 'explode'; i++) wait(250);
+    // the holder never answers: retries come round on each timeout (after the right-answer flash,
+    // which does not burn the fuse) until it goes off: 26 s of fuse over two 13 s questions
+    expect(view().phase).toBe('explode');
+    expect(t - start).toBeGreaterThanOrEqual(26_000 + BOMB_WRONG_MS.voice);
+    expect(t - start).toBeLessThan(26_250 + BOMB_WRONG_MS.voice);
+    wait(view().deadline! - t);
+    expect(view()).toMatchObject({ phase: 'ready', round: { questionNumber: 2 } });
+    wait(PACE_TIMING.relaxed.ready);
+    expect(view()).toMatchObject({ phase: 'question', bomb: { bombNumber: 2 }, round: { questionNumber: 2 } });
+  });
+
+  it('timingScale scales the breather and the extra dwell', () => {
+    skipReady = false;
+    e = Engine.create(BANK, { seed: 7, now: t, rounds: ['fastest'], questionsPerRound: { fastest: 2 }, timingScale: 0.1 });
+    const a = join('A');
+    e.apply(HOST, { type: 'start' }, t);
+    wait(view().deadline! - t);
+    answer(a, right());
+    expect(view().deadline).toBe(t + (VOICE_TIMING.reveal + PACE_TIMING.relaxed.reveal) * 0.1);
+    wait(view().deadline! - t);
+    expect(view()).toMatchObject({ phase: 'ready', deadline: t + PACE_TIMING.relaxed.ready * 0.1 });
+  });
+});
+
+// ------------------------------------------------------------------ pause, prefetch, no repeats
+
+describe('pause', () => {
+  const pause = (on: boolean) => e.apply(HOST, { type: 'pause', on }, t);
+
+  it('only the host pauses, and only during a game', () => {
+    const a = join('A');
+    expect(e.apply(as(a), { type: 'pause', on: true }, t)).toMatchObject({ ok: false, error: { code: 'not_host' } });
+    expect(pause(true)).toMatchObject({ ok: false, error: { code: 'wrong_phase' } });
+    e.apply(HOST, { type: 'start' }, t);
+    expect(pause(true).ok).toBe(true);
+    expect(view()).toMatchObject({ phase: 'intro', paused: { since: t } });
+    expect(pause(true).ok).toBe(true); // twice is fine: still paused since the first
+    expect(view().paused).toEqual({ since: t });
+  });
+
+  it('freezes every clock: nothing fires, and the deadline and read gate move on by the paused time', () => {
+    const [a] = startLevel('fastest', ['A', 'B'], 'adult', {}, READ_BANK);
+    const v0 = view();
+    t += 500; // mid-read
+    pause(true);
+    expect(e.nextWake()).toBeNull();
+    wait(60_000);
+    expect(view()).toMatchObject({ phase: 'question', deadline: v0.deadline, readUntil: v0.readUntil });
+    expect(pause(false).ok).toBe(true);
+    expect(view().paused).toBeUndefined();
+    expect(view()).toMatchObject({ phase: 'question', deadline: v0.deadline! + 60_000, readUntil: v0.readUntil! + 60_000 });
+    expect(e.nextWake()).toBe(v0.deadline! + 60_000);
+    // the read gate still holds for the 1.5 s of reading that was left
+    t += READ_MS - 500 - 1;
+    expect(answer(a, right())).toMatchObject({ ok: false, error: { code: 'too_early' } });
+  });
+
+  it('refuses buzzes, answers, steals, passes and Next while paused', () => {
+    const [a] = startRound('fastest', ['A', 'B']);
+    pause(true);
+    for (const msg of [{ type: 'buzz' }, { type: 'answer', questionId: view().question!.id, choice: 0 }, { type: 'steal', targetId: 'p2' }, { type: 'pass', targetId: 'p2' }] as const)
+      expect(e.apply(as(a), msg, t)).toMatchObject({ ok: false, error: { code: 'paused' } });
+    expect(e.apply(HOST, { type: 'next' }, t)).toMatchObject({ ok: false, error: { code: 'paused' } });
+    // settings still change (voice, pub mode)
+    expect(e.apply(HOST, { type: 'settings', pubMode: false, voice: false }, t).ok).toBe(true);
+    pause(false);
+    expect(answer(a, right()).ok).toBe(true);
+  });
+
+  it('points are as if the pause never happened: speed bonus and the countdown drain', () => {
+    const run = (withPause: boolean) => {
+      t = 1_000_000;
+      const [a, b] = startRound('countdown', ['A', 'B']);
+      t += 4_000;
+      answer(b, right()); // locked in before the pause
+      if (withPause) {
+        pause(true);
+        t += 30_000;
+        pause(false);
+      }
+      t += 3_000;
+      answer(a, right());
+      return [score(a), score(b)];
+    };
+    const plain = run(false);
+    expect(run(true)).toEqual(plain);
+    expect(plain[1]).toBeGreaterThan(plain[0]);
+  });
+
+  it('freezes the bomb fuse, the breather and the reveal', () => {
+    startRound('bomb', ['A', 'B'], { fuseMs: 5_000 });
+    t += 2_000;
+    pause(true);
+    wait(100_000);
+    expect(view().phase).toBe('question');
+    pause(false);
+    wait(2_999);
+    expect(view().phase).toBe('question');
+    wait(1);
+    expect(view().phase).toBe('explode');
+
+    skipReady = false;
+    const [a] = startRound('fastest', ['A'], { questionsPerRound: { fastest: 2 } });
+    answer(a, right());
+    expect(view().phase).toBe('reveal');
+    const reveal = view().deadline! - t;
+    pause(true);
+    wait(reveal + 10_000);
+    expect(view().phase).toBe('reveal');
+    pause(false);
+    wait(reveal);
+    expect(view().phase).toBe('ready');
+    pause(true);
+    wait(10_000);
+    expect(view().phase).toBe('ready');
+    pause(false);
+    wait(view().deadline! - t);
+    expect(view().phase).toBe('question');
+  });
+
+  it('a player dropping out while paused closes the question on resume, not before', () => {
+    const [a, b] = startRound('fastest', ['A', 'B']);
+    answer(a, right());
+    pause(true);
+    e.setConnected(b, false, t);
+    expect(view().phase).toBe('question');
+    pause(false);
+    expect(view().phase).toBe('reveal');
+  });
+
+  it('survives a restore (the pause is in the saved data)', () => {
+    startRound('fastest', ['A']);
+    const deadline = view().deadline!;
+    pause(true);
+    e = Engine.restore(JSON.parse(JSON.stringify(e.data)), QUESTIONS);
+    expect(view().paused).toEqual({ since: t });
+    expect(e.nextWake()).toBeNull();
+    t += 5_000;
+    pause(false);
+    expect(view().deadline).toBe(deadline + 5_000);
+  });
+
+  it('a new game is never paused', () => {
+    const [a] = startRound('fastest', ['A'], { questionsPerRound: { fastest: 1 } });
+    answer(a, right());
+    for (let i = 0; i < 10 && view().phase !== 'over'; i++) wait(view().deadline! - t);
+    expect(view().phase).toBe('over');
+    expect(pause(true)).toMatchObject({ ok: false, error: { code: 'wrong_phase' } });
+    e.apply(HOST, { type: 'start' }, t);
+    expect(view().paused).toBeUndefined();
+  });
+});
+
+describe('next question prefetch', () => {
+  it('the host (only) is told the next question id ahead: in the intro, the reveal and the breather', () => {
+    skipReady = false;
+    const [a, b] = startLevel('fastest', ['A', 'B'], 'adult', { questionsPerRound: { fastest: 2 } }, READ_BANK);
+    // back in the intro the first question was already picked
+    e = Engine.create(READ_BANK, { seed: 7, now: t, rounds: ['fastest'], questionsPerRound: { fastest: 2 }, settings: { pace: 'normal' } });
+    const ids = ['A', 'B'].map((n) => join(n));
+    e.apply(HOST, { type: 'start' }, t);
+    const first = e.view(t, undefined, true).nextQuestionId;
+    expect(first).toBeTruthy();
+    expect(view().nextQuestionId).toBeUndefined(); // a spectator
+    expect(view(ids[0]).nextQuestionId).toBeUndefined(); // a phone
+    wait(T.intro);
+    expect(view().question!.id).toBe(first);
+    expect(e.view(t, undefined, true).nextQuestionId).toBeUndefined(); // nothing picked while it is live
+    t = view().readUntil!;
+    answer(ids[0], right());
+    answer(ids[1], right());
+    const next = e.view(t, undefined, true).nextQuestionId;
+    expect(view().phase).toBe('reveal');
+    expect(next).toBeTruthy();
+    expect(next).not.toBe(first);
+    // the phones get no hint of it in the reveal
+    expect(JSON.stringify(view(ids[0]))).not.toContain(next!);
+    wait(view().deadline! - t);
+    expect(view().phase).toBe('ready');
+    expect(e.view(t, undefined, true).nextQuestionId).toBe(next);
+    expect(JSON.stringify(view(ids[0]))).not.toContain(next!);
+    wait(view().deadline! - t);
+    expect(view().question!.id).toBe(next);
+    // the last question of the round: nothing to prefetch
+    expect(e.view(t, undefined, true).nextQuestionId).toBeUndefined();
+    void a;
+    void b;
+  });
+
+  it('the bomb round keeps one ready for a retry or a pass; none with the voice off or without audio', () => {
+    startLevel('bomb', ['A', 'B'], 'adult', { fuseMs: 60_000 }, READ_BANK);
+    const next = e.view(t, undefined, true).nextQuestionId;
+    expect(next).toBeTruthy();
+    t = view().readUntil!;
+    answer(view().bomb!.holderId, wrong());
+    wait(BOMB_WRONG_MS.voice);
+    expect(view().question!.id).toBe(next);
+
+    startLevel('bomb', ['A', 'B'], 'adult', { fuseMs: 60_000, settings: { voice: false } }, READ_BANK);
+    expect(e.view(t, undefined, true).nextQuestionId).toBeUndefined();
+    startLevel('bomb', ['A', 'B'], 'adult', { fuseMs: 60_000 });
+    expect(e.view(t, undefined, true).nextQuestionId).toBeUndefined();
+  });
+
+  it('a question picked ahead is dropped if pub mode is turned off before it opens', () => {
+    const pub = QUESTIONS.filter((q) => q.tone === 'pub');
+    expect(pub.length).toBeGreaterThan(0);
+    // pub mode on, with a bank of only pub questions to pick from ahead
+    e = Engine.create([...pub, ...QUESTIONS.filter((q) => q.tone === 'family')], { seed: 7, now: t, rounds: ['fastest'], settings: { pace: 'normal' } });
+    join('A');
+    e.apply(HOST, { type: 'settings', pubMode: true, voice: true }, t);
+    e.apply(HOST, { type: 'start' }, t);
+    for (let seed = 0; seed < 50 && byId.get(e.data.upcoming!)!.tone !== 'pub'; seed++) {
+      e = Engine.create(QUESTIONS, { seed, now: t, rounds: ['fastest'], settings: { pace: 'normal', pubMode: true } });
+      join('A');
+      e.apply(HOST, { type: 'start' }, t);
+    }
+    expect(byId.get(e.data.upcoming!)!.tone).toBe('pub');
+    e.apply(HOST, { type: 'settings', pubMode: false, voice: true }, t);
+    wait(T.intro);
+    expect(byId.get(view().question!.id)!.tone).toBe('family');
+  });
+});
+
+describe('no repeats across games', () => {
+  /** Ids asked in one game of `n` fastest questions. */
+  function playGame(n: number, seen?: string[]): string[] {
+    const asked: string[] = [];
+    if (!e.data.players.length) join('A');
+    expect(e.apply(HOST, seen ? { type: 'start', seen } : { type: 'start' }, t).ok).toBe(true);
+    for (let guard = 0; guard < 500 && view().phase !== 'over'; guard++) {
+      const v = view();
+      if (v.phase === 'question') asked.push(v.question!.id);
+      e.apply(HOST, { type: 'next' }, t);
+    }
+    expect(asked).toHaveLength(n);
+    return asked;
+  }
+  const family = QUESTIONS.filter((q) => q.tone === 'family' && !q.level);
+
+  it('"Play again" in the same room asks new questions until the pool runs low', () => {
+    e = make({ rounds: ['fastest'], questionsPerRound: { fastest: 10 } });
+    const g1 = playGame(10);
+    const g2 = playGame(10);
+    expect(new Set(g1).size).toBe(10);
+    expect(g2.filter((id) => g1.includes(id))).toEqual([]);
+    expect(e.data.history).toEqual([...g1, ...g2]);
+  });
+
+  it('when everything has been seen, the longest-unseen questions come back first; a game never repeats itself', () => {
+    const n = family.length;
+    e = make({ rounds: ['fastest'], questionsPerRound: { fastest: n } });
+    const g1 = playGame(n);
+    expect(new Set(g1).size).toBe(n); // the whole family pool, once each: nothing repeats within a game
+    // every question has been seen now (g1, oldest first): the next game reuses the longest-unseen first
+    const history = [...e.data.history!];
+    e = make({ rounds: ['fastest'], questionsPerRound: { fastest: 4 } });
+    e.data.history = history;
+    const again = playGame(4);
+    expect(new Set(again).size).toBe(4);
+    for (const id of again) expect(g1.indexOf(id)).toBeLessThan(n / 2);
+    // and they move to the newest end of the history
+    expect(e.data.history!.slice(-4)).toEqual(again);
+  });
+
+  it('a TV\'s own seen list (sent with start) is avoided too, unknown ids ignored', () => {
+    e = make({ rounds: ['fastest'], questionsPerRound: { fastest: 6 } });
+    const seen = family.slice(0, family.length - 6).map((q) => q.id);
+    const asked = playGame(6, [...seen, 'nope-001']);
+    expect(asked.filter((id) => seen.includes(id))).toEqual([]);
+    expect(e.data.history).not.toContain('nope-001');
+    expect(e.data.history!.length).toBeLessThanOrEqual(HISTORY_MAX);
+  });
+
+  it('rounds still fill when their difficulties are all seen: unseen nearby difficulties before any repeat', () => {
+    e = make({ rounds: ['final'], questionsPerRound: { final: 6 } });
+    // everything at the final's difficulties (3-4) seen
+    const hard = family.filter((q) => q.difficulty >= 3).map((q) => q.id);
+    const asked = playGame(6, hard);
+    expect(asked).toHaveLength(6);
+    const fresh = family.filter((q) => q.difficulty === 2 && !hard.includes(q.id)).length;
+    // unseen difficulty-2 questions are used before any repeat
+    expect(asked.slice(0, Math.min(6, fresh)).every((id) => byId.get(id)!.difficulty === 2)).toBe(true);
+  });
+
+  it('the history is capped and survives a restore', () => {
+    e = make({ rounds: ['fastest'], questionsPerRound: { fastest: 3 } });
+    const many = Array.from({ length: HISTORY_MAX + 50 }, (_, i) => family[i % family.length].id);
+    playGame(3, many.slice(0, 500));
+    expect(e.data.history!.length).toBeLessThanOrEqual(HISTORY_MAX);
+    const copy = Engine.restore(JSON.parse(JSON.stringify(e.data)), QUESTIONS);
+    expect(copy.data.history).toEqual(e.data.history);
   });
 });

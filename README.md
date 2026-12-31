@@ -21,3 +21,6 @@ The host picks a **level** for each game in the host screen's settings (S): Chil
 `content/questions/teen/`), family tone only, and longer answer times. With the voice on, Paudie reads
 each question aloud first (`public/audio/q/`, timings from `content/questions/audio.json`); answers open
 when he finishes. See docs/levels.md.
+
+The host also picks a **pace** next to the level: Relaxed (the default: a breather before each question,
+longer reveals and scoreboards, more answer time), Normal or Snappy. See docs/levels.md, "Pace".

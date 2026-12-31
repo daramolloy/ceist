@@ -24,8 +24,11 @@ const LINE_STALE_MS = 1500;
 export const DUCK = 0.45;
 /** Fade when a voice clip is cut off by the next one (no click, no half-word). */
 const FADE_S = 0.12;
-/** Decoded voice clips kept (a 5 s clip is about 1 MB decoded). */
-const VOICE_CACHE = 6;
+/**
+ * Decoded voice clips kept (a 5 s clip is about 1 MB decoded): the one playing, the next question's
+ * read (prefetched), the likely next host lines (prefetched) and a few recent ones.
+ */
+export const VOICE_CACHE = 8;
 
 /**
  * Per-effect level in dB, so the effects sit about 3 dB under the voice (-16 LUFS)
@@ -160,6 +163,8 @@ export interface Ctx {
   destination: unknown;
   onstatechange: (() => void) | null;
   resume(): Promise<void>;
+  /** Pauses the whole context (the game's pause): playing sources stop where they are. */
+  suspend?(): Promise<void>;
   createGain(): Gain;
   createBufferSource(): Source;
   createBuffer(ch: number, len: number, rate: number): Buf;
@@ -194,7 +199,7 @@ export class ShowAudio {
   private voiceBus: Gain | null = null;
   private sfxBufs = new Map<string, Promise<Buf | null>>();
   private voiceBufs = new Map<string, Promise<Buf | null>>();
-  private voice: { src: Source; gain: Gain } | null = null;
+  private voice: { src: Source; gain: Gain; path: string } | null = null;
   private wanted: Voice | null = null;
   private token = 0;
   private fetchData: (src: string) => Promise<ArrayBuffer>;
@@ -203,6 +208,8 @@ export class ShowAudio {
   private failed = new Set<string>();
   private mutedV = false;
   private formatV: AudioFormat;
+  /** The game is paused (this.now() when it was): the context is suspended and stays so until resume(). */
+  private pausedAt: number | null = null;
 
   constructor(deps: AudioDeps = {}) {
     this.now = deps.now ?? (() => performance.now());
@@ -273,6 +280,48 @@ export class ShowAudio {
     this.updatePrompt();
   }
 
+  /** The game's pause is on (see pause()). */
+  get paused() {
+    return this.pausedAt !== null;
+  }
+
+  /**
+   * The game is paused: suspend the context, so Timmy stops mid-word and the clip (and any sound
+   * effect still ringing) carries on from exactly there on resume(); new sounds are dropped meanwhile.
+   * A clip still waiting to start keeps its place in the room's clock (resume() moves it on).
+   */
+  pause() {
+    if (this.pausedAt !== null) return;
+    this.pausedAt = this.now();
+    this.ctx?.suspend?.().catch(() => {});
+    this.updatePrompt();
+  }
+
+  resume() {
+    if (this.pausedAt === null) return;
+    const by = this.now() - this.pausedAt;
+    this.pausedAt = null;
+    if (this.wanted) this.wanted.at += by;
+    this.ctx?.resume().catch(() => {});
+    this.updatePrompt();
+  }
+
+  /**
+   * Fetch and decode a voice clip ahead of time (the next question's read, a likely host line), in the
+   * format this browser plays, so it starts at once when asked for. Never pushes out the clip that is
+   * playing or about to play.
+   */
+  prefetch(src: string) {
+    if (!this.ctx || !src || this.failed.has(src)) return;
+    if (this.voiceBufs.has(src)) return this.touch(src);
+    this.cacheVoice(src);
+  }
+
+  /** Clips decoded or on their way (oldest first), for tests. */
+  get cachedVoice(): string[] {
+    return [...this.voiceBufs.keys()];
+  }
+
   /** True once the browser lets the page make sound. */
   get unlocked() {
     return this.ctx?.state === 'running';
@@ -281,7 +330,8 @@ export class ShowAudio {
   /** Call from inside a user gesture (click, tap, key): starts the sound. */
   unlock() {
     const c = this.ctx;
-    if (!c || c.state === 'running') return;
+    // a key press while the game is paused must not start the sound again
+    if (!c || c.state === 'running' || this.pausedAt !== null) return;
     // iOS: plays through the ring/silent switch like a video would (Safari 17+), not as a muted "ambient" sound
     const nav = typeof navigator !== 'undefined' ? (navigator as Navigator & { audioSession?: { type: string } }) : null;
     if (nav?.audioSession) {
@@ -305,7 +355,7 @@ export class ShowAudio {
 
   sfx(id: SfxId, rate = 1) {
     const c = this.ctx;
-    if (!c || !this.sfxOn || this.mutedV || this.volumeV <= 0 || c.state !== 'running') return;
+    if (!c || !this.sfxOn || this.mutedV || this.volumeV <= 0 || c.state !== 'running' || this.pausedAt !== null) return;
     const p = this.sfxBufs.get(SFX[id]);
     if (!p) return;
     const asked = this.now();
@@ -353,7 +403,20 @@ export class ShowAudio {
 
   private cacheVoice(src: string) {
     this.voiceBufs.set(src, this.decode(src));
-    while (this.voiceBufs.size > VOICE_CACHE) this.voiceBufs.delete(this.voiceBufs.keys().next().value!);
+    // drop the least recently used, but never the clip playing or the one waiting to start
+    const keep = new Set([this.voice?.path, this.wanted?.src, src]);
+    for (const k of [...this.voiceBufs.keys()]) {
+      if (this.voiceBufs.size <= VOICE_CACHE) break;
+      if (!keep.has(k)) this.voiceBufs.delete(k);
+    }
+  }
+
+  /** Marks a cached clip as just used (it goes to the back of the eviction queue). */
+  private touch(src: string) {
+    const p = this.voiceBufs.get(src);
+    if (!p) return;
+    this.voiceBufs.delete(src);
+    this.voiceBufs.set(src, p);
   }
 
   private async startWanted() {
@@ -361,6 +424,7 @@ export class ShowAudio {
     const c = this.ctx;
     if (!w || !c) return;
     if (!this.voiceBufs.has(w.src)) this.cacheVoice(w.src);
+    else this.touch(w.src);
     const buf = await this.voiceBufs.get(w.src)!;
     // superseded, hushed, or locked again while it decoded
     if (w.token !== this.token || this.wanted !== w || !buf || c.state !== 'running') return;
@@ -373,7 +437,7 @@ export class ShowAudio {
     const g = c.createGain();
     s.connect(g);
     g.connect(this.voiceBus!);
-    const v = { src: s, gain: g };
+    const v = { src: s, gain: g, path: w.src };
     s.onended = () => {
       if (this.voice === v) {
         this.voice = null;
@@ -473,18 +537,44 @@ export class ShowAudio {
   private updatePrompt() {
     if (!this.prompt || !this.ctx) return;
     const wantsSound = (this.sfxOn || this.voiceOnV) && this.volumeV > 0 && !this.mutedV;
-    this.prompt.hidden = this.unlocked || !wantsSound;
+    // suspended for the game's pause is not "locked": no prompt
+    this.prompt.hidden = this.unlocked || !wantsSound || this.pausedAt !== null;
   }
+}
+
+/**
+ * The output buffer the context asks for, in seconds. The browser default ('interactive',
+ * about 10 ms) is made for games and synths: on a TV's weak CPU, with the show's animations
+ * busy, the audio thread misses some of those 10 ms deadlines and the voice judders (a click
+ * or gap every second or two). 100 ms is a show, not an instrument: buzzes land a tenth of a
+ * second later (TVs add more than that themselves) and the voice plays clean under load.
+ * Measured in headless Chromium with the CPU overloaded: 27 underruns in 50 s at the default,
+ * none at 0.1 (docs/host-screen.md "Sound and animation on a TV").
+ */
+export const LATENCY_S = 0.1;
+
+/** ?latency=interactive|balanced|playback|<seconds> overrides LATENCY_S (trying things on a TV). */
+export function latencyHint(search: string): number | 'interactive' | 'balanced' | 'playback' {
+  const v = new URLSearchParams(search).get('latency');
+  if (v === 'interactive' || v === 'balanced' || v === 'playback') return v;
+  const s = Number(v);
+  return v && Number.isFinite(s) && s > 0 && s <= 1 ? s : LATENCY_S;
 }
 
 function makeContext(): Ctx | null {
   if (typeof window === 'undefined') return null;
-  const w = window as unknown as { AudioContext?: new () => Ctx; webkitAudioContext?: new () => Ctx };
+  const w = window as unknown as { AudioContext?: new (o?: object) => Ctx; webkitAudioContext?: new () => Ctx };
   const C = w.AudioContext ?? w.webkitAudioContext;
   if (!C) return null;
+  // the device's own sample rate (no sampleRate option): a forced rate is resampled live on every
+  // buffer; decodeAudioData already converts the 48 kHz Opus to the device rate once, off the main thread
   try {
-    return new C();
+    return new C({ latencyHint: latencyHint(location.search) });
   } catch {
-    return null;
+    try {
+      return new C();
+    } catch {
+      return null;
+    }
   }
 }

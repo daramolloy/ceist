@@ -7,7 +7,8 @@
 //   client -> server: join, rejoin, answer, buzz, start, next, settings
 //   server -> client: state, tick, error
 // Additions (needed by the round rules; additive, nothing in the contract changed):
-//   client -> server: steal {targetId}, pass {targetId}
+//   client -> server: steal {targetId}, pass {targetId}, pause {on} (host), start {seen?},
+//                     pick {character}, leave, join {character?}   (the cast: src/shared/cast)
 //   server -> client: welcome {playerId, token, code, role}, buzz {playerId}
 //   state carries optional extra fields (code, settings, answered, you, bomb, ...).
 //
@@ -53,6 +54,19 @@ export const isLevel = (v: unknown): v is Level => typeof v === 'string' && (LEV
 /** Multiplier on the answering-phase timers (fastest, steal, stealPick, bomb, pass, countdown, final). */
 export const LEVEL_TIME_SCALE: Record<Level, number> = { child: 2, teen: 1.25, adult: 1 };
 
+/**
+ * Pace of a game (docs/levels.md, "Pace"): one per game, picked in the lobby next to the level.
+ * relaxed (the default) adds a "get ready" breather between questions, longer reveals and
+ * scoreboards and more answer time; normal is the original timing plus a short breather; snappy is
+ * a bit quicker than normal (no breather) but still never cuts Timmy off.
+ */
+export const PACES = ['relaxed', 'normal', 'snappy'] as const;
+export type Pace = (typeof PACES)[number];
+export const DEFAULT_PACE: Pace = 'relaxed';
+export const isPace = (v: unknown): v is Pace => typeof v === 'string' && (PACES as readonly string[]).includes(v);
+/** Multiplier on the answering-phase timers, the bomb fuse and the countdown drain; stacks with LEVEL_TIME_SCALE. */
+export const PACE_TIME_SCALE: Record<Pace, number> = { relaxed: 1.3, normal: 1, snappy: 0.85 };
+
 export type RoundKind = 'fastest' | 'steal' | 'bomb' | 'countdown' | 'final';
 
 /** Round order of a standard game. */
@@ -75,10 +89,12 @@ export const ROUND_NAMES: Record<RoundKind, string> = {
  * pass     pass the bomb: the holder picks who gets it next
  * reveal   answer shown with per-player results
  * explode  the bomb went off (results.explosion)
+ * ready    the breather before the next question (or bomb): `round.questionNumber` is the one coming
+ *          up and `upNext` its category; no question text yet, nothing to answer (deadline = auto-advance)
  * scores   end-of-round scoreboard
  * over     game finished (results.standings)
  */
-export type Phase = 'lobby' | 'intro' | 'question' | 'steal' | 'pass' | 'reveal' | 'explode' | 'scores' | 'over';
+export type Phase = 'lobby' | 'intro' | 'question' | 'steal' | 'pass' | 'reveal' | 'explode' | 'ready' | 'scores' | 'over';
 
 export type ChoiceIndex = 0 | 1 | 2 | 3;
 
@@ -88,6 +104,11 @@ export interface PlayerView {
   avatar: string;
   score: number;
   connected: boolean;
+  /**
+   * Addition: the cast member (src/shared/cast/roster.ts CHARACTER_IDS) this player plays; one per
+   * player per room. Missing for rooms from before the cast: pages use castAssignments() then.
+   */
+  character?: string;
 }
 
 export interface RoundView {
@@ -162,18 +183,39 @@ export interface Settings {
   pubMode: boolean;
   voice: boolean;
   level: Level;
+  /** Pace of the game; changes between games only, like the level. */
+  pace: Pace;
 }
 
 // ---------------------------------------------------------------- client -> server
 
-export interface JoinMsg { type: 'join'; name: string; avatar: string }
+/** `character` (optional addition): the cast member wanted (the phone's last pick); a free one is given when missing or taken. */
+export interface JoinMsg { type: 'join'; name: string; avatar: string; character?: string }
+/**
+ * Addition: a phone picks its cast member, in the lobby or at game over. `character` is a
+ * CHARACTER_IDS id, or 'random' for any free one ("Surprise me"). Refused with character_taken
+ * when someone connected has it (a disconnected player's is swapped for the picker's old one).
+ */
+export interface PickMsg { type: 'pick'; character: string }
+/** Addition: a phone leaves the room for good (lobby only): its seat and its character are freed. */
+export interface LeaveMsg { type: 'leave' }
 export interface RejoinMsg { type: 'rejoin'; playerId: string; token: string }
 export interface AnswerMsg { type: 'answer'; questionId: string; choice: ChoiceIndex }
 export interface BuzzMsg { type: 'buzz' }
-export interface StartMsg { type: 'start' }
+/**
+ * `seen` (optional): question ids this TV has already asked at the game's level, oldest first (the
+ * host keeps them in localStorage), so the room avoids repeating them; at most MAX_SEEN ids.
+ */
+export interface StartMsg { type: 'start'; seen?: string[] }
 export interface NextMsg { type: 'next' }
-/** `level` is optional (omitted = keep the current one); it only takes effect in the lobby. */
-export interface SettingsMsg { type: 'settings'; pubMode: boolean; voice: boolean; level?: Level }
+/**
+ * Addition: the host pauses (`on: true`) or resumes the game. Paused, every clock stops (question
+ * timers, the read-aloud gate, the breather, reveals, the bomb fuse, the countdown drain) and moves on
+ * by the paused time when it resumes; buzzes, answers, steals, passes and Next are refused.
+ */
+export interface PauseMsg { type: 'pause'; on: boolean }
+/** `level` and `pace` are optional (omitted = keep the current one); they only take effect in the lobby or at game over. */
+export interface SettingsMsg { type: 'settings'; pubMode: boolean; voice: boolean; level?: Level; pace?: Pace }
 /** Addition: point steal, the stealer names the target. */
 export interface StealMsg { type: 'steal'; targetId: string }
 /** Addition: pass the bomb, the holder names the next holder. */
@@ -188,10 +230,16 @@ export type ClientMessage =
   | NextMsg
   | SettingsMsg
   | StealMsg
-  | PassMsg;
+  | PassMsg
+  | PauseMsg
+  | PickMsg
+  | LeaveMsg;
 
 /** Messages only the host connection may send. */
-export const HOST_ONLY: readonly ClientMessage['type'][] = ['start', 'next', 'settings'];
+export const HOST_ONLY: readonly ClientMessage['type'][] = ['start', 'next', 'settings', 'pause'];
+
+/** Most question ids a `start` message may carry in `seen` (and the host keeps per level). */
+export const MAX_SEEN = 500;
 
 // ---------------------------------------------------------------- server -> client
 
@@ -226,6 +274,16 @@ export interface StateMsg {
   value?: { max: number; min: number; startedAt: number };
   /** Final round: pot on the live question. */
   pot?: number;
+  /** Ready phase: what is coming up (the question itself stays hidden until it opens). */
+  upNext?: { category: string };
+  /**
+   * Host screen only (never sent to phones or spectators): the id of the question the room has
+   * already picked to come next, when it will be read aloud, so the TV can fetch and decode its
+   * clip ahead of time. Only the id: no text, no answer.
+   */
+  nextQuestionId?: string;
+  /** The game is paused (since this server time): every clock is stopped; nothing can be answered. */
+  paused?: { since: number };
 }
 
 export interface TickMsg { type: 'tick'; msLeft: number }
@@ -247,6 +305,9 @@ export type ErrorCode =
   | 'bad_target'
   | 'not_enough_players'
   | 'rate_limited'
+  | 'paused'
+  | 'bad_character'
+  | 'character_taken'
   | 'no_room';
 
 export interface ErrorMsg { type: 'error'; code: ErrorCode; msg: string }
@@ -273,11 +334,16 @@ export function wsPath(code: string, role: Role, hostToken?: string): string {
 
 const isObj = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v);
 const isStr = (v: unknown, max = 200): v is string => typeof v === 'string' && v.length <= max;
+/** A character id or 'random': a short lowercase word. */
+const isCharacterWord = (v: unknown): v is string => typeof v === 'string' && /^[a-z]{1,24}$/.test(v);
 const isChoice = (v: unknown): v is ChoiceIndex => v === 0 || v === 1 || v === 2 || v === 3;
+/** A start frame with a full seen list: MAX_SEEN ids of up to 64 characters, quoted and comma-separated. */
+const MAX_START_FRAME = 64 + MAX_SEEN * 67;
 
 /** Parse and validate one client frame. Returns null when it is not a valid ClientMessage. */
 export function parseClientMessage(raw: string): ClientMessage | null {
-  if (raw.length > 2048) return null;
+  // every frame is small except a start carrying the TV's seen list (MAX_SEEN ids of at most 64 characters)
+  if (raw.length > (raw.startsWith('{"type":"start"') ? MAX_START_FRAME : 2048)) return null;
   let v: unknown;
   try {
     v = JSON.parse(raw);
@@ -286,20 +352,43 @@ export function parseClientMessage(raw: string): ClientMessage | null {
   }
   if (!isObj(v) || typeof v.type !== 'string') return null;
   switch (v.type) {
-    case 'join':
-      return isStr(v.name, 64) && isStr(v.avatar, 32) ? { type: 'join', name: v.name, avatar: v.avatar } : null;
+    case 'join': {
+      if (!isStr(v.name, 64) || !isStr(v.avatar, 32)) return null;
+      if (v.character !== undefined && !isCharacterWord(v.character)) return null;
+      const m: JoinMsg = { type: 'join', name: v.name, avatar: v.avatar };
+      if (v.character !== undefined) m.character = v.character as string;
+      return m;
+    }
+    case 'pick':
+      // the room checks the id is a real, free character (bad_character / character_taken)
+      return isCharacterWord(v.character) ? { type: 'pick', character: v.character } : null;
+    case 'leave':
+      return { type: 'leave' };
     case 'rejoin':
       return isStr(v.playerId, 32) && isStr(v.token, 128) ? { type: 'rejoin', playerId: v.playerId, token: v.token } : null;
     case 'answer':
       return isStr(v.questionId, 64) && isChoice(v.choice) ? { type: 'answer', questionId: v.questionId, choice: v.choice } : null;
+    case 'start': {
+      if (v.seen === undefined) return { type: 'start' };
+      const seen = v.seen;
+      if (!Array.isArray(seen) || seen.length > MAX_SEEN || !seen.every((id) => isStr(id, 64) && /^[a-z0-9-]+$/.test(id))) return null;
+      return { type: 'start', seen: [...seen] };
+    }
+    case 'pause':
+      return typeof v.on === 'boolean' ? { type: 'pause', on: v.on } : null;
     case 'buzz':
-    case 'start':
     case 'next':
       return { type: v.type };
     case 'settings':
       if (typeof v.pubMode !== 'boolean' || typeof v.voice !== 'boolean') return null;
-      if (v.level === undefined) return { type: 'settings', pubMode: v.pubMode, voice: v.voice };
-      return isLevel(v.level) ? { type: 'settings', pubMode: v.pubMode, voice: v.voice, level: v.level } : null;
+    {
+      if (v.level !== undefined && !isLevel(v.level)) return null;
+      if (v.pace !== undefined && !isPace(v.pace)) return null;
+      const m: SettingsMsg = { type: 'settings', pubMode: v.pubMode, voice: v.voice };
+      if (v.level !== undefined) m.level = v.level;
+      if (v.pace !== undefined) m.pace = v.pace;
+      return m;
+    }
     case 'steal':
     case 'pass':
       return isStr(v.targetId, 32) ? { type: v.type, targetId: v.targetId } : null;

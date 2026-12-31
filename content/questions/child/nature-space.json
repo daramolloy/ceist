@@ -1432,21 +1432,21 @@
     "category": "nature-space",
     "difficulty": 3,
     "tone": "family",
-    "question": "How many colours do we say a rainbow has?",
+    "question": "Which season comes after summer?",
     "choices": [
-      "Two",
-      "Ten",
-      "One",
-      "Seven"
+      "Winter",
+      "Autumn",
+      "Spring",
+      "Summer"
     ],
-    "answer": 3,
+    "answer": 1,
     "emoji": [
-      "2️⃣",
-      "🔟",
-      "1️⃣",
-      "7️⃣"
+      "❄️",
+      "🍂",
+      "🌷",
+      "☀️"
     ],
-    "source": "https://en.wikipedia.org/wiki/Rainbow",
+    "source": "https://en.wikipedia.org/wiki/Autumn",
     "checked": true
   },
   {
@@ -2030,21 +2030,21 @@
     "category": "nature-space",
     "difficulty": 4,
     "tone": "family",
-    "question": "Which colour is on the outside edge of a rainbow?",
+    "question": "What is the name of the galaxy we live in?",
     "choices": [
-      "Red",
-      "Blue",
-      "Green",
-      "Purple"
+      "The Sun",
+      "The Milky Way",
+      "The Rainbow",
+      "The Comet"
     ],
-    "answer": 0,
+    "answer": 1,
     "emoji": [
-      "🟥",
-      "🟦",
-      "🟩",
-      "🟪"
+      "☀️",
+      "🌌",
+      "🌈",
+      "☄️"
     ],
-    "source": "https://en.wikipedia.org/wiki/Rainbow",
+    "source": "https://en.wikipedia.org/wiki/Milky_Way",
     "checked": true
   },
   {

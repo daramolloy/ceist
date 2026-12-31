@@ -198,15 +198,15 @@
     "category": "abroad",
     "difficulty": 1,
     "tone": "pub",
-    "question": "What does the Irish toast 'sláinte' mean?",
+    "question": "Actress Saoirse Ronan, raised in County Carlow, was born in which US city?",
     "choices": [
-      "Friends",
-      "Health",
-      "Another round",
-      "Luck"
+      "Boston",
+      "Chicago",
+      "New York City",
+      "Los Angeles"
     ],
-    "answer": 1,
-    "source": "https://www.teanglann.ie/en/fgb/sl%C3%A1inte",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Saoirse_Ronan",
     "checked": true
   },
   {
@@ -263,15 +263,15 @@
     "category": "abroad",
     "difficulty": 1,
     "tone": "pub",
-    "question": "The Pogues and Kirsty MacColl's Christmas song is a 'Fairytale of' which city?",
+    "question": "In 1970, which famous Irish-run New York bar finally had to start serving women?",
     "choices": [
-      "Dublin",
-      "New York",
-      "London",
-      "Boston"
+      "McSorley's Old Ale House",
+      "P. J. Clarke's",
+      "The Dead Rabbit",
+      "White Horse Tavern"
     ],
-    "answer": 1,
-    "source": "https://en.wikipedia.org/wiki/Fairytale_of_New_York",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/McSorley%27s_Old_Ale_House",
     "checked": true
   },
   {
@@ -568,7 +568,7 @@
     "category": "abroad",
     "difficulty": 2,
     "tone": "family",
-    "question": "In 1963 John F. Kennedy visited the family homestead in which Wexford village?",
+    "question": "The Kennedy family's ancestral homestead is in which Wexford village?",
     "choices": [
       "Bunclody",
       "Taghmon",
@@ -1065,15 +1065,15 @@
     "category": "abroad",
     "difficulty": 4,
     "tone": "family",
-    "question": "Admiral William Brown was born in which Mayo town?",
+    "question": "Which Irish missionary saint, martyred around 689, is the patron of Würzburg in Germany?",
     "choices": [
-      "Foxford",
-      "Ballina",
-      "Swinford",
-      "Westport"
+      "Kilian",
+      "Gall",
+      "Fridolin",
+      "Virgil"
     ],
     "answer": 0,
-    "source": "https://en.wikipedia.org/wiki/William_Brown_(admiral)",
+    "source": "https://en.wikipedia.org/wiki/Saint_Kilian",
     "checked": true
   },
   {
@@ -1337,7 +1337,7 @@
     "category": "abroad",
     "difficulty": 1,
     "tone": "family",
-    "question": "Which Irish writer, who lived in Paris, wrote the play Waiting for Godot?",
+    "question": "Which Irish writer wrote the play Waiting for Godot?",
     "choices": [
       "James Joyce",
       "Oscar Wilde",
@@ -1401,15 +1401,15 @@
     "category": "abroad",
     "difficulty": 1,
     "tone": "family",
-    "question": "Irish soldiers who left to serve in European armies after 1691 were nicknamed after which bird?",
+    "question": "The 'Fighting 69th', a New York regiment with Irish roots, marks which day as its anniversary?",
     "choices": [
-      "Golden eagles",
-      "Wild swans",
-      "Black crows",
-      "Wild geese"
+      "Thanksgiving",
+      "St Patrick's Day",
+      "Independence Day",
+      "Halloween"
     ],
-    "answer": 3,
-    "source": "https://en.wikipedia.org/wiki/Wild_Geese_(soldiers)",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/69th_New_York_Infantry_Regiment",
     "checked": true
   },
   {
@@ -1417,17 +1417,16 @@
     "category": "abroad",
     "difficulty": 1,
     "tone": "pub",
-    "question": "The word 'whiskey' comes from the Irish 'uisce beatha', meaning what?",
+    "question": "On St Patrick's Day, many bars in the United States serve beer dyed which colour?",
     "choices": [
-      "Barley tears",
-      "Water of life",
-      "Fire water",
-      "Golden water"
+      "Orange",
+      "Green",
+      "Gold",
+      "Blue"
     ],
     "answer": 1,
-    "source": "https://en.wikipedia.org/wiki/Irish_whiskey",
-    "checked": true,
-    "note": "Sláinte!"
+    "source": "https://en.wikipedia.org/wiki/Green_beer",
+    "checked": true
   },
   {
     "id": "abroad-090",
@@ -1450,15 +1449,15 @@
     "category": "abroad",
     "difficulty": 1,
     "tone": "family",
-    "question": "Irish pubs abroad advertise 'the craic'. What does craic mean?",
+    "question": "Which Ballymena-born actor played Oskar Schindler in Schindler's List (1993)?",
     "choices": [
-      "Good beer",
-      "A song",
-      "Fun",
-      "Cold weather"
+      "Liam Neeson",
+      "Kenneth Branagh",
+      "Gabriel Byrne",
+      "Pierce Brosnan"
     ],
-    "answer": 2,
-    "source": "https://en.wiktionary.org/wiki/craic",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Liam_Neeson",
     "checked": true
   },
   {
@@ -1466,15 +1465,15 @@
     "category": "abroad",
     "difficulty": 1,
     "tone": "family",
-    "question": "The Duke of Wellington, who beat Napoleon at Waterloo, was born in which country?",
+    "question": "Barack Obama visited his Irish ancestral village, Moneygall, in which county?",
     "choices": [
-      "Scotland",
-      "Ireland",
-      "England",
-      "Wales"
+      "Offaly",
+      "Clare",
+      "Mayo",
+      "Wexford"
     ],
-    "answer": 1,
-    "source": "https://en.wikipedia.org/wiki/Arthur_Wellesley,_1st_Duke_of_Wellington",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Moneygall",
     "checked": true
   },
   {
@@ -1514,7 +1513,7 @@
     "category": "abroad",
     "difficulty": 1,
     "tone": "family",
-    "question": "In which city is James Joyce's Ulysses set, although he wrote it abroad?",
+    "question": "In which city is the 1922 novel Ulysses set, although it was written abroad?",
     "choices": [
       "Paris",
       "Dublin",
@@ -1530,7 +1529,7 @@
     "category": "abroad",
     "difficulty": 1,
     "tone": "family",
-    "question": "In Bram Stoker's Dracula, in which region of Europe does the Count live?",
+    "question": "In the novel Dracula, in which region of Europe does the Count live?",
     "choices": [
       "Transylvania",
       "Bavaria",
@@ -1674,15 +1673,15 @@
     "category": "abroad",
     "difficulty": 2,
     "tone": "family",
-    "question": "Bernardo O'Higgins, son of an Irish-born father, is a national hero of which country?",
+    "question": "The Irish war cry 'Faugh a Ballagh' means what?",
     "choices": [
-      "Peru",
-      "Chile",
-      "Colombia",
-      "Mexico"
+      "Clear the way",
+      "Ireland forever",
+      "Up the rebels",
+      "Never surrender"
     ],
-    "answer": 1,
-    "source": "https://en.wikipedia.org/wiki/Bernardo_O%27Higgins",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Faugh_A_Ballagh",
     "checked": true
   },
   {
@@ -1771,15 +1770,15 @@
     "category": "abroad",
     "difficulty": 2,
     "tone": "pub",
-    "question": "The Irish word 'síbín' gave English which word for an illegal drinking den?",
+    "question": "Milwaukee Irish Fest, one of the world's biggest Irish festivals, is held in which US state?",
     "choices": [
-      "Speakeasy",
-      "Taproom",
-      "Shebeen",
-      "Snug"
+      "Wisconsin",
+      "Illinois",
+      "Michigan",
+      "Minnesota"
     ],
-    "answer": 2,
-    "source": "https://en.wikipedia.org/wiki/Shebeen",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Milwaukee_Irish_Fest",
     "checked": true
   },
   {
@@ -1787,15 +1786,15 @@
     "category": "abroad",
     "difficulty": 2,
     "tone": "family",
-    "question": "The English word 'galore' comes from which Irish phrase?",
+    "question": "Which Boston neighbourhood, long known as an Irish-American stronghold, is nicknamed 'Southie'?",
     "choices": [
-      "Go brách",
-      "Mór go leor",
-      "Gach lá",
-      "Go leor"
+      "South Boston",
+      "Southampton",
+      "South End",
+      "Somerville"
     ],
-    "answer": 3,
-    "source": "https://en.wiktionary.org/wiki/galore",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/South_Boston",
     "checked": true
   },
   {
@@ -1867,15 +1866,15 @@
     "category": "abroad",
     "difficulty": 2,
     "tone": "family",
-    "question": "In 1976-77 Tim Severin crossed the Atlantic in a replica of St Brendan's boat, made mostly of what?",
+    "question": "Which north-west London area has the city's highest Irish population?",
     "choices": [
-      "Reeds",
-      "Bark",
-      "Leather over a wooden frame",
-      "Canvas"
+      "Kilburn",
+      "Brixton",
+      "Camden",
+      "Hackney"
     ],
-    "answer": 2,
-    "source": "https://en.wikipedia.org/wiki/Tim_Severin",
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Kilburn,_London",
     "checked": true
   },
   {
@@ -1883,7 +1882,7 @@
     "category": "abroad",
     "difficulty": 3,
     "tone": "family",
-    "question": "Ernest Walton of Dungarvan helped split the atom in the 1930s at which English university?",
+    "question": "Ernest Walton did his most famous research in the 1930s at which English university?",
     "choices": [
       "Oxford",
       "Cambridge",
@@ -1915,15 +1914,15 @@
     "category": "abroad",
     "difficulty": 3,
     "tone": "family",
-    "question": "Clare-born John Philip Holland is best known as a pioneer of which invention?",
+    "question": "Ireland Park, with famine statues matching those on Dublin's quays, is in which Canadian city?",
     "choices": [
-      "The parachute",
-      "The submarine",
-      "The aeroplane",
-      "The telephone"
+      "Montreal",
+      "Toronto",
+      "Halifax",
+      "Quebec City"
     ],
     "answer": 1,
-    "source": "https://en.wikipedia.org/wiki/John_Philip_Holland",
+    "source": "https://en.wikipedia.org/wiki/Ireland_Park",
     "checked": true
   },
   {
@@ -2140,15 +2139,15 @@
     "category": "abroad",
     "difficulty": 3,
     "tone": "pub",
-    "question": "Which San Francisco cafe introduced Irish coffee to America in 1952?",
+    "question": "Which Irish-American boxer, the 'Boston Strong Boy', was the last bare-knuckle heavyweight champion?",
     "choices": [
-      "The Tosca",
-      "The Buena Vista",
-      "The Saloon",
-      "Cafe Du Nord"
+      "Jack Dempsey",
+      "Gene Tunney",
+      "John L. Sullivan",
+      "James J. Corbett"
     ],
-    "answer": 1,
-    "source": "https://en.wikipedia.org/wiki/Irish_coffee",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/John_L._Sullivan",
     "checked": true
   },
   {
@@ -2236,15 +2235,15 @@
     "category": "abroad",
     "difficulty": 4,
     "tone": "family",
-    "question": "Kildare-born Kathleen Lonsdale was one of the first two women elected to which society in 1945?",
+    "question": "Irish-born Margaret Haughery, 'the Bread Woman', is honoured with a statue in which US city?",
     "choices": [
-      "The American Philosophical Society",
-      "The Royal Society of Edinburgh",
-      "The French Academy of Sciences",
-      "The Royal Society"
+      "Boston",
+      "New Orleans",
+      "Chicago",
+      "Savannah"
     ],
-    "answer": 3,
-    "source": "https://en.wikipedia.org/wiki/Kathleen_Lonsdale",
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Margaret_Haughery",
     "checked": true
   },
   {
@@ -2252,15 +2251,15 @@
     "category": "abroad",
     "difficulty": 4,
     "tone": "family",
-    "question": "Nenagh-born J. D. Bernal was a pioneer of which technique for studying molecules?",
+    "question": "Which Irish-born philosopher gave his name to the Californian city of Berkeley?",
     "choices": [
-      "Electron microscopy",
-      "X-ray crystallography",
-      "Mass spectrometry",
-      "Chromatography"
+      "Edmund Burke",
+      "George Berkeley",
+      "Francis Hutcheson",
+      "John Toland"
     ],
     "answer": 1,
-    "source": "https://en.wikipedia.org/wiki/J._D._Bernal",
+    "source": "https://en.wikipedia.org/wiki/George_Berkeley",
     "checked": true
   },
   {
@@ -2428,7 +2427,7 @@
     "category": "abroad",
     "difficulty": 4,
     "tone": "family",
-    "question": "Ambrosio O'Higgins, born in County Sligo, became Viceroy of which Spanish territory?",
+    "question": "Irish-born Ambrosio O'Higgins became Viceroy of which Spanish territory?",
     "choices": [
       "New Granada",
       "Rio de la Plata",

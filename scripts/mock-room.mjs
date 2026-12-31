@@ -86,6 +86,7 @@ function view(room, forId) {
   if (room.results) s.results = room.results;
   if (room.phase === 'question') s.answered = [...room.answers.keys()];
   if (forId) s.you = { id: forId, choice: room.answers.get(forId)?.choice ?? null };
+  if (room.pausedAt) s.paused = { since: room.pausedAt };
   return s;
 }
 const broadcast = (room) => { for (const c of room.conns) c.send(view(room, c.playerId)); };
@@ -156,7 +157,29 @@ function standings(room) {
   return sorted.map((p) => ({ playerId: p.id, score: p.score, rank: 1 + sorted.findIndex((q) => q.score === p.score) }));
 }
 
+/** Pause: the step timer and the bots stop; resume moves the deadline on by the paused time. */
+function pause(room, on) {
+  if (on === !!room.pausedAt || room.phase === 'lobby' || room.phase === 'over') return;
+  const now = Date.now();
+  if (on) {
+    room.pausedAt = now;
+    clearTimeout(room.timer);
+    room.botTimers.forEach(clearTimeout);
+    room.botTimers = [];
+  } else {
+    const by = now - room.pausedAt;
+    room.pausedAt = 0;
+    if (room.deadline) {
+      room.deadline += by;
+      if (room.extra.value) room.extra.value.startedAt += by;
+      room.timer = setTimeout(() => enter(room, room.step + 1), Math.max(0, room.deadline - now));
+    }
+  }
+  broadcast(room);
+}
+
 function enter(room, i) {
+  room.pausedAt = 0;
   clearTimeout(room.timer);
   room.botTimers.forEach(clearTimeout);
   room.botTimers = [];
@@ -243,7 +266,7 @@ function onClient(room, conn, raw) {
   let m;
   try { m = JSON.parse(raw); } catch { return conn.send({ type: 'error', code: 'bad_message', msg: 'not json' }); }
   const isHost = conn.role === 'host';
-  if (['start', 'next', 'settings'].includes(m.type) && !isHost) return conn.send({ type: 'error', code: 'not_host', msg: 'host only' });
+  if (['start', 'next', 'settings', 'pause'].includes(m.type) && !isHost) return conn.send({ type: 'error', code: 'not_host', msg: 'host only' });
   switch (m.type) {
     case 'settings':
       room.settings = { pubMode: !!m.pubMode, voice: !!m.voice, level: ['child', 'teen', 'adult'].includes(m.level) ? m.level : (room.settings.level ?? 'adult') };
@@ -255,8 +278,10 @@ function onClient(room, conn, raw) {
       if (room.phase === 'over') room.players.forEach((p) => (p.score = 0));
       room.steps = buildSteps(room);
       return enter(room, 0);
+    case 'pause':
+      return pause(room, !!m.on);
     case 'next':
-      if (room.phase === 'lobby' || room.phase === 'over') return;
+      if (room.phase === 'lobby' || room.phase === 'over' || room.pausedAt) return;
       return enter(room, room.step + 1);
     case 'join': {
       if (room.players.length >= 8) return conn.send({ type: 'error', code: 'room_full', msg: 'full' });
@@ -279,6 +304,7 @@ function onClient(room, conn, raw) {
       if (conn.playerId) event(room, { type: 'buzz', playerId: conn.playerId });
       return;
     case 'answer':
+      if (room.pausedAt) return conn.send({ type: 'error', code: 'paused', msg: 'paused' });
       if (conn.playerId && room.question && m.questionId === room.question.id) answer(room, conn.playerId, m.choice);
       return;
     case 'steal':

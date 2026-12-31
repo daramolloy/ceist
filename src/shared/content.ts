@@ -39,6 +39,17 @@ export const CATEGORIES = [
   'general',
 ] as const;
 
+/** Display names of the categories (all levels), for the TV and the phones. */
+export const CATEGORY_NAMES: Record<string, string> = {
+  sport: 'Sport', history: 'History', places: 'Places', 'tv-film-music': 'TV, Film & Music', 'food-drink': 'Food & Drink',
+  'cupla-focal': 'Cúpla Focal', 'slang-sayings': 'Slang & Sayings', 'irish-abroad': 'The Irish Abroad', general: 'General Knowledge',
+  // child and teen banks (docs/levels.md)
+  animals: 'Animals', 'colours-numbers': 'Colours & Numbers', food: 'Food', 'nature-space': 'Nature & Space', ireland: 'Ireland',
+  'stories-rhymes': 'Stories & Rhymes', 'music-film-tv': 'Music, Film & TV', 'games-internet': 'Games & Internet',
+  'science-tech': 'Science & Tech', geography: 'Geography',
+};
+export const categoryName = (c?: string) => (c ? CATEGORY_NAMES[c] ?? c : '');
+
 export type HostLineKind =
   | 'intro'
   | 'round-intro'

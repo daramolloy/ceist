@@ -1,0 +1,417 @@
+/* Ceist! the studio set, the set-pieces, the opening titles, and the show's bigger moves
+   (setpieces.ts, render.ts; docs/host-screen.md "Studio and set-pieces", "Animation budget").
+   Loaded after show.css, so rules here override it.
+   Budget for a TV stick: animate transform and opacity only; gradients and shadows are pre-baked
+   (static backgrounds, SVG) and never animated; no filters; few, small layers; loops that live in
+   the redrawn screen take their phase from --clk (render.ts: the show clock mod 12 s, durations
+   divide 12 s) so a redraw does not restart them. */
+
+/* ---------------------------------------------------------------- frame: studio behind, screen, front layer */
+.stage > .studio, .stage > .screen, .stage > .fx-front { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+.stage > .studio { z-index: 0; overflow: hidden; pointer-events: none;
+  background: radial-gradient(ellipse at 50% 120%, #ff3ea5 0%, transparent 55%), radial-gradient(ellipse at 50% -20%, #2a7bff 0%, transparent 60%), linear-gradient(160deg, #2b0a6e 0%, #14082e 55%, #3a0b4f 100%); }
+.studio.round-bomb { background: radial-gradient(ellipse at 50% 120%, #ff5a1a 0%, transparent 55%), linear-gradient(160deg, #3b0a0a, #14082e 60%, #4a1600); }
+.studio.round-countdown { background: radial-gradient(ellipse at 50% 120%, #14c76a 0%, transparent 55%), linear-gradient(160deg, #052e3b, #14082e 60%, #003b2a); }
+.studio.round-final { background: radial-gradient(ellipse at 50% 120%, #ffc83d 0%, transparent 55%), linear-gradient(160deg, #3b2a05, #14082e 60%, #4a3500); }
+.studio.round-steal { background: radial-gradient(ellipse at 50% 120%, #7a2cff 0%, transparent 55%), linear-gradient(160deg, #1a0a3b, #14082e 60%, #2a0050); }
+.stage > .screen { z-index: 1; }
+.stage > .fx-front { z-index: 45; pointer-events: none; overflow: hidden; }
+/* the screen lets the studio show through; its huge spinning conic beams are gone (the rig replaces them) */
+.stage .screen .show { background: transparent; }
+.stage .screen .show::before { display: none; }
+.stage.quake > .screen { animation: quake .6s cubic-bezier(.3,.6,.4,1); }
+@keyframes quake { 10% { transform: translate(-22px, 14px) rotate(-.6deg); } 25% { transform: translate(18px, -12px) rotate(.5deg); } 40% { transform: translate(-12px, 8px); } 60% { transform: translate(8px, -5px); } 80% { transform: translate(-3px, 2px); } }
+
+/* ---------------------------------------------------------------- the studio set */
+.studio-set > * { position: absolute; pointer-events: none; }
+.studio .panels { left: 300px; top: 150px; width: 1560px; height: 540px; }
+.studio .panel { position: absolute; top: 0; width: 180px; height: 540px; border-radius: 26px; background: linear-gradient(rgba(255,255,255,.13), rgba(255,255,255,.02) 70%, transparent); opacity: .35; animation: panelPulse 3s ease-in-out infinite; }
+.studio .p0 { left: 30px; } .studio .p1 { left: 290px; animation-delay: -.5s; } .studio .p2 { left: 550px; animation-delay: -1s; }
+.studio .p3 { left: 830px; animation-delay: -1.5s; } .studio .p4 { left: 1090px; animation-delay: -2s; } .studio .p5 { left: 1350px; animation-delay: -2.5s; }
+@keyframes panelPulse { 0%, 100% { opacity: .25; } 50% { opacity: .9; } }
+.studio .arch { left: 360px; top: 118px; width: 1440px; height: 1100px; border-radius: 720px 720px 0 0; border: 10px solid rgba(255,200,61,.22); border-bottom: 0; box-sizing: border-box; }
+.studio .rig { left: 0; top: 0; width: 1920px; height: 1080px; transition: opacity .6s; }
+.studio .beam { position: absolute; top: -30px; width: 220px; height: 980px; margin-left: -110px; transform-origin: 50% 0; opacity: .55; animation: sweep 6s ease-in-out infinite alternate; }
+.studio .beam svg { width: 100%; height: 100%; display: block; }
+.studio .b0 { left: 260px; } .studio .b1 { left: 760px; animation-duration: 4s; animation-delay: -2s; }
+.studio .b2 { left: 1180px; animation-duration: 4s; animation-direction: alternate-reverse; } .studio .b3 { left: 1680px; animation-direction: alternate-reverse; animation-delay: -1s; }
+@keyframes sweep { from { transform: rotate(-24deg); } to { transform: rotate(24deg); } }
+/* calmer while a question is up; full blast on the big moments */
+.studio.phase-question .rig, .studio.phase-steal .rig, .studio.phase-pass .rig, .studio.phase-ready .rig { opacity: .35; }
+.studio .bulbs { left: 0; top: 96px; width: 1920px; height: 20px; }
+.studio .bulbs svg { position: absolute; inset: 0; width: 100%; height: 100%; fill: #ffd75c; animation: chase 1.2s steps(1) infinite; }
+.studio .bulbs .on-b { animation-delay: -.6s; }
+@keyframes chase { 0% { opacity: 1; } 50% { opacity: .15; } }
+.studio .floor { left: 160px; right: -100px; bottom: -150px; height: 420px; border-radius: 50%; background: radial-gradient(ellipse at 50% 40%, rgba(255,255,255,.22), transparent 65%); animation: floorPulse 4s ease-in-out infinite; }
+@keyframes floorPulse { 50% { opacity: .45; } }
+.studio.round-bomb .bulbs svg { fill: #ff7a3a; } .studio.round-countdown .bulbs svg { fill: #4fe095; } .studio.round-steal .bulbs svg { fill: #c9a2ff; }
+/* the crowd: heads above the podium tops and at the sides; idle sway, cheer, groan, gasp, ovation */
+.studio .crowd { left: 0; bottom: 0; width: 1920px; height: 300px; }
+.studio .crowd svg { position: absolute; left: 0; width: 1920px; display: block; }
+.studio .crowd .back { bottom: 100px; height: 130px; animation: sway 2.4s ease-in-out infinite alternate; }
+.studio .crowd .front { bottom: 0; height: 130px; animation: sway 2s ease-in-out -1s infinite alternate; }
+.studio .crowd .arms { bottom: 170px; height: 120px; opacity: 0; transform: translateY(60px); }
+@keyframes sway { to { transform: translateY(5px); } }
+.studio[data-mood="cheer"] .crowd .row { animation: crowdJump .45s cubic-bezier(.3,.7,.4,1) 4 alternate; }
+.studio[data-mood="cheer"] .crowd .front { animation-delay: .1s; }
+.studio[data-mood="cheer"] .crowd .arms, .studio[data-mood="ovation"] .crowd .arms { animation: armsUp 2.4s ease-out both; }
+.studio[data-mood="ovation"] .crowd .row { animation: crowdJump .4s cubic-bezier(.3,.7,.4,1) 6 alternate; }
+.studio[data-mood="groan"] .crowd .row { animation: crowdSag 1.6s ease-in-out both; }
+.studio[data-mood="gasp"] .crowd .row { animation: crowdGasp 1.2s cubic-bezier(.2,1.6,.4,1) both; }
+@keyframes crowdJump { to { transform: translateY(-34px); } }
+@keyframes armsUp { 0% { opacity: 0; transform: translateY(60px); } 15%, 80% { opacity: 1; transform: none; } 30%, 60% { transform: translateY(-10px); } 45% { transform: translateY(4px); } 100% { opacity: 0; transform: translateY(60px); } }
+@keyframes crowdSag { 30%, 70% { transform: translateY(22px) scaleY(.94); } }
+@keyframes crowdGasp { 20%, 70% { transform: translateY(-18px); } }
+
+/* ---------------------------------------------------------------- the front layer: set-pieces */
+.fx-piece, .sp { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; pointer-events: none; }
+.sp .spot { position: absolute; left: 0; top: 0; width: 0; height: 0; transform: translate(var(--x), var(--y)); }
+.sp-num { position: absolute; left: -120px; width: 240px; text-align: center; font-size: 64px; text-shadow: 0 5px 0 rgba(0,0,0,.5); opacity: 0; }
+.sp-num.down { color: #ff6b81; }
+.sp-num.up { color: #6dffb0; }
+@keyframes numDrop { 0% { transform: translateY(-80px) scale(.4); opacity: 0; } 20% { transform: translateY(-110px) scale(1.2); opacity: 1; } 80% { opacity: 1; } 100% { transform: translateY(10px); opacity: 0; } }
+@keyframes numRise { 0% { transform: translateY(-60px) scale(.4); opacity: 0; } 20% { transform: translateY(-120px) scale(1.25); opacity: 1; } 80% { opacity: 1; } 100% { transform: translateY(-220px); opacity: 0; } }
+
+/* the bomb hops from the old holder's podium to the new one */
+.sp-hop .arc { position: absolute; left: -60px; top: -60px; width: 120px; height: 120px; animation: hopX .9s cubic-bezier(.4,.1,.6,.9) both; }
+.sp-hop .arc b { display: block; width: 120px; height: 120px; animation: hopY .9s both; }
+.sp-hop .hopper { width: 120px; height: 120px; display: block; animation: spin .45s linear infinite; }
+@keyframes hopX { from { transform: translateX(var(--x0)); } to { transform: translateX(var(--x1)); } }
+@keyframes hopY { 0% { transform: translateY(var(--y0)); animation-timing-function: cubic-bezier(.2,.6,.4,1); } 50% { transform: translateY(var(--yp)); animation-timing-function: cubic-bezier(.6,0,.8,.4); } 100% { transform: translateY(var(--y1)); } }
+.sp-hop .whoosh { position: absolute; left: -110px; top: -30px; width: 220px; text-align: center; font-style: normal; font-size: 46px; color: #ffc21a; text-shadow: 0 4px 0 #a3260a; transform: translate(var(--x), var(--y)); opacity: 0; animation: whoosh .9s .15s both; }
+@keyframes whoosh { 0% { opacity: 0; transform: translate(var(--x), var(--y)) scale(.4) rotate(-10deg); } 30% { opacity: 1; transform: translate(var(--x), var(--y)) scale(1.15) rotate(-4deg); } 100% { opacity: 0; transform: translate(var(--x), calc(var(--y) - 40px)) scale(1); } }
+
+/* the blast at the holder's podium: flash, shock ring, fireball, debris, smoke, the word */
+.sp-boom .flash { position: absolute; inset: 0; background: #fff8d0; opacity: 0; animation: flash .55s ease-out both; }
+@keyframes flash { 0% { opacity: .95; } 100% { opacity: 0; } }
+.sp-boom .ring { position: absolute; left: -160px; top: -160px; width: 320px; height: 320px; border-radius: 50%; border: 18px solid #fff; box-sizing: border-box; opacity: 0; animation: ring .7s ease-out both; }
+@keyframes ring { 0% { transform: scale(.15); opacity: 1; } 100% { transform: scale(2.4); opacity: 0; } }
+.sp-boom .fireball { position: absolute; left: -200px; top: -200px; width: 400px; height: 400px; border-radius: 50%; background: radial-gradient(circle, #fff 0%, #ffe066 22%, #ff8a1a 45%, rgba(255,60,20,.6) 58%, transparent 70%); opacity: 0; animation: fireball 1s ease-out both; }
+@keyframes fireball { 0% { transform: scale(.1); opacity: 1; } 40% { transform: scale(1.25); opacity: 1; } 100% { transform: scale(1.5); opacity: 0; } }
+.sp-boom .spot > b { position: absolute; left: -14px; top: -9px; width: 28px; height: 18px; border-radius: 4px; background: #2a2a3a; opacity: 0; animation: debris 1.1s calc(.04s * var(--k)) cubic-bezier(.2,.7,.4,1) both; }
+.sp-boom .spot > b:nth-of-type(3n) { background: #ff8a1a; } .sp-boom .spot > b:nth-of-type(4n) { background: #8a6a3a; width: 18px; }
+@keyframes debris { 0% { transform: rotate(var(--a)) translateY(0) rotate(0); opacity: 1; } 85% { opacity: 1; } 100% { transform: rotate(var(--a)) translateY(-330px) rotate(540deg); opacity: 0; } }
+.sp-boom .spot > s { position: absolute; left: -80px; top: -80px; width: 160px; height: 160px; border-radius: 50%; background: radial-gradient(circle, rgba(70,66,90,.85) 30%, rgba(70,66,90,0) 70%); opacity: 0; animation: smoke 2.4s calc(.25s + .12s * var(--k)) ease-out both; }
+.lvl-child .sp-boom .spot > s { background: radial-gradient(circle, rgba(255,255,255,.85) 30%, rgba(255,255,255,0) 70%); }
+.sp-boom .spot > s:nth-of-type(2n) { left: -140px; } .sp-boom .spot > s:nth-of-type(3n) { left: -20px; }
+@keyframes smoke { 0% { transform: translateY(0) scale(.4); opacity: .95; } 100% { transform: translateY(-300px) scale(2); opacity: 0; } }
+.sp-boom .kaboom { position: absolute; left: -330px; top: -300px; width: 660px; text-align: center; font-style: normal; font-size: 100px; line-height: 1; color: #ffe066; text-shadow: 0 8px 0 #c0262d, 0 14px 0 rgba(0,0,0,.35); opacity: 0; animation: kaboom 1.6s .1s both; }
+@keyframes kaboom { 0% { transform: scale(3) rotate(-14deg); opacity: 0; } 12% { transform: scale(.9) rotate(-6deg); opacity: 1; } 20% { transform: scale(1.08) rotate(-7deg); } 85% { opacity: 1; transform: scale(1) rotate(-6deg); } 100% { opacity: 0; transform: scale(1.1) translateY(-40px) rotate(-6deg); } }
+.sp-boom .sp-num { top: -60px; animation: numDrop 2.2s .9s both; }
+
+/* the robbery: a gloved hand shoots out from the thief, grabs the swag, hauls it back; the stamp */
+.sp-steal .grab { position: absolute; left: -70px; top: -50px; width: 140px; height: 100px; animation: grabX 1.8s cubic-bezier(.5,0,.5,1) both; }
+.sp-steal .grab b { display: block; width: 140px; height: 100px; animation: grabY 1.8s ease-in-out both; }
+.sp-steal .hand { width: 140px; height: 94px; display: block; transform: scaleX(var(--flip)); }
+.sp-steal .loot { position: absolute; left: 30px; top: 40px; width: 90px; height: 90px; opacity: 0; animation: loot 1.8s steps(1) both; }
+.sp-steal .sack { width: 90px; height: 90px; display: block; }
+@keyframes grabX { 0% { transform: translateX(var(--tx)); } 40%, 55% { transform: translateX(var(--vx)); } 100% { transform: translateX(var(--tx)); } }
+@keyframes grabY { 0% { transform: translateY(var(--ty)) scale(.3); opacity: 0; } 8% { opacity: 1; } 20% { transform: translateY(var(--yp)) scale(1); } 40%, 55% { transform: translateY(var(--vy)) scale(1.1); } 78% { transform: translateY(var(--yp)) scale(1); } 92% { opacity: 1; } 100% { transform: translateY(var(--ty)) scale(.4); opacity: 0; } }
+@keyframes loot { 0% { opacity: 0; } 46% { opacity: 1; } }
+.sp-steal .stamp { position: absolute; left: -150px; top: -250px; width: 300px; text-align: center; font-size: 62px; color: #ff2e4d; background: rgba(255,255,255,.92); border: 8px solid #ff2e4d; border-radius: 18px; box-shadow: 0 8px 0 rgba(0,0,0,.35); opacity: 0; animation: stamp 2.3s .85s both; }
+@keyframes stamp { 0% { transform: scale(3) rotate(-30deg); opacity: 0; } 12% { transform: scale(.92) rotate(-12deg); opacity: 1; } 18% { transform: scale(1.04) rotate(-12deg); } 85% { opacity: 1; transform: rotate(-12deg); } 100% { opacity: 0; transform: rotate(-12deg) translateY(30px); } }
+.sp-steal .sp-num.down { top: 30px; animation: numDrop 2.2s 1s both; }
+.sp-steal .sp-num.up { top: -40px; animation: numRise 1.8s 1.7s both; }
+
+/* a big swooshing title card: Steal!, Pass it!, Next up! */
+.sp-card { overflow: hidden; }
+.sp-card .band { position: absolute; left: -100px; right: -100px; top: 380px; height: 240px; background: linear-gradient(#9b5cff, #5a1ad1); box-shadow: 0 14px 0 rgba(0,0,0,.3); transform: translateX(110%) skewY(-4deg); animation: band 1.7s cubic-bezier(.6,0,.3,1) both; }
+.sp-card .card-text { position: absolute; left: 0; right: 0; top: 400px; text-align: center; font-size: 170px; line-height: 200px; color: #fff; text-shadow: 0 10px 0 rgba(0,0,0,.35); transform: translateX(120%) rotate(-4deg); animation: cardText 1.7s cubic-bezier(.6,0,.3,1) both; }
+.sp-card.pass .band { background: linear-gradient(#ffa13a, #e0400a); }
+.sp-card.ready .band { background: linear-gradient(#3fa0ff, #1450c8); height: 160px; top: 420px; }
+.sp-card.ready .card-text { font-size: 110px; line-height: 160px; top: 420px; }
+.sp-card.ready .band, .sp-card.ready .card-text { animation-duration: 1.15s; }
+@keyframes band { 0% { transform: translateX(110%) skewY(-4deg); } 22%, 72% { transform: translateX(0) skewY(-4deg); } 100% { transform: translateX(-115%) skewY(-4deg); } }
+@keyframes cardText { 0% { transform: translateX(120%) rotate(-4deg); } 26% { transform: translateX(-3%) rotate(-4deg) scale(1.06); } 32%, 70% { transform: translateX(0) rotate(-4deg); } 100% { transform: translateX(-125%) rotate(-4deg); } }
+
+/* an answer locked in: a stamp on the podium */
+.sp-lock .ring, .sp-lock strong { position: absolute; transform: translate(var(--x), var(--y)); }
+.sp-lock .ring { left: -70px; top: -70px; width: 140px; height: 140px; border-radius: 50%; border: 10px solid #ffc83d; box-sizing: border-box; opacity: 0; animation: lockRing .7s ease-out both; }
+@keyframes lockRing { 0% { transform: translate(var(--x), var(--y)) scale(.3); opacity: 1; } 100% { transform: translate(var(--x), var(--y)) scale(1.6); opacity: 0; } }
+.sp-lock strong { left: -110px; top: -120px; width: 220px; text-align: center; font-size: 34px; color: var(--ink); background: #ffc83d; border-radius: 12px; box-shadow: 0 5px 0 #b8860b; opacity: 0; animation: lockStamp 1s both; }
+@keyframes lockStamp { 0% { transform: translate(var(--x), var(--y)) scale(2.4) rotate(-14deg); opacity: 0; } 18% { transform: translate(var(--x), var(--y)) scale(.95) rotate(-6deg); opacity: 1; } 75% { opacity: 1; transform: translate(var(--x), var(--y)) rotate(-6deg); } 100% { opacity: 0; transform: translate(var(--x), calc(var(--y) - 30px)) rotate(-6deg); } }
+
+/* confetti cannons, bottom corners */
+.sp-confetti .cannon { position: absolute; top: 1080px; width: 0; height: 0; }
+.sp-confetti .cannon.l { left: 150px; } .sp-confetti .cannon.r { left: 1770px; }
+.sp-confetti i { position: absolute; left: -12px; top: -14px; width: 24px; height: 28px; opacity: 0; animation: cfX 2.8s var(--d) cubic-bezier(.15,.6,.4,1) both; }
+.sp-confetti i b { display: block; width: 24px; height: 28px; animation: cfY 2.8s var(--d) both; }
+.sp-confetti s { display: block; width: 18px; height: 28px; border-radius: 3px; }
+.sp-confetti .cf-svg { width: 40px; height: 40px; display: block; }
+@keyframes cfX { 0% { transform: translateX(0); opacity: 1; } 90% { opacity: 1; } 100% { transform: translateX(var(--dx)); opacity: 0; } }
+@keyframes cfY { 0% { transform: translateY(0) rotate(0); animation-timing-function: cubic-bezier(.2,.7,.4,1); } 38% { transform: translateY(var(--up)) rotate(calc(var(--r) * .4)); animation-timing-function: cubic-bezier(.5,0,.9,.6); } 100% { transform: translateY(calc(var(--up) + 700px)) rotate(var(--r)); } }
+
+/* the winner's fanfare: fireworks over the studio */
+.firework { position: absolute; left: var(--x); top: var(--y); width: 0; height: 0; }
+.firework i { position: absolute; left: -4px; top: -20px; width: 8px; height: 40px; border-radius: 4px; background: var(--c); opacity: 0; animation: spark 1.3s var(--d) ease-out both; }
+.firework::before { content: ''; position: absolute; left: -40px; top: -40px; width: 80px; height: 80px; border-radius: 50%; background: radial-gradient(circle, #fff, transparent 70%); opacity: 0; animation: fwFlash .5s var(--d) ease-out both; }
+@keyframes spark { 0% { transform: rotate(var(--a)) translateY(0) scaleY(.3); opacity: 1; } 70% { opacity: 1; } 100% { transform: rotate(var(--a)) translateY(-190px) scaleY(.6); opacity: 0; } }
+@keyframes fwFlash { 0% { transform: scale(.2); opacity: 1; } 100% { transform: scale(2.4); opacity: 0; } }
+
+/* ---------------------------------------------------------------- the opening titles (Start in the lobby) */
+.stage.opening-on > .screen { opacity: 0; transition: opacity .3s; pointer-events: none; }
+.opening { position: absolute; inset: 0; overflow: hidden; text-align: center; pointer-events: auto; cursor: pointer; }
+.opening .op-black { position: absolute; inset: 0; background: #05010f; opacity: 0; animation: opLights 1.4s .2s ease-in both; }
+@keyframes opLights { 0% { opacity: 1; } 30% { opacity: .85; } 45% { opacity: 1; } 100% { opacity: 0; } }
+.op-beams i { position: absolute; bottom: -60px; width: 200px; height: 1300px; margin-left: -100px; transform-origin: 50% 100%; background: linear-gradient(to top, rgba(255,255,255,.5), rgba(255,255,255,0) 85%); opacity: 0; animation: opBeam 3.2s 1s ease-in-out both; }
+.op-beams i:nth-child(1) { left: 300px; --r0: -30deg; --r1: 20deg; } .op-beams i:nth-child(2) { left: 760px; --r0: 25deg; --r1: -15deg; }
+.op-beams i:nth-child(3) { left: 1160px; --r0: -25deg; --r1: 15deg; } .op-beams i:nth-child(4) { left: 1620px; --r0: 30deg; --r1: -20deg; }
+@keyframes opBeam { 0% { transform: rotate(var(--r0)); opacity: 0; } 15% { opacity: 1; } 50% { transform: rotate(var(--r1)); } 85% { opacity: .7; } 100% { transform: rotate(var(--r0)); opacity: 0; } }
+.op-title { position: absolute; left: 0; right: 0; top: 230px; animation: opTitleUp .7s 3s cubic-bezier(.5,0,.3,1.2) both; }
+@keyframes opTitleUp { to { transform: translateY(-190px) scale(.5); } }
+.op-logo { font-size: 300px; line-height: 1; letter-spacing: -8px; color: #fff; text-shadow: 0 16px 0 var(--pink), 0 30px 0 rgba(0,0,0,.35); animation: slam .7s 1.2s cubic-bezier(.3,0,.4,1) both; }
+.op-logo span { color: var(--gold); display: inline-block; animation: opBang .5s 1.85s cubic-bezier(.2,1.8,.4,1) both; }
+@keyframes opBang { from { transform: scale(0) rotate(-60deg); } }
+.op-sub { font-size: 52px; color: var(--gold); text-shadow: 0 5px 0 rgba(0,0,0,.45); animation: drop .6s 1.9s cubic-bezier(.2,1.6,.4,1) both; }
+.op-host { position: absolute; left: 40px; bottom: 0; width: 360px; height: 560px; animation: opHostIn .9s 3s cubic-bezier(.3,1.3,.5,1) both; }
+.op-host .host-char { left: 10px; bottom: 0; }
+.op-host .host-char { animation: boing .8s 3.7s cubic-bezier(.3,1.4,.5,1) both; }
+@keyframes opHostIn { from { transform: translateX(-520px) rotate(-12deg); } }
+.op-host-tag { position: absolute; left: 0; top: -30px; width: 520px; text-align: left; font-size: 30px; line-height: 1.2; background: #fff; color: var(--ink); border-radius: 24px; padding: 12px 20px; box-shadow: 0 8px 0 var(--gold); animation: pop .5s 3.6s cubic-bezier(.2,1.6,.4,1) both; z-index: 2; }
+.op-host-tag b { color: var(--emerald); }
+.op-intro { position: absolute; left: 400px; right: 40px; top: 360px; font-size: 64px; text-shadow: 0 6px 0 var(--pink); animation: pop .5s 4.1s cubic-bezier(.2,1.6,.4,1) both; }
+.op-cast { position: absolute; left: 400px; right: 40px; bottom: 70px; display: flex; justify-content: center; gap: 22px; }
+.op-p { position: relative; width: 170px; animation: opDrop .7s var(--t) cubic-bezier(.3,1.5,.5,1) both; }
+.op-cast.n7 .op-p, .op-cast.n8 .op-p { width: 150px; }
+@keyframes opDrop { 0% { transform: translateY(-900px) rotate(-16deg); } 70% { transform: translateY(12px) scale(1.05, .92); } }
+.op-av { position: relative; width: 160px; height: 192px; margin: 0 auto -6px; display: flex; align-items: flex-end; justify-content: center; }
+.op-av .cast { --cw: 160px; }
+.op-av .avatar { width: 150px; height: 150px; display: block; }
+.op-cast.n7 .op-av, .op-cast.n8 .op-av { width: 145px; } .op-cast.n7 .op-av .cast, .op-cast.n8 .op-av .cast { --cw: 145px; }
+.op-pod { height: 150px; border-radius: 24px 24px 0 0; background: linear-gradient(#3a1b8a, #1b0b48); border: 4px solid rgba(255,255,255,.3); border-bottom: 0; display: grid; place-items: start center; padding-top: 18px; box-sizing: border-box; }
+.op-pod span { font-size: 30px; max-width: 160px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.op-light { position: absolute; left: -40px; right: -40px; bottom: 0; height: 520px; background: linear-gradient(to top, rgba(255,255,220,.35), rgba(255,255,220,0)); clip-path: polygon(38% 0, 62% 0, 100% 100%, 0 100%); opacity: 0; animation: opSpot 1.1s var(--t) ease-out both; z-index: -1; }
+@keyframes opSpot { 0% { opacity: 0; } 25% { opacity: 1; } 100% { opacity: .25; } }
+.op-skip { position: absolute; right: 40px; bottom: 16px; font-size: 22px; opacity: .7; }
+.op-wipe { position: absolute; inset: 0; pointer-events: none; }
+.op-wipe i { position: absolute; top: -20%; bottom: -20%; left: 0; width: 60%; transform: translateX(-180%) skewX(-18deg); animation: wipe .9s calc(var(--total) - 1s) cubic-bezier(.7,0,.3,1) both; }
+.op-wipe i:nth-child(1) { background: #169b62; } .op-wipe i:nth-child(2) { background: #fff; animation-delay: calc(var(--total) - .94s); } .op-wipe i:nth-child(3) { background: #ff883e; animation-delay: calc(var(--total) - .88s); }
+
+/* ---------------------------------------------------------------- Timmy: cheaper, and bigger on big moments */
+/* no drop-shadow filter over his animated SVG (re-filtered every frame): a pre-baked shadow under him */
+.host-char { filter: none; }
+.host-zone::before { content: ''; position: absolute; left: 40px; bottom: -10px; width: 270px; height: 40px; border-radius: 50%; background: radial-gradient(ellipse, rgba(0,0,0,.5), transparent 70%); }
+/* the idle bob moves the whole drawing (one composited layer) instead of repainting the head */
+.host-char .head { animation: none; }
+.talking .host-char .head { animation: bob .35s ease-in-out infinite; }
+.host-char { animation: breathe 2.4s var(--clk, 0s) ease-in-out infinite; }
+@keyframes breathe { 50% { translate: 0 -5px; } }
+.show:not(.still) .host-char.pose-cheer { animation: bigJump 1.2s cubic-bezier(.3,1.2,.5,1) both, breathe 2.4s 1.2s ease-in-out infinite; }
+.show:not(.still) .host-char.pose-shock { animation: shockJump .7s cubic-bezier(.2,1.6,.4,1) both, tremble .09s .7s infinite alternate; }
+.host-char.pose-shock .quiff, .host-char.pose-shock .curl { transform: translateY(-16px) scaleY(1.15); transform-box: fill-box; transform-origin: 50% 100%; }
+.show:not(.still) .host-char.pose-correct { animation: boing .9s cubic-bezier(.3,1.4,.5,1) both; }
+.show:not(.still) .host-char.pose-outro { animation: moonwalk 2.2s .2s ease-in-out both; }
+@keyframes bigJump { 0% { transform: none; } 15% { transform: scale(1.12, .84); } 50% { transform: translateY(-190px) rotate(-180deg) scale(.95, 1.08); } 80% { transform: translateY(0) rotate(-360deg) scale(1.12, .86); } 92% { transform: rotate(-360deg) scale(.97, 1.03); } 100% { transform: rotate(-360deg); } }
+@keyframes shockJump { 0% { transform: none; } 30% { transform: translateY(-80px) scale(.88, 1.16); } 60% { transform: translateY(10px) scale(1.08, .9); } 100% { transform: translate(-3px, 30px); } }
+@keyframes moonwalk { 0% { transform: none; } 30% { transform: translateX(60px) rotate(4deg); } 55% { transform: translateX(-20px) rotate(-3deg); } 75% { transform: translateY(-60px) scale(.95, 1.06); } 100% { transform: none; } }
+
+/* ---------------------------------------------------------------- round intro: per-round title card and the rules diagram */
+.round-intro { position: relative; }
+.ri-stage { display: flex; align-items: center; justify-content: center; gap: 40px; height: 190px; margin: 4px 0 8px; }
+.ri-icon { height: 160px; width: 160px; }
+.ri-icon svg { filter: none; }
+.ri-rays { background: none; -webkit-mask: none; mask: none; animation: spin 12s var(--clk, 0s) linear infinite; will-change: transform; }
+.ri-rays svg { width: 100%; height: 100%; display: block; }
+.show:not(.still) .round-intro .ri-demo { animation: rise .6s 1.5s cubic-bezier(.2,1.5,.4,1) both; }
+.ri-demo { position: relative; width: 560px; height: 180px; border-radius: 26px; background: rgba(0,0,0,.32); border: 4px solid rgba(255,255,255,.18); box-sizing: border-box; overflow: hidden; contain: paint; }
+.ri-demo > * { position: absolute; }
+.ri-demo .mini { bottom: 0; width: 72px; height: 108px; }
+.ri-demo .mini svg { width: 100%; height: 100%; display: block; }
+.ri-demo .pts { position: absolute; left: -30px; right: -30px; top: -6px; text-align: center; font-size: 28px; color: #6dffb0; text-shadow: 0 3px 0 rgba(0,0,0,.5); opacity: 0; }
+.ri-demo .pts.down { color: #ff8a9a; }
+.ri-demo .d-coin { left: 0; top: 0; width: 34px; height: 34px; opacity: 0; }
+.ri-demo .d-coin svg, .ri-demo .d-bolt svg, .ri-demo .d-pot svg, .ri-demo .d-hop svg, .ri-demo .d-grab svg { width: 100%; height: 100%; display: block; }
+.ri-demo .mini::after { content: ''; position: absolute; left: 22px; top: 41px; width: 28px; height: 28px; border-radius: 50%; background: radial-gradient(circle, #fff 20%, #ffc83d 45%, transparent 70%); opacity: 0; }
+/* fastest: the buzzers go one after another, the fastest scores the most */
+.demo-fastest .m0 { left: 60px; } .demo-fastest .m1 { left: 190px; } .demo-fastest .m2 { left: 320px; }
+.demo-fastest .mini::after, .demo-fastest .pts { animation: lampOn 3s calc(var(--clk, 0s) + var(--k) * .4s) infinite; }
+.demo-fastest .pts { animation-name: ptsUp; }
+.demo-fastest .d-bolt { left: 430px; top: 30px; width: 110px; height: 110px; animation: zap 1.5s var(--clk, 0s) infinite; }
+@keyframes lampOn { 0%, 4% { opacity: 0; } 8%, 70% { opacity: 1; } 80%, 100% { opacity: 0; } }
+@keyframes ptsUp { 0%, 6% { opacity: 0; transform: translateY(20px) scale(.5); } 14% { opacity: 1; transform: translateY(-14px) scale(1.15); } 20%, 70% { opacity: 1; transform: translateY(-10px); } 80%, 100% { opacity: 0; transform: translateY(-30px); } }
+/* steal: the hand reaches over, the coins go with it */
+.demo-steal .m0 { left: 70px; } .demo-steal .m1 { left: 410px; }
+.demo-steal .d-grab { left: 0; top: 40px; width: 100px; height: 68px; animation: dGrab 3s var(--clk, 0s) cubic-bezier(.5,0,.5,1) infinite; }
+.demo-steal .d-grab b { display: block; width: 100%; height: 100%; transform: scaleX(-1); }
+@keyframes dGrab { 0%, 5% { transform: translateX(330px); opacity: 0; } 10% { opacity: 1; } 35%, 45% { transform: translateX(110px); } 75% { transform: translateX(330px); opacity: 1; } 82%, 100% { transform: translateX(330px); opacity: 0; } }
+.demo-steal .d-coin { animation: dCoinSteal 3s calc(var(--clk, 0s) + var(--k) * .1s) infinite; }
+@keyframes dCoinSteal { 0%, 42% { transform: translate(120px, 70px); opacity: 0; } 46% { opacity: 1; } 60% { transform: translate(270px, 0); } 76% { transform: translate(430px, 70px); opacity: 1; } 80%, 100% { transform: translate(430px, 70px); opacity: 0; } }
+.demo-steal .pts { animation: ptsUp 3s calc(var(--clk, 0s) + 1.2s) infinite; }
+.demo-steal .m1 .pts { animation-delay: calc(var(--clk, 0s) + 2.1s); }
+/* bomb: it hops along the row and goes off on the third */
+.demo-bomb .m0 { left: 60px; } .demo-bomb .m1 { left: 240px; } .demo-bomb .m2 { left: 420px; }
+.demo-bomb .d-hop { left: 0; top: 0; width: 64px; height: 64px; animation: dHopX 4s var(--clk, 0s) infinite; }
+.demo-bomb .d-hop b { display: block; width: 64px; height: 64px; animation: dHopY 4s var(--clk, 0s) infinite; }
+@keyframes dHopX { 0%, 10% { transform: translateX(64px); opacity: 1; } 30%, 40% { transform: translateX(244px); } 60%, 70% { transform: translateX(424px); opacity: 1; } 72%, 100% { transform: translateX(424px); opacity: 0; } }
+@keyframes dHopY { 0%, 10% { transform: translateY(30px); } 20% { transform: translateY(-30px); } 30%, 40% { transform: translateY(30px); } 50% { transform: translateY(-30px); } 60%, 100% { transform: translateY(30px); } }
+.demo-bomb .d-boom { left: 330px; top: 20px; width: 220px; text-align: center; font-size: 54px; color: #ffe066; text-shadow: 0 5px 0 #c0262d; opacity: 0; animation: dBoom 4s var(--clk, 0s) infinite; }
+@keyframes dBoom { 0%, 70% { opacity: 0; transform: scale(.3) rotate(-10deg); } 75% { opacity: 1; transform: scale(1.2) rotate(-6deg); } 80%, 94% { opacity: 1; transform: scale(1) rotate(-6deg); } 100% { opacity: 0; } }
+.demo-bomb .d-soot { position: absolute; left: 4px; top: 0; width: 64px; height: 64px; border-radius: 50%; background: radial-gradient(circle, rgba(20,20,30,.85) 55%, transparent 72%); opacity: 0; animation: dSoot 4s var(--clk, 0s) infinite; }
+@keyframes dSoot { 0%, 71% { opacity: 0; } 74%, 96% { opacity: 1; } 100% { opacity: 0; } }
+/* countdown: the points drain out of the tank */
+.demo-countdown .d-tank { left: 40px; top: 50px; width: 340px; height: 80px; border-radius: 20px; border: 5px solid #fff; box-sizing: border-box; overflow: hidden; background: rgba(0,0,0,.35); }
+.demo-countdown .d-tank .fill { position: absolute; inset: 0; background: linear-gradient(#4fe095, #0a8a4a); transform-origin: 0 50%; animation: drainBar 3s var(--clk, 0s) linear infinite; }
+@keyframes drainBar { 0% { transform: scaleX(1); } 85%, 100% { transform: scaleX(.1); } }
+.demo-countdown .d-val { position: absolute; inset: 0; display: grid; place-items: center; font-size: 44px; color: #fff; text-shadow: 0 3px 0 rgba(0,0,0,.5); counter-reset: v var(--v); animation: drainVal 3s var(--clk, 0s) linear infinite; }
+.demo-countdown .d-val::after { content: counter(v); }
+@property --v { syntax: '<integer>'; inherits: false; initial-value: 1000; }
+@keyframes drainVal { 0% { --v: 1000; } 85%, 100% { --v: 100; } }
+.demo-countdown .d-coin { animation: dDrip 1.5s calc(var(--clk, 0s) + var(--k) * .5s) ease-in infinite; }
+@keyframes dDrip { 0% { transform: translate(calc(120px + var(--k) * 70px), 110px) scale(.6); opacity: 0; } 20% { opacity: 1; } 100% { transform: translate(calc(120px + var(--k) * 70px), 190px) scale(.8); opacity: 0; } }
+.demo-countdown .m1 { left: 440px; }
+/* final: the pot pays out to the ones who got it */
+.demo-final .m0 { left: 40px; } .demo-final .m1 { left: 330px; } .demo-final .m2 { left: 450px; }
+.demo-final .d-pot { left: 170px; top: 40px; width: 130px; height: 112px; }
+.demo-final .d-coin { animation: dPotL 3s calc(var(--clk, 0s) + var(--k) * .15s) infinite; }
+.demo-final .d-coin:nth-of-type(even) { animation-name: dPotR; }
+@keyframes dPotL { 0%, 10% { transform: translate(220px, 60px); opacity: 0; } 14% { opacity: 1; } 30% { transform: translate(140px, -10px); } 50% { transform: translate(60px, 80px); opacity: 1; } 54%, 100% { transform: translate(60px, 80px); opacity: 0; } }
+@keyframes dPotR { 0%, 10% { transform: translate(220px, 60px); opacity: 0; } 14% { opacity: 1; } 30% { transform: translate(360px, -10px); } 50% { transform: translate(470px, 80px); opacity: 1; } 54%, 100% { transform: translate(470px, 80px); opacity: 0; } }
+.demo-final .pts { animation: ptsUp 3s calc(var(--clk, 0s) + 1.4s) infinite; }
+/* the title card dressing, one per round type */
+.ri-deco { position: absolute; inset: -40px -20px; pointer-events: none; z-index: -1; overflow: hidden; contain: paint; }
+.ri-deco i { position: absolute; display: block; }
+.deco-fastest i { left: 0; height: 8px; width: 340px; border-radius: 4px; background: linear-gradient(90deg, transparent, rgba(255,255,255,.7)); animation: speed .9s linear infinite; }
+.deco-fastest i:nth-child(1) { top: 150px; } .deco-fastest i:nth-child(2) { top: 210px; animation-delay: -.3s; } .deco-fastest i:nth-child(3) { top: 270px; animation-delay: -.6s; }
+.deco-fastest i:nth-child(4) { top: 330px; animation-delay: -.15s; } .deco-fastest i:nth-child(5) { top: 120px; animation-delay: -.45s; } .deco-fastest i:nth-child(6) { top: 380px; animation-delay: -.75s; }
+@keyframes speed { from { transform: translateX(1600px); } to { transform: translateX(-400px); } }
+.deco-steal .search { left: 0; top: 0; width: 420px; height: 420px; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,210,.35), rgba(255,255,210,.12) 45%, transparent 70%); animation: search 6s ease-in-out infinite; }
+@keyframes search { 0%, 100% { transform: translate(100px, 40px); } 25% { transform: translate(900px, 160px); } 50% { transform: translate(560px, -20px); } 75% { transform: translate(200px, 200px); } }
+.deco-bomb .fuse { left: 12%; right: 12%; top: 30px; height: 8px; border-radius: 4px; background: repeating-linear-gradient(90deg, #c9a46a 0 18px, #8a6a3a 18px 26px); transform-origin: 100% 50%; animation: fuseBurn 7s 1s linear both; }
+.deco-bomb .spark { left: 12%; top: 14px; width: 40px; height: 40px; margin-left: -20px; border-radius: 50%; background: radial-gradient(circle, #fff 20%, #ffc21a 45%, transparent 70%); animation: fuseSpark 7s 1s linear both, throb .12s infinite alternate; }
+@keyframes fuseBurn { to { transform: scaleX(0); } }
+@keyframes fuseSpark { from { left: 12%; } to { left: 88%; } }
+.deco-countdown .face { left: 50%; top: 40px; width: 560px; height: 560px; margin-left: -280px; border-radius: 50%; border: 14px dashed rgba(255,255,255,.12); box-sizing: border-box; }
+.deco-countdown .hand { left: 50%; top: 80px; width: 14px; height: 240px; margin-left: -7px; border-radius: 7px; background: rgba(255,255,255,.22); transform-origin: 50% 100%; animation: spin 6s steps(12) infinite; }
+.deco-final .curtain { top: 0; bottom: 0; width: 52%; background: repeating-linear-gradient(90deg, #a3122a 0 40px, #d22a40 40px 70px, #a3122a 70px 110px); box-shadow: inset 0 -30px 0 #ffc83d; }
+.deco-final .curtain.l { left: 0; animation: curtainL 1.3s .15s cubic-bezier(.6,0,.3,1) both; }
+.deco-final .curtain.r { right: 0; animation: curtainR 1.3s .15s cubic-bezier(.6,0,.3,1) both; }
+@keyframes curtainL { from { transform: none; } to { transform: translateX(-102%); } }
+@keyframes curtainR { from { transform: none; } to { transform: translateX(102%); } }
+.still .deco-final .curtain { display: none; }
+.ri-deco ~ * { position: relative; }
+
+/* ---------------------------------------------------------------- question: slam in, badge flip, choices pop with the read */
+.show:not(.still) .question-card { animation: qSlam .6s cubic-bezier(.3,0,.4,1) both; }
+@keyframes qSlam { 0% { transform: scale(1.7) rotate(-5deg); opacity: 0; } 55% { transform: scale(.95) rotate(1deg); opacity: 1; } 75% { transform: scale(1.03) rotate(0); } 100% { transform: none; } }
+.show:not(.still) .q-head .q-label { animation: drop .5s .1s cubic-bezier(.2,1.6,.4,1) both; }
+.show:not(.still) .q-head .q-cat { animation: catFlip .7s .3s cubic-bezier(.2,1.5,.4,1) both; }
+@keyframes catFlip { 0% { transform: perspective(600px) rotateX(90deg); opacity: 0; } 50% { opacity: 1; } 100% { transform: perspective(600px) rotateX(0); } }
+.show:not(.still) .answers:not(.chart) .answer { animation: optPop .5s .5s cubic-bezier(.2,1.5,.4,1) both; }
+.show:not(.still) .answers:not(.chart) .answer.a1 { animation-delay: .65s; } .show:not(.still) .answers:not(.chart) .answer.a2 { animation-delay: .8s; } .show:not(.still) .answers:not(.chart) .answer.a3 { animation-delay: .95s; }
+/* with the read-aloud: each choice's moment comes from the clock (render.ts --pop), redraws included */
+.show .answers.timed .answer { animation: optPop .5s var(--pop, 0s) cubic-bezier(.2,1.5,.4,1) both; }
+@keyframes optPop { 0% { transform: scale(0) rotate(-8deg); opacity: 0; } 60% { transform: scale(1.1) rotate(2deg); opacity: 1; } 80% { transform: scale(.97); } 100% { transform: none; } }
+/* the last seconds: the card tenses and the edges glow red */
+.show.hurry .question-card { animation: tense .25s ease-in-out infinite alternate; }
+@keyframes tense { from { transform: scale(1); } to { transform: scale(1.012) rotate(.3deg); } }
+.show::after { transition: opacity .4s; }
+.show.hurry::after, .show.hot1::after, .show.hot2::after { background: radial-gradient(ellipse at 50% 50%, transparent 55%, rgba(255,30,40,.55) 100%); }
+/* the red edge is drawn once, not pulsed: a full-screen layer changing every frame is the most expensive thing a TV can be asked to do */
+.show.hot2::after { background: radial-gradient(ellipse at 50% 50%, transparent 45%, rgba(255,20,20,.7) 100%); }
+.show.is-paused::after { animation-play-state: paused; }
+/* the bomb holder sweats and shakes as the fuse runs down */
+.show.hot1 .podium.has-bomb { animation: shake .16s infinite; }
+.show.hot2 .podium.has-bomb { animation: shake .07s infinite; }
+.podium.has-bomb::after { content: ''; position: absolute; left: 18px; top: -110px; width: 18px; height: 26px; border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; background: #8fd3ff; opacity: 0; pointer-events: none; z-index: 3; }
+.show.hot1 .podium.has-bomb::after, .show.hot2 .podium.has-bomb::after { animation: sweat .7s ease-in infinite; }
+@keyframes sweat { 0% { transform: translateY(0) scale(.5); opacity: 0; } 20% { opacity: 1; } 100% { transform: translate(-10px, 60px) scale(1); opacity: 0; } }
+/* countdown: the points drain out of the box as coins and an emptying tank (--f from app.ts) */
+.value-box.melt { position: relative; }
+.value-box .tank { position: absolute; left: 12px; right: 12px; bottom: -18px; height: 12px; border-radius: 6px; background: rgba(0,0,0,.4); overflow: hidden; }
+.value-box .tank i { position: absolute; inset: 0; background: linear-gradient(90deg, #ff5a1a, #ffc21a 40%, #14c76a); transform-origin: 0 50%; transform: scaleX(var(--f, 1)); }
+.value-box .drain { position: absolute; left: 40%; bottom: -20px; width: 0; height: 0; }
+.value-box .drain i { position: absolute; left: 0; top: 0; width: 22px; height: 22px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #fff3b0, #ffc83d 50%, #b8860b); opacity: 0; animation: coinDrip 1.2s calc(var(--clk, 0s) + .4s * var(--k, 0)) ease-in infinite; }
+.value-box .drain i:nth-child(2) { --k: 1; left: 30px; } .value-box .drain i:nth-child(3) { --k: 2; left: -30px; }
+@keyframes coinDrip { 0% { transform: translateY(0) scale(.6); opacity: 0; } 15% { opacity: 1; } 100% { transform: translateY(150px) scale(.9) rotate(120deg); opacity: 0; } }
+
+/* ---------------------------------------------------------------- reveal: spotlight on the right one, wrong ones crumble */
+.answers.chart .answer { position: relative; }
+.answers.chart .spot { position: absolute; left: -30%; right: -30%; top: -380px; bottom: -10px; z-index: -1; background: linear-gradient(rgba(255,255,220,.05), rgba(255,255,220,.38)); clip-path: polygon(40% 0, 60% 0, 100% 100%, 0 100%); opacity: 0; pointer-events: none; }
+.show:not(.still) .answers.chart .spot { animation: spotOn 1s 1.85s ease-out both; }
+.show.still .answers.chart .spot { opacity: 1; }
+@keyframes spotOn { 0% { opacity: 0; } 20% { opacity: 1; } 35% { opacity: .4; } 50%, 100% { opacity: 1; } }
+.show.still .answers.chart .spot { animation: none; }
+.show:not(.still) .chart .answer.right .col-label { animation: rightPop .8s 2s cubic-bezier(.2,1.8,.4,1) both; }
+@keyframes rightPop { 0% { transform: none; } 30% { transform: translateY(-34px) scale(1.16) rotate(-3deg); } 55% { transform: translateY(0) scale(.96, 1.04); } 75% { transform: translateY(-10px) scale(1.05) rotate(1deg); } 100% { transform: none; } }
+.show:not(.still) .chart .answer.wrong .col-label { animation: crumble 1s 2s ease-in both; }
+.show.still .chart .answer.wrong .col-label { transform: translateY(22px) rotate(-6deg); opacity: .8; }
+.chart .answer.wrong:nth-child(even) .col-label { --tilt: 7deg; }
+@keyframes crumble { 0% { transform: none; } 12% { transform: rotate(-3deg); } 24% { transform: rotate(3deg); } 36% { transform: rotate(-2deg); } 70% { transform: translateY(30px) rotate(var(--tilt, -8deg)); } 84% { transform: translateY(18px) rotate(calc(var(--tilt, -8deg) * .7)); } 100% { transform: translateY(22px) rotate(calc(var(--tilt, -8deg) * .8)); opacity: .8; } }
+/* the bomb round's reveal (no chart): the right one bounces, the wrong ones fall off the screen */
+.show:not(.still) .answers:not(.chart) .answer.right { animation: rightPop .9s .4s cubic-bezier(.2,1.8,.4,1) both !important; }
+.show:not(.still) .answers:not(.chart) .answer.wrong, .show:not(.still) .answers:not(.chart) .answer.dim { animation: fallAway 1.1s .9s cubic-bezier(.5,0,.9,.5) both !important; }
+.show:not(.still) .answers:not(.chart) .answer.dim { animation-delay: .7s !important; }
+.show.still .answers:not(.chart) .answer.wrong, .show.still .answers:not(.chart) .answer.dim { opacity: 0; }
+@keyframes fallAway { 0% { transform: none; } 20% { transform: rotate(-4deg); } 30% { transform: translateY(-10px) rotate(3deg); } 100% { transform: translateY(520px) rotate(28deg); opacity: 0; } }
+
+/* ---------------------------------------------------------------- scores: the counters roll, overtakers leap */
+@property --n { syntax: '<integer>'; inherits: false; initial-value: 0; }
+.race .sscore { position: relative; font-variant-numeric: tabular-nums; --n: var(--s1, 0); counter-reset: n var(--n); }
+.race .sscore::before { content: counter(n); position: absolute; right: 0; top: 0; color: #fff; opacity: 0; }
+.show:not(.still) .race .sscore { animation: rollN 2s .6s cubic-bezier(.35,.05,.25,1) backwards; }
+.show:not(.still) .race .sscore::before { animation: showN 2s .6s backwards; }
+@keyframes rollN { from { --n: var(--s0, 0); color: transparent; } to { --n: var(--s1, 0); color: transparent; } }
+@keyframes showN { from, to { opacity: 1; } }
+.show:not(.still) .lane.up { animation: overtake .8s calc(2.7s + var(--i) * .04s) cubic-bezier(.5,0,.3,1.3) both; }
+@keyframes overtake { 0% { transform: translateY(var(--dy)); } 45% { transform: translate(18px, calc(var(--dy) * .45)) scale(1.06); } 100% { transform: none; } }
+.lane.lead .runner .crown { transform-origin: 50% 100%; }
+.show:not(.still) .phase-scores .podium, .show.phase-scores:not(.still) .podium { animation: rise .6s calc(.15s * var(--pi, 0)) cubic-bezier(.2,1.5,.4,1) both; }
+
+/* ---------------------------------------------------------------- game over: drumroll, searchlights, the winner lands */
+.over-spots { position: absolute; inset: -200px -500px; pointer-events: none; z-index: -1; }
+.over-spots i { position: absolute; top: 0; width: 360px; height: 1300px; margin-left: -180px; transform-origin: 50% 0; background: linear-gradient(rgba(255,255,220,.45), rgba(255,255,220,.05)); clip-path: polygon(42% 0, 58% 0, 100% 100%, 0 100%); }
+.over-spots i:nth-child(1) { left: 20%; transform: rotate(-28deg); } .over-spots i:nth-child(2) { left: 80%; transform: rotate(28deg); }
+.show:not(.still) .over-spots i:nth-child(1) { animation: searchL 2.4s ease-in-out both; }
+.show:not(.still) .over-spots i:nth-child(2) { animation: searchR 2.4s ease-in-out both; }
+@keyframes searchL { 0% { transform: rotate(-60deg); opacity: 0; } 15% { opacity: 1; } 40% { transform: rotate(-5deg); } 65% { transform: rotate(-45deg); } 100% { transform: rotate(-28deg); } }
+@keyframes searchR { 0% { transform: rotate(60deg); opacity: 0; } 15% { opacity: 1; } 40% { transform: rotate(5deg); } 65% { transform: rotate(45deg); } 100% { transform: rotate(28deg); } }
+.show:not(.still) .over-title { animation: drop .6s both, drumTitle .08s .6s 20 alternate; }
+@keyframes drumTitle { from { transform: rotate(-1deg) translateX(-3px); } to { transform: rotate(1deg) translateX(3px); } }
+.show:not(.still) .win-card { animation: zoom .9s 2.3s cubic-bezier(.2,1.6,.4,1) both; }
+.show:not(.still) .win-card .crown { animation: crownDrop .7s 3.1s cubic-bezier(.2,1.6,.4,1) both; }
+.show:not(.still) .over .runners span { animation: rise .5s calc(3.4s + var(--k, 0) * .1s) both; }
+.show:not(.still) .over .host-btns { animation: rise .5s 3.8s both; }
+.confetti i:nth-child(n+29) { display: none; }
+
+/* ---------------------------------------------------------------- paused, low power, reduced motion */
+.is-paused, .is-paused *, .is-paused *::before, .is-paused *::after { animation-play-state: paused !important; }
+.lowpower .studio *, .lowpower .ri-deco i, .lowpower .ri-demo *, .lowpower .value-box .drain i { animation: none !important; }
+.lowpower .ri-demo .pts, .lowpower .ri-demo .mini::after { opacity: 1; }
+@media (prefers-reduced-motion: reduce) {
+  .studio *, .fx-front *, .ri-deco *, .ri-demo *, .value-box .drain i, .show::after { animation: none !important; }
+  .fx-front .sp { display: none; }
+  .host-char { animation: none !important; }
+}
+
+/* stacking: the decorations behind each card stay inside it (and above the studio) */
+.round-intro, .over, .answers.chart .answer { z-index: 0; }
+.over { position: relative; }
+/* a redraw of the winner screen (a new line from Timmy) must not replay its entrance */
+.show.still .win-card, .show.still .over-title { animation: none; }
+
+/* ---------------------------------------------------------------- the studio's motion budget (measured: docs/host-screen.md)
+   Every moving thing in the studio repaints and recomposites the whole screen area it sweeps, every
+   frame. So the beams sweep only in the round intro (the panels pulse there too), the
+   bulbs chase only on the show moments (below), everything holds still while a question is up,
+   and the crowd only moves to react. Switched off, never paused: a paused animation still costs. Two beams instead of four. */
+.studio .crowd .back, .studio .crowd .front { animation: none; }
+.studio .floor { animation: none; }
+.studio .b1, .studio .b2 { display: none; }
+.studio .beam, .studio .panel { animation: none; }
+.studio .b0 { transform: rotate(-14deg); } .studio .b3 { transform: rotate(14deg); }
+.studio:is(.phase-lobby, .phase-intro, .phase-explode, .phase-scores, .phase-over) .beam { animation: sweep 6s ease-in-out infinite alternate; }
+.studio:is(.phase-lobby, .phase-intro, .phase-explode, .phase-scores, .phase-over) .b3 { animation-direction: alternate-reverse; animation-delay: -1s; }
+.studio:is(.phase-lobby, .phase-intro, .phase-over) .panel { animation: panelPulse 3s ease-in-out infinite; }
+/* the bulbs chase on the show moments too: a strip moving at the top while something else moves at
+   the bottom makes the whole screen height redraw every frame on a software compositor */
+.studio .bulbs svg { animation: none; }
+.studio .bulbs .on-b { opacity: .35; }
+.studio:is(.phase-lobby, .phase-intro, .phase-scores, .phase-over) .bulbs svg { animation: chase 1.2s steps(1) infinite; }
+.studio:is(.phase-lobby, .phase-intro, .phase-scores, .phase-over) .bulbs .on-b { animation-delay: -.6s; }
+/* the blast and the scoreboard have enough going on: the beams hold there; at the winner the searchlights take over */
+.studio:is(.phase-explode, .phase-scores, .phase-over) .beam { animation: none; }
+.studio.phase-over .panel { animation: none; }
+.over .confetti i { animation-iteration-count: 3; }
+/* the lobby can sit there for minutes: only the bulbs chase there (measured: the beams and panels
+   took it from 60 to 45 fps at 4x throttle with eight characters); the sweeps are for the round intro */
+.studio.phase-lobby .beam, .studio.phase-lobby .panel { animation: none; }

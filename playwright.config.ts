@@ -16,7 +16,8 @@ export default defineConfig({
     command: 'npm run build && npx wrangler dev --local --port 5311 --ip 127.0.0.1 --var TIMING_SCALE:0.5 --persist-to .wrangler/e2e-state --show-interactive-dev-session=false',
     url: 'http://127.0.0.1:5311/play/',
     reuseExistingServer: false,
-    timeout: 120_000,
+    // the build alone can take 2+ minutes on a WSL /mnt/c checkout
+    timeout: 360_000,
     env: { WRANGLER_SEND_METRICS: 'false' },
   },
 });

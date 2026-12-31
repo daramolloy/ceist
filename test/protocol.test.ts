@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { parseClientMessage, wsPath } from '../src/shared/protocol';
+import { HOST_ONLY, MAX_SEEN, parseClientMessage, wsPath } from '../src/shared/protocol';
 import { validateQuestion } from '../src/shared/content';
 import fixture from './fixtures/questions.json';
 
@@ -25,6 +25,34 @@ describe('protocol', () => {
     expect(parseClientMessage('{"type":"settings","pubMode":false,"voice":true,"rounds":5}')).toEqual({ type: 'settings', pubMode: false, voice: true });
     for (const level of ['"baby"', '"Child"', '1', 'null', '""'])
       expect(parseClientMessage(`{"type":"settings","pubMode":false,"voice":true,"level":${level}}`)).toBeNull();
+  });
+
+  it('settings carry an optional, validated pace', () => {
+    for (const pace of ['relaxed', 'normal', 'snappy'])
+      expect(parseClientMessage(`{"type":"settings","pubMode":false,"voice":true,"pace":"${pace}"}`)).toEqual({ type: 'settings', pubMode: false, voice: true, pace });
+    expect(parseClientMessage('{"type":"settings","pubMode":false,"voice":true,"level":"teen","pace":"snappy"}')).toEqual({ type: 'settings', pubMode: false, voice: true, level: 'teen', pace: 'snappy' });
+    for (const pace of ['"fast"', '"Relaxed"', '1', 'null', '""'])
+      expect(parseClientMessage(`{"type":"settings","pubMode":false,"voice":true,"pace":${pace}}`)).toBeNull();
+  });
+
+  it('pause carries a boolean and is host-only', () => {
+    expect(parseClientMessage('{"type":"pause","on":true}')).toEqual({ type: 'pause', on: true });
+    expect(parseClientMessage('{"type":"pause","on":false}')).toEqual({ type: 'pause', on: false });
+    for (const raw of ['{"type":"pause"}', '{"type":"pause","on":1}', '{"type":"pause","on":"yes"}']) expect(parseClientMessage(raw)).toBeNull();
+    expect(HOST_ONLY).toContain('pause');
+  });
+
+  it('start carries an optional, validated and capped seen list', () => {
+    expect(parseClientMessage('{"type":"start","seen":["general-001","child-animals-012"]}')).toEqual({ type: 'start', seen: ['general-001', 'child-animals-012'] });
+    expect(parseClientMessage('{"type":"start","seen":[]}')).toEqual({ type: 'start', seen: [] });
+    for (const seen of ['"general-001"', '[1]', '["Bad Id"]', '[null]', `["${'a'.repeat(65)}"]`])
+      expect(parseClientMessage(`{"type":"start","seen":${seen}}`)).toBeNull();
+    // a full list fits (the longest real ids are 25 characters); one more is refused
+    const full = Array.from({ length: MAX_SEEN }, (_, i) => `child-colours-numbers-${String(i).padStart(3, '0')}`);
+    expect(parseClientMessage(JSON.stringify({ type: 'start', seen: full }))).toEqual({ type: 'start', seen: full });
+    expect(parseClientMessage(JSON.stringify({ type: 'start', seen: [...full, 'general-001'] }))).toBeNull();
+    // only a start frame may be that big
+    expect(parseClientMessage(JSON.stringify({ type: 'next', seen: full }))).toBeNull();
   });
 
   it('the content schema accepts level, emoji and readMs', () => {

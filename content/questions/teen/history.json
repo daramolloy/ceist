@@ -533,15 +533,15 @@
     "category": "history",
     "difficulty": 2,
     "tone": "family",
-    "question": "Launched by the Soviet Union in 1957, what was the first artificial satellite called?",
+    "question": "Which is the only one of the Seven Wonders of the Ancient World still standing?",
     "choices": [
-      "Vostok 1",
-      "Explorer 1",
-      "Sputnik 1",
-      "Apollo 1"
+      "The Colossus of Rhodes",
+      "The Hanging Gardens of Babylon",
+      "The Great Pyramid of Giza",
+      "The Lighthouse of Alexandria"
     ],
     "answer": 2,
-    "source": "https://en.wikipedia.org/wiki/Sputnik_1",
+    "source": "https://en.wikipedia.org/wiki/Seven_Wonders_of_the_Ancient_World",
     "checked": true
   },
   {
@@ -550,15 +550,15 @@
     "category": "history",
     "difficulty": 2,
     "tone": "family",
-    "question": "Who became the first person to travel into space, in 1961?",
+    "question": "In which country did the Industrial Revolution begin, in the 18th century?",
     "choices": [
-      "Neil Armstrong",
-      "Yuri Gagarin",
-      "John Glenn",
-      "Alan Shepard"
+      "France",
+      "Germany",
+      "Great Britain",
+      "The United States"
     ],
-    "answer": 1,
-    "source": "https://en.wikipedia.org/wiki/Yuri_Gagarin",
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Industrial_Revolution",
     "checked": true
   },
   {
@@ -1248,7 +1248,7 @@
     "category": "history",
     "difficulty": 4,
     "tone": "family",
-    "question": "In which month of 1998 did voters North and South approve the Good Friday Agreement in referendums?",
+    "question": "In which month of 1998 did voters North and South approve the peace agreement in referendums?",
     "choices": [
       "May",
       "April",

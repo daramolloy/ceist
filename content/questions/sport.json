@@ -1048,7 +1048,7 @@
     "category": "sport",
     "difficulty": 4,
     "tone": "family",
-    "question": "John Pius Boland, from Dublin, won gold at the 1896 Athens Olympics in which sport?",
+    "question": "John Pius Boland, from Dublin, won gold at the first modern Olympics, in 1896, in which sport?",
     "choices": [
       "Shooting",
       "Cycling",
@@ -1240,7 +1240,7 @@
     "category": "sport",
     "difficulty": 4,
     "tone": "family",
-    "question": "Sonia O'Sullivan won the 1995 World Championships 5000 metres title in which city?",
+    "question": "Sonia O'Sullivan won her 1995 world title in which city?",
     "choices": [
       "Athens",
       "Gothenburg",
@@ -2650,7 +2650,7 @@
     "category": "sport",
     "difficulty": 4,
     "tone": "family",
-    "question": "Who managed Northern Ireland at the 1958 World Cup?",
+    "question": "Who managed Northern Ireland at their first men's World Cup finals?",
     "choices": [
       "Billy Bingham",
       "Danny Blanchflower",

@@ -3,11 +3,12 @@
 import { describe, expect, it } from 'vitest';
 import type { StateMsg, PlayerView } from '../src/shared/protocol';
 import { AVATARS, ROUND_NAMES, ROUND_ORDER } from '../src/shared/protocol';
-import { renderScreen, type RenderCtx } from '../src/host/render';
+import { renderScreen, toolbarHtml, type RenderCtx } from '../src/host/render';
 import { LinePicker, normaliseScript, fillText, roundSlug } from '../src/host/lines';
 import { BOMB_PASS_GAP_MS, bombPassAllowed, leader, momentsFor } from '../src/host/moments';
 import { parseSettings, pubModeFor, DEFAULT_SETTINGS } from '../src/host/settings';
-import { keyAction } from '../src/host/keys';
+import { keyAction, KEY_HINT } from '../src/host/keys';
+import { navIdOf, nearestInDirection, remoteKey, stepChoice } from '../src/host/nav';
 import { stageScale } from '../src/host/stage';
 import { qrSvg, qrMatrix } from '../src/host/qr';
 import { avatarSvg } from '../src/host/avatars';
@@ -214,7 +215,7 @@ describe('render: every phase', () => {
 
   it('settings panel: level picker, pub mode only at adult, level locked during a game', () => {
     const open = (level: 'child' | 'teen' | 'adult', over: Partial<StateMsg> = {}) =>
-      renderScreen(base({ settings: { pubMode: true, voice: true, level }, ...over }), ctx({ settingsOpen: true, settings: { ...DEFAULT_SETTINGS, pubMode: true, level } }));
+      renderScreen(base({ settings: { pubMode: true, voice: true, level, pace: 'relaxed' }, ...over }), ctx({ settingsOpen: true, settings: { ...DEFAULT_SETTINGS, pubMode: true, level } }));
     const adult = open('adult');
     for (const [l, label] of [['child', 'Child 5+'], ['teen', 'Teen'], ['adult', 'Adult']]) {
       expect(adult).toMatch(new RegExp(`name="level" value="${l}"`));
@@ -232,11 +233,42 @@ describe('render: every phase', () => {
     expect(open('teen', { phase: 'question', round: round('fastest'), question, deadline: NOW + 5000 })).toMatch(/fieldset[^>]*levels[^>]*disabled/);
   });
 
+  it('settings panel: pace picker next to the level, the room pace checked, locked during a game', () => {
+    const open = (pace: 'relaxed' | 'normal' | 'snappy', over: Partial<StateMsg> = {}) =>
+      renderScreen(base({ settings: { pubMode: false, voice: true, level: 'adult', pace }, ...over }), ctx({ settingsOpen: true }));
+    const html = open('snappy');
+    for (const [p, label] of [['relaxed', 'Relaxed'], ['normal', 'Normal'], ['snappy', 'Snappy']]) {
+      expect(html).toMatch(new RegExp(`name="pace" value="${p}"`));
+      expect(html).toContain(label);
+    }
+    expect(html).toMatch(/name="pace" value="snappy" checked/);
+    // next to the level: both pickers side by side, level first
+    expect(html).toMatch(/class="pickers">.*name="level".*name="pace"/s);
+    expect(open('relaxed', { phase: 'reveal', round: round('fastest'), question: { ...question, answer: 1 } })).toMatch(/fieldset[^>]*paces[^>]*disabled/);
+    // the host's own choice before the room has one
+    expect(renderScreen(base({}), ctx({ settingsOpen: true }))).toMatch(/name="pace" value="relaxed" checked/);
+    expect(renderScreen(base({ settings: { pubMode: false, voice: true, level: 'adult', pace: 'normal' } }), ctx())).toContain('Pace: <b>Normal</b>');
+  });
+
+  it('the breather between questions: next number and category, no question or answers yet', () => {
+    const html = renderScreen(base({ phase: 'ready', round: { ...round('fastest'), questionNumber: 3 }, upNext: { category: 'cupla-focal' }, deadline: NOW + 3000 }), ctx());
+    expect(html).toContain('data-phase="ready"');
+    expect(html).toContain('Next question…');
+    expect(html).toContain('Question 3 of');
+    expect(html).toContain('Cúpla Focal');
+    expect(html).not.toContain('class="answers');
+    expect(html).not.toContain('class="timer');
+    const bomb = renderScreen(base({ phase: 'ready', round: { ...round('bomb'), questionNumber: 2 }, upNext: { category: 'sport' }, bomb: { holderId: 'p1', bombNumber: 1 } }), ctx());
+    expect(bomb).toContain('Next bomb…');
+    expect(bomb).toContain('Bomb 2 of');
+    expect(bomb).not.toContain('has-bomb');
+  });
+
   it('the level shows in the lobby and on the top bar for child and teen games', () => {
-    const lobby = renderScreen(base({ settings: { pubMode: false, voice: true, level: 'child' } }), ctx());
+    const lobby = renderScreen(base({ settings: { pubMode: false, voice: true, level: 'child', pace: 'relaxed' } }), ctx());
     expect(lobby).toContain('Child 5+');
     expect(lobby).toContain('data-level="child"');
-    const q = renderScreen(base({ phase: 'question', round: round('fastest'), question, deadline: NOW + 5000, settings: { pubMode: true, voice: true, level: 'teen' } }), ctx());
+    const q = renderScreen(base({ phase: 'question', round: round('fastest'), question, deadline: NOW + 5000, settings: { pubMode: true, voice: true, level: 'teen', pace: 'relaxed' } }), ctx());
     expect(q).toContain('class="level-tag">Teen<');
     expect(q).not.toContain('After the pub');
   });
@@ -244,7 +276,7 @@ describe('render: every phase', () => {
   it('child questions show an emoji with each choice; adult ones do not', () => {
     const emoji: [string, string, string, string] = ['🐄', '🐕', '🦆', '🐑'];
     const child = renderScreen(
-      base({ phase: 'question', round: round('fastest'), question: { ...question, choices: ['Cow', 'Dog', 'Duck', 'Sheep'], emoji }, deadline: NOW + 5000, settings: { pubMode: false, voice: true, level: 'child' } }),
+      base({ phase: 'question', round: round('fastest'), question: { ...question, choices: ['Cow', 'Dog', 'Duck', 'Sheep'], emoji }, deadline: NOW + 5000, settings: { pubMode: false, voice: true, level: 'child', pace: 'relaxed' } }),
       ctx(),
     );
     for (const [i, em] of emoji.entries()) expect(child).toMatch(new RegExp(`class="answer a${i}"><span class="shape">.</span><span class="emoji"[^>]*>${em}</span><span class="text">`, 'u'));
@@ -468,6 +500,11 @@ describe('settings, keys, scaling', () => {
     expect(DEFAULT_SETTINGS).toMatchObject({ pubMode: false, voice: true, rounds: 5, level: 'adult' });
     expect(parseSettings(JSON.stringify({ level: 'teen' })).level).toBe('teen');
     expect(parseSettings(JSON.stringify({ level: 'toddler' })).level).toBe('adult');
+    // pace: relaxed by default, also for settings saved before it existed
+    expect(DEFAULT_SETTINGS.pace).toBe('relaxed');
+    expect(parseSettings(JSON.stringify({ level: 'teen', pubMode: true })).pace).toBe('relaxed');
+    expect(parseSettings(JSON.stringify({ pace: 'snappy' })).pace).toBe('snappy');
+    expect(parseSettings(JSON.stringify({ pace: 'warp' })).pace).toBe('relaxed');
   });
   it('host lines: pub tone only at the adult level', () => {
     expect(pubModeFor('adult', true)).toBe(true);
@@ -478,7 +515,9 @@ describe('settings, keys, scaling', () => {
   it('host keyboard shortcuts', () => {
     expect(keyAction(' ', 'lobby')).toBe('start');
     expect(keyAction('Enter', 'reveal')).toBe('next');
-    expect(keyAction('ArrowRight', 'scores')).toBe('next');
+    expect(keyAction('PageDown', 'scores')).toBe('next');
+    // the arrows belong to the TV remote's focus navigation (nav.ts), not to the game
+    for (const k of ['ArrowRight', 'ArrowLeft', 'ArrowUp', 'ArrowDown']) expect(keyAction(k, 'scores')).toBeNull();
     expect(keyAction('Enter', 'over')).toBe('start');
     expect(keyAction('s', 'question')).toBe('settings');
     expect(keyAction('v', 'question')).toBe('voice');
@@ -494,6 +533,78 @@ describe('settings, keys, scaling', () => {
     expect(stageScale(3840, 2160)).toBe(2);
     expect(stageScale(1366, 768)).toBeCloseTo(768 / 1080);
     expect(stageScale(1280, 1024)).toBeCloseTo(1280 / 1920);
+  });
+});
+
+describe('TV remote: on-screen buttons and arrow navigation (nav.ts)', () => {
+  it('reads a remote: arrows, OK and Back (LG webOS 461, Samsung Tizen 10009, named keys)', () => {
+    expect(remoteKey({ key: 'ArrowLeft' })).toBe('left');
+    expect(remoteKey({ key: 'Down' })).toBe('down');
+    expect(remoteKey({ key: 'Unidentified', keyCode: 39 })).toBe('right');
+    expect(remoteKey({ key: 'Enter' })).toBe('ok');
+    expect(remoteKey({ key: 'Unidentified', keyCode: 13 })).toBe('ok');
+    for (const key of ['Escape', 'GoBack', 'BrowserBack']) expect(remoteKey({ key })).toBe('back');
+    expect(remoteKey({ key: 'Unidentified', keyCode: 461 })).toBe('back');
+    expect(remoteKey({ keyCode: 10009 })).toBe('back');
+    expect(remoteKey({ key: 's' })).toBeNull();
+    expect(remoteKey({ key: ' ' })).toBeNull();
+  });
+
+  it('moves to the nearest control in a direction, straight ahead before off to the side', () => {
+    const mute = { x: 292, y: 10, w: 76, h: 76 };
+    const start = { x: 400, y: 900, w: 500, h: 90 };
+    const settings = { x: 940, y: 905, w: 300, h: 80 };
+    const full = { x: 1270, y: 905, w: 340, h: 80 };
+    const boxes = [mute, start, settings, full];
+    expect(nearestInDirection(start, boxes, 'right')).toBe(2);
+    expect(nearestInDirection(settings, boxes, 'right')).toBe(3);
+    expect(nearestInDirection(full, boxes, 'left')).toBe(2);
+    expect(nearestInDirection(settings, boxes, 'up')).toBe(0);
+    expect(nearestInDirection(full, boxes, 'right')).toBe(-1);
+    expect(nearestInDirection(start, boxes, 'down')).toBe(-1);
+    // a far control in line beats a nearer one well off to the side
+    const row = [{ x: 600, y: 0, w: 100, h: 50 }, { x: 250, y: 300, w: 100, h: 50 }];
+    expect(nearestInDirection({ x: 0, y: 0, w: 100, h: 50 }, row, 'right')).toBe(0);
+  });
+
+  it('steps a segmented choice left and right, stopping at the ends', () => {
+    const paces = ['relaxed', 'normal', 'snappy'] as const;
+    expect(stepChoice(paces, 'relaxed', 'right')).toBe('normal');
+    expect(stepChoice(paces, 'snappy', 'right')).toBe('snappy');
+    expect(stepChoice(paces, 'relaxed', 'left')).toBe('relaxed');
+  });
+
+  it('gives every control a focus id that survives the redraw', () => {
+    expect(navIdOf({ dataset: { nav: 'start', key: 'start' }, tagName: 'BUTTON' })).toBe('nav:start');
+    expect(navIdOf({ dataset: {}, tagName: 'INPUT', type: 'radio', name: 'level' })).toBe('radio:level');
+    expect(navIdOf({ dataset: {}, tagName: 'INPUT', type: 'range', name: 'volume' })).toBe('input:volume');
+    expect(navIdOf({ dataset: {}, tagName: 'DIV' })).toBeNull();
+  });
+
+  it('every host action has a clickable button with its key on it', () => {
+    const lobby = renderScreen(base({}), ctx({}));
+    for (const [key, label] of [['start', 'Start the show'], ['settings', 'Settings'], ['fullscreen', 'Full screen']])
+      expect(lobby).toMatch(new RegExp(`<button type="button" class="[^"]*" data-key="${key}" data-nav="[^"]+">${label} <kbd>`));
+    expect(lobby).toContain('data-nav="settings-open"');
+    expect(lobby).toContain('Settings <kbd>S</kbd>');
+    const panel = renderScreen(base({}), ctx({ settingsOpen: true, settings: { ...DEFAULT_SETTINGS, pubMode: true } }));
+    expect(panel).toContain('data-nav="settings-close"');
+    for (const k of ['louder', 'quieter', 'fullscreen']) expect(panel).toContain(`data-key="${k}"`);
+    expect(panel).toMatch(/name="voice"[^>]*> Host voice[^<]*<kbd>V<\/kbd>/);
+    expect(panel).toMatch(/name="pubMode"[^>]*> After-the-pub[^<]*<kbd>P<\/kbd>/);
+    // the level and pace pickers: radios with a label each (segmented, changeable with left/right)
+    expect(panel).toMatch(/<label class="lvl"><input type="radio" name="level" value="teen"><span>Teen<\/span><\/label>/);
+    expect(panel).toMatch(/<fieldset class="opt levels paces" data-seg="pace">/);
+    const bar = toolbarHtml();
+    for (const [key, hint] of [['next', 'Space'], ['settings', 'S'], ['voice', 'V'], ['fullscreen', 'F']]) expect(bar).toMatch(new RegExp(`data-key="${key}"[^>]*>[^<]*<kbd>${hint}</kbd>`));
+    // all of them, together with the mute button (mute.ts), cover every keyboard shortcut
+    const all = lobby + panel + bar;
+    // (pub is the after-the-pub checkbox, its P on the label; mute is the speaker button)
+    for (const a of Object.keys(KEY_HINT).filter((a) => a !== 'mute' && a !== 'pub')) expect(all, a).toContain(`data-key="${a}"`);
+    const over = renderScreen(base({ phase: 'over', round: round('final') }), ctx({}));
+    expect(over).toContain('Play again <kbd>Space</kbd>');
+    expect(over).toContain('data-nav="settings-open"');
+    expect(renderScreen(base({}), ctx({ role: 'watch' }))).not.toContain('<button');
   });
 });
 
@@ -621,7 +732,7 @@ describe('comic graphics (fx.ts, stats.ts)', () => {
     expect(first).not.toContain('Overtake!');
     expect(first).toMatch(/--x0:0px;--x1:840px/);
     // children: no wooden spoon, a "keep going" star instead
-    const kid = renderScreen({ ...s, settings: { pubMode: false, voice: true, level: 'child' } }, ctx());
+    const kid = renderScreen({ ...s, settings: { pubMode: false, voice: true, level: 'child', pace: 'relaxed' } }, ctx());
     expect(kid).not.toContain('Wooden spoon');
     expect(kid).toContain('Keep going!');
   });
@@ -661,7 +772,7 @@ describe('comic graphics (fx.ts, stats.ts)', () => {
 
   it('explode: the holder comes out sooty', () => {
     const html = renderScreen(base({ phase: 'explode', round: round('bomb'), results: { perPlayer: [], explosion: { playerId: 'p2', delta: -500 } } }), ctx());
-    expect(html).toMatch(/class="sooty">[\s\S]*avatar-sheep[\s\S]*class="soot"/);
+    expect(html).toMatch(/class="sooty">[\s\S]*cast-sheep st-wrong[\s\S]*class="soot"/);
   });
 
   it('a tricolour wipe on round intros, scoreboards and the winner, not mid-question', () => {
